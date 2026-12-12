@@ -74,7 +74,7 @@ it('round-trips every satellite through its parent, filtered list and paged chil
 });
 it('separates Milky Way population estimates from browsable counts', async () => {
   const g = await get('galaxies/milky-way');
-  expect(g.counts).toEqual({ systems: 5168, stars: 5179, planets: 6490, moons: 464 });
+  expect(g.counts).toEqual({ systems: 5168, stars: 5648, planets: 6490, moons: 465 });
   expect(g.satellite_count).toBe(49);
   expect(g.systems_url).toBe('/v1/systems?galaxy=milky-way');
   expect(((await (await app.request(g.systems_url)).json()) as { total: number }).total).toBe(g.counts.systems);

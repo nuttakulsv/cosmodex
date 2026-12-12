@@ -69,7 +69,7 @@ it('follows truncated moon lists to the end with locale and units intact', async
     expect(found).toHaveLength(planet.moon_count);
     ids.push(...found);
   }
-  expect(new Set(ids).size).toBe(464);
+  expect(new Set(ids).size).toBe(465);
 });
 it('uses distinct strong validators for pages and revalidates each page', async () => {
   const path = '/v1/galaxies?limit=5';

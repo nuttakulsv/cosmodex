@@ -1,12 +1,11 @@
+import { verifyData } from '../scripts/verify-data.mjs';
 import { expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { build } from '../scripts/import-data.mjs';
 
-it('reproduces the source ledger, elements, counts and catalog from local files', () => {
-  for (const [path, contents] of Object.entries(build())) {
-    expect(contents === readFileSync(path, 'utf8'), path).toBe(true);
-  }
-});
+it('reproduces every ledger, catalog, field and compressed asset byte from the retained sources', () => {
+  expect(verifyData(build())).toBeLessThanOrEqual(100_000_000);
+}, 120000);
 
 it('retains each confirmed LVDB dwarf and miscellaneous galaxy with a distance exactly once', async () => {
   const { parseCSV } = await import('../scripts/stars.mjs');

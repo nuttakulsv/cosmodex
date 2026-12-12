@@ -1,3 +1,4 @@
+import { localAssets } from './local-assets.mjs';
 import { performance } from 'node:perf_hooks';
 import { threadCpuUsage, memoryUsage } from 'node:process';
 
@@ -22,6 +23,14 @@ for (const path of [
   '/llms.txt',
   '/v1/health',
   '/v1/dataset',
+  '/v1/fields',
+  '/v1/planets/earth/details',
+  '/v1/planets/kepler-452-b/details',
+  '/v1/planets/hd-189733-b/details',
+  '/v1/planets/trappist-1-e/solutions',
+  '/v1/stars/trappist-1/details',
+  '/v1/stars/trappist-1/solutions',
+  '/v1/moons/titan/details',
   '/v1/galaxies',
   '/v1/galaxies?limit=100&cursor=100',
   '/v1/galaxies?parent=andromeda',
@@ -45,7 +54,7 @@ add('/v1/compare?ids=earth', undefined, 400);
 for (const { path, options, status, label } of cases) {
   const run = async () => {
     const before = threadCpuUsage();
-    const res = await app.request(path, options);
+    const res = await app.request(path, options, { ASSETS: localAssets });
     const bytes = (await res.arrayBuffer()).byteLength;
     const cpu = threadCpuUsage(before);
     if (res.status !== status) throw new Error(label + ' returned ' + res.status);

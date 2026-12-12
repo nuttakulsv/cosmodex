@@ -1,0 +1,32 @@
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { digest, sources } from './sources.mjs';
+
+export function verifyData(files) {
+  for (const [path, expected] of Object.entries(files)) {
+    if (!readFileSync(path).equals(Buffer.from(expected)))
+      throw Error('Stale ' + path + '. Review the snapshot and run npm run import-data.');
+  }
+  const entries = (dir) =>
+    readdirSync(dir, { recursive: true })
+      .filter((path) => statSync(dir + '/' + path).isFile())
+      .sort();
+  const paths = entries('assets');
+  const expected = Object.keys(files)
+    .filter((k) => k.startsWith('assets/'))
+    .map((k) => k.slice(7))
+    .sort();
+  if (paths.length >= 20000 || JSON.stringify(paths) !== JSON.stringify(expected))
+    throw Error('Unexpected static asset inventory.');
+  if (paths.some((p) => statSync('assets/' + p).size >= 25 * 1024 * 1024)) throw Error('Oversized static asset.');
+  const originals = entries('data/raw');
+  if (JSON.stringify(originals) !== JSON.stringify(sources.map((s) => s.file).sort()))
+    throw Error('Raw file inventory differs from the source ledger.');
+  let size = 0;
+  for (const s of sources) {
+    const data = readFileSync('data/raw/' + s.file);
+    if (data.length > 25_000_000 || s.sha256 !== digest(data)) throw Error('Invalid raw source ' + s.file);
+    size += data.length;
+  }
+  if (size > 100_000_000) throw Error('Raw snapshot exceeds 100 MB.');
+  return size;
+}

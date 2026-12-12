@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { app } from './helpers.ts';
+import { app, env } from './helpers.ts';
 import { endpoints } from '../src/openapi.ts';
 
 it('pins the exact inline client and stylesheet with SHA-256', async () => {
@@ -27,7 +27,7 @@ it('resolves every schema reference and documents every route', async () => {
   for (const e of endpoints) {
     expect(guide).toContain(e.path);
     expect(spec.paths[e.path].get.responses['200'].content['application/json'].example).toEqual(
-      await (await app.request(e.sample)).json(),
+      await (await app.request(e.sample, {}, env)).json(),
     );
   }
 });
