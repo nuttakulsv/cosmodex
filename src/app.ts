@@ -1,0 +1,243 @@
+import { Hono, type Context } from 'hono';
+import dataset from './data/dataset.json' with { type: 'json' };
+import { find, galaxies, planetCount, satellites, sorted, summary } from './lib/catalog.ts';
+import { model, planets, separation } from './lib/distance.ts';
+import { distance, metrics } from './lib/measure.ts';
+import { paginate } from './lib/pagination.ts';
+import { docsCache, entityTag, matchesTag, referenceCache } from './lib/policy.ts';
+import { galaxyCard, metricSources, record, systemCard, tree } from './lib/records.ts';
+import { fold, search } from './lib/search.ts';
+import type { Kind, Options } from './lib/types.ts';
+import { ApiError, choice, date, integer, invalid, locale } from './lib/validation.ts';
+import { openapi, version, origin, guide } from './openapi.ts';
+import { page, contentSecurityPolicy } from './page.ts';
+
+type Environment = {
+  Bindings: { RATE_LIMITER?: RateLimit };
+  Variables: { params: URLSearchParams; options: Options };
+};
+type Ctx = Context<Environment>;
+const route =
+  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|compare|distance|search|galaxies|systems|(?:galaxies|systems|stars|planets|moons)\/[^/]+))?$/u;
+function params(c: Ctx, ...allowed: string[]) {
+  const p = c.get('params');
+  for (const key of p.keys()) {
+    if (!['locale', 'units', 'pretty', ...allowed].includes(key))
+      throw new ApiError(400, 'UNKNOWN_PARAMETER', 'Unsupported query parameter.', key);
+  }
+  return p;
+}
+async function content(c: Ctx, body: string, type: string, policy = docsCache) {
+  const headers = new Headers({ 'Cache-Control': policy });
+  if (type === 'text/html') headers.set('Content-Security-Policy', await contentSecurityPolicy());
+  const bytes = new TextEncoder().encode(body);
+  if (policy !== 'no-store') {
+    const tag = await entityTag(bytes);
+    headers.set('ETag', tag);
+    if (matchesTag(c.req.header('if-none-match'), tag)) return new Response(null, { status: 304, headers });
+  }
+  headers.set('Content-Type', type + '; charset=utf-8');
+  return new Response(bytes, { headers });
+}
+function json(c: Ctx, data: object, cache = referenceCache) {
+  const p = c.get('params'),
+    o = c.get('options');
+  const requested = p.get('locale') ?? 'en';
+  const value = {
+    ...data,
+    locale: o.locale,
+    locale_requested: requested !== o.locale ? requested : undefined,
+    units: o.imperial ? 'imperial' : 'metric',
+  };
+  return content(c, JSON.stringify(value, null, p.has('pretty') ? 2 : undefined), 'application/json', cache);
+}
+function lookup(id: string, kind?: Kind, field = 'id') {
+  const b = find(id, kind);
+  if (!b) throw new ApiError(404, 'NOT_FOUND', 'No matching catalog object.', field);
+  return b;
+}
+export function createApp(now: () => Date = () => new Date()) {
+  const app = new Hono<Environment>();
+  app.use('*', async (c, next) => {
+    await next();
+    const h = c.res.headers;
+    h.set('Access-Control-Allow-Origin', '*');
+    h.set('Access-Control-Expose-Headers', 'Retry-After, ETag');
+    h.set('X-Content-Type-Options', 'nosniff');
+    h.set('Referrer-Policy', 'no-referrer');
+    h.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=()');
+    if (!h.has('Content-Security-Policy'))
+      h.set('Content-Security-Policy', "default-src 'none'; base-uri 'none'; frame-ancestors 'none'");
+  });
+  app.use('*', async (c, next) => {
+    const { method, path } = c.req;
+    if (path.startsWith('/v1/') && method !== 'OPTIONS' && !(method === 'GET' && path === '/v1/health')) {
+      let limited = false;
+      try {
+        const result = await c.env?.RATE_LIMITER?.limit({ key: c.req.header('cf-connecting-ip') || 'anonymous' });
+        limited = result?.success === false;
+      } catch {
+        /* Keep serving the snapshot during limiter outages. */
+      }
+      if (limited) throw new ApiError(429, 'RATE_LIMITED', 'Too many requests. Try again in a minute.');
+    }
+    if (method === 'OPTIONS')
+      return new Response(null, {
+        status: 204,
+        headers: {
+          'Access-Control-Allow-Methods': 'GET, OPTIONS',
+          'Access-Control-Allow-Headers': 'Content-Type, If-None-Match',
+          'Access-Control-Max-Age': '86400',
+          'Cache-Control': 'no-store',
+        },
+      });
+    if (c.req.url.length > 4096) throw new ApiError(413, 'URL_TOO_LONG', 'Use a URL of at most 4096 characters.');
+    if (!route.test(path)) throw new ApiError(404, 'NOT_FOUND', 'This route does not exist.');
+    if (method !== 'GET') throw new ApiError(405, 'METHOD_NOT_ALLOWED', 'Use GET for this route.');
+    const p = new URL(c.req.url).searchParams;
+    const seen = new Set();
+    for (const k of p.keys()) {
+      if (seen.has(k)) throw new ApiError(400, 'DUPLICATE_PARAMETER', 'Provide each parameter once.', k);
+      seen.add(k);
+    }
+    if (p.has('pretty')) choice(p.get('pretty'), ['1'], 'pretty');
+    c.set('params', p);
+    c.set('options', {
+      date: now().toISOString().slice(0, 10),
+      locale: locale(p.get('locale') ?? 'en'),
+      imperial: choice(p.get('units') ?? 'metric', ['metric', 'imperial'], 'units') === 'imperial',
+    });
+    await next();
+  });
+  app.onError((err, c) => {
+    const e =
+      err instanceof ApiError ? err : new ApiError(500, 'INTERNAL_ERROR', 'The request could not be completed.');
+    return new Response(
+      JSON.stringify({
+        error: { code: e.code, message: e.message, field: e.field, pointer: e.field, docs: origin + '/openapi.json' },
+      }),
+      {
+        status: e.status,
+        headers: {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Cache-Control': 'no-store',
+          ...(e.status === 405 ? { Allow: 'GET, OPTIONS' } : {}),
+          ...(e.status === 429 ? { 'Retry-After': '60' } : {}),
+        },
+      },
+    );
+  });
+  app.notFound(() => {
+    throw new ApiError(404, 'NOT_FOUND', 'This route does not exist.');
+  });
+  app.get('/', (c) => {
+    params(c);
+    return content(c, page, 'text/html');
+  });
+  app.get('/llms.txt', (c) => {
+    params(c);
+    return content(c, guide, 'text/plain');
+  });
+  app.get('/openapi.json', (c) =>
+    content(c, JSON.stringify(openapi, null, params(c).has('pretty') ? 2 : undefined), 'application/json'),
+  );
+  app.get('/v1/health', (c) => {
+    params(c);
+    return json(c, { status: 'ok', version }, 'no-store');
+  });
+  app.get('/v1/dataset', (c) => {
+    params(c);
+    return json(c, { ...dataset, api_version: version });
+  });
+  app.get('/v1/galaxies', (c) => {
+    const p = params(c, 'limit', 'cursor', 'parent');
+    const rows = p.has('parent') ? satellites.get(lookup(p.get('parent')!, 'galaxy', 'parent').id)! : galaxies;
+    const { items, ...page } = paginate(rows, p);
+    return json(c, { galaxies: items.map((b) => galaxyCard(b, c.get('options'))), ...page });
+  });
+  app.get('/v1/systems', (c) => {
+    const p = params(c, 'galaxy', 'has_planets', 'within_ly', 'sort', 'limit', 'cursor');
+    const galaxy = lookup(p.get('galaxy') ?? 'milky-way', 'galaxy', 'galaxy');
+    const has = p.has('has_planets') ? choice(p.get('has_planets'), ['true', 'false'], 'has_planets') : null;
+    const within = p.get('within_ly');
+    if (within !== null && (!/^\d+(?:\.\d+)?$/.test(within) || !Number.isFinite(+within)))
+      invalid('within_ly', 'Use a nonnegative distance in light-years.');
+    const sort = choice(p.get('sort') ?? 'distance', ['distance', 'name', 'planets'] as const, 'sort');
+    const rows = sorted[sort].filter(
+      (b) =>
+        b.parent === galaxy.id &&
+        (has === null || Boolean(planetCount.get(b.id)) === (has === 'true')) &&
+        (within === null || (b.distance && b.distance[0] <= +within)),
+    );
+    const { items, ...page } = paginate(rows, p);
+    return json(c, {
+      systems: items.map((b) => systemCard(b, c.get('options'))),
+      ...page,
+    });
+  });
+  for (const [path, kind] of Object.entries({
+    galaxies: 'galaxy',
+    systems: 'system',
+    stars: 'star',
+    planets: 'planet',
+    moons: 'moon',
+  } as const)) {
+    app.get('/v1/' + path + '/:id', (c) => {
+      const p = params(
+        c,
+        ...(kind === 'system' ? ['depth'] : kind === 'planet' || kind === 'galaxy' ? ['limit', 'cursor'] : []),
+      );
+      const b = lookup(c.req.param('id')!, kind);
+      const o = c.get('options');
+      if (kind === 'system')
+        return json(c, tree(b, o, choice(p.get('depth') ?? 'planets', ['stars', 'planets', 'moons'], 'depth')));
+      return json(
+        c,
+        record(b, o, p),
+        b.parent === 'sun' || b.kind === 'moon' || b.id === 'sun' ? 'public, max-age=60' : referenceCache,
+      );
+    });
+  }
+  app.get('/v1/search', (c) => {
+    const p = params(c, 'q', 'limit'),
+      q = p.get('q') ?? '';
+    if (q.length > 80 || !fold(q)) invalid('q', 'Use 1 to 80 characters including a letter or number.');
+    const matches = search(q, integer(p.get('limit') ?? '10', 'limit', 1, 50));
+    return json(c, { results: matches.map((b) => summary(b, c.get('options').locale)) }, 'no-store');
+  });
+  app.get('/v1/compare', (c) => {
+    const ids = params(c, 'ids').get('ids')?.split(',') ?? [];
+    if (ids.length < 2 || ids.length > 8 || ids.some((id) => !id) || new Set(ids).size !== ids.length)
+      invalid('ids', 'Use 2 to 8 distinct comma-separated IDs.');
+    const o = c.get('options');
+    const objects = ids.map((id) => lookup(id, undefined, 'ids'));
+    if (new Set(objects).size !== objects.length) invalid('ids', 'Choose distinct catalog objects.');
+    return json(
+      c,
+      {
+        objects: objects.map((b) => {
+          const values = metrics(b, o);
+          return { ...summary(b, o.locale), ...values, sources: metricSources(b, values) };
+        }),
+      },
+      'public, max-age=60',
+    );
+  });
+  app.get('/v1/distance', (c) => {
+    const p = params(c, 'from', 'to', 'at');
+    const from = choice(p.get('from'), planets, 'from'),
+      to = choice(p.get('to'), planets, 'to');
+    const at = date(p.get('at') ?? c.get('options').date);
+    return json(
+      c,
+      {
+        from,
+        to,
+        distance: distance([separation(from, to, at)], 'elements', model, c.get('options').imperial, at),
+        sources: ['elements', 'constants'],
+      },
+      p.has('at') ? referenceCache : 'no-store',
+    );
+  });
+  return app;
+}

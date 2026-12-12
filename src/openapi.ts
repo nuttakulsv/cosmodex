@@ -1,0 +1,411 @@
+import samples from './data/examples.json' with { type: 'json' };
+import { planets } from './lib/distance.ts';
+import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
+import { locales } from './lib/validation.ts';
+
+export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
+export const version = '1.0.0';
+const string = { type: 'string' };
+const number = { type: 'number' };
+const nullable = { type: ['string', 'null'] };
+const object = { type: 'object' };
+const ref = (key: string) => ({ $ref: '#/components/schemas/' + key });
+const array = (items: object) => ({ type: 'array', items });
+function fields(properties: Record<string, object>, required = Object.keys(properties)) {
+  return { ...object, properties, required };
+}
+const quantity = ref('Quantity');
+const summary = {
+  id: string,
+  name: string,
+  name_locale: string,
+  kind: string,
+  type: string,
+  parent: nullable,
+  sources: array(string),
+};
+const metrics = {
+  radius: quantity,
+  diameter: quantity,
+  mass: quantity,
+  day: quantity,
+  solar_day: quantity,
+  year: quantity,
+  temperature: quantity,
+  gravity: quantity,
+  distance_from_earth: ref('Distance'),
+};
+const detail = {
+  ...summary,
+  description: string,
+  aliases: array(string),
+  children: array(string),
+  distance_from_earth: ref('Distance'),
+};
+const galaxyMetrics = {
+  diameter: quantity,
+  mass: quantity,
+  star_estimate: quantity,
+  stellar_mass: quantity,
+  mass_within_half_light_radius: quantity,
+  half_light_radius: quantity,
+  apparent_magnitude: quantity,
+  age: quantity,
+  sun_distance_from_center: quantity,
+  distance_from_earth: ref('Distance'),
+};
+const galaxyFields = {
+  ...summary,
+  ...galaxyMetrics,
+  type_source: string,
+  morphology: object,
+  constellation: object,
+  orbits: object,
+  counts: fields({ systems: number, stars: number, planets: number, moons: number }),
+  system_count: number,
+  satellite_count: number,
+  systems_url: string,
+  satellites_url: string,
+};
+const galaxyRequired = [
+  ...Object.keys(summary),
+  'diameter',
+  'mass',
+  'star_estimate',
+  'distance_from_earth',
+  'type_source',
+  'morphology',
+  'orbits',
+  'counts',
+  'system_count',
+  'satellite_count',
+  'systems_url',
+  'satellites_url',
+];
+const physical = { ...detail, ...metrics, discovery: object, atmosphere: object, weather: object };
+const bodyRequired = Object.keys(physical).filter((k) => k !== 'solar_day');
+const page = { next_cursor: nullable, total: number };
+const schemas = {
+  Error: fields({ error: fields({ code: string, message: string, field: nullable, pointer: nullable, docs: string }) }),
+  Quantity: fields(
+    {
+      value: { type: ['number', 'null'] },
+      unit: string,
+      source: string,
+      reason: string,
+      uncertainty: object,
+      limit: { enum: ['upper', 'lower'] },
+      reference: object,
+      relative_to_earth: number,
+      relative_to_milky_way: number,
+      upper_bound: number,
+      description: string,
+      basis: string,
+    },
+    ['value', 'unit'],
+  ),
+  Distance: {
+    oneOf: [
+      fields({
+        km: quantity,
+        au: quantity,
+        light_years: quantity,
+        light_travel_time: {
+          allOf: [quantity, fields({ human: quantity })],
+          description:
+            'One-way vacuum travel time in seconds and a scaled quantity in seconds, minutes, hours or Julian years.',
+        },
+        note: string,
+      }),
+      fields({ value: { type: 'null' }, reason: string }),
+    ],
+  },
+  Summary: fields(summary),
+  Galaxy: fields({ ...galaxyFields, ...detail, discovery: object, satellites: array(string), next_cursor: nullable }, [
+    ...galaxyRequired,
+    'description',
+    'aliases',
+    'children',
+    'satellites',
+    'next_cursor',
+  ]),
+  Star: fields(
+    physical,
+    bodyRequired.filter((k) => !['year', 'atmosphere', 'weather'].includes(k)),
+  ),
+  Planet: fields({ ...physical, moons: array(string), moon_count: number, next_cursor: nullable, moon_note: string }, [
+    ...bodyRequired,
+    'moons',
+    'moon_count',
+    'next_cursor',
+  ]),
+  Moon: fields({ ...physical, orbit: object }, bodyRequired),
+  TreePlanet: fields(
+    {
+      ...summary,
+      moons: array(ref('Summary')),
+      moon_note: string,
+      moon_count: number,
+      next_cursor: nullable,
+      next_url: nullable,
+    },
+    Object.keys(summary),
+  ),
+  TreeStar: fields({ ...summary, planets: array(ref('TreePlanet')) }, Object.keys(summary)),
+  Tree: fields({ ...detail, depth: string, stars: array(ref('TreeStar')), planet_count: number, star_count: number }),
+  Systems: fields({
+    systems: array(
+      fields({ ...summary, planet_count: number, star_count: number, distance_from_earth: ref('Distance') }),
+    ),
+    ...page,
+  }),
+  Galaxies: fields({ galaxies: array(fields(galaxyFields, galaxyRequired)), ...page }),
+  Comparison: fields({
+    objects: array(
+      fields({ ...summary, ...metrics, ...galaxyMetrics }, [...Object.keys(summary), 'distance_from_earth']),
+    ),
+  }),
+  Search: fields({ results: array(ref('Summary')) }),
+  Separation: fields({ from: string, to: string, distance: ref('Distance'), sources: array(string) }),
+  Dataset: fields({
+    version: string,
+    api_version: string,
+    counts: object,
+    sources: array(
+      fields({
+        id: string,
+        title: string,
+        urls: array(string),
+        retrieved: string,
+        sha256: string,
+        license: string,
+        citation: string,
+      }),
+    ),
+  }),
+  Health: fields({ status: string, version: string }),
+};
+const param = (name: string, description: string, schema: object = string, required = false) => ({
+  name,
+  in: name === 'id' ? 'path' : 'query',
+  description,
+  schema,
+  required,
+});
+const options = (choices: string[], initial?: string) => ({ type: 'string', enum: choices, default: initial });
+const common = [
+  param(
+    'locale',
+    'BCP 47 tag. Names use ' +
+      locales.join(', ') +
+      '. Unsupported tags fall back to a supported language, then English.',
+  ),
+  param('units', 'Metric or imperial display.', options(['metric', 'imperial'], 'metric')),
+  param('pretty', 'Indent the JSON.', options(['1'])),
+];
+const id = param(
+  'id',
+  'Catalog ID returned by search. The system alias proxima-centauri resolves to alpha-centauri.',
+  string,
+  true,
+);
+const limit = (max: number, initial: number) =>
+  param('limit', 'Maximum results.', { type: 'integer', minimum: 1, maximum: max, default: initial });
+const pagination = [
+  limit(100, 20),
+  param(
+    'cursor',
+    'Pass next_cursor with the same filters and sort. On details this pages direct satellites or moons.',
+    { type: 'string', pattern: '^[0-9]+$' },
+  ),
+];
+type Endpoint = {
+  path: string;
+  sample: string;
+  summary: string;
+  schema: keyof typeof schemas;
+  params: ReturnType<typeof param>[];
+};
+function endpoint(
+  path: string,
+  sample: string,
+  summary: string,
+  schema: Endpoint['schema'],
+  params: Endpoint['params'] = [],
+): Endpoint {
+  return { path: '/v1/' + path, sample: '/v1/' + (sample || path), summary, schema, params: [...params, ...common] };
+}
+export const endpoints = [
+  endpoint('galaxies', 'galaxies?limit=3', 'Browse nearby and notable galaxies', 'Galaxies', [
+    param('parent', 'Only direct satellites of this galaxy.'),
+    ...pagination,
+  ]),
+  endpoint(
+    'galaxies/{id}',
+    'galaxies/andromeda',
+    'Inspect a galaxy, its catalog counts and a page of satellites',
+    'Galaxy',
+    [id, ...pagination],
+  ),
+  endpoint('systems', 'systems?within_ly=10&limit=3', 'Page through star systems', 'Systems', [
+    param('galaxy', 'Galaxy ID. Defaults to milky-way.'),
+    param('has_planets', 'Filter by planets in this snapshot.', options(['true', 'false'])),
+    param('within_ly', 'Maximum distance in light-years, inclusive.', { type: 'number', minimum: 0 }),
+    param(
+      'sort',
+      'Distance ascending, name ascending or planet count descending.',
+      options(['distance', 'name', 'planets'], 'distance'),
+    ),
+    ...pagination,
+  ]),
+  endpoint('systems/{id}', 'systems/trappist-1?depth=moons', 'Expand a system into a tree', 'Tree', [
+    id,
+    param(
+      'depth',
+      'Deepest level to include. Each moon list includes up to 20 entries. Follow next_url for more IDs.',
+      options(['stars', 'planets', 'moons'], 'planets'),
+    ),
+  ]),
+  endpoint('stars/{id}', 'stars/sun', 'Inspect a star or catalog host', 'Star', [id]),
+  endpoint('planets/{id}', 'planets/mars', 'Inspect a planet or dwarf planet and a page of moons', 'Planet', [
+    id,
+    ...pagination,
+  ]),
+  endpoint('moons/{id}', 'moons/titan', 'Inspect a moon and its orbit', 'Moon', [id]),
+  endpoint('search', 'search?q=earth&locale=th', 'Find names, aliases and near matches', 'Search', [
+    param('q', 'A name or part of one.', { ...string, minLength: 1, maxLength: 80 }, true),
+    limit(50, 10),
+  ]),
+  endpoint('compare', 'compare?ids=earth,mars,kepler-452-b', 'Compare measurements in request order', 'Comparison', [
+    param('ids', 'Two to eight distinct IDs separated by commas.', string, true),
+  ]),
+  endpoint(
+    'distance',
+    'distance?from=earth&to=mars&at=2026-12-12',
+    'Compute geometric separation at midnight UTC',
+    'Separation',
+    [
+      param('from', 'Starting planet.', options(planets), true),
+      param('to', 'Destination planet.', options(planets), true),
+      param('at', 'YYYY-MM-DD, 1800 through 2050. Defaults to today in UTC.', { ...string, format: 'date' }),
+    ],
+  ),
+  endpoint('dataset', '', 'Check counts, sources, licences and citations', 'Dataset'),
+  endpoint('health', '', 'Check service version', 'Health'),
+];
+const errorResponse = {
+  description: 'Invalid request, unknown object, rate limit or server error.',
+  content: {
+    'application/json': {
+      schema: ref('Error'),
+      example: {
+        error: {
+          code: 'NOT_FOUND',
+          message: 'No matching catalog object.',
+          field: 'id',
+          pointer: 'id',
+          docs: origin + '/openapi.json',
+        },
+      },
+    },
+  },
+};
+const preflight = (path: string) => ({
+  summary: 'CORS preflight',
+  parameters: path.includes('{id}') ? [id] : [],
+  responses: { 204: { description: 'GET is allowed from all origins.' } },
+});
+function documentRoute(path: string, summary: string, type: string, example: unknown) {
+  return {
+    get: {
+      summary,
+      operationId: type === 'text/html' ? 'documentation' : type === 'text/plain' ? 'textGuide' : 'specification',
+      'x-example-path': path,
+      parameters: common,
+      responses: {
+        200: {
+          description: summary,
+          content: { [type]: { schema: type === 'application/json' ? object : string, example } },
+        },
+        304: { description: 'Unchanged public representation.' },
+        default: errorResponse,
+      },
+    },
+    options: preflight(path),
+  };
+}
+export const openapi = {
+  openapi: '3.1.0',
+  info: {
+    title: 'CosmoDex',
+    version,
+    description:
+      'No key required. Names are localized. Descriptions are in English. Coverage includes nearby and notable galaxies and all 40 Messier galaxies. Fields vary by kind. Galaxy diameters use light-years and masses use solar masses. ' +
+      rateLimitDescription,
+  },
+  servers: [{ url: origin }],
+  security: [],
+  components: { schemas },
+  paths: {
+    '/': documentRoute('/', 'Interactive documentation', 'text/html', '<!doctype html><title>CosmoDex</title>'),
+    '/openapi.json': documentRoute('/openapi.json', 'OpenAPI 3.1 specification', 'application/json', {
+      openapi: '3.1.0',
+      info: { title: 'CosmoDex', version },
+      paths: {},
+    }),
+    '/llms.txt': documentRoute('/llms.txt', 'Text reference', 'text/plain', 'CosmoDex ' + version),
+    ...Object.fromEntries(
+      endpoints.map((e) => [
+        e.path,
+        {
+          options: preflight(e.path),
+          get: {
+            operationId: e.path.slice(4).replace('/{id}', 'ById'),
+            summary: e.summary,
+            parameters: e.params,
+            'x-example-path': e.sample,
+            responses: {
+              200: {
+                description: 'Catalog response with locale, optional locale_requested and units.',
+                content: {
+                  'application/json': { schema: ref(e.schema), example: (samples as Record<string, unknown>)[e.path] },
+                },
+              },
+              ...(['Search', 'Health'].includes(e.schema)
+                ? {}
+                : { 304: { description: 'Unchanged public representation.' } }),
+              ...(e.schema === 'Health'
+                ? {}
+                : {
+                    429: {
+                      description: 'Rate limited. Retry in 60 seconds.',
+                      headers: { 'Retry-After': { schema: { type: 'integer', example: 60 } } },
+                      content: { 'application/json': { schema: ref('Error') } },
+                    },
+                  }),
+              default: errorResponse,
+            },
+          },
+        },
+      ]),
+    ),
+  },
+};
+export const guide = `CosmoDex ${version}
+Base URL ${origin}
+GET / for interactive documentation. GET /openapi.json for schemas and examples.
+${endpoints.map((e) => 'GET ' + e.path + ' — ' + e.summary + '. Parameters include ' + e.params.map((p) => p.name).join(', ') + '. Example ' + e.sample).join('\n')}
+No key. CORS *. URLs up to 4096 characters. ${rateLimitDescription}
+GET /v1/health and OPTIONS are exempt. A missing or failing limiter allows the request.
+Use If-None-Match for public responses. Errors contain code, message, field, pointer and docs.
+Coverage includes nearby and notable galaxies, including all 40 Messier galaxies. Host associations can be uncertain.
+Use /v1/galaxies/milky-way for catalog counts. Follow systems_url for star systems and satellites_url for direct satellite galaxies.
+For galaxies, systems, satellite IDs and moon IDs, pass next_cursor as cursor until null. Keep filters and sort. Default 20, maximum 100. Nested moon lists have next_url.
+The Alpha Centauri system ID is alpha-centauri. proxima-centauri remains a system alias. Its star has ID proxima-centauri-star.
+Fields vary by kind. Galaxy diameters use ly, masses use solar masses. light_travel_time.value uses seconds and human provides a scaled quantity.
+Follow parent and children IDs. System stars use catalog host assignments, including circumbinary hosts.
+Use name_locale for individual labels. locale_requested preserves a different request. Prose remains English.
+Read units, limits, sources and reasons with the values. Exoplanet equilibrium temperature is not surface temperature.
+Dates are UTC. Positions are approximate. Missing children mean no entries in this snapshot.
+${rateLimitPrivacy}
+`;
