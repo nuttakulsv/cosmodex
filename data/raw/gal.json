@@ -1,0 +1,17 @@
+{
+ "LMC": [
+  163000,
+  32000
+ ],
+ "SMC": [
+  206000,
+  18000
+ ],
+ "type": "dwarf irregular",
+ "parent": "Milky Way",
+ "MW": {
+  "type": "barred spiral galaxy",
+  "stars_min": 100000000000,
+  "stars_max": 400000000000
+ }
+}

@@ -1,0 +1,3371 @@
+{
+ "Milky Way": [
+  "Q321",
+  {
+   "en": "Milky Way",
+   "fr": "Voie lactée",
+   "es": "Vía Láctea",
+   "de": "Milchstraße",
+   "ar": "درب التبانة",
+   "hi": "आकाशगंगा",
+   "ja": "銀河系",
+   "pt": "Via Láctea",
+   "ru": "Млечный Путь",
+   "th": "ทางช้างเผือก",
+   "zh": "银河系"
+  }
+ ],
+ "Andromeda Galaxy": [
+  "Q2469",
+  {
+   "de": "Andromedagalaxie",
+   "fr": "galaxie d'Andromède",
+   "en": "Andromeda Galaxy",
+   "es": "galaxia de Andrómeda",
+   "ar": "المرأة المسلسلة",
+   "hi": "एण्ड्रोमेडा गैलेक्सी",
+   "ja": "アンドロメダ銀河",
+   "pt": "Andrómeda",
+   "ru": "Галактика Андромеды",
+   "th": "ดาราจักรแอนดรอมิดา",
+   "zh": "仙女座星系"
+  }
+ ],
+ "Triangulum Galaxy": [
+  "Q13724",
+  {
+   "ar": "مجرة المثلث",
+   "zh": "三角座星系",
+   "es": "Galaxia del Triángulo",
+   "ru": "галактика Треугольника",
+   "th": "ดาราจักรไทรแองกูลัม",
+   "fr": "galaxie du Triangle",
+   "de": "Dreiecksnebel",
+   "hi": "ट्राऐन्गुलम गैलेक्सी",
+   "ja": "さんかく座銀河",
+   "pt": "Galáxia do Triângulo",
+   "en": "Triangulum Galaxy"
+  }
+ ],
+ "Large Magellanic Cloud": [
+  "Q49957",
+  {
+   "ar": "سحابة ماجلان الكبرى",
+   "en": "Large Magellanic Cloud",
+   "es": "Gran Nube de Magallanes",
+   "fr": "Grand Nuage de Magellan",
+   "hi": "बड़ा मॅजलॅनिक बादल",
+   "ja": "大マゼラン雲",
+   "pt": "Grande Nuvem de Magalhães",
+   "ru": "Большое Магелланово Облако",
+   "th": "เมฆแมเจลแลนใหญ่",
+   "zh": "大麦哲伦星系",
+   "de": "Große Magellansche Wolke"
+  }
+ ],
+ "Small Magellanic Cloud": [
+  "Q49984",
+  {
+   "ar": "سحابة ماجلان الصغرى",
+   "en": "Small Magellanic Cloud",
+   "es": "Pequeña Nube de Magallanes",
+   "fr": "Petit Nuage de Magellan",
+   "hi": "छोटा मॅजलॅनिक बादल",
+   "ja": "小マゼラン雲",
+   "pt": "Pequena Nuvem de Magalhães",
+   "ru": "Малое Магелланово Облако",
+   "th": "เมฆแมเจลแลนเล็ก",
+   "zh": "小麦哲伦星系",
+   "de": "Kleine Magellansche Wolke"
+  }
+ ],
+ "Messier 32": [
+  "Q13720",
+  {
+   "en": "Messier 32",
+   "ar": "مسييه 32",
+   "zh": "M32",
+   "es": "Messier 32",
+   "pt": "Messier 32",
+   "fr": "M32",
+   "de": "Messier 32",
+   "ja": "M32",
+   "th": "เมซีเย 32",
+   "ru": "M 32"
+  }
+ ],
+ "Messier 110": [
+  "Q4662",
+  {
+   "es": "galaxia elíptica M110",
+   "de": "Messier 110",
+   "ar": "مسييه 110",
+   "pt": "Messier 110",
+   "ru": "Мессье 110",
+   "en": "Messier 110",
+   "th": "เมซีเย 110"
+  }
+ ],
+ "Whirlpool Galaxy": [
+  "Q13957",
+  {
+   "en": "Whirlpool Galaxy",
+   "zh": "渦狀星系",
+   "ar": "مجرة الدوامة",
+   "es": "Galaxia Remolino",
+   "ru": "Галактика Водоворот",
+   "th": "ดาราจักรน้ำวน",
+   "fr": "galaxie du Tourbillon",
+   "de": "Whirlpool-Galaxie",
+   "ja": "子持ち銀河",
+   "pt": "Galáxia do Rodamoinho",
+   "hi": "भंवर गैलेक्सी"
+  }
+ ],
+ "Messier 81": [
+  "Q81102410",
+  {
+   "en": "Messier 81",
+   "ar": "مسيه 81",
+   "zh": "波德星系",
+   "es": "Galaxia de Bode",
+   "ru": "Галактика Боде",
+   "ja": "M81",
+   "pt": "Galáxia de Bode",
+   "hi": "मैसियर 81",
+   "fr": "M81",
+   "de": "Messier 81",
+   "th": "เมซีเย 81"
+  }
+ ],
+ "Messier 82": [
+  "Q14026",
+  {
+   "en": "Messier 82",
+   "ar": "مسييه 82",
+   "zh": "雪茄星系",
+   "es": "Galaxia del Cigarro",
+   "ru": "галактика Сигара",
+   "th": "เมซีเย 82",
+   "fr": "M82",
+   "de": "Messier 82",
+   "ja": "M82",
+   "pt": "Messier 82"
+  }
+ ],
+ "Messier 87": [
+  "Q14041",
+  {
+   "fr": "M87",
+   "en": "Messier 87",
+   "de": "Messier 87",
+   "es": "Messier 87",
+   "ar": "مسييه 87",
+   "pt": "Messier 87",
+   "zh": "室女A星系",
+   "ja": "M87",
+   "hi": "मॅसिये 87",
+   "th": "เมซีเย 87",
+   "ru": "M 87"
+  }
+ ],
+ "Sombrero Galaxy": [
+  "Q91461627",
+  {
+   "en": "Sombrero Galaxy",
+   "zh": "闊邊帽星系",
+   "es": "Galaxia del Sombrero",
+   "ja": "ソンブレロ銀河",
+   "pt": "Galáxia do Sombreiro",
+   "ru": "Галактика Сомбреро",
+   "th": "ดาราจักรหมวกปีก",
+   "ar": "مجرة سومبريرو",
+   "fr": "Galaxie du Sombrero"
+  }
+ ],
+ "Pinwheel Galaxy": [
+  "Q14371",
+  {
+   "en": "Pinwheel Galaxy",
+   "ar": "مجرة دولاب الهواء",
+   "zh": "風車星系",
+   "ru": "Галактика Вертушка",
+   "de": "Messier 101",
+   "pt": "Galáxia do Cata-vento",
+   "es": "Galaxia espiral M101",
+   "ja": "M101",
+   "th": "เมซีเย 101",
+   "fr": "M101",
+   "hi": "पिनव्हील मंदाकिनी"
+  }
+ ],
+ "Black Eye Galaxy": [
+  "Q13983",
+  {
+   "en": "Black Eye Galaxy",
+   "ar": "مجرة العين السوداء",
+   "zh": "黑眼星系",
+   "es": "Galaxia del Ojo negro",
+   "ru": "Галактика Чёрный Глаз",
+   "fr": "M64",
+   "de": "Messier 64",
+   "ja": "黒眼銀河",
+   "pt": "Galáxia Olho Negro",
+   "th": "ดาราจักรแบล็คอาย",
+   "hi": "काली आँख गैलेक्सी"
+  }
+ ],
+ "Messier 49": [
+  "Q13952",
+  {
+   "en": "Messier 49",
+   "ar": "مسييه 49",
+   "zh": "M49",
+   "es": "Galaxia elíptica M49",
+   "pt": "Messier 49",
+   "fr": "M49",
+   "de": "Messier 49",
+   "ja": "M49",
+   "ru": "M 49"
+  }
+ ],
+ "Messier 60": [
+  "Q13976",
+  {
+   "fr": "M60",
+   "en": "Messier 60",
+   "de": "Messier 60",
+   "es": "Messier 60",
+   "zh": "M60",
+   "ar": "مسييه 60",
+   "pt": "Messier 60",
+   "ja": "M60",
+   "ru": "M 60"
+  }
+ ],
+ "Messier 74": [
+  "Q14013",
+  {
+   "fr": "M74",
+   "en": "Messier 74",
+   "de": "Messier 74",
+   "es": "Messier 74",
+   "ar": "مسييه 74",
+   "zh": "M74",
+   "hi": "मॅसिये ७४",
+   "ja": "M74",
+   "pt": "Messier 74",
+   "th": "เมซีเย 74"
+  }
+ ],
+ "Messier 83": [
+  "Q14030",
+  {
+   "en": "Messier 83",
+   "zh": "南風車星系",
+   "ar": "مسييه 83",
+   "es": "Molinillo Austral",
+   "pt": "Galáxia Cata-vento do Sul",
+   "fr": "M83",
+   "de": "Messier 83",
+   "ja": "M83",
+   "ru": "M 83",
+   "th": "เมซีเย 83"
+  }
+ ],
+ "Messier 94": [
+  "Q14349",
+  {
+   "fr": "M94",
+   "en": "Messier 94",
+   "de": "Messier 94",
+   "es": "Messier 94",
+   "ar": "مسييه 94",
+   "zh": "梅西爾94",
+   "pt": "Messier 94",
+   "ja": "M94",
+   "ru": "M 94"
+  }
+ ],
+ "Messier 96": [
+  "Q14354",
+  {
+   "en": "Messier 96",
+   "ar": "مسييه 96",
+   "zh": "梅西爾96",
+   "es": "Messier 96",
+   "pt": "Messier 96",
+   "fr": "M96",
+   "de": "Messier 96",
+   "ja": "M96",
+   "ru": "M 96"
+  }
+ ],
+ "Sun": [
+  "Q525",
+  {
+   "fr": "Soleil",
+   "en": "Sun",
+   "ru": "Солнце",
+   "de": "Sonne",
+   "es": "Sol",
+   "ar": "الشمس",
+   "hi": "सूरज",
+   "ja": "太陽",
+   "pt": "Sol",
+   "th": "ดวงอาทิตย์",
+   "zh": "太阳"
+  }
+ ],
+ "Solar System": [
+  "Q544",
+  {
+   "en": "Solar System",
+   "fr": "système solaire",
+   "ru": "Солнечная система",
+   "de": "Sonnensystem",
+   "ar": "المجموعة الشمسية",
+   "es": "sistema solar",
+   "hi": "सौर मण्डल",
+   "ja": "太陽系",
+   "pt": "Sistema Solar",
+   "th": "ระบบสุริยะ",
+   "zh": "太陽系"
+  }
+ ],
+ "Mercury": [
+  "Q308",
+  {
+   "en": "Mercury",
+   "fr": "Mercure",
+   "de": "Merkur",
+   "zh": "水星",
+   "pt": "Mercúrio",
+   "ja": "水星",
+   "th": "ดาวพุธ",
+   "ru": "Меркурий",
+   "hi": "बुध",
+   "es": "Mercurio",
+   "ar": "عطارد"
+  }
+ ],
+ "Venus": [
+  "Q313",
+  {
+   "en": "Venus",
+   "fr": "Vénus",
+   "de": "Venus",
+   "es": "Venus",
+   "ar": "الزهرة",
+   "hi": "शुक्र",
+   "ja": "金星",
+   "pt": "Vénus",
+   "ru": "Венера",
+   "th": "ดาวศุกร์",
+   "zh": "金星"
+  }
+ ],
+ "Earth": [
+  "Q2",
+  {
+   "en": "Earth",
+   "fr": "Terre",
+   "de": "Erde",
+   "ru": "Земля",
+   "es": "Tierra",
+   "ja": "地球",
+   "pt": "Terra",
+   "zh": "地球",
+   "ar": "الأرض",
+   "th": "โลก",
+   "hi": "पृथ्वी"
+  }
+ ],
+ "Mars": [
+  "Q111",
+  {
+   "fr": "Mars",
+   "en": "Mars",
+   "ru": "Марс",
+   "de": "Mars",
+   "zh": "火星",
+   "ar": "المريخ",
+   "pt": "Marte",
+   "ja": "火星",
+   "th": "ดาวอังคาร",
+   "hi": "मंगल ग्रह",
+   "es": "Marte"
+  }
+ ],
+ "Jupiter": [
+  "Q319",
+  {
+   "fr": "Jupiter",
+   "de": "Jupiter",
+   "ru": "Юпитер",
+   "es": "Júpiter",
+   "ar": "المشتري",
+   "hi": "बृहस्पति",
+   "ja": "木星",
+   "pt": "Júpiter",
+   "th": "ดาวพฤหัสบดี",
+   "zh": "木星",
+   "en": "Jupiter"
+  }
+ ],
+ "Saturn": [
+  "Q193",
+  {
+   "en": "Saturn",
+   "ru": "Сатурн",
+   "fr": "Saturne",
+   "de": "Saturn",
+   "zh": "土星",
+   "es": "Saturno",
+   "ar": "زحل",
+   "hi": "शनि",
+   "ja": "土星",
+   "pt": "Saturno",
+   "th": "ดาวเสาร์"
+  }
+ ],
+ "Uranus": [
+  "Q324",
+  {
+   "fr": "Uranus",
+   "en": "Uranus",
+   "de": "Uranus",
+   "es": "Urano",
+   "ru": "Уран",
+   "ar": "أورانوس",
+   "hi": "अरुण",
+   "ja": "天王星",
+   "pt": "Urano",
+   "th": "ดาวยูเรนัส",
+   "zh": "天王星"
+  }
+ ],
+ "Neptune": [
+  "Q332",
+  {
+   "fr": "Neptune",
+   "en": "Neptune",
+   "de": "Neptun",
+   "es": "Neptuno",
+   "ar": "نبتون",
+   "hi": "वरुण",
+   "ja": "海王星",
+   "pt": "Neptuno",
+   "ru": "Нептун",
+   "th": "ดาวเนปจูน",
+   "zh": "海王星"
+  }
+ ],
+ "Pluto": [
+  "Q339",
+  {
+   "fr": "Pluton",
+   "en": "Pluto",
+   "de": "Pluto",
+   "ar": "بلوتو",
+   "es": "Plutón",
+   "hi": "यम",
+   "ja": "冥王星",
+   "pt": "Plutão",
+   "ru": "Плутон",
+   "th": "ดาวพลูโต",
+   "zh": "冥王星"
+  }
+ ],
+ "Ceres": [
+  "Q596",
+  {
+   "de": "Ceres",
+   "fr": "Cérès",
+   "ar": "سيريس",
+   "es": "Ceres",
+   "hi": "सीरीस",
+   "ja": "ケレス",
+   "pt": "Ceres",
+   "ru": "Церера",
+   "th": "ซีรีส",
+   "zh": "穀神星",
+   "en": "Ceres"
+  }
+ ],
+ "Haumea": [
+  "Q601",
+  {
+   "en": "Haumea",
+   "ru": "Хаумеа",
+   "fr": "Hauméa",
+   "es": "Haumea",
+   "ar": "هاوميا",
+   "de": "Haumea",
+   "hi": "हउमेया",
+   "ja": "ハウメア",
+   "pt": "Haumea",
+   "th": "ดาวเฮาเมอา",
+   "zh": "妊神星"
+  }
+ ],
+ "Eris": [
+  "Q611",
+  {
+   "en": "Eris",
+   "fr": "Éris",
+   "es": "Eris",
+   "ar": "إريس",
+   "de": "Eris",
+   "hi": "ऍरिस",
+   "ja": "エリス",
+   "pt": "Éris",
+   "ru": "Эрида",
+   "th": "ดาวอีริส",
+   "zh": "阋神星"
+  }
+ ],
+ "Makemake": [
+  "Q604",
+  {
+   "en": "Makemake",
+   "fr": "Makémaké",
+   "es": "Makemake",
+   "ar": "ماكيماكي",
+   "de": "Makemake",
+   "hi": "माकेमाके",
+   "ja": "マケマケ",
+   "pt": "Makemake",
+   "ru": "Макемаке",
+   "th": "มาคีมาคี",
+   "zh": "鸟神星"
+  }
+ ],
+ "Moon": [
+  "Q405",
+  {
+   "en": "Moon",
+   "fr": "Lune",
+   "es": "Luna",
+   "de": "Mond",
+   "ar": "قمر",
+   "hi": "चन्द्रमा",
+   "ja": "月",
+   "pt": "Lua",
+   "ru": "Луна",
+   "th": "ดวงจันทร์",
+   "zh": "月球"
+  }
+ ],
+ "Dysnomia": [
+  "Q102656",
+  {
+   "es": "Disnomia",
+   "ar": "ديسنوميا",
+   "pt": "Disnomia",
+   "ru": "Дисномия",
+   "fr": "Dysnomie",
+   "de": "Dysnomia",
+   "ja": "ディスノミア",
+   "en": "Dysnomia",
+   "hi": "डिस्नोमिया",
+   "zh": "阋卫一",
+   "th": "ดิสโนเมีย"
+  }
+ ],
+ "Hiʻiaka": [
+  "Q141799",
+  {
+   "fr": "Hiʻiaka",
+   "es": "Hiʻiaka",
+   "de": "Hiʻiaka",
+   "ja": "ヒイアカ",
+   "pt": "Hiʻiaka",
+   "ru": "Хииака",
+   "en": "Hiʻiaka",
+   "zh": "妊卫一"
+  }
+ ],
+ "Namaka": [
+  "Q153893",
+  {
+   "fr": "Namaka",
+   "es": "Namaka",
+   "de": "Namaka",
+   "ja": "ナマカ",
+   "pt": "Namaka",
+   "ru": "Намака",
+   "en": "Namaka",
+   "zh": "妊卫二"
+  }
+ ],
+ "MK 2": [
+  "Q23926758",
+  {
+   "fr": "S/2015 (136472) 1",
+   "en": "S/2015 (136472) 1",
+   "de": "S/2015 (136472) 1",
+   "ru": "S/2015 (136472) 1",
+   "pt": "S/2015 (136472) 1",
+   "ar": "إس/2015 (136472) 1",
+   "es": "S/2015 (136472) 1",
+   "ja": "S/2015 (136472) 1",
+   "zh": "S/2015 (136472) 1"
+  }
+ ],
+ "Alpha Centauri": [
+  "Q12176",
+  {
+   "fr": "Alpha Centauri",
+   "en": "Alpha Centauri",
+   "ar": "رجل قنطورس",
+   "de": "Alpha Centauri",
+   "es": "Alfa Centauri",
+   "hi": "मित्र तारा",
+   "ja": "ケンタウルス座アルファ星",
+   "pt": "Alpha Centauri",
+   "ru": "Альфа Центавра",
+   "th": "แอลฟาคนครึ่งม้า",
+   "zh": "南門二"
+  }
+ ],
+ "Proxima Centauri": [
+  "Q14266",
+  {
+   "fr": "Proxima Centauri",
+   "en": "Proxima Centauri",
+   "ar": "قنطورس الأقرب",
+   "de": "Proxima Centauri",
+   "es": "Próxima Centauri",
+   "hi": "प्रॉक्सिमा सेन्टॉरी",
+   "ja": "プロキシマ・ケンタウリ",
+   "pt": "Proxima Centauri",
+   "ru": "Проксима Центавра",
+   "th": "พร็อกซิมาคนครึ่งม้า",
+   "zh": "比邻星"
+  }
+ ],
+ "Barnard's Star": [
+  "Q14268",
+  {
+   "fr": "étoile de Barnard",
+   "en": "Barnard's Star",
+   "de": "Barnards Pfeilstern",
+   "ar": "نجم السهم",
+   "es": "Estrella de Barnard",
+   "hi": "बारनर्ड का तारा",
+   "ja": "バーナード星",
+   "pt": "Estrela de Barnard",
+   "ru": "Звезда Барнарда",
+   "th": "ดาวเบอร์นาร์ด",
+   "zh": "巴納德星"
+  }
+ ],
+ "Wolf 359": [
+  "Q291301",
+  {
+   "ar": "وولف 359",
+   "hi": "वुल्फ़ ३५९ तारा",
+   "ja": "ウォルフ359",
+   "ru": "Вольф 359",
+   "zh": "沃夫359"
+  }
+ ],
+ "Sirius": [
+  "Q3409",
+  {
+   "fr": "Sirius",
+   "en": "Sirius",
+   "de": "Sirius",
+   "es": "Sirio",
+   "ar": "الشعرى اليمانية",
+   "hi": "व्याध तारा",
+   "ja": "シリウス",
+   "pt": "Sirius",
+   "ru": "Сириус",
+   "th": "ดาวซิริอุส",
+   "zh": "天狼星"
+  }
+ ],
+ "Procyon": [
+  "Q13034",
+  {
+   "fr": "Procyon",
+   "en": "Procyon",
+   "de": "Prokyon",
+   "es": "Procyon",
+   "ru": "Процион",
+   "zh": "南河三",
+   "ar": "الشعرى الشامية",
+   "pt": "Prócion",
+   "hi": "प्रस्वा तारा",
+   "ja": "プロキオン"
+  }
+ ],
+ "TRAPPIST-1": [
+  "Q23986556",
+  {
+   "th": "แทรปพิสต์-1",
+   "hi": "ट्रेपिस्ट - १",
+   "ar": "ترابيست-1",
+   "de": "Trappist-1"
+  }
+ ],
+ "Proxima Centauri b": [
+  "Q26692445",
+  {
+   "en": "Proxima Centauri b",
+   "fr": "Proxima Centauri b",
+   "ru": "Проксима b",
+   "de": "Proxima Centauri b",
+   "es": "Próxima Centauri b",
+   "pt": "Proxima Centauri b",
+   "ar": "قنطورس الأقرب b",
+   "zh": "比鄰星b",
+   "hi": "प्रॉक्सिमा सेन्टॉरी बी",
+   "ja": "プロキシマ・ケンタウリb",
+   "th": "พร็อกซิมาคนครึ่งม้า บี"
+  }
+ ],
+ "Proxima Centauri d": [
+  "Q97181179",
+  {
+   "ja": "プロキシマ・ケンタウリd",
+   "en": "Proxima Centauri d",
+   "ru": "Proxima Centauri d",
+   "fr": "Proxima d",
+   "ar": "قنطورس الأقرب d",
+   "pt": "Proxima Centauri d",
+   "es": "Proxima Centauri d",
+   "zh": "比邻星d"
+  }
+ ],
+ "Kepler-452b": [
+  "Q20726281",
+  {
+   "fr": "Kepler-452 b",
+   "ar": "كيبلر-452b",
+   "hi": "केप्लर-452बी",
+   "ja": "ケプラー452b",
+   "ru": "Kepler-452 b",
+   "th": "เคปเลอร์-452บี",
+   "zh": "克卜勒452b",
+   "es": "Kepler-452 b",
+   "en": "Kepler-452b"
+  }
+ ],
+ "TRAPPIST-1b": [
+  "Q24026071",
+  {
+   "th": "แทรปพิสต์-1บี",
+   "en": "TRAPPIST-1 b",
+   "de": "TRAPPIST-1 b",
+   "ar": "ترابيست-1b",
+   "ja": "TRAPPIST-1 b",
+   "pt": "TRAPPIST-1 b",
+   "es": "TRAPPIST-1 b",
+   "zh": "TRAPPIST-1 b"
+  }
+ ],
+ "TRAPPIST-1c": [
+  "Q24908933",
+  {
+   "th": "แทรปพิสต์-1ซี",
+   "en": "TRAPPIST-1 c",
+   "de": "TRAPPIST-1 c",
+   "ar": "ترابيست-1c",
+   "ja": "TRAPPIST-1 c",
+   "es": "TRAPPIST-1 c"
+  }
+ ],
+ "TRAPPIST-1d": [
+  "Q24055837",
+  {
+   "de": "TRAPPIST-1 d",
+   "th": "แทรปพิสต์-1ดี",
+   "en": "TRAPPIST-1 d",
+   "ja": "TRAPPIST-1d",
+   "pt": "TRAPPIST-1d",
+   "ar": "ترابيست-1d",
+   "zh": "TRAPPIST-1d",
+   "es": "TRAPPIST-1d"
+  }
+ ],
+ "TRAPPIST-1e": [
+  "Q28822659",
+  {
+   "fr": "TRAPPIST-1 e",
+   "de": "TRAPPIST-1 e",
+   "th": "แทรปพิสต์-1อี",
+   "en": "TRAPPIST-1e",
+   "es": "TRAPPIST-1e",
+   "zh": "TRAPPIST-1e",
+   "pt": "TRAPPIST-1e",
+   "ja": "TRAPPIST-1e",
+   "ar": "ترابيست-1e"
+  }
+ ],
+ "TRAPPIST-1f": [
+  "Q28822660",
+  {
+   "de": "TRAPPIST-1 f",
+   "th": "แทรปพิสต์-1เอฟ",
+   "en": "TRAPPIST-1 f"
+  }
+ ],
+ "TRAPPIST-1g": [
+  "Q28822661",
+  {
+   "de": "TRAPPIST-1 g",
+   "th": "แทรปพิสต์-1จี",
+   "en": "TRAPPIST-1 g"
+  }
+ ],
+ "TRAPPIST-1h": [
+  "Q28822662",
+  {
+   "th": "แทรปพิสต์-1เอช",
+   "en": "TRAPPIST-1 h",
+   "ja": "TRAPPIST-1h",
+   "es": "TRAPPIST-1h",
+   "ar": "ترابيست-1h"
+  }
+ ],
+ "Phobos": [
+  "Q7547",
+  {
+   "en": "Phobos",
+   "fr": "Phobos",
+   "de": "Phobos",
+   "ar": "فوبوس",
+   "es": "Fobos",
+   "hi": "फ़ोबस",
+   "ja": "フォボス",
+   "pt": "Fobos",
+   "ru": "Фобос",
+   "th": "โฟบอส",
+   "zh": "火卫一"
+  }
+ ],
+ "Deimos": [
+  "Q7548",
+  {
+   "en": "Deimos",
+   "ar": "ديموس",
+   "de": "Deimos",
+   "es": "Deimos",
+   "fr": "Déimos",
+   "hi": "डिमोज़",
+   "ja": "ダイモス",
+   "pt": "Deimos",
+   "ru": "Деймос",
+   "th": "ดีมอส",
+   "zh": "火卫二"
+  }
+ ],
+ "Io": [
+  "Q3123",
+  {
+   "de": "Io",
+   "fr": "Io",
+   "en": "Io",
+   "ru": "Ио",
+   "es": "Ío",
+   "ar": "آيو",
+   "hi": "आयो",
+   "ja": "イオ",
+   "pt": "Io",
+   "th": "ไอโอ",
+   "zh": "木衛一"
+  }
+ ],
+ "Europa": [
+  "Q3143",
+  {
+   "de": "Europa",
+   "fr": "Europe",
+   "en": "Europa",
+   "ar": "أوروبا",
+   "es": "Europa",
+   "hi": "यूरोपा",
+   "ja": "エウロパ",
+   "pt": "Europa",
+   "ru": "Европа",
+   "th": "ยูโรปา",
+   "zh": "木衛二"
+  }
+ ],
+ "Ganymede": [
+  "Q3169",
+  {
+   "de": "Ganymed",
+   "fr": "Ganymède",
+   "en": "Ganymede",
+   "ar": "غانيميد",
+   "es": "Ganimedes",
+   "hi": "गैनिमीड",
+   "ja": "ガニメデ",
+   "pt": "Ganímedes",
+   "ru": "Ганимед",
+   "th": "แกนิมีด",
+   "zh": "木衛三"
+  }
+ ],
+ "Callisto": [
+  "Q3134",
+  {
+   "fr": "Callisto",
+   "de": "Kallisto",
+   "en": "Callisto",
+   "es": "Calisto",
+   "ar": "كاليستو",
+   "hi": "कलिस्टो",
+   "ja": "カリスト",
+   "pt": "Calisto",
+   "ru": "Каллисто",
+   "th": "คัลลิสโต",
+   "zh": "木衛四"
+  }
+ ],
+ "Amalthea": [
+  "Q3257",
+  {
+   "fr": "Amalthée",
+   "de": "Amalthea",
+   "en": "Amalthea",
+   "es": "Amaltea",
+   "ar": "أمالثيا",
+   "hi": "ऐमलथीया",
+   "ja": "アマルテア",
+   "pt": "Amalteia",
+   "ru": "Амальтея",
+   "zh": "木卫五",
+   "th": "อมัลเธีย"
+  }
+ ],
+ "Thebe": [
+  "Q16765",
+  {
+   "en": "Thebe",
+   "de": "Thebe",
+   "fr": "Thébé",
+   "ar": "ثيبي",
+   "es": "Tebe",
+   "hi": "थीबी",
+   "ja": "テーベ",
+   "pt": "Tebe",
+   "ru": "Фива",
+   "zh": "木卫十四",
+   "th": "ทีบี"
+  }
+ ],
+ "Adrastea": [
+  "Q16757",
+  {
+   "en": "Adrastea",
+   "de": "Adrastea",
+   "fr": "Adrastée",
+   "ar": "أدراستيا",
+   "es": "Adrastea",
+   "hi": "ऐड्रास्टीया",
+   "ja": "アドラステア",
+   "pt": "Adrasteia",
+   "ru": "Адрастея",
+   "zh": "木衛十五",
+   "th": "แอดรัสเทีย"
+  }
+ ],
+ "Metis": [
+  "Q16755",
+  {
+   "en": "Metis",
+   "de": "Metis",
+   "fr": "Métis",
+   "ar": "ميتيس",
+   "es": "Metis",
+   "hi": "मीटस",
+   "ja": "メティス",
+   "pt": "Métis",
+   "ru": "Метида",
+   "zh": "木衛十六",
+   "th": "มีทิส"
+  }
+ ],
+ "Himalia": [
+  "Q16841",
+  {
+   "en": "Himalia",
+   "fr": "Himalia",
+   "de": "Himalia",
+   "ar": "هملايا",
+   "es": "Himalia",
+   "ja": "ヒマリア",
+   "pt": "Himalia",
+   "ru": "Гималия",
+   "th": "ไฮเมเลีย",
+   "zh": "木卫六"
+  }
+ ],
+ "Elara": [
+  "Q16865",
+  {
+   "en": "Elara",
+   "fr": "Élara",
+   "de": "Elara",
+   "ar": "إلارا",
+   "es": "Elara",
+   "ja": "エララ",
+   "pt": "Elara",
+   "ru": "Элара",
+   "zh": "木卫七"
+  }
+ ],
+ "Pasiphae": [
+  "Q17425",
+  {
+   "en": "Pasiphae",
+   "ar": "باسيفي",
+   "de": "Pasiphae",
+   "es": "Pasífae",
+   "fr": "Pasiphaé",
+   "ja": "パシファエ",
+   "pt": "Pasife",
+   "ru": "Пасифе",
+   "zh": "木卫八"
+  }
+ ],
+ "Sinope": [
+  "Q17433",
+  {
+   "en": "Sinope",
+   "ar": "سينوبي",
+   "de": "Sinope",
+   "es": "Sinope",
+   "fr": "Sinopé",
+   "ja": "シノーペ",
+   "pt": "Sinope",
+   "ru": "Синопе",
+   "zh": "木卫九"
+  }
+ ],
+ "Lysithea": [
+  "Q16863",
+  {
+   "en": "Lysithea",
+   "fr": "Lysithéa",
+   "de": "Lysithea",
+   "ru": "Лиситея",
+   "ar": "ليسيثيا",
+   "es": "Lisitea",
+   "ja": "リシテア",
+   "pt": "Lisiteia",
+   "zh": "木卫十"
+  }
+ ],
+ "Carme": [
+  "Q17111",
+  {
+   "en": "Carme",
+   "ar": "كارم",
+   "de": "Carme",
+   "es": "Carmé",
+   "fr": "Carmé",
+   "ja": "カルメ",
+   "pt": "Carme",
+   "ru": "Карме",
+   "zh": "木卫十一"
+  }
+ ],
+ "Ananke": [
+  "Q16960",
+  {
+   "en": "Ananke",
+   "fr": "Ananké",
+   "de": "Ananke",
+   "ru": "Ананке",
+   "es": "Ananké",
+   "ar": "أنانك",
+   "ja": "アナンケ",
+   "pt": "Ananke",
+   "zh": "木卫十二"
+  }
+ ],
+ "Leda": [
+  "Q16837",
+  {
+   "en": "Leda",
+   "fr": "Léda",
+   "ar": "ليدا",
+   "de": "Leda",
+   "es": "Leda",
+   "ja": "レダ",
+   "pt": "Leda",
+   "ru": "Леда",
+   "zh": "木卫十三",
+   "hi": "लेडा"
+  }
+ ],
+ "Callirrhoe": [
+  "Q17396",
+  {
+   "en": "Callirrhoe",
+   "ar": "كاليرهوي",
+   "de": "Callirrhoe",
+   "es": "Calírroe",
+   "fr": "Callirrhoé",
+   "ja": "カリロエ",
+   "pt": "Caliroe",
+   "ru": "Каллирое",
+   "zh": "木卫十七"
+  }
+ ],
+ "Themisto": [
+  "Q16829",
+  {
+   "en": "Themisto",
+   "fr": "Thémisto",
+   "ar": "ثيميستو",
+   "de": "Themisto",
+   "es": "Temisto",
+   "ja": "テミスト",
+   "pt": "Temisto",
+   "ru": "Фемисто",
+   "th": "เทมิสโต",
+   "zh": "木卫十八",
+   "hi": "थेमीस्टो"
+  }
+ ],
+ "Taygete": [
+  "Q17011",
+  {
+   "en": "Taygete",
+   "ar": "تايجيت",
+   "de": "Taygete",
+   "es": "Táigete",
+   "fr": "Taygète",
+   "ja": "タイゲテ",
+   "pt": "Taigete",
+   "ru": "Тайгете",
+   "zh": "木卫二十"
+  }
+ ],
+ "Harpalyke": [
+  "Q16942",
+  {
+   "en": "Harpalyke",
+   "fr": "Harpalycé",
+   "de": "Harpalyke",
+   "es": "Harpálice",
+   "ru": "Гарпалике",
+   "ar": "هاربليك",
+   "ja": "ハルパリケ",
+   "pt": "Harpalique",
+   "zh": "木卫二十二"
+  }
+ ],
+ "Iocaste": [
+  "Q16913",
+  {
+   "en": "Iocaste",
+   "fr": "Jocaste",
+   "ar": "إيوكاست",
+   "de": "Iocaste",
+   "es": "Yocasta",
+   "ja": "イオカステ",
+   "pt": "Iocasta",
+   "ru": "Иокасте",
+   "zh": "木卫二十四"
+  }
+ ],
+ "Isonoe": [
+  "Q17432",
+  {
+   "en": "Isonoe",
+   "ar": "آيسونوي",
+   "de": "Isonoe",
+   "es": "Isonoé",
+   "fr": "Isonoé",
+   "ja": "イソノエ",
+   "pt": "Isonoe",
+   "ru": "Исоное",
+   "zh": "木卫二十六"
+  }
+ ],
+ "Praxidike": [
+  "Q16936",
+  {
+   "en": "Praxidike",
+   "fr": "Praxidiké",
+   "de": "Praxidike",
+   "ru": "Праксидике",
+   "ar": "براكسيديك",
+   "es": "Praxídice",
+   "ja": "プラクシディケ",
+   "pt": "Praxidique",
+   "zh": "木卫二十七"
+  }
+ ],
+ "Autonoe": [
+  "Q17439",
+  {
+   "en": "Autonoe",
+   "ar": "أوتوني",
+   "de": "Autonoe",
+   "es": "Autónoe",
+   "fr": "Autonoé",
+   "ja": "アウトノエ",
+   "pt": "Autonoe",
+   "ru": "Автоное",
+   "zh": "木卫二十八"
+  }
+ ],
+ "Thyone": [
+  "Q16956",
+  {
+   "en": "Thyone",
+   "fr": "Thyoné",
+   "ar": "ثيون",
+   "de": "Thyone",
+   "es": "Tione",
+   "ja": "スィオネ",
+   "pt": "Tione",
+   "ru": "Тионе",
+   "zh": "木卫二十九"
+  }
+ ],
+ "Hermippe": [
+  "Q16949",
+  {
+   "en": "Hermippe",
+   "fr": "Hermippé",
+   "de": "Hermippe",
+   "ru": "Гермиппе",
+   "ar": "هيرميب",
+   "es": "Hermipé",
+   "ja": "ヘルミッペ",
+   "pt": "Hermipe",
+   "zh": "木卫三十"
+  }
+ ],
+ "Aitne": [
+  "Q16974",
+  {
+   "en": "Aitne",
+   "ar": "آيتن",
+   "de": "Aitne",
+   "es": "Aitné",
+   "fr": "Aitné",
+   "ja": "アイトネ",
+   "pt": "Aitne",
+   "ru": "Этне",
+   "zh": "木卫三十一"
+  }
+ ],
+ "Eurydome": [
+  "Q17406",
+  {
+   "en": "Eurydome",
+   "ar": "إيريدومي",
+   "de": "Eurydome",
+   "es": "Eurídome",
+   "fr": "Eurydomé",
+   "ja": "エウリドメ",
+   "pt": "Euridome",
+   "ru": "Эвридоме",
+   "zh": "木卫三十二"
+  }
+ ],
+ "Euanthe": [
+  "Q16886",
+  {
+   "en": "Euanthe",
+   "fr": "Euanthé",
+   "de": "Euanthe",
+   "ar": "إيوانث",
+   "es": "Euante",
+   "ja": "エウアンテ",
+   "pt": "Euante",
+   "ru": "Эванте",
+   "zh": "木卫三十三"
+  }
+ ],
+ "Euporie": [
+  "Q16884",
+  {
+   "en": "Euporie",
+   "fr": "Euporie",
+   "ru": "Эвпорие",
+   "de": "Euporie",
+   "ar": "يوبوري",
+   "es": "Euporia",
+   "ja": "エウポリエ",
+   "pt": "Euporia",
+   "zh": "木衛三十四"
+  }
+ ],
+ "Orthosie": [
+  "Q16904",
+  {
+   "en": "Orthosie",
+   "fr": "Orthosie",
+   "de": "Orthosie",
+   "ru": "Ортозие",
+   "es": "Ortosia",
+   "ar": "أورثوسي",
+   "ja": "オーソシエ",
+   "pt": "Ortósia",
+   "zh": "木卫三十五"
+  }
+ ],
+ "Kale": [
+  "Q17002",
+  {
+   "en": "Kale",
+   "de": "Kale",
+   "ar": "كيل",
+   "es": "Calé",
+   "fr": "Calé",
+   "ja": "カレ",
+   "pt": "Cale",
+   "ru": "Кале",
+   "zh": "木卫三十七"
+  }
+ ],
+ "Pasithee": [
+  "Q17414",
+  {
+   "en": "Pasithee",
+   "ar": "باسيثي",
+   "de": "Pasithee",
+   "es": "Pasítea",
+   "fr": "Pasithée",
+   "ja": "パシテー",
+   "pt": "Pasite",
+   "ru": "Пазифее",
+   "zh": "木卫三十八"
+  }
+ ],
+ "Hegemone": [
+  "Q17426",
+  {
+   "en": "Hegemone",
+   "ar": "هيغيموني",
+   "de": "Hegemone",
+   "es": "Hegémone",
+   "fr": "Hégémone",
+   "ja": "ヘゲモネ",
+   "pt": "Hegemone",
+   "ru": "Гегемоне",
+   "zh": "木卫三十九"
+  }
+ ],
+ "Mneme": [
+  "Q16946",
+  {
+   "en": "Mneme",
+   "fr": "Mnémé",
+   "ar": "منيمي",
+   "de": "Mneme",
+   "es": "Mnemea",
+   "ja": "ムネメ",
+   "pt": "Mneme",
+   "ru": "Мнеме",
+   "zh": "木卫四十"
+  }
+ ],
+ "Aoede": [
+  "Q17077",
+  {
+   "en": "Aoede",
+   "ar": "أويدي",
+   "de": "Aoede",
+   "es": "Aedea",
+   "fr": "Aoédé",
+   "ja": "アオエデ",
+   "pt": "Aoede",
+   "ru": "Аойде",
+   "zh": "木卫四十一"
+  }
+ ],
+ "Thelxinoe": [
+  "Q16885",
+  {
+   "en": "Thelxinoe",
+   "fr": "Telxinoé",
+   "de": "Thelxinoe",
+   "ru": "Тельксиное",
+   "ar": "ثيليكسيون",
+   "es": "Telxínoe",
+   "ja": "テルクシノエ",
+   "pt": "Telxinoi",
+   "zh": "木卫四十二"
+  }
+ ],
+ "Arche": [
+  "Q17429",
+  {
+   "en": "Arche",
+   "ar": "آرش",
+   "de": "Arche",
+   "es": "Arce",
+   "fr": "Arché",
+   "ja": "アーケ",
+   "pt": "Arque",
+   "ru": "Архе",
+   "zh": "木卫四十三"
+  }
+ ],
+ "Kallichore": [
+  "Q17091",
+  {
+   "en": "Kallichore",
+   "ar": "كاليتشور",
+   "de": "Kallichore",
+   "es": "Kallichore",
+   "fr": "Callichore",
+   "ja": "カリコレ",
+   "pt": "Calicore",
+   "ru": "Каллихоре",
+   "zh": "木卫四十四"
+  }
+ ],
+ "Helike": [
+  "Q16898",
+  {
+   "en": "Helike",
+   "fr": "Hélicé",
+   "de": "Helike",
+   "ru": "Гелике",
+   "ar": "هيلايك",
+   "es": "Heliké",
+   "ja": "ヘリケ",
+   "pt": "Helique",
+   "zh": "木卫四十五"
+  }
+ ],
+ "Carpo": [
+  "Q16870",
+  {
+   "en": "Carpo",
+   "fr": "Carpo",
+   "de": "Carpo",
+   "ar": "كاربو",
+   "es": "Carpo",
+   "ja": "カルポ",
+   "pt": "Carpo",
+   "ru": "Карпо",
+   "zh": "木卫四十六"
+  }
+ ],
+ "Cyllene": [
+  "Q17420",
+  {
+   "en": "Cyllene",
+   "ar": "سيليني",
+   "de": "Cyllene",
+   "es": "Cilene",
+   "fr": "Cyllène",
+   "ja": "キレーネ",
+   "pt": "Cilene",
+   "ru": "Киллене",
+   "zh": "木卫四十八"
+  }
+ ],
+ "Kore": [
+  "Q17446",
+  {
+   "en": "Kore",
+   "ar": "كوري",
+   "de": "Kore",
+   "es": "Kore",
+   "fr": "Coré",
+   "ja": "コレ",
+   "pt": "Coré",
+   "ru": "Коре",
+   "zh": "木卫四十九"
+  }
+ ],
+ "Herse": [
+  "Q16968",
+  {
+   "en": "Herse",
+   "fr": "Hersé",
+   "ar": "هيرس",
+   "de": "Herse",
+   "es": "S/2003 J 17",
+   "ja": "ヘルセ",
+   "pt": "Herse",
+   "ru": "Герсе",
+   "zh": "木卫五十"
+  }
+ ],
+ "Dia": [
+  "Q190536",
+  {
+   "fr": "Dia",
+   "en": "Dia",
+   "ar": "إس/2000 جيه 11",
+   "de": "Dia",
+   "es": "Dia",
+   "ja": "ディア",
+   "pt": "S/2000 J 11",
+   "ru": "Дия",
+   "zh": "S/2000 J 11"
+  }
+ ],
+ "Eirene": [
+  "Q214002",
+  {
+   "fr": "Eiréné",
+   "en": "Eirene",
+   "ru": "Эйрене",
+   "ar": "المشتري LVII",
+   "de": "Eirene",
+   "es": "Eirene",
+   "ja": "S/2003 J 5",
+   "pt": "S/2003 J 5",
+   "zh": "S/2003 J 5"
+  }
+ ],
+ "Eupheme": [
+  "Q204283",
+  {
+   "fr": "Eupheme",
+   "en": "Eupheme",
+   "ar": "المشتري LX",
+   "de": "Eupheme",
+   "es": "Eupheme",
+   "ja": "S/2003 J 3",
+   "pt": "S/2003 J 3",
+   "ru": "S/2003 J 3",
+   "zh": "S/2003 J 3"
+  }
+ ],
+ "Valetudo": [
+  "Q55594346",
+  {
+   "en": "Valetudo",
+   "de": "Valetudo",
+   "zh": "S/2016 J 2",
+   "fr": "Valétudo",
+   "ja": "S/2016 J 2",
+   "pt": "S/2016 J 2",
+   "ru": "Валетудо",
+   "es": "Valetudo"
+  }
+ ],
+ "Pandia": [
+  "Q55594494",
+  {
+   "en": "Pandia",
+   "de": "Pandia",
+   "fr": "Pandia",
+   "pt": "S/2017 J 4",
+   "ja": "S/2017 J 4",
+   "ru": "Пандия",
+   "es": "Pandia",
+   "ar": "بانديا",
+   "zh": "木衛六十五"
+  }
+ ],
+ "Ersa": [
+  "Q55594492",
+  {
+   "en": "Ersa",
+   "de": "Ersa",
+   "fr": "Ersa",
+   "pt": "Ersa",
+   "ru": "S/2018 J 1",
+   "ja": "S/2018 J 1",
+   "es": "Ersa",
+   "ar": "إرسا",
+   "zh": "木衛七十一"
+  }
+ ],
+ "Tethys": [
+  "Q15047",
+  {
+   "fr": "Téthys",
+   "en": "Tethys",
+   "ar": "تثيس",
+   "de": "Tethys",
+   "es": "Tetis",
+   "hi": "टॅथिस",
+   "ja": "テティス",
+   "pt": "Tétis",
+   "ru": "Тефия",
+   "zh": "土卫三",
+   "th": "ทีทิส"
+  }
+ ],
+ "Dione": [
+  "Q15040",
+  {
+   "fr": "Dioné",
+   "en": "Dione",
+   "de": "Dione",
+   "ar": "ديون",
+   "es": "Dione",
+   "hi": "डायोनी",
+   "ja": "ディオネ",
+   "pt": "Dione",
+   "ru": "Диона",
+   "zh": "土卫四",
+   "th": "ไดโอนี"
+  }
+ ],
+ "Rhea": [
+  "Q15050",
+  {
+   "fr": "Rhéa",
+   "en": "Rhea",
+   "ar": "ريا",
+   "de": "Rhea",
+   "es": "Rea",
+   "hi": "रिया",
+   "ja": "レア",
+   "pt": "Reia",
+   "ru": "Рея",
+   "zh": "土卫五",
+   "th": "รีอา"
+  }
+ ],
+ "Titan": [
+  "Q2565",
+  {
+   "en": "Titan",
+   "fr": "Titan",
+   "ar": "تيتان",
+   "de": "Titan",
+   "es": "Titán",
+   "hi": "टाइटन",
+   "ja": "タイタン",
+   "pt": "Titã",
+   "ru": "Титан",
+   "th": "ไททัน",
+   "zh": "土卫六"
+  }
+ ],
+ "Hyperion": [
+  "Q15037",
+  {
+   "fr": "Hypérion",
+   "en": "Hyperion",
+   "ar": "هايبريون",
+   "de": "Hyperion",
+   "es": "Hiperión",
+   "ja": "ヒペリオン",
+   "pt": "Hiperião",
+   "ru": "Гиперион",
+   "zh": "土卫七",
+   "th": "ไฮพีเรียน",
+   "hi": "हिपेरायन"
+  }
+ ],
+ "Iapetus": [
+  "Q17958",
+  {
+   "en": "Iapetus",
+   "ar": "إيابيتوس",
+   "de": "Iapetus",
+   "es": "Jápeto",
+   "fr": "Japet",
+   "hi": "आऐपिटस",
+   "ja": "イアペトゥス",
+   "pt": "Jápeto",
+   "ru": "Япет",
+   "zh": "土衛八",
+   "th": "ไอแอพิตัส"
+  }
+ ],
+ "Phoebe": [
+  "Q17975",
+  {
+   "en": "Phoebe",
+   "ar": "فوبي",
+   "de": "Phoebe",
+   "es": "Febe",
+   "fr": "Phœbé",
+   "ja": "フェーベ",
+   "pt": "Febe",
+   "ru": "Феба",
+   "zh": "土卫九",
+   "hi": "फोबे",
+   "th": "ฟีบี"
+  }
+ ],
+ "Helene": [
+  "Q17875",
+  {
+   "en": "Helene",
+   "ar": "هيلين",
+   "de": "Helene",
+   "es": "Helena",
+   "fr": "Hélène",
+   "ja": "ヘレネ",
+   "pt": "Helene",
+   "ru": "Елена",
+   "zh": "土卫十二",
+   "th": "เฮเลนี",
+   "hi": "हेलेन"
+  }
+ ],
+ "Telesto": [
+  "Q17857",
+  {
+   "en": "Telesto",
+   "ar": "تيليستو",
+   "de": "Telesto",
+   "es": "Telesto",
+   "fr": "Télesto",
+   "ja": "テレスト",
+   "pt": "Telesto",
+   "ru": "Телесто",
+   "zh": "土卫十三",
+   "hi": "टेलेस्टो"
+  }
+ ],
+ "Calypso": [
+  "Q17869",
+  {
+   "en": "Calypso",
+   "ar": "كاليبسو",
+   "de": "Calypso",
+   "es": "Calipso",
+   "fr": "Calypso",
+   "ja": "カリプソ",
+   "pt": "Calipso",
+   "ru": "Калипсо",
+   "zh": "土卫十四",
+   "hi": "केलिप्सो"
+  }
+ ],
+ "Methone": [
+  "Q17782",
+  {
+   "en": "Methone",
+   "ar": "ميثوني",
+   "de": "Methone",
+   "es": "Metone",
+   "fr": "Méthone",
+   "ja": "メトネ",
+   "pt": "Methone",
+   "ru": "Мефона",
+   "zh": "土卫三十二",
+   "hi": "मिथोन"
+  }
+ ],
+ "Polydeuces": [
+  "Q17882",
+  {
+   "en": "Polydeuces",
+   "ar": "بوليديوكيس",
+   "de": "Polydeuces",
+   "es": "Pollux",
+   "fr": "Pollux",
+   "ja": "ポリデウケス",
+   "pt": "Polideuces",
+   "ru": "Полидевк",
+   "zh": "土卫三十四",
+   "hi": "पॉलीड्युसस"
+  }
+ ],
+ "Janus": [
+  "Q17754",
+  {
+   "en": "Janus",
+   "ar": "جانوس",
+   "de": "Janus",
+   "es": "Jano",
+   "fr": "Janus",
+   "ja": "ヤヌス",
+   "pt": "Jano",
+   "ru": "Янус",
+   "zh": "土卫十",
+   "hi": "जानूस"
+  }
+ ],
+ "Epimetheus": [
+  "Q17751",
+  {
+   "en": "Epimetheus",
+   "ar": "إيمثيوس",
+   "de": "Epimetheus",
+   "es": "Epimeteo",
+   "fr": "Épiméthée",
+   "ja": "エピメテウス",
+   "pt": "Epimeteu",
+   "ru": "Эпиметей",
+   "zh": "土衛十一",
+   "hi": "एपिमेथियस"
+  }
+ ],
+ "Atlas": [
+  "Q17707",
+  {
+   "en": "Atlas",
+   "ar": "أطلس",
+   "de": "Atlas",
+   "es": "Atlas",
+   "fr": "Atlas",
+   "ja": "アトラス",
+   "pt": "Atlas",
+   "ru": "Атлас",
+   "zh": "土卫十五",
+   "hi": "एटलस"
+  }
+ ],
+ "Prometheus": [
+  "Q17739",
+  {
+   "en": "Prometheus",
+   "ar": "برومثيوس",
+   "de": "Prometheus",
+   "es": "Prometeo",
+   "fr": "Prométhée",
+   "ja": "プロメテウス",
+   "pt": "Prometeu",
+   "ru": "Прометей",
+   "zh": "土卫十六",
+   "th": "โพรมีเทียส",
+   "hi": "प्रोमेथियस"
+  }
+ ],
+ "Pandora": [
+  "Q17746",
+  {
+   "en": "Pandora",
+   "ar": "باندورا",
+   "de": "Pandora",
+   "es": "Pandora",
+   "fr": "Pandore",
+   "ja": "パンドラ",
+   "pt": "Pandora",
+   "ru": "Пандора",
+   "zh": "土卫十七",
+   "hi": "पैंडोरा"
+  }
+ ],
+ "Pan": [
+  "Q17705",
+  {
+   "en": "Pan",
+   "ar": "بان",
+   "de": "Pan",
+   "es": "Pan",
+   "fr": "Pan",
+   "ja": "パン",
+   "pt": "Pã",
+   "ru": "Пан",
+   "zh": "土衛十八",
+   "hi": "पान",
+   "th": "แพน"
+  }
+ ],
+ "Pallene": [
+  "Q17850",
+  {
+   "en": "Pallene",
+   "ar": "بالليني",
+   "de": "Pallene",
+   "es": "Palene",
+   "fr": "Pallène",
+   "ja": "パレネ",
+   "pt": "Palene",
+   "ru": "Паллена",
+   "zh": "土卫三十三",
+   "hi": "पालिन"
+  }
+ ],
+ "Daphnis": [
+  "Q17706",
+  {
+   "en": "Daphnis",
+   "ar": "دافنيس",
+   "de": "Daphnis",
+   "es": "Dafne",
+   "fr": "Daphnis",
+   "ja": "ダフニス",
+   "pt": "Dafne",
+   "ru": "Дафнис",
+   "zh": "土卫三十五",
+   "hi": "डाफनिस"
+  }
+ ],
+ "Anthe": [
+  "Q17788",
+  {
+   "en": "Anthe",
+   "ar": "آنثي",
+   "de": "Anthe",
+   "es": "Anthe",
+   "fr": "Anthée",
+   "ja": "アンテ",
+   "pt": "Anthe",
+   "ru": "Анфа",
+   "zh": "土衛四十九"
+  }
+ ],
+ "Aegaeon": [
+  "Q17762",
+  {
+   "en": "Aegaeon",
+   "ar": "إجايون",
+   "de": "Aegaeon",
+   "es": "Egeón",
+   "fr": "Égéon",
+   "ja": "アイガイオン",
+   "pt": "Aegaeon",
+   "ru": "Эгеон",
+   "zh": "土衛五十三",
+   "hi": "इगेओन"
+  }
+ ],
+ "Ymir": [
+  "Q18238",
+  {
+   "en": "Ymir",
+   "ar": "يمير",
+   "de": "Ymir",
+   "es": "Ymir",
+   "fr": "Ymir",
+   "ja": "ユミル",
+   "pt": "Ymir",
+   "ru": "Имир",
+   "zh": "土卫十九"
+  }
+ ],
+ "Tarvos": [
+  "Q18039",
+  {
+   "en": "Tarvos",
+   "ar": "طارفوس",
+   "de": "Tarvos",
+   "es": "Tarvos",
+   "fr": "Tarvos",
+   "ja": "タルボス",
+   "pt": "Tarvos",
+   "ru": "Тарвос",
+   "zh": "土卫二十一",
+   "hi": "टार्वोस"
+  }
+ ],
+ "Ijiraq": [
+  "Q17971",
+  {
+   "en": "Ijiraq",
+   "ar": "إيجيراق",
+   "de": "Ijiraq",
+   "es": "Ijiraq",
+   "fr": "Ijiraq",
+   "ja": "イジラク",
+   "pt": "Ijiraq",
+   "ru": "Иджирак",
+   "zh": "土卫二十二",
+   "hi": "ऐजराक"
+  }
+ ],
+ "Suttungr": [
+  "Q18214",
+  {
+   "en": "Suttungr",
+   "ar": "سوتونغر",
+   "de": "Suttungr",
+   "es": "Suttungr",
+   "fr": "Suttungr",
+   "ja": "スットゥングル",
+   "pt": "Suttungr",
+   "ru": "Суттунг",
+   "zh": "土卫二十三"
+  }
+ ],
+ "Kiviuq": [
+  "Q17965",
+  {
+   "en": "Kiviuq",
+   "ar": "كيفيويك",
+   "de": "Kiviuq",
+   "es": "Kiviuq",
+   "fr": "Kiviuq",
+   "ja": "キビウク",
+   "pt": "Kiviuq",
+   "ru": "Кивиок",
+   "zh": "土卫二十四",
+   "hi": "किवियक"
+  }
+ ],
+ "Mundilfari": [
+  "Q18183",
+  {
+   "en": "Mundilfari",
+   "ar": "مونديلفاري",
+   "de": "Mundilfari",
+   "es": "Mundilfari",
+   "fr": "Mundilfari",
+   "ja": "ムンディルファリ",
+   "pt": "Mundilfari",
+   "ru": "Мундильфари",
+   "zh": "土卫二十五"
+  }
+ ],
+ "Albiorix": [
+  "Q17995",
+  {
+   "en": "Albiorix",
+   "ar": "ألبيوريكس",
+   "de": "Albiorix",
+   "es": "Albiorix",
+   "fr": "Albiorix",
+   "ja": "アルビオリックス",
+   "pt": "Albiorix",
+   "ru": "Альбиорикс",
+   "zh": "土卫二十六",
+   "hi": "अल्बियोरिक्स"
+  }
+ ],
+ "Skathi": [
+  "Q17982",
+  {
+   "en": "Skathi",
+   "ar": "سكاثي",
+   "de": "Skathi",
+   "es": "Skadi",
+   "fr": "Skathi",
+   "ja": "スカジ",
+   "pt": "Skathi",
+   "ru": "Скади",
+   "zh": "土卫二十七"
+  }
+ ],
+ "Thrymr": [
+  "Q18223",
+  {
+   "en": "Thrymr",
+   "ar": "تريمر",
+   "de": "Thrymr",
+   "es": "Thrymr",
+   "fr": "Thrymr",
+   "ja": "スリュムル",
+   "pt": "Thrymr",
+   "ru": "Трюм",
+   "zh": "土卫三十"
+  }
+ ],
+ "Narvi": [
+  "Q18207",
+  {
+   "en": "Narvi",
+   "ar": "نارفي",
+   "de": "Narvi",
+   "es": "Narvi",
+   "fr": "Narvi",
+   "ja": "ナルビ",
+   "pt": "Narvi",
+   "ru": "Нарви",
+   "zh": "土卫三十一"
+  }
+ ],
+ "Aegir": [
+  "Q18201",
+  {
+   "en": "Aegir",
+   "ar": "آيجير",
+   "de": "Aegir",
+   "es": "Aegir",
+   "fr": "Ægir",
+   "ja": "エーギル",
+   "pt": "Aegir",
+   "ru": "Эгир",
+   "zh": "土衛三十六"
+  }
+ ],
+ "Bebhionn": [
+  "Q17999",
+  {
+   "en": "Bebhionn",
+   "ar": "بيبهيون",
+   "de": "Bebhionn",
+   "es": "Bebhionn",
+   "fr": "Bebhionn",
+   "ja": "ベビォン",
+   "pt": "Bebhionn",
+   "ru": "Бефинд",
+   "zh": "土衛三十七"
+  }
+ ],
+ "Bergelmir": [
+  "Q18195",
+  {
+   "en": "Bergelmir",
+   "ar": "بيرجلمير",
+   "de": "Bergelmir",
+   "es": "Bergelmir",
+   "fr": "Bergelmir",
+   "ja": "ベルゲルミル",
+   "pt": "Bergelmir",
+   "ru": "Бергельмир",
+   "zh": "土衛三十八"
+  }
+ ],
+ "Bestla": [
+  "Q18213",
+  {
+   "en": "Bestla",
+   "ar": "بيستلا",
+   "de": "Bestla",
+   "es": "Bestla",
+   "fr": "Bestla",
+   "ja": "ベストラ",
+   "pt": "Bestla",
+   "ru": "Бестла",
+   "zh": "土衛三十九"
+  }
+ ],
+ "Farbauti": [
+  "Q18217",
+  {
+   "en": "Farbauti",
+   "ar": "فارباوتي",
+   "de": "Farbauti",
+   "es": "Farbauti",
+   "fr": "Farbauti",
+   "ja": "ファールバウティ",
+   "pt": "Farbauti",
+   "ru": "Фарбаути",
+   "zh": "土衛四十"
+  }
+ ],
+ "Fenrir": [
+  "Q18229",
+  {
+   "en": "Fenrir",
+   "ar": "فينرير",
+   "de": "Fenrir",
+   "es": "Fenrir",
+   "fr": "Fenrir",
+   "ja": "フェンリル",
+   "pt": "Fenrir",
+   "ru": "Фенрир",
+   "zh": "土衛四十一"
+  }
+ ],
+ "Fornjot": [
+  "Q18234",
+  {
+   "en": "Fornjot",
+   "ar": "فورنجوت",
+   "de": "Fornjot",
+   "es": "Fornjot",
+   "fr": "Fornjot",
+   "ja": "フォルニョート",
+   "pt": "Fornjot",
+   "ru": "Форньот",
+   "zh": "土衛四十二"
+  }
+ ],
+ "Hati": [
+  "Q18220",
+  {
+   "en": "Hati",
+   "ar": "هاتي",
+   "de": "Hati",
+   "es": "Hati",
+   "fr": "Hati",
+   "ja": "ハティ",
+   "pt": "Hati",
+   "ru": "Хати",
+   "zh": "土衛四十三"
+  }
+ ],
+ "Hyrrokkin": [
+  "Q18032",
+  {
+   "en": "Hyrrokkin",
+   "ar": "هيروكين",
+   "de": "Hyrrokkin",
+   "es": "Hyrokkin",
+   "fr": "Hyrrokkin",
+   "ja": "ヒュロッキン",
+   "pt": "Hyrrokkin",
+   "ru": "Гироккин",
+   "zh": "土衛四十四",
+   "hi": "हीरोकीन"
+  }
+ ],
+ "Kari": [
+  "Q18236",
+  {
+   "en": "Kari",
+   "ar": "كاري",
+   "de": "Kari",
+   "es": "Kari",
+   "fr": "Kari",
+   "ja": "カーリ",
+   "pt": "Kari",
+   "ru": "Кари",
+   "zh": "土衛四十五"
+  }
+ ],
+ "Loge": [
+  "Q18239",
+  {
+   "en": "Loge",
+   "ar": "لوج",
+   "de": "Loge",
+   "es": "Loge",
+   "fr": "Loge",
+   "ja": "ロゲ",
+   "pt": "Loge",
+   "ru": "Логи",
+   "zh": "土衛四十六"
+  }
+ ],
+ "Skoll": [
+  "Q18001",
+  {
+   "en": "Skoll",
+   "ar": "سكول",
+   "de": "Skoll",
+   "es": "Skoll",
+   "fr": "Skoll",
+   "ja": "スコル",
+   "pt": "Skoll",
+   "ru": "Сколл",
+   "zh": "土衛四十七",
+   "hi": "स्कॉल"
+  }
+ ],
+ "Surtur": [
+  "Q18235",
+  {
+   "en": "Surtur",
+   "ar": "سورتور",
+   "de": "Surtur",
+   "es": "Surtur",
+   "fr": "Surtur",
+   "ja": "スルト",
+   "pt": "Surtur",
+   "ru": "Сурт",
+   "zh": "土衛四十八"
+  }
+ ],
+ "Jarnsaxa": [
+  "Q18178",
+  {
+   "en": "Jarnsaxa",
+   "ar": "جارنساكسا",
+   "de": "Jarnsaxa",
+   "es": "Jarnsaxa",
+   "fr": "Jarnsaxa",
+   "ja": "ヤルンサクサ",
+   "pt": "Jarnsaxa",
+   "ru": "Ярнсакса",
+   "zh": "土衛五十",
+   "hi": "जार्नसेक्सा"
+  }
+ ],
+ "Greip": [
+  "Q18016",
+  {
+   "en": "Greip",
+   "ar": "غريب",
+   "de": "Greip",
+   "es": "Greip",
+   "fr": "Greip",
+   "ja": "グレイプ",
+   "pt": "Greip",
+   "ru": "Грейп",
+   "zh": "土衛五十一",
+   "hi": "ग्रेइप"
+  }
+ ],
+ "Gridr": [
+  "Q70012792",
+  {
+   "fr": "S/2004 S 20",
+   "en": "Gridr",
+   "ja": "S/2004 S 20",
+   "ru": "S/2004 S 20",
+   "es": "Gridr",
+   "de": "Gridr"
+  }
+ ],
+ "Angrboda": [
+  "Q70072703",
+  {
+   "fr": "S/2004 S 22",
+   "en": "Angrboda",
+   "ja": "S/2004 S 22",
+   "es": "Angrboda",
+   "de": "S/2004 S 22",
+   "ru": "Ангрбода"
+  }
+ ],
+ "Skrymir": [
+  "Q70072804",
+  {
+   "fr": "S/2004 S 23",
+   "en": "Skrymir",
+   "ja": "S/2004 S 23",
+   "es": "Skrymir",
+   "de": "Skrymir",
+   "ru": "Скрюмир"
+  }
+ ],
+ "Gerd": [
+  "Q70072808",
+  {
+   "fr": "S/2004 S 25",
+   "en": "Gerd",
+   "ja": "S/2004 S 25",
+   "es": "Gerd",
+   "de": "S/2004 S 25",
+   "ru": "Герд"
+  }
+ ],
+ "Eggther": [
+  "Q70072812",
+  {
+   "fr": "S/2004 S 27",
+   "en": "Eggther",
+   "ja": "S/2004 S 27",
+   "es": "Eggther",
+   "de": "S/2004 S 27",
+   "ru": "Эггтер"
+  }
+ ],
+ "Beli": [
+  "Q70072817",
+  {
+   "fr": "S/2004 S 30",
+   "en": "Beli",
+   "ja": "S/2004 S 30",
+   "es": "Beli",
+   "de": "S/2004 S 30",
+   "ru": "Бели"
+  }
+ ],
+ "Gunnlod": [
+  "Q70141886",
+  {
+   "en": "Gunnlod",
+   "fr": "S/2004 S 32",
+   "ja": "S/2004 S 32",
+   "es": "Gunnlod",
+   "de": "S/2004 S 32",
+   "ru": "Гуннлед"
+  }
+ ],
+ "Thiazzi": [
+  "Q70141904",
+  {
+   "en": "Thiazzi",
+   "fr": "S/2004 S 33",
+   "ja": "S/2004 S 33",
+   "es": "Thiazzi",
+   "de": "S/2004 S 33",
+   "ru": "Тьяцци"
+  }
+ ],
+ "Alvaldi": [
+  "Q70141937",
+  {
+   "en": "Alvaldi",
+   "fr": "S/2004 S 35",
+   "ja": "S/2004 S 35",
+   "es": "Alvaldi",
+   "de": "S/2004 S 35",
+   "ru": "S/2004 S 35"
+  }
+ ],
+ "Geirrod": [
+  "Q70142016",
+  {
+   "en": "Geirrod",
+   "fr": "S/2004 S 38",
+   "ja": "S/2004 S 38",
+   "es": "Geirrod",
+   "de": "S/2004 S 38",
+   "ru": "S/2004 S 38"
+  }
+ ],
+ "Ariel": [
+  "Q3343",
+  {
+   "fr": "Ariel",
+   "de": "Ariel",
+   "en": "Ariel",
+   "es": "Ariel",
+   "ar": "أرييل",
+   "hi": "ऍरिअल",
+   "ja": "アリエル",
+   "pt": "Ariel",
+   "ru": "Ариэль",
+   "zh": "天卫一",
+   "th": "แอเรียล"
+  }
+ ],
+ "Titania": [
+  "Q3322",
+  {
+   "fr": "Titania",
+   "en": "Titania",
+   "ar": "تيتانيا",
+   "de": "Titania",
+   "es": "Titania",
+   "hi": "टाइटेनिआ",
+   "ja": "チタニア",
+   "pt": "Titânia",
+   "ru": "Титания",
+   "zh": "天卫三",
+   "th": "ทิทาเนีย"
+  }
+ ],
+ "Oberon": [
+  "Q3332",
+  {
+   "fr": "Obéron",
+   "en": "Oberon",
+   "ar": "أوبيرون",
+   "de": "Oberon",
+   "es": "Oberón",
+   "hi": "ओबेरॉन",
+   "ja": "オベロン",
+   "pt": "Oberon",
+   "ru": "Оберон",
+   "zh": "天卫四",
+   "th": "โอเบอรอน"
+  }
+ ],
+ "Miranda": [
+  "Q3352",
+  {
+   "fr": "Miranda",
+   "en": "Miranda",
+   "ar": "ميراندا",
+   "de": "Miranda",
+   "es": "Miranda",
+   "hi": "मिरैन्डा",
+   "ja": "ミランダ",
+   "pt": "Miranda",
+   "ru": "Миранда",
+   "zh": "天卫五",
+   "th": "มิแรนดา"
+  }
+ ],
+ "Puck": [
+  "Q15662",
+  {
+   "fr": "Puck",
+   "ar": "بوك",
+   "de": "Puck",
+   "en": "Puck",
+   "es": "Puck",
+   "hi": "पक",
+   "ja": "パック",
+   "pt": "Puck",
+   "ru": "Пак",
+   "zh": "天衛十五",
+   "th": "พัก"
+  }
+ ],
+ "Cordelia": [
+  "Q15613",
+  {
+   "fr": "Cordélia",
+   "en": "Cordelia",
+   "ar": "كورديليا",
+   "de": "Cordelia",
+   "es": "Cordelia",
+   "ja": "コーディリア",
+   "pt": "Cordélia",
+   "ru": "Корделия",
+   "zh": "天卫六",
+   "th": "คอร์ดีเลีย"
+  }
+ ],
+ "Ophelia": [
+  "Q15616",
+  {
+   "fr": "Ophélie",
+   "en": "Ophelia",
+   "ar": "أوفيليا",
+   "de": "Ophelia",
+   "es": "Ofelia",
+   "ja": "オフィーリア",
+   "pt": "Ofélia",
+   "ru": "Офелия",
+   "zh": "天卫七",
+   "th": "โอฟีเลีย",
+   "hi": "ओफ़ेलिया"
+  }
+ ],
+ "Bianca": [
+  "Q15629",
+  {
+   "fr": "Bianca",
+   "ar": "بيانكا",
+   "de": "Bianca",
+   "en": "Bianca",
+   "es": "Bianca",
+   "ja": "ビアンカ",
+   "pt": "Bianca",
+   "ru": "Бианка",
+   "zh": "天卫八",
+   "th": "เบียงกา"
+  }
+ ],
+ "Cressida": [
+  "Q15633",
+  {
+   "fr": "Cressida",
+   "ar": "كريسيدا",
+   "de": "Cressida",
+   "en": "Cressida",
+   "es": "Crésida",
+   "ja": "クレシダ",
+   "pt": "Créssida",
+   "ru": "Крессида",
+   "zh": "天卫九",
+   "th": "เครสซิดา"
+  }
+ ],
+ "Desdemona": [
+  "Q15637",
+  {
+   "fr": "Desdémone",
+   "ar": "ديسديمونا",
+   "de": "Desdemona",
+   "en": "Desdemona",
+   "es": "Desdémona",
+   "ja": "デズデモーナ",
+   "pt": "Desdémona",
+   "ru": "Дездемона",
+   "zh": "天衛十",
+   "th": "เดสดิโมนา"
+  }
+ ],
+ "Juliet": [
+  "Q15643",
+  {
+   "fr": "Juliette",
+   "ar": "جولييت",
+   "de": "Juliet",
+   "en": "Juliet",
+   "es": "Julieta",
+   "ja": "ジュリエット",
+   "pt": "Julieta",
+   "ru": "Джульетта",
+   "zh": "天卫十一",
+   "th": "จูเลียต"
+  }
+ ],
+ "Portia": [
+  "Q15644",
+  {
+   "fr": "Portia",
+   "ar": "بورشيا",
+   "de": "Portia",
+   "en": "Portia",
+   "es": "Porcia",
+   "ja": "ポーシャ",
+   "pt": "Pórcia",
+   "ru": "Порция",
+   "zh": "天卫十二",
+   "th": "พอร์ชา"
+  }
+ ],
+ "Rosalind": [
+  "Q15646",
+  {
+   "fr": "Rosalinde",
+   "ar": "روزاليند",
+   "de": "Rosalind",
+   "en": "Rosalind",
+   "es": "Rosalinda",
+   "ja": "ロザリンド",
+   "pt": "Rosalinda",
+   "ru": "Розалинда",
+   "zh": "天卫十三",
+   "th": "รอซาลินด์"
+  }
+ ],
+ "Belinda": [
+  "Q15658",
+  {
+   "fr": "Belinda",
+   "ar": "بليندا",
+   "de": "Belinda",
+   "en": "Belinda",
+   "es": "Belinda",
+   "ja": "ベリンダ",
+   "pt": "Belinda",
+   "ru": "Белинда",
+   "zh": "天卫十四",
+   "th": "เบลินดา"
+  }
+ ],
+ "Perdita": [
+  "Q15660",
+  {
+   "fr": "Perdita",
+   "ar": "برديتا",
+   "de": "Perdita",
+   "en": "Perdita",
+   "es": "Perdita",
+   "ja": "ペルディータ",
+   "pt": "Perdita",
+   "ru": "Пердита",
+   "zh": "天卫二十五",
+   "th": "เพอร์ดิตา"
+  }
+ ],
+ "Mab": [
+  "Q15667",
+  {
+   "fr": "Mab",
+   "ar": "ماب",
+   "de": "Mab",
+   "en": "Mab",
+   "es": "Mab",
+   "ja": "マブ",
+   "pt": "Mab",
+   "ru": "Маб",
+   "zh": "天卫二十六",
+   "th": "แมบ"
+  }
+ ],
+ "Cupid": [
+  "Q15655",
+  {
+   "fr": "Cupid",
+   "ar": "كيوبيد",
+   "de": "Cupid",
+   "en": "Cupid",
+   "es": "Cupido",
+   "ja": "キューピッド",
+   "pt": "Cupido",
+   "ru": "Купидон",
+   "zh": "天卫二十七",
+   "th": "คีวปิด"
+  }
+ ],
+ "Caliban": [
+  "Q18481",
+  {
+   "en": "Caliban",
+   "ar": "كاليبان",
+   "de": "Caliban",
+   "es": "Calibán",
+   "fr": "Caliban",
+   "ja": "キャリバン",
+   "pt": "Caliban",
+   "ru": "Калибан",
+   "zh": "天卫十六"
+  }
+ ],
+ "Sycorax": [
+  "Q18495",
+  {
+   "en": "Sycorax",
+   "ar": "سيكوراكس",
+   "de": "Sycorax",
+   "es": "Sicorax",
+   "fr": "Sycorax",
+   "ja": "シコラクス",
+   "pt": "Sycorax",
+   "ru": "Сикоракса",
+   "zh": "天卫十七"
+  }
+ ],
+ "Prospero": [
+  "Q18497",
+  {
+   "en": "Prospero",
+   "ar": "برسبيرو",
+   "de": "Prospero",
+   "es": "Próspero",
+   "fr": "Prospero",
+   "ja": "プロスペロー",
+   "pt": "Prospero",
+   "ru": "Просперо",
+   "zh": "天卫十八"
+  }
+ ],
+ "Setebos": [
+  "Q18500",
+  {
+   "en": "Setebos",
+   "ar": "ستيبوس",
+   "de": "Setebos",
+   "es": "Setebos",
+   "fr": "Setebos",
+   "ja": "セティボス",
+   "pt": "Setebos",
+   "ru": "Сетебос",
+   "zh": "天卫十九"
+  }
+ ],
+ "Stephano": [
+  "Q18488",
+  {
+   "en": "Stephano",
+   "ar": "ستيفانو",
+   "de": "Stephano",
+   "es": "Stefano",
+   "fr": "Stephano",
+   "ja": "ステファノー",
+   "pt": "Stephano",
+   "ru": "Стефано",
+   "zh": "天卫二十"
+  }
+ ],
+ "Trinculo": [
+  "Q18494",
+  {
+   "en": "Trinculo",
+   "ar": "ترينكيلو",
+   "de": "Trinculo",
+   "es": "Trínculo",
+   "fr": "Trinculo",
+   "ja": "トリンキュロー",
+   "pt": "Trinculo",
+   "ru": "Тринкуло",
+   "zh": "天卫二十一"
+  }
+ ],
+ "Francisco": [
+  "Q18465",
+  {
+   "ar": "فرانسيسكو",
+   "de": "Francisco",
+   "fr": "Francisco",
+   "ja": "フランシスコ",
+   "pt": "Francisco",
+   "ru": "Франциско",
+   "zh": "天卫二十二",
+   "en": "Francisco"
+  }
+ ],
+ "Margaret": [
+  "Q18496",
+  {
+   "en": "Margaret",
+   "ar": "مارغريت",
+   "de": "Margaret",
+   "es": "Margarita",
+   "fr": "Margaret",
+   "ja": "マーガレット",
+   "pt": "Margaret",
+   "ru": "Маргарита",
+   "zh": "天卫二十三"
+  }
+ ],
+ "Ferdinand": [
+  "Q18501",
+  {
+   "en": "Ferdinand",
+   "ar": "فرديناند",
+   "de": "Ferdinand",
+   "es": "Ferdinando",
+   "fr": "Ferdinand",
+   "ja": "ファーディナンド",
+   "pt": "Ferdinand",
+   "ru": "Фердинанд",
+   "zh": "天卫二十四"
+  }
+ ],
+ "Triton": [
+  "Q3359",
+  {
+   "fr": "Triton",
+   "en": "Triton",
+   "ar": "ترايتون",
+   "de": "Neptun I Triton",
+   "es": "Tritón",
+   "hi": "ट्राइटन",
+   "ja": "トリトン",
+   "pt": "Tritão",
+   "ru": "Тритон",
+   "th": "ไทรทัน",
+   "zh": "海卫一"
+  }
+ ],
+ "Naiad": [
+  "Q16062",
+  {
+   "fr": "Naïade",
+   "en": "Naiad",
+   "de": "Naiad",
+   "es": "Náyade",
+   "hi": "नैअड",
+   "ja": "ナイアド",
+   "pt": "Náiade",
+   "ru": "Наяда",
+   "zh": "海卫三",
+   "th": "เนแอด",
+   "ar": "ناياد"
+  }
+ ],
+ "Thalassa": [
+  "Q19447",
+  {
+   "en": "Thalassa",
+   "de": "Thalassa",
+   "es": "Talasa",
+   "fr": "Thalassa",
+   "hi": "थलैसा",
+   "ja": "タラッサ",
+   "pt": "Talassa",
+   "ru": "Таласса",
+   "zh": "海卫四",
+   "ar": "ثالاسا"
+  }
+ ],
+ "Despina": [
+  "Q19454",
+  {
+   "en": "Despina",
+   "de": "Despina",
+   "es": "Despina",
+   "fr": "Despina",
+   "hi": "डस्पीना",
+   "ja": "デスピナ",
+   "pt": "Despina",
+   "ru": "Деспина",
+   "zh": "海卫五",
+   "ar": "ديسبينا"
+  }
+ ],
+ "Galatea": [
+  "Q19464",
+  {
+   "en": "Galatea",
+   "de": "Galatea",
+   "es": "Galatea",
+   "fr": "Galatée",
+   "hi": "गैलाटिआ",
+   "ja": "ガラテア",
+   "pt": "Galateia",
+   "ru": "Галатея",
+   "zh": "海卫六",
+   "ar": "غالاتيا",
+   "th": "แกลาเทีย"
+  }
+ ],
+ "Larissa": [
+  "Q19471",
+  {
+   "en": "Larissa",
+   "ar": "لاريسا",
+   "de": "Larissa",
+   "es": "Larisa",
+   "fr": "Larissa",
+   "ja": "ラリッサ",
+   "pt": "Larissa",
+   "ru": "Ларисса",
+   "zh": "海卫七",
+   "hi": "लरिसा"
+  }
+ ],
+ "Proteus": [
+  "Q16081",
+  {
+   "fr": "Protée",
+   "en": "Proteus",
+   "de": "Proteus",
+   "es": "Proteo",
+   "hi": "प्रोटिअस",
+   "ja": "プロテウス",
+   "pt": "Proteu",
+   "ru": "Протей",
+   "zh": "海卫八",
+   "ar": "بروتيوس",
+   "th": "โพรเทียส"
+  }
+ ],
+ "Hippocamp": [
+  "Q13938622",
+  {
+   "ru": "Гиппокамп",
+   "fr": "Hippocampe",
+   "en": "Hippocamp",
+   "de": "Hippocamp",
+   "es": "Hipocampo",
+   "zh": "馬頭魚尾怪",
+   "pt": "Hipocampo",
+   "ja": "ヒッポカンプ",
+   "hi": "हिप्पोकैम्पस",
+   "ar": "S/2004 N 1"
+  }
+ ],
+ "Nereid": [
+  "Q16076",
+  {
+   "fr": "Néréide",
+   "en": "Nereid",
+   "de": "Nereid",
+   "es": "Nereida",
+   "hi": "नियरीड",
+   "ja": "ネレイド",
+   "pt": "Nereida",
+   "ru": "Нереида",
+   "zh": "海卫二",
+   "ar": "نيريد",
+   "th": "นีรีด"
+  }
+ ],
+ "Halimede": [
+  "Q19507",
+  {
+   "en": "Halimede",
+   "de": "Halimede",
+   "es": "Halimede",
+   "fr": "Halimède",
+   "hi": "हैलिमीडी",
+   "ja": "ハリメデ",
+   "pt": "Halimede",
+   "ru": "Галимеда",
+   "zh": "海卫九",
+   "ar": "هاليميد"
+  }
+ ],
+ "Psamathe": [
+  "Q19535",
+  {
+   "en": "Psamathe",
+   "de": "Psamathe",
+   "es": "Psámate",
+   "fr": "Psamathée",
+   "hi": "सैमअथी",
+   "ja": "プサマテ",
+   "pt": "Psámata",
+   "ru": "Псамафа",
+   "zh": "海卫十",
+   "ar": "ساميثي"
+  }
+ ],
+ "Sao": [
+  "Q19517",
+  {
+   "en": "Sao",
+   "de": "Sao",
+   "es": "Sao",
+   "fr": "Sao",
+   "hi": "सेओ",
+   "ja": "サオ",
+   "pt": "Sao",
+   "ru": "Сао",
+   "zh": "海卫十一",
+   "ar": "ساو"
+  }
+ ],
+ "Neso": [
+  "Q19574",
+  {
+   "en": "Neso",
+   "de": "Neso",
+   "es": "Neso",
+   "fr": "Néso",
+   "hi": "नीसो",
+   "ja": "ネソ",
+   "pt": "Neso",
+   "ru": "Несо",
+   "zh": "海卫十三",
+   "ar": "نيسو"
+  }
+ ],
+ "Charon": [
+  "Q6604",
+  {
+   "de": "Charon",
+   "fr": "Charon",
+   "en": "Charon",
+   "es": "Caronte",
+   "ar": "شارون",
+   "hi": "शैरन",
+   "ja": "カロン",
+   "pt": "Caronte",
+   "ru": "Харон",
+   "th": "แครอน",
+   "zh": "冥衛一"
+  }
+ ],
+ "Styx": [
+  "Q105713",
+  {
+   "fr": "Styx",
+   "en": "Styx",
+   "ru": "Стикс",
+   "de": "Styx",
+   "ar": "ستيكس",
+   "es": "Styx",
+   "ja": "ステュクス",
+   "pt": "Styx",
+   "th": "สติกซ์",
+   "zh": "冥卫五",
+   "hi": "स्टिक्स"
+  }
+ ],
+ "Nix": [
+  "Q102694",
+  {
+   "es": "Nix",
+   "ar": "نيكس",
+   "pt": "Nix",
+   "ru": "Никта",
+   "fr": "Nix",
+   "de": "Nix",
+   "ja": "ニクス",
+   "en": "Nix",
+   "hi": "निक्स",
+   "th": "นิกซ์",
+   "zh": "冥衛二"
+  }
+ ],
+ "Kerberos": [
+  "Q105636",
+  {
+   "ar": "كيربيروس",
+   "fr": "Kerbéros",
+   "en": "Kerberos",
+   "ru": "Кербер",
+   "de": "Kerberos",
+   "es": "Kerberos",
+   "hi": "ऍस/२०११ पी १",
+   "ja": "ケルベロス",
+   "pt": "S/2011 1",
+   "th": "เคอร์เบอรอส",
+   "zh": "冥卫四"
+  }
+ ],
+ "Hydra": [
+  "Q102701",
+  {
+   "es": "Hidra",
+   "ar": "هيدرا",
+   "pt": "Hidra",
+   "ru": "Гидра",
+   "fr": "Hydre",
+   "de": "Hydra",
+   "ja": "ヒドラ",
+   "en": "Hydra",
+   "hi": "हाएड्रा",
+   "th": "ไฮดรา",
+   "zh": "冥卫三"
+  }
+ ],
+ "Mimas": [
+  "Q15034",
+  {
+   "fr": "Mimas",
+   "en": "Mimas",
+   "ar": "ميماس",
+   "de": "Mimas",
+   "es": "Mimas",
+   "hi": "माइमस",
+   "ja": "ミマス",
+   "pt": "Mimas",
+   "ru": "Мимас",
+   "zh": "土衛一",
+   "th": "ไมมัส"
+  }
+ ],
+ "Enceladus": [
+  "Q3303",
+  {
+   "de": "Enceladus",
+   "fr": "Encelade",
+   "en": "Enceladus",
+   "ar": "إنسيلادوس",
+   "es": "Encélado",
+   "hi": "ऍनसॅलअडस",
+   "ja": "エンケラドゥス",
+   "pt": "Encélado",
+   "ru": "Энцелад",
+   "th": "เอนเซลาดัส",
+   "zh": "土衛二"
+  }
+ ],
+ "Siarnaq": [
+  "Q18024",
+  {
+   "en": "Siarnaq",
+   "ar": "سيارناق",
+   "de": "Siarnaq",
+   "es": "Siarnaq",
+   "fr": "Siarnaq",
+   "ja": "シャルナク",
+   "pt": "Siarnaq",
+   "ru": "Сиарнак",
+   "zh": "土卫二十九"
+  }
+ ],
+ "Tarqeq": [
+  "Q18010",
+  {
+   "en": "Tarqeq",
+   "ar": "طرقيق",
+   "de": "Tarqeq",
+   "es": "Tarqeq",
+   "fr": "Tarqeq",
+   "ja": "タルクェク",
+   "pt": "Tarqeq",
+   "ru": "Таркек",
+   "zh": "土衛五十二",
+   "hi": "तार्केक"
+  }
+ ],
+ "Chaldene": [
+  "Q17035",
+  {
+   "en": "Chaldene",
+   "ar": "تشالدين",
+   "de": "Chaldene",
+   "es": "Caldona",
+   "fr": "Chaldéné",
+   "ja": "カルデネ",
+   "pt": "Caldene",
+   "ru": "Халдене",
+   "zh": "木卫二十一"
+  }
+ ],
+ "Megaclite": [
+  "Q17448",
+  {
+   "en": "Megaclite",
+   "ar": "ميجاكلايت",
+   "de": "Megaclite",
+   "es": "Megaclite",
+   "fr": "Mégaclité",
+   "ja": "メガクリテ",
+   "pt": "Megaclite",
+   "ru": "Мегаклите",
+   "zh": "木卫十九"
+  }
+ ],
+ "Philophrosyne": [
+  "Q216770",
+  {
+   "fr": "Philophrosyne",
+   "en": "Philophrosyne",
+   "ar": "المشتري LVIII",
+   "de": "Philophrosyne",
+   "ja": "S/2003 J 15",
+   "pt": "S/2003 J 15",
+   "ru": "S/2003 J 15",
+   "zh": "S/2003 J 15",
+   "es": "Filofrósine"
+  }
+ ],
+ "Paaliaq": [
+  "Q17979",
+  {
+   "en": "Paaliaq",
+   "ar": "بالياق",
+   "de": "Paaliaq",
+   "es": "Paaliaq",
+   "fr": "Paaliaq",
+   "ja": "パーリアク",
+   "pt": "Paaliaq",
+   "ru": "Палиак",
+   "zh": "土卫二十",
+   "hi": "पालियाक"
+  }
+ ],
+ "Erriapus": [
+  "Q18004",
+  {
+   "en": "Erriapus",
+   "ar": "إريابوس",
+   "de": "Erriapus",
+   "es": "Erriapo",
+   "fr": "Erriapus",
+   "ja": "エリアポ",
+   "pt": "Erriapo",
+   "ru": "Эррипо",
+   "zh": "土卫二十八",
+   "hi": "एरियपस"
+  }
+ ],
+ "Laomedeia": [
+  "Q19527",
+  {
+   "en": "Laomedeia",
+   "de": "Laomedeia",
+   "es": "Laomedeia",
+   "fr": "Laomédie",
+   "hi": "लेओमडीआ",
+   "ja": "ラオメデイア",
+   "pt": "Laomedeia",
+   "ru": "Лаомедея",
+   "zh": "海卫十二",
+   "ar": "لاوميديا"
+  }
+ ],
+ "Umbriel": [
+  "Q3338",
+  {
+   "fr": "Umbriel",
+   "en": "Umbriel",
+   "ar": "أومبريل",
+   "de": "Umbriel",
+   "es": "Umbriel",
+   "hi": "अम्ब्रिअल",
+   "ja": "ウンブリエル",
+   "pt": "Umbriel",
+   "ru": "Умбриэль",
+   "zh": "天卫二",
+   "th": "อัมเบรียล"
+  }
+ ],
+ "Kalyke": [
+  "Q17109",
+  {
+   "en": "Kalyke",
+   "es": "Cálice",
+   "ar": "كاليك",
+   "de": "Kalyke",
+   "fr": "Calycé",
+   "ja": "カリュケ",
+   "pt": "Calique",
+   "ru": "Калике",
+   "zh": "木卫二十三"
+  }
+ ],
+ "Erinome": [
+  "Q17068",
+  {
+   "en": "Erinome",
+   "ar": "إرينوم",
+   "de": "Erinome",
+   "es": "Erínome",
+   "fr": "Érinomé",
+   "ja": "エリノメ",
+   "pt": "Erinome",
+   "ru": "Эриноме",
+   "zh": "木卫二十五"
+  }
+ ],
+ "Sponde": [
+  "Q17436",
+  {
+   "en": "Sponde",
+   "ar": "سبوندي",
+   "de": "Sponde",
+   "es": "Spondé",
+   "fr": "Spondé",
+   "ja": "スポンデ",
+   "pt": "Esponde",
+   "ru": "Спонде",
+   "zh": "木卫三十六"
+  }
+ ],
+ "Eukelade": [
+  "Q17421",
+  {
+   "en": "Eukelade",
+   "ar": "إيوكيلاد",
+   "de": "Eukelade",
+   "es": "Eukélade",
+   "fr": "Eukéladé",
+   "ja": "エウケラデ",
+   "pt": "Euquelade",
+   "ru": "Эвкеладе",
+   "zh": "木卫四十七"
+  }
+ ],
+ "Luhman 16": [
+  "Q6882996",
+  {
+   "en": "WISE 1049-5319",
+   "es": "WISE 1049-5319",
+   "fr": "WISE 1049-5319",
+   "ja": "WISE J104915.57-531906.1",
+   "ru": "Луман 16",
+   "pt": "WISE 1049-5319",
+   "de": "Luhman 16",
+   "zh": "WISE 1049-5319",
+   "ar": "لومان 16"
+  }
+ ],
+ "Ross 154": [
+  "Q611552",
+  {
+   "es": "Ross 154",
+   "de": "Ross 154",
+   "en": "Ross 154",
+   "fr": "Ross 154",
+   "ja": "ロス154",
+   "pt": "Ross 154",
+   "ru": "Росс 154",
+   "zh": "羅斯154",
+   "hi": "रॉस 154 तारा",
+   "ar": "روس 154"
+  }
+ ],
+ "Ross 248": [
+  "Q749072",
+  {
+   "ru": "Росс 248",
+   "ja": "ロス248",
+   "zh": "罗斯248",
+   "ar": "روس 248"
+  }
+ ],
+ "Ross 128": [
+  "Q926610",
+  {
+   "ja": "ロス128",
+   "ru": "Росс 128",
+   "zh": "羅斯128",
+   "hi": "रॉस १२८ तारा",
+   "ar": "روس 128",
+   "en": "Ross 128",
+   "es": "Ross 128",
+   "fr": "Ross 128"
+  }
+ ],
+ "Teegarden's Star": [
+  "Q1057336",
+  {
+   "ru": "Звезда Тигардена",
+   "fr": "étoile de Teegarden",
+   "en": "Teegarden's star",
+   "es": "Estrella de Teegarden",
+   "de": "Teegardens Stern",
+   "ja": "ティーガーデン星",
+   "ar": "نجم أحمر تيجاردن",
+   "zh": "蒂加登星",
+   "pt": "Estrela de Teegarden"
+  }
+ ],
+ "Tau Ceti": [
+  "Q15820",
+  {
+   "fr": "Tau Ceti",
+   "en": "Tau Ceti",
+   "de": "Tau Ceti",
+   "es": "Tau Ceti",
+   "ru": "тау Кита",
+   "zh": "天倉五",
+   "ar": "تاو قيطس",
+   "pt": "Tau Ceti",
+   "ja": "くじら座タウ星"
+  }
+ ],
+ "Epsilon Eridani": [
+  "Q194394",
+  {
+   "es": "Épsilon Eridani",
+   "ja": "ラン",
+   "hi": "ऍप्सिलन ऍरिडानी तारा",
+   "pt": "Epsilon Eridani",
+   "ru": "эпсилон Эридана",
+   "zh": "天苑四",
+   "ar": "إبسيلون النهر",
+   "en": "Epsilon Eridani",
+   "de": "Epsilon Eridani"
+  }
+ ]
+}

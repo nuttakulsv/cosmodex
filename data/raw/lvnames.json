@@ -1,0 +1,5793 @@
+{
+ "antlia_2": {
+  "discovery_year": 2019,
+  "ref_discovery": [
+   "Torrealba2019MNRAS.488.2743T"
+  ],
+  "type": "dSph"
+ },
+ "aquarius_2": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Torrealba2016MNRAS.463..712T"
+  ],
+  "type": "dSph"
+ },
+ "aquarius_3": {
+  "discovery_year": 2024,
+  "other_name": [
+   "DELVE J2348-0329"
+  ],
+  "ref_discovery": [
+   "Cerny2025ApJ...979..164C"
+  ],
+  "type": "dSph"
+ },
+ "bootes_1": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Belokurov2006ApJ...647L.111B"
+  ],
+  "type": "dSph"
+ },
+ "bootes_2": {
+  "discovery_year": 2007,
+  "ref_discovery": [
+   "Walsh2007ApJ...662L..83W"
+  ],
+  "type": "dSph"
+ },
+ "bootes_3": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Grillmair2009ApJ...693.1118G"
+  ],
+  "type": "dSph"
+ },
+ "bootes_5": {
+  "discovery_year": 2022,
+  "other_name": [
+   "DELVE J1415+3254"
+  ],
+  "ref_discovery": [
+   "Smith2023AJ....166...76S",
+   "Cerny2023ApJ...953....1C"
+  ],
+  "type": "dSph"
+ },
+ "canes_venatici_1": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Zucker2006ApJ...643L.103Z"
+  ],
+  "type": "dSph"
+ },
+ "canes_venatici_2": {
+  "discovery_year": 2006,
+  "other_name": [
+   "SDSS J1257+3419"
+  ],
+  "ref_discovery": [
+   "Belokurov2007ApJ...654..897B",
+   "Sakamoto2006ApJ...653L..29S"
+  ],
+  "type": "dSph"
+ },
+ "carina_1": {
+  "discovery_year": 1977,
+  "other_name": [
+   "ESO 206-G220"
+  ],
+  "ref_discovery": [
+   "Cannon1977MNRAS.180P..81C"
+  ],
+  "type": "dSph"
+ },
+ "carina_2": {
+  "discovery_year": 2018,
+  "ref_discovery": [
+   "Torrealba2018MNRAS.475.5085T"
+  ],
+  "type": "dSph"
+ },
+ "carina_3": {
+  "discovery_year": 2018,
+  "ref_discovery": [
+   "Torrealba2018MNRAS.475.5085T"
+  ],
+  "type": "dSph"
+ },
+ "carina_4": {
+  "discovery_year": 2025,
+  "other_name": [
+   "DELVE J0656-6319"
+  ],
+  "ref_discovery": [
+   "Tan2026ApJ..1000...46T"
+  ],
+  "type": "dSph"
+ },
+ "centaurus_1": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Mau2020ApJ...890..136M"
+  ],
+  "type": "dSph"
+ },
+ "columba_1": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J0531-2801"
+  ],
+  "ref_discovery": [
+   "DrlicaWagner2015ApJ...813..109D"
+  ],
+  "type": "dSph"
+ },
+ "coma_berenices_1": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Belokurov2007ApJ...654..897B"
+  ],
+  "type": "dSph"
+ },
+ "crater_2": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Torrealba2016MNRAS.459.2370T"
+  ],
+  "type": "dSph"
+ },
+ "delve_2": {
+  "discovery_year": 2020,
+  "other_name": [
+   "DELVE J0155-6815"
+  ],
+  "ref_discovery": [
+   "Cerny2021ApJ...910...18C"
+  ],
+  "type": "dSph"
+ },
+ "draco_1": {
+  "discovery_year": 1955,
+  "other_name": [
+   "UGC 10822",
+   "DDO 208"
+  ],
+  "ref_discovery": [
+   "Wilson1955PASP...67...27W"
+  ],
+  "type": "dSph"
+ },
+ "draco_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "Laevens 4"
+  ],
+  "ref_discovery": [
+   "Laevens2015ApJ...813...44L"
+  ],
+  "type": "dSph"
+ },
+ "eridanus_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J0344.3-4331"
+  ],
+  "ref_discovery": [
+   "Bechtol2015ApJ...807...50B",
+   "Koposov2015ApJ...805..130K"
+  ],
+  "type": "dSph"
+ },
+ "eridanus_4": {
+  "discovery_year": 2021,
+  "ref_discovery": [
+   "Cerny2021ApJ...920L..44C"
+  ],
+  "type": "dSph"
+ },
+ "fornax_1": {
+  "discovery_year": 1938,
+  "other_name": [
+   "ESO 356-G04",
+   "PGC 10074",
+   "PGC 10093"
+  ],
+  "ref_discovery": [
+   "Shapley1938Natur.142..715S"
+  ],
+  "type": "dSph"
+ },
+ "grus_1": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Koposov2015ApJ...805..130K"
+  ],
+  "type": "dSph"
+ },
+ "grus_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J2204-4626"
+  ],
+  "ref_discovery": [
+   "DrlicaWagner2015ApJ...813..109D"
+  ],
+  "type": "dSph"
+ },
+ "hercules_1": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Belokurov2007ApJ...654..897B"
+  ],
+  "type": "dSph"
+ },
+ "horologium_1": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J0255.4-5406"
+  ],
+  "ref_discovery": [
+   "Bechtol2015ApJ...807...50B",
+   "Koposov2015ApJ...805..130K"
+  ],
+  "type": "dSph"
+ },
+ "hydra_2": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Martin2015ApJ...804L...5M"
+  ],
+  "type": "dSph"
+ },
+ "hydrus_1": {
+  "discovery_year": 2018,
+  "ref_discovery": [
+   "Koposov2018MNRAS.479.5343K"
+  ],
+  "type": "dSph"
+ },
+ "leo_1": {
+  "discovery_year": 1950,
+  "other_name": [
+   "UGC 5470",
+   "DDO 74",
+   "Regulus Dwarf"
+  ],
+  "ref_discovery": [
+   "Harrington1950PASP...62..118H"
+  ],
+  "type": "dSph"
+ },
+ "leo_2": {
+  "discovery_year": 1950,
+  "other_name": [
+   "Leo B",
+   "UGC 6253",
+   "DDO 93"
+  ],
+  "ref_discovery": [
+   "Harrington1950PASP...62..118H"
+  ],
+  "type": "dSph"
+ },
+ "leo_4": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Belokurov2007ApJ...654..897B"
+  ],
+  "type": "dSph"
+ },
+ "leo_5": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Belokurov2008ApJ...686L..83B"
+  ],
+  "type": "dSph"
+ },
+ "leo_6": {
+  "discovery_year": 2024,
+  "ref_discovery": [
+   "Tan2025ApJ...979..176T"
+  ],
+  "type": "dSph"
+ },
+ "leo_minor_1": {
+  "discovery_year": 2022,
+  "other_name": [
+   "DELVE J1057+2852"
+  ],
+  "ref_discovery": [
+   "Cerny2023ApJ...953....1C"
+  ],
+  "type": "dSph"
+ },
+ "lmc": {
+  "other_name": [
+   "Nubecula Major",
+   "Large Magellanic Cloud",
+   "Large Milky Cloud"
+  ],
+  "type": "Irr"
+ },
+ "pegasus_3": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Kim2015ApJ...804L..44K"
+  ],
+  "type": "dSph"
+ },
+ "pegasus_4": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Cerny2023ApJ...942..111C"
+  ],
+  "type": "dSph"
+ },
+ "phoenix_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J2339.9-5424"
+  ],
+  "ref_discovery": [
+   "Bechtol2015ApJ...807...50B",
+   "Koposov2015ApJ...805..130K"
+  ],
+  "type": "dSph"
+ },
+ "pictor_2": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "DrlicaWagner2016ApJ...833L...5D"
+  ],
+  "type": "dSph"
+ },
+ "pisces_2": {
+  "discovery_year": 2010,
+  "ref_discovery": [
+   "Belokurov2010ApJ...712L.103B"
+  ],
+  "type": "dSph"
+ },
+ "reticulum_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J0335.6-5403"
+  ],
+  "ref_discovery": [
+   "Bechtol2015ApJ...807...50B",
+   "Koposov2015ApJ...805..130K"
+  ],
+  "type": "dSph"
+ },
+ "reticulum_3": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J0345-6026"
+  ],
+  "ref_discovery": [
+   "DrlicaWagner2015ApJ...813..109D"
+  ],
+  "type": "dSph"
+ },
+ "sagittarius_1": {
+  "discovery_year": 1994,
+  "ref_discovery": [
+   "Ibata1994Natur.370..194I"
+  ],
+  "type": "dSph"
+ },
+ "sculptor_1": {
+  "discovery_year": 1938,
+  "other_name": [
+   "ESO 351-G30"
+  ],
+  "ref_discovery": [
+   "Shapley1938BHarO.908....1S"
+  ],
+  "type": "dSph"
+ },
+ "segue_1": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Belokurov2007ApJ...654..897B"
+  ],
+  "type": "dSph"
+ },
+ "segue_2": {
+  "discovery_year": 2009,
+  "ref_discovery": [
+   "Belokurov2009MNRAS.397.1748B"
+  ],
+  "type": "dSph"
+ },
+ "sextans_1": {
+  "discovery_year": 1990,
+  "ref_discovery": [
+   "Irwin1990MNRAS.244P..16I"
+  ],
+  "type": "dSph"
+ },
+ "smc": {
+  "other_name": [
+   "Nubecula Minor",
+   "NGC 292",
+   "Small Magellanic Cloud",
+   "Small Milky Cloud"
+  ],
+  "type": "dIrr"
+ },
+ "triangulum_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "Laevens 2"
+  ],
+  "ref_discovery": [
+   "Laevens2015ApJ...802L..18L"
+  ],
+  "type": "dSph"
+ },
+ "tucana_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J2251.2-5836"
+  ],
+  "ref_discovery": [
+   "Bechtol2015ApJ...807...50B",
+   "Koposov2015ApJ...805..130K"
+  ],
+  "type": "dSph"
+ },
+ "tucana_4": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J0002-6051"
+  ],
+  "ref_discovery": [
+   "DrlicaWagner2015ApJ...813..109D"
+  ],
+  "type": "dSph"
+ },
+ "tucana_5": {
+  "discovery_year": 2015,
+  "other_name": [
+   "DES J2337-6316"
+  ],
+  "ref_discovery": [
+   "DrlicaWagner2015ApJ...813..109D"
+  ],
+  "type": "dSph"
+ },
+ "ursa_major_1": {
+  "discovery_year": 2005,
+  "ref_discovery": [
+   "Willman2005ApJ...626L..85W"
+  ],
+  "type": "dSph"
+ },
+ "ursa_major_2": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Zucker2006ApJ...650L..41Z",
+   "Grillmair2006ApJ...645L..37G"
+  ],
+  "type": "dSph"
+ },
+ "ursa_minor_1": {
+  "discovery_year": 1955,
+  "other_name": [
+   "UGC 9749",
+   "DDO 199",
+   "PGC 54074"
+  ],
+  "ref_discovery": [
+   "Wilson1955PASP...67...27W"
+  ],
+  "type": "dSph"
+ },
+ "willman_1": {
+  "discovery_year": 2004,
+  "other_name": [
+   "SDSS J1049+5103"
+  ],
+  "ref_discovery": [
+   "Willman2005AJ....129.2692W"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_01": {
+  "discovery_year": 1972,
+  "other_name": [
+   "KK 8"
+  ],
+  "ref_discovery": [
+   "vandenBergh1972ApJ...171L..31V"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_02": {
+  "discovery_year": 1972,
+  "ref_discovery": [
+   "vandenBergh1972ApJ...171L..31V"
+  ],
+  "other_name": [
+   "KK 12"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_03": {
+  "discovery_year": 1972,
+  "ref_discovery": [
+   "vandenBergh1972ApJ...171L..31V"
+  ],
+  "other_name": [
+   "KK 5"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_05": {
+  "discovery_year": 1998,
+  "ref_discovery": [
+   "Armandroff1998AJ....116.2287A"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_06": {
+  "discovery_year": 1999,
+  "other_name": [
+   "Pegasus dSph"
+  ],
+  "ref_discovery": [
+   "Karachentsev1999A&A...341..355K",
+   "Armandroff1999AJ....118.1220A"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_07": {
+  "discovery_year": 1999,
+  "other_name": [
+   "Casseopia dSph",
+   "KKH96",
+   "PGC2807155"
+  ],
+  "ref_discovery": [
+   "Karachentsev1999A&A...341..355K"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_09": {
+  "discovery_year": 2004,
+  "ref_discovery": [
+   "Zucker2004ApJ...612L.121Z"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_10": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Zucker2007ApJ...659L..21Z"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_11": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Martin2006MNRAS.371.1983M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_12": {
+  "discovery_year": 2006,
+  "ref_discovery": [
+   "Martin2006MNRAS.371.1983M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_13": {
+  "discovery_year": 2006,
+  "other_name": [
+   "Pisces III"
+  ],
+  "ref_discovery": [
+   "Martin2006MNRAS.371.1983M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_14": {
+  "discovery_year": 2007,
+  "other_name": [
+   "Pisces IV"
+  ],
+  "ref_discovery": [
+   "Majewski2007ApJ...670L...9M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_15": {
+  "discovery_year": 2007,
+  "ref_discovery": [
+   "Ibata2007ApJ...671.1591I"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_16": {
+  "discovery_year": 2007,
+  "other_name": [
+   "Pisces V"
+  ],
+  "ref_discovery": [
+   "Ibata2007ApJ...671.1591I"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_17": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Irwin2008ApJ...676L..17I"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_18": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "McConnachie2008ApJ...688.1009M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_19": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "McConnachie2008ApJ...688.1009M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_20": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "McConnachie2008ApJ...688.1009M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_21": {
+  "discovery_year": 2009,
+  "ref_discovery": [
+   "Martin2009ApJ...705..758M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_22": {
+  "discovery_year": 2009,
+  "other_name": [
+   "Triangulum I",
+   "Pisces VI"
+  ],
+  "ref_discovery": [
+   "Martin2009ApJ...705..758M"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_23": {
+  "discovery_year": 2011,
+  "ref_discovery": [
+   "Richardson2011ApJ...732...76R"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_24": {
+  "discovery_year": 2011,
+  "ref_discovery": [
+   "Richardson2011ApJ...732...76R"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_25": {
+  "discovery_year": 2011,
+  "ref_discovery": [
+   "Richardson2011ApJ...732...76R"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_26": {
+  "discovery_year": 2011,
+  "ref_discovery": [
+   "Richardson2011ApJ...732...76R"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_27": {
+  "discovery_year": 2011,
+  "ref_discovery": [
+   "Richardson2011ApJ...732...76R"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_28": {
+  "discovery_year": 2011,
+  "ref_discovery": [
+   "Slater2011ApJ...742L..14S"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_29": {
+  "discovery_year": 2011,
+  "ref_discovery": [
+   "Bell2011ApJ...742L..15B"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_35": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Arias2025ApJ...982L...3A"
+  ],
+  "type": "dSph"
+ },
+ "andromeda_36": {
+  "discovery_year": 2026,
+  "ref_discovery": [
+   "Sakowska2026A&A...710A.342S"
+  ],
+  "type": "dSph"
+ },
+ "cassiopeia_2": {
+  "discovery_year": 2012,
+  "other_name": [
+   "Andromeda XXX"
+  ],
+  "type": "dSph"
+ },
+ "cassiopeia_3": {
+  "discovery_year": 2013,
+  "other_name": [
+   "Andromeda XXXII"
+  ],
+  "ref_discovery": [
+   "Martin2013ApJ...772...15M"
+  ],
+  "type": "dSph"
+ },
+ "ic_0010": {
+  "discovery_year": 1888,
+  "other_name": [
+   "UGC 192",
+   "2MASX J00201733+5918136",
+   "MCG +10-01-001",
+   "PGC001305"
+  ],
+  "ref_discovery": [
+   "Swift1888AN....120...33S"
+  ],
+  "type": "dIrr"
+ },
+ "lacerta_1": {
+  "discovery_year": 2013,
+  "other_name": [
+   "Andromeda XXXI"
+  ],
+  "ref_discovery": [
+   "Martin2013ApJ...772...15M"
+  ],
+  "type": "dSph"
+ },
+ "lgs_3": {
+  "discovery_year": 1976,
+  "other_name": [
+   "Local Group Suspect 3",
+   "Pisces (I)"
+  ],
+  "ref_discovery": [
+   "Karachentseva1976SoSAO..18...42K",
+   "Kowal1978IAUC.3305....2K"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "m_032": {
+  "other_name": [
+   "UGC 452",
+   "NGC 221",
+   "PGC002555"
+  ],
+  "type": "cE"
+ },
+ "ngc_0147": {
+  "discovery_year": 1833,
+  "other_name": [
+   "UGC 326",
+   "DDO 3",
+   "PGC 2004",
+   "LEDA 2004",
+   "Caldwell 17"
+  ],
+  "ref_discovery": [
+   "Herschel1833RSPT..123..359H",
+   "Baade1944ApJ...100..147B"
+  ],
+  "type": "dE/dSph"
+ },
+ "ngc_0185": {
+  "discovery_year": 1789,
+  "other_name": [
+   "UGC 396"
+  ],
+  "ref_discovery": [
+   "Herschel1789RSPT...79..212H",
+   "Baade1944ApJ...100..147B"
+  ],
+  "type": "dE/dSph"
+ },
+ "ngc_0205": {
+  "discovery_year": 1798,
+  "other_name": [
+   "M110",
+   "UGC 426"
+  ],
+  "type": "dE/dSph"
+ },
+ "pegasus_5": {
+  "discovery_year": 2022,
+  "other_name": [
+   "Andromeda XXXIV"
+  ],
+  "ref_discovery": [
+   "Collins2022MNRAS.515L..72C"
+  ],
+  "type": "dSph"
+ },
+ "pegasus_7": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Smith2025ApJ...983...59S"
+  ],
+  "type": "dSph"
+ },
+ "perseus_1": {
+  "discovery_year": 2013,
+  "other_name": [
+   "Andromeda XXXIII"
+  ],
+  "ref_discovery": [
+   "Martin2013ApJ...779L..10M"
+  ],
+  "type": "dSph"
+ },
+ "pisces_7": {
+  "discovery_year": 2022,
+  "other_name": [
+   "Triangulum III"
+  ],
+  "ref_discovery": [
+   "MartinezDelgado2022MNRAS.509...16M"
+  ],
+  "type": "dSph"
+ },
+ "agc_749235": {
+  "other_name": [
+   "PGC5059199"
+  ]
+ },
+ "antlia_1": {
+  "discovery_year": 1997,
+  "ref_discovery": [
+   "Whiting1997AJ....114..996W"
+  ],
+  "type": "dIrr"
+ },
+ "antlia_b": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Sand2015ApJ...812L..13S"
+  ],
+  "type": "dIrr"
+ },
+ "aquarius_1": {
+  "discovery_year": 1959,
+  "other_name": [
+   "DDO 210"
+  ],
+  "ref_discovery": [
+   "vandenBergh1959PDDO....2..147V"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "cetus_1": {
+  "discovery_year": 1999,
+  "ref_discovery": [
+   "Whiting1999AJ....118.2767W"
+  ],
+  "type": "dSph"
+ },
+ "ddo_044": {
+  "other_name": [
+   "UGCA 133",
+   "KK61"
+  ]
+ },
+ "ddo_099": {
+  "discovery_year": 1959,
+  "other_name": [
+   "UGC 6817"
+  ],
+  "ref_discovery": [
+   "vandenBergh1959PDDO....2..147V"
+  ],
+  "type": "dIrr"
+ },
+ "ddo_113": {
+  "discovery_year": 1959,
+  "other_name": [
+   "UGCA 276",
+   "KDG 90"
+  ],
+  "ref_discovery": [
+   "vandenBergh1959PDDO....2..147V"
+  ],
+  "type": "dIrr"
+ },
+ "ddo_125": {
+  "discovery_year": 1959,
+  "other_name": [
+   "UGC 7577"
+  ],
+  "ref_discovery": [
+   "vandenBergh1959PDDO....2..147V"
+  ],
+  "type": "dIrr"
+ },
+ "ddo_147": {
+  "other_name": [
+   "UGC07949",
+   "PGC043129",
+   "KDG200",
+   "MCG +06-28-030"
+  ]
+ },
+ "ddo_190": {
+  "discovery_year": 1959,
+  "other_name": [
+   "UGC 9240"
+  ],
+  "ref_discovery": [
+   "vandenBergh1959PDDO....2..147V"
+  ],
+  "type": "dIrr"
+ },
+ "eso_006-001": {
+  "discovery_year": 1982,
+  "ref_discovery": [
+   "Lauberts1982euse.book.....L"
+  ],
+  "type": "dIrr"
+ },
+ "eso_274-001": {
+  "other_name": [
+   "PGC054392",
+   "RFGC2937",
+   "HIPASS J1514-46"
+  ]
+ },
+ "eso_294-g010": {
+  "discovery_year": 1982,
+  "ref_discovery": [
+   "Lauberts1982euse.book.....L"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "eso_410-g005": {
+  "discovery_year": 1982,
+  "other_name": [
+   "UKS 0013-324"
+  ],
+  "ref_discovery": [
+   "Lauberts1982euse.book.....L"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "gr_8": {
+  "discovery_year": 1956,
+  "other_name": [
+   "UGC 8091",
+   "VV 558",
+   "DDO 155"
+  ],
+  "ref_discovery": [
+   "Reaves1956AJ.....61...69R"
+  ],
+  "type": "dIrr"
+ },
+ "hedgehog_dw1322m2053": {
+  "discovery_year": 2024,
+  "other_name": [
+   "dw1322m2053"
+  ],
+  "ref_discovery": [
+   "Li2024ApJ...975L..23L"
+  ],
+  "type": "dSph"
+ },
+ "ic_1613": {
+  "discovery_year": 1906,
+  "other_name": [
+   "DDO 8",
+   "UGC 668",
+   "PGC003844"
+  ],
+  "ref_discovery": [
+   "Wolf1906MNRAS..67...91W"
+  ],
+  "type": "dIrr"
+ },
+ "ic_3104": {
+  "discovery_year": 1908,
+  "other_name": [
+   "ESO 020-G004",
+   "UKS 1215-794"
+  ],
+  "ref_discovery": [
+   "Pickering1908AnHar..60..147P"
+  ],
+  "type": "dIrr"
+ },
+ "ic_4662": {
+  "discovery_year": 1902,
+  "other_name": [
+   "ESO 102-G014"
+  ],
+  "ref_discovery": [
+   "Lunt1902MNRAS..62..468L"
+  ],
+  "type": "dIrr"
+ },
+ "ic_5152": {
+  "discovery_year": 1899,
+  "ref_discovery": [
+   "Pickering1899ApJ.....9..173P"
+  ],
+  "type": "dIrr"
+ },
+ "kk_153": {
+  "discovery_year": 2025,
+  "other_name": [
+   "KDG 162",
+   "PGC 41920",
+   "LEDA 41920"
+  ],
+  "ref_discovery": [
+   "Karachentseva1968CoBAO..39...61K",
+   "Karachentseva1998A&AS..127..409K",
+   "Xu2025ApJ...982L..36X"
+  ],
+  "type": "dIrr"
+ },
+ "kk_258": {
+  "other_name": [
+   "ESO468-020",
+   "[KK98]258",
+   "PGC069468"
+  ],
+  "discovery_year": 1998,
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dIrr"
+ },
+ "kkh_86": {
+  "discovery_year": 2001,
+  "ref_discovery": [
+   "Karachentsev2001A&A...366..428K"
+  ],
+  "type": "dIrr"
+ },
+ "kkh_98": {
+  "discovery_year": 2001,
+  "ref_discovery": [
+   "Karachentsev2001A&A...366..428K"
+  ],
+  "type": "dIrr"
+ },
+ "kkr_03": {
+  "discovery_year": 1998,
+  "other_name": [
+   "KK 230",
+   "[KK98]230",
+   "PGC166185"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K",
+   "Karachentseva1999A&AS..135..221K"
+  ],
+  "type": "dIrr"
+ },
+ "kkr_25": {
+  "discovery_year": 1998,
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K",
+   "Karachentseva1999A&AS..135..221K",
+   "Karachentsev2001A&A...379..407K"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "kks_03": {
+  "discovery_year": 1985,
+  "other_name": [
+   "[KK2000] 03",
+   "PGC009140"
+  ],
+  "ref_discovery": [
+   "Corwin1985sgcc.book.....C",
+   "Karachentseva2000A&AS..146..359K",
+   "Whiting2002ApJS..141..123W"
+  ],
+  "type": "dSph"
+ },
+ "kks_53": {
+  "other_name": [
+   "PGC2815820",
+   "[KK2000] 53",
+   "Cen7"
+  ],
+  "ref_discovery": [
+   "Karachentseva2000A&AS..146..359K"
+  ]
+ },
+ "leo_a": {
+  "discovery_year": 1942,
+  "other_name": [
+   "Leo III",
+   "UGC 5364",
+   "DDO 69",
+   "PGC 28868"
+  ],
+  "ref_discovery": [
+   "Zwicky1942PhRv...61..489Z"
+  ],
+  "type": "dIrr"
+ },
+ "leo_k": {
+  "discovery_year": 2023,
+  "ref_discovery": [
+   "McQuinn2024ApJ...967..161M"
+  ],
+  "type": "dSph"
+ },
+ "leo_m": {
+  "discovery_year": 2023,
+  "ref_discovery": [
+   "McQuinn2024ApJ...967..161M"
+  ],
+  "type": "dSph"
+ },
+ "leo_p": {
+  "discovery_year": 2013,
+  "ref_discovery": [
+   "Giovanelli2013AJ....146...15G"
+  ],
+  "type": "dSph"
+ },
+ "leo_t": {
+  "discovery_year": 2007,
+  "ref_discovery": [
+   "Irwin2007ApJ...656L..13I"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "ngc_0055": {
+  "discovery_year": 1828,
+  "ref_discovery": [
+   "Dunlop1828RSPT..118..113D"
+  ],
+  "type": "Irr"
+ },
+ "ngc_0300": {
+  "discovery_year": 1828,
+  "ref_discovery": [
+   "Dunlop1828RSPT..118..113D"
+  ],
+  "type": "Sc"
+ },
+ "ngc_3109": {
+  "discovery_year": 1847,
+  "other_name": [
+   "DDO 236",
+   "UGCA 194"
+  ],
+  "ref_discovery": [
+   "Herschel1847raom.book.....H"
+  ],
+  "type": "dIrr"
+ },
+ "ngc_4163": {
+  "discovery_year": 1789,
+  "other_name": [
+   "UGC 7199",
+   "NGC 4167"
+  ],
+  "ref_discovery": [
+   "Herschel1789RSPT...79..212H"
+  ],
+  "type": "dIrr"
+ },
+ "ngc_4190": {
+  "other_name": [
+   "PGC039023",
+   "UGC07232",
+   "CGCG 187-024"
+  ]
+ },
+ "ngc_4214": {
+  "other_name": [
+   "NGC4228",
+   "PGC039225",
+   "UGC07278",
+   "CGCG 187-032",
+   "MCG +06-27-042"
+  ]
+ },
+ "ngc_6822": {
+  "discovery_year": 1884,
+  "other_name": [
+   "IC 4895",
+   "DDO 209",
+   "Barnard's Galaxy"
+  ],
+  "ref_discovery": [
+   "Barnard1884AN....110..125B"
+  ],
+  "type": "dIrr"
+ },
+ "pavo_1": {
+  "discovery_year": 2023,
+  "ref_discovery": [
+   "Jones2023ApJ...957L...5J"
+  ],
+  "type": "dIrr"
+ },
+ "pegasus_dirr": {
+  "discovery_year": 1958,
+  "other_name": [
+   "UGC 12613",
+   "DDO 216"
+  ],
+  "ref_discovery": [
+   "Holmberg1958_hand"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "pegasus_w": {
+  "discovery_year": 2023,
+  "ref_discovery": [
+   "McQuinn2023ApJ...944...14M"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "phoenix_1": {
+  "discovery_year": 1976,
+  "ref_discovery": [
+   "Schuster1976A&A....49..129S",
+   "Canterna1977ApJ...212L..57C"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "sagittarius_dirr": {
+  "discovery_year": 1977,
+  "other_name": [
+   "UKS 1927-177"
+  ],
+  "ref_discovery": [
+   "Cesarsky1977A&A....61L..31C",
+   "Longmore1978MNRAS.183P..97L"
+  ],
+  "type": "dIrr"
+ },
+ "sculptor_a": {
+  "discovery_year": 2024,
+  "ref_discovery": [
+   "Sand2024ApJ...977L...5S"
+  ],
+  "type": "dSph"
+ },
+ "sculptor_b": {
+  "discovery_year": 2024,
+  "ref_discovery": [
+   "Sand2024ApJ...977L...5S"
+  ],
+  "type": "dSph"
+ },
+ "sculptor_c": {
+  "discovery_year": 2024,
+  "ref_discovery": [
+   "Sand2024ApJ...977L...5S"
+  ],
+  "type": "dSph"
+ },
+ "sextans_a": {
+  "discovery_year": 1942,
+  "other_name": [
+   "UGCA 205",
+   "DDO 75"
+  ],
+  "ref_discovery": [
+   "Zwicky1942PhRv...61..489Z"
+  ],
+  "type": "dIrr"
+ },
+ "sextans_b": {
+  "discovery_year": 1958,
+  "other_name": [
+   "UGC 5373",
+   "DDO 70"
+  ],
+  "ref_discovery": [
+   "Holmberg1958_hand"
+  ],
+  "type": "dIrr"
+ },
+ "tucana_1": {
+  "discovery_year": 1985,
+  "ref_discovery": [
+   "Lavery1992AJ....103...81L",
+   "Lavery1990IAUC.5139....2L",
+   "Corwin1985sgcc.book.....C"
+  ],
+  "type": "dSph"
+ },
+ "tucana_b": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Sand2022ApJ...935L..17S"
+  ],
+  "type": "dSph"
+ },
+ "ugc_04879": {
+  "discovery_year": 1959,
+  "other_name": [
+   "VV 124"
+  ],
+  "ref_discovery": [
+   "Kopylov2008MNRAS.387L..45K",
+   "VorontsovVelyaminov1959VV....C......0V"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "ugc_08508": {
+  "discovery_year": 1962,
+  "ref_discovery": [
+   "VorontsovVelYaminov1962TrSht..32..207V"
+  ],
+  "type": "dIrr"
+ },
+ "ugc_09128": {
+  "discovery_year": 1959,
+  "other_name": [
+   "DDO 187",
+   "CGCG 133-019",
+   "MCG +04-34-009",
+   "PGC050961"
+  ],
+  "ref_discovery": [
+   "vandenBergh1959PDDO....2..147V"
+  ],
+  "type": "dIrr"
+ },
+ "ugca_086": {
+  "discovery_year": 1974,
+  "other_name": [
+   "VIIZw009"
+  ],
+  "ref_discovery": [
+   "Nilson1974UppOR...5....0N"
+  ],
+  "type": "dIrr"
+ },
+ "uks_2323_326": {
+  "discovery_year": 1978,
+  "other_name": [
+   "UGCA 438",
+   "ESO407-018",
+   "MCG -05-55-012",
+   "PGC071431"
+  ],
+  "ref_discovery": [
+   "Longmore1978MNRAS.183P..97L"
+  ],
+  "type": "dIrr"
+ },
+ "wlm": {
+  "discovery_year": 1910,
+  "other_name": [
+   "Wolf-Lundmark-Melotte",
+   "UGCA 444",
+   "DDO 221",
+   "LEDA 143"
+  ],
+  "ref_discovery": [
+   "Wolf1909AN....183..187W",
+   "Melotte1926MNRAS..86..636M"
+  ],
+  "type": "dIrr"
+ },
+ "a0952p69": {
+  "other_name": [
+   "Arp's LOOP",
+   "PGC 028759"
+  ]
+ },
+ "agc_112521": {},
+ "agc_238890": {},
+ "agc_239141": {},
+ "agc_749241": {},
+ "am_1320-230": {
+  "other_name": [
+   "PGC3097728"
+  ],
+  "type": "dE"
+ },
+ "andromeda_04": {
+  "discovery_year": 1972,
+  "other_name": [
+   "PGC002544"
+  ],
+  "ref_discovery": [
+   "vandenBergh1972ApJ...171L..31V",
+   "Karachentsev2016AN....337..306K"
+  ]
+ },
+ "bedin_1": {
+  "discovery_year": 2019,
+  "ref_discovery": [
+   "Bedin2019MNRAS.484L..54B"
+  ],
+  "type": "dSph"
+ },
+ "bk3n": {
+  "discovery_year": 1982,
+  "other_name": [
+   "PGC028529"
+  ],
+  "ref_discovery": [
+   "Boerngen1982AN....303..189B"
+  ],
+  "type": "dIrr"
+ },
+ "bk5n": {
+  "discovery_year": 1982,
+  "other_name": [
+   "PGC029231"
+  ],
+  "ref_discovery": [
+   "Boerngen1982AN....303..189B"
+  ]
+ },
+ "bk6n": {
+  "discovery_year": 1982,
+  "other_name": [
+   "KK91",
+   "PGC031286"
+  ],
+  "ref_discovery": [
+   "Boerngen1982AN....303..189B"
+  ],
+  "type": "dSph"
+ },
+ "bts_116": {
+  "other_name": [
+   "PGC1839154",
+   "SDSS J121857.25+283310.8",
+   "[KKH2007]J1218+2833"
+  ]
+ },
+ "camelopardalis_a": {
+  "other_name": [
+   "Cam A",
+   "KK 41",
+   "PGC166082"
+  ]
+ },
+ "camelopardalis_b": {
+  "other_name": [
+   "Cam B",
+   "KK 44",
+   "PGC166084"
+  ]
+ },
+ "cassiopea_dirr_1": {
+  "discovery_year": 1995,
+  "other_name": [
+   "Cas1",
+   "KK19",
+   "PGC100169"
+  ],
+  "ref_discovery": [
+   "Huchtmeier1995A&A...293L..33H"
+  ]
+ },
+ "cena-mm-dw01": {
+  "discovery_year": 2014,
+  "other_name": [
+   "CenA-Dw-133013-415321"
+  ],
+  "ref_discovery": [
+   "Crnojevic2014ApJ...795L..35C"
+  ]
+ },
+ "cena-mm-dw02": {
+  "discovery_year": 1036,
+  "other_name": [
+   "CenA-Dw-132956-415220"
+  ],
+  "ref_discovery": [
+   "Crnojevic2014ApJ...795L..35C"
+  ]
+ },
+ "cena-mm-dw03": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Crnojevic2016ApJ...823...19C"
+  ]
+ },
+ "cena-mm-dw04": {
+  "discovery_year": 2015,
+  "other_name": [
+   "CenA-Dw-132302-414705"
+  ],
+  "ref_discovery": [
+   "Crnojevic2016ApJ...823...19C"
+  ]
+ },
+ "cena-mm-dw05": {
+  "discovery_year": 2015,
+  "other_name": [
+   "CenA-Dw-131952-415938"
+  ],
+  "ref_discovery": [
+   "Crnojevic2016ApJ...823...19C"
+  ]
+ },
+ "cena-mm-dw06": {
+  "discovery_year": 2015,
+  "other_name": [
+   "CenA-Dw-132557-410538"
+  ],
+  "ref_discovery": [
+   "Crnojevic2016ApJ...823...19C"
+  ]
+ },
+ "cena-mm-dw07": {
+  "discovery_year": 2015,
+  "other_name": [
+   "CenA-Dw-132628-433318"
+  ],
+  "ref_discovery": [
+   "Crnojevic2016ApJ...823...19C"
+  ]
+ },
+ "cena_dw1322-39": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Muller2017A&A...597A...7M"
+  ],
+  "type": "dIrr"
+ },
+ "cena_dw1323-40a": {
+  "discovery_year": 2016,
+  "other_name": [
+   "dw1323-40"
+  ],
+  "ref_discovery": [
+   "Muller2017A&A...597A...7M"
+  ],
+  "type": "dSph"
+ },
+ "cena_dw1323-40b": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Muller2017A&A...597A...7M"
+  ],
+  "type": "dSph"
+ },
+ "cena_dw1329-45": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Muller2017A&A...597A...7M"
+  ],
+  "type": "dSph"
+ },
+ "cena_dw1335-29": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Muller2015A&A...583A..79M",
+   "Carrillo2017MNRAS.465.5026C"
+  ]
+ },
+ "cena_dw1336-44": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Muller2017A&A...597A...7M"
+  ],
+  "type": "dIrr"
+ },
+ "cena_dw1340-30": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Muller2015A&A...583A..79M"
+  ]
+ },
+ "cena_dw1341-29": {
+  "discovery_year": 2024,
+  "ref_discovery": [
+   "Muller2024A&A...684L...6M"
+  ]
+ },
+ "cena_dw1341-43": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Muller2017A&A...597A...7M"
+  ],
+  "type": "dSph"
+ },
+ "cena_dw1342-43": {
+  "discovery_year": 2016,
+  "ref_discovery": [
+   "Muller2017A&A...597A...7M"
+  ],
+  "type": "dIrr"
+ },
+ "centaurus_c": {
+  "discovery_year": 2026,
+  "ref_discovery": [
+   "MutluPakdil2026arXiv261040765M"
+  ],
+  "type": "dSph"
+ },
+ "centaurus_n": {
+  "other_name": [
+   "PGC 4689187"
+  ]
+ },
+ "cepheus_1": {
+  "other_name": [
+   "PGC 3097690"
+  ],
+  "ref_discovery": [
+   "Burton1999AJ....117..194B"
+  ],
+  "discovery_year": 1998
+ },
+ "cgcg_189m050": {
+  "other_name": [
+   "PGC046257"
+  ]
+ },
+ "cgcg_217m018": {
+  "other_name": [
+   "dw1312p4032",
+   "PGC045889"
+  ]
+ },
+ "corvus_a": {
+  "discovery_year": 2024,
+  "ref_discovery": [
+   "Jones2024ApJ...971L..37J"
+  ]
+ },
+ "ddo_006": {
+  "discovery_year": 1959,
+  "other_name": [
+   "ESO540-031",
+   "HIPASS J0049-20",
+   "MCG -04-03-019",
+   "PGC002902",
+   "UGCA015",
+   "dw0049m2100"
+  ],
+  "ref_discovery": [
+   "vandenBergh1959PDDO....2..147V"
+  ]
+ },
+ "ddo_046": {
+  "other_name": [
+   "UGC03966",
+   "PGC021585"
+  ]
+ },
+ "ddo_053": {
+  "other_name": [
+   "PGC024050",
+   "UGC04459"
+  ]
+ },
+ "ddo_078": {
+  "other_name": [
+   "PGC030664",
+   "KK 89"
+  ],
+  "type": "dSph"
+ },
+ "ddo_082": {
+  "other_name": [
+   "PGC030997",
+   "UGC05692"
+  ]
+ },
+ "ddo_126": {
+  "other_name": [
+   "PGC 40791",
+   "UGC 7559"
+  ]
+ },
+ "ddo_127": {
+  "other_name": [
+   "PGC 41020",
+   "UGC 7599"
+  ]
+ },
+ "ddo_133": {
+  "other_name": [
+   "PGC 41636",
+   "UGC 7698"
+  ]
+ },
+ "ddo_153": {
+  "other_name": [
+   "PGC 043851",
+   "UGCA307"
+  ]
+ },
+ "ddo_154": {
+  "other_name": [
+   "NGC 4789A",
+   "PGC 043869",
+   "UGC 08024"
+  ]
+ },
+ "ddo_161": {
+  "other_name": [
+   "PGC045084",
+   "UGCA320"
+  ]
+ },
+ "ddo_165": {
+  "other_name": [
+   "PGC 045372",
+   "UGC 08201"
+  ]
+ },
+ "ddo_167": {
+  "other_name": [
+   "PGC 045939",
+   "UGC08308"
+  ]
+ },
+ "ddo_168": {
+  "other_name": [
+   "PGC 46039",
+   "UGC 8320"
+  ]
+ },
+ "ddo_169": {
+  "other_name": [
+   "PGC 046127",
+   "UGC 08331"
+  ]
+ },
+ "ddo_169_nw": {
+  "discovery_year": 2000,
+  "ref_discovery": [
+   "Simpson2000AJ....120.2975S"
+  ]
+ },
+ "ddo_181": {
+  "other_name": [
+   "UGC08651",
+   "PGC048332"
+  ],
+  "type": "dIrr"
+ },
+ "ddo_183": {
+  "other_name": [
+   "PGC049158",
+   "UGC08760"
+  ]
+ },
+ "ddo_226": {
+  "other_name": [
+   "ESO474-018",
+   "IC1574",
+   "PGC002578",
+   "UGCA009"
+  ]
+ },
+ "donatiello_3": {
+  "discovery_year": 2021,
+  "ref_discovery": [
+   "MartinezDelgado2021A&A...652A..48M",
+   "MutluPakdil2024ApJ...966..188M"
+  ]
+ },
+ "donatiello_4": {
+  "discovery_year": 2021,
+  "ref_discovery": [
+   "MartinezDelgado2021A&A...652A..48M",
+   "MutluPakdil2024ApJ...966..188M"
+  ]
+ },
+ "donatiello_8": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Zaritsky2022ApJS..261...11Z",
+   "MartinezDelgado2026A&A...705A..77M",
+   "Fielder2025arXiv251202118F"
+  ],
+  "other_name": [
+   "SMDG0040349-203322",
+   "Cetus B"
+  ],
+  "type": "dSph"
+ },
+ "dw0741p4005": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Li2026ApJ..1002...75L"
+  ]
+ },
+ "dw1008p7038b": {
+  "discovery_year": 2009,
+  "ref_discovery": [
+   "Li2026ApJ..1002...75L"
+  ]
+ },
+ "dw1009p7032": {
+  "discovery_year": 2009,
+  "other_name": [
+   "[CKT2009]d1009+70"
+  ],
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ]
+ },
+ "dw1242p4115": {
+  "discovery_year": 2009,
+  "other_name": [
+   "NGC 4625A",
+   "N4625A"
+  ],
+  "ref_discovery": [
+   "GildePaz2005ApJ...627L..29G",
+   "Karachentsev2015AstBu..70..379K",
+   "Carlsten2022ApJ...933...47C",
+   "Li2026ApJ..1002...75L"
+  ]
+ },
+ "dw1250p5056": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Li2026ApJ..1002...75L"
+  ]
+ },
+ "dw1259m1735": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Li2026ApJ...998L..24L"
+  ]
+ },
+ "dw1301m1627": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Li2026ApJ...998L..24L"
+  ]
+ },
+ "dw1305m1715": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Li2026ApJ...998L..24L"
+  ]
+ },
+ "dw1343+58": {
+  "other_name": [
+   "PGC 2576103",
+   "SDSS J134307.25+581339.1"
+  ],
+  "ref_discovery": [
+   "Muller2017A&A...602A.119M"
+  ],
+  "discovery_year": 2017
+ },
+ "dw_0916+6944": {
+  "discovery_year": 2022,
+  "other_name": [
+   "Euclid LVDw DR1 3"
+  ],
+  "ref_discovery": [
+   "Karachentsev2022AstBu..77..372K",
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "dw_1115+78": {
+  "discovery_year": 2023,
+  "other_name": [
+   "Euclid LVDw DR1 7"
+  ],
+  "ref_discovery": [
+   "Karachentsev2023Ap.....66..441K",
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "eso_059-001": {
+  "other_name": [
+   "PGC 021199"
+  ]
+ },
+ "eso_104-044": {
+  "other_name": [
+   "PGC 062869",
+   "dw1911m6413"
+  ]
+ },
+ "eso_115-021": {
+  "other_name": [
+   "PGC 009962"
+  ]
+ },
+ "eso_121-020": {
+  "other_name": [
+   "PGC018731"
+  ]
+ },
+ "eso_137-018": {
+  "other_name": [
+   "PGC057888"
+  ]
+ },
+ "eso_154-023": {
+  "other_name": [
+   "PGC011139"
+  ]
+ },
+ "eso_199-007": {
+  "other_name": [
+   "PGC011211"
+  ]
+ },
+ "eso_215-009": {
+  "other_name": [
+   "KKs 40",
+   "PGC490287"
+  ]
+ },
+ "eso_219-010": {
+  "other_name": [
+   "PGC044110"
+  ]
+ },
+ "eso_222-010": {
+  "other_name": [
+   "PGC052125"
+  ]
+ },
+ "eso_245-005": {
+  "other_name": [
+   "PGC006430"
+  ]
+ },
+ "eso_269-037": {
+  "other_name": [
+   "KK179",
+   "PGC045104"
+  ]
+ },
+ "eso_269-058": {
+  "other_name": [
+   "PGC 045717"
+  ]
+ },
+ "eso_269-066": {
+  "other_name": [
+   "KK190",
+   "[KK98]190",
+   "PGC045916"
+  ]
+ },
+ "eso_272-025": {
+  "other_name": [
+   "PGC 052591",
+   "HIPASS J1443-4"
+  ]
+ },
+ "eso_273-014": {
+  "other_name": [
+   "PGC 53500"
+  ]
+ },
+ "eso_290-028": {
+  "other_name": [
+   "NGC 7412A",
+   "PGC 70089"
+  ],
+  "type": "Sdm"
+ },
+ "eso_300-016": {
+  "other_name": [
+   "dw0310m4000",
+   "PGC 11842"
+  ]
+ },
+ "eso_301-007": {
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B",
+   "MorshidiEsslinger1999MNRAS.304..297M",
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "other_name": [
+   "N1291-DW7",
+   "KKs 8",
+   "dw0321m4159",
+   "PGC 12586"
+  ]
+ },
+ "eso_301-010": {
+  "other_name": [
+   "PGC 12676",
+   "dw0323-4040"
+  ]
+ },
+ "eso_320-014": {
+  "other_name": [
+   "PGC036014"
+  ]
+ },
+ "eso_321-014": {
+  "other_name": [
+   "PGC039032"
+  ]
+ },
+ "eso_324-024": {
+  "other_name": [
+   "HIPASS J1327-41",
+   "PGC 047171"
+  ]
+ },
+ "eso_325-011": {
+  "other_name": [
+   "PGC048738",
+   "HIPASS J1345-41",
+   "ESO 325-011"
+  ],
+  "type": "S/Irr"
+ },
+ "eso_346-007": {
+  "other_name": [
+   "PGC 69923"
+  ],
+  "type": "BCD"
+ },
+ "eso_349-031": {
+  "discovery_year": 1977,
+  "other_name": [
+   "PGC000621",
+   "Sculptor Dwarf Irregular"
+  ],
+  "type": "dIrr",
+  "ref_discovery": [
+   "Laustsen1977A&A....54..639L"
+  ]
+ },
+ "eso_364-029": {
+  "other_name": [
+   "KKS18",
+   "KK 18",
+   "PGC018396"
+  ],
+  "type": "IB"
+ },
+ "eso_379-007": {
+  "other_name": [
+   "KK 112",
+   "PGC037369"
+  ]
+ },
+ "eso_379-024": {
+  "other_name": [
+   "PGC038252"
+  ]
+ },
+ "eso_381-018": {
+  "other_name": [
+   "HIPASS J1244-35",
+   "PGC042936"
+  ],
+  "type": "dIrr"
+ },
+ "eso_381-020": {
+  "other_name": [
+   "HIPASS J1246-33",
+   "PGC043048"
+  ],
+  "type": "dIrr"
+ },
+ "eso_383-087": {
+  "other_name": [
+   "HIPASS J1349-36",
+   "PGC049050"
+  ],
+  "type": "S/Irr"
+ },
+ "eso_384-016": {
+  "other_name": [
+   "PGC049615"
+  ],
+  "type": "dE/dIrr"
+ },
+ "eso_443-009": {
+  "other_name": [
+   "KK 170",
+   "PGC043978"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dIrr"
+ },
+ "eso_444-084": {
+  "other_name": [
+   "PGC048111"
+  ]
+ },
+ "eso_472-015": {
+  "other_name": [
+   "PGC000513",
+   "MAGE J0006-2456"
+  ],
+  "type": "Im"
+ },
+ "eso_540-032": {
+  "other_name": [
+   "ESO 540-G032",
+   "FG24",
+   "KK 010",
+   "PGC002933"
+  ]
+ },
+ "euclid_lvdw_dr1_1": {
+  "discovery_year": 2026,
+  "ref_discovery": [
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "euclid_lvdw_dr1_12": {
+  "discovery_year": 2023,
+  "other_name": [
+   "SMDG J0329164-494928"
+  ],
+  "ref_discovery": [
+   "Zaritsky2023ApJS..267...27Z",
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "euclid_lvdw_dr1_2": {
+  "discovery_year": 2026,
+  "ref_discovery": [
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "euclid_lvdw_dr1_4": {
+  "discovery_year": 2023,
+  "other_name": [
+   "PYY2023 J123423+764330"
+  ],
+  "ref_discovery": [
+   "Paudel2023ApJS..265...57P",
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "euclid_lvdw_dr1_5": {
+  "discovery_year": 2023,
+  "other_name": [
+   "PYY2023 J095637+722617"
+  ],
+  "ref_discovery": [
+   "Paudel2023ApJS..265...57P",
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "euclid_lvdw_dr1_6": {
+  "discovery_year": 2008,
+  "other_name": [
+   "SDSS J095022.73+621537.8"
+  ],
+  "ref_discovery": [
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "euclid_lvdw_dr1_8": {
+  "discovery_year": 2023,
+  "other_name": [
+   "PYY2023 J121704+750321"
+  ],
+  "ref_discovery": [
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "euclid_lvdw_dr1_9": {
+  "discovery_year": 2008,
+  "other_name": [
+   "SDSS J094132.57+660505.0"
+  ],
+  "ref_discovery": [
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "f8d1": {
+  "discovery_year": 1997,
+  "ref_discovery": [
+   "Caldwell1998AJ....115..535C"
+  ]
+ },
+ "fm_1": {
+  "discovery_year": 2000,
+  "other_name": [
+   "[FM2000]1",
+   "PGC3097828",
+   "F06D1"
+  ],
+  "ref_discovery": [
+   "Froebrich2000A&AS..145..229F"
+  ],
+  "type": "dSph"
+ },
+ "galfa_dw3": {
+  "discovery_year": 2015,
+  "other_name": [
+   "GALFA 044.7+13.6+528"
+  ],
+  "ref_discovery": [
+   "Sand2015ApJ...806...95S",
+   "Bennet2022ApJ...924...98B"
+  ]
+ },
+ "galfa_dw4": {
+  "discovery_year": 2015,
+  "other_name": [
+   "GALFA 086.4+10.8+611"
+  ],
+  "ref_discovery": [
+   "Sand2015ApJ...806...95S",
+   "Bennet2022ApJ...924...98B"
+  ]
+ },
+ "ghosts_1": {
+  "discovery_year": 2013,
+  "ref_discovery": [
+   "Monachesi2014ApJ...780..179M"
+  ]
+ },
+ "grapes": {
+  "other_name": [
+   "SMDG J1152057+544733",
+   "SDSS J115205.58+544732.2"
+  ],
+  "type": "dIrr"
+ },
+ "hideep_j1337-3320": {
+  "discovery_year": 2003,
+  "other_name": [
+   "HIDEEP J1337-33",
+   "PGC677373"
+  ],
+  "ref_discovery": [
+   "Minchin2003MNRAS.346..787M"
+  ]
+ },
+ "hipass_j1131-31": {
+  "discovery_year": 2001,
+  "other_name": [
+   "Peekaboo",
+   "PGC 5060432"
+  ],
+  "ref_discovery": [
+   "Barnes2001MNRAS.322..486B",
+   "Karachentsev2023MNRAS.518.5893K"
+  ],
+  "type": "dIrr"
+ },
+ "hipass_j1133-32": {},
+ "hipass_j1247-77": {
+  "other_name": [
+   "PGC3994669"
+  ],
+  "type": "dIrr"
+ },
+ "hipass_j1337-39": {
+  "discovery_year": 2004,
+  "other_name": [
+   "PGC592761"
+  ],
+  "ref_discovery": [
+   "Koribalski2004AJ....128...16K"
+  ],
+  "type": "dIrr"
+ },
+ "hipass_j1348-37": {
+  "discovery_year": 2005,
+  "other_name": [
+   "PGC4614882",
+   "LEDA 4614882"
+  ],
+  "ref_discovery": [
+   "Doyle2005MNRAS.361...34D"
+  ],
+  "type": "dIrr"
+ },
+ "hipass_j1351-47": {
+  "other_name": [
+   "PGC3097113"
+  ]
+ },
+ "hizss-021": {
+  "other_name": [
+   "HIPASS J0746-28",
+   "PGC2807065"
+  ]
+ },
+ "holmberg_1": {
+  "other_name": [
+   "DDO063",
+   "PGC027605",
+   "UGC05139"
+  ]
+ },
+ "holmberg_2": {
+  "other_name": [
+   "DDO050",
+   "PGC023324",
+   "UGC04305"
+  ]
+ },
+ "holmberg_4": {
+  "other_name": [
+   "PGC049448",
+   "DDO185",
+   "UGC08837"
+  ]
+ },
+ "holmberg_9": {
+  "other_name": [
+   "MAILYAN 048",
+   "PGC 028757",
+   "UGC 05336"
+  ]
+ },
+ "hydrus_a": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Fielder2025arXiv251202118F"
+  ],
+  "type": "dSph"
+ },
+ "ic_0239": {
+  "other_name": [
+   "PGC 9899"
+  ]
+ },
+ "ic_1959": {
+  "other_name": [
+   "PGC 13163",
+   "ESO 200-039"
+  ]
+ },
+ "ic_2574": {
+  "other_name": [
+   "DDO081",
+   "PGC030819",
+   "UGC05666"
+  ]
+ },
+ "ic_2684": {
+  "discovery_year": 2022,
+  "other_name": [
+   "PGC 34438",
+   "dw1117p1305",
+   "AGC 210220"
+  ]
+ },
+ "ic_2782": {
+  "other_name": [
+   "PGC 34934",
+   "UGC 6395"
+  ]
+ },
+ "ic_2787": {
+  "other_name": [
+   "PGC 34969",
+   "UGC 06401"
+  ]
+ },
+ "ic_2791": {
+  "other_name": [
+   "AGC 213440",
+   "PGC 3542933"
+  ]
+ },
+ "ic_3571": {
+  "discovery_year": 2022,
+  "other_name": [
+   "PGC 2793674"
+  ]
+ },
+ "ic_3687": {
+  "other_name": [
+   "PGC042656",
+   "UGC07866",
+   "DDO 141"
+  ]
+ },
+ "ic_3840": {
+  "other_name": [
+   "PGC 086644"
+  ]
+ },
+ "ic_4182": {
+  "other_name": [
+   "PGC 45314",
+   "UGC 8188"
+  ]
+ },
+ "ic_4247": {
+  "other_name": [
+   "PGC047073",
+   "ESO444-034"
+  ]
+ },
+ "ic_4316": {
+  "other_name": [
+   "ESO445-006",
+   "PGC048368"
+  ]
+ },
+ "ic_5052": {
+  "other_name": [
+   "ESO074-015",
+   "PGC065603"
+  ]
+ },
+ "ikn": {
+  "type": "dE"
+ },
+ "jkb_083": {
+  "discovery_year": 2016,
+  "other_name": [
+   "SDSS J095549.64+691957.4"
+  ],
+  "ref_discovery": [
+   "James2017MNRAS.465.3977J"
+  ]
+ },
+ "jkb_129": {
+  "discovery_year": 2016,
+  "other_name": [
+   "AGC103419",
+   "SDSS J002041.45+083701.2"
+  ],
+  "ref_discovery": [
+   "James2017MNRAS.465.3977J"
+  ]
+ },
+ "jkb_142": {
+  "discovery_year": 2016,
+  "other_name": [
+   "SDSS J014548.23+162240.6"
+  ],
+  "ref_discovery": [
+   "James2017MNRAS.465.3977J"
+  ]
+ },
+ "kamino_1": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "MutluPakdil2026ApJ...997..271M"
+  ]
+ },
+ "kdg_002": {
+  "discovery_year": 1968,
+  "other_name": [
+   "ESO 540-G030",
+   "ESO 540-030",
+   "PGC002881",
+   "KK 009"
+  ],
+  "ref_discovery": [
+   "Karachentseva1968CoBAO..39...61K",
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kdg_052": {
+  "other_name": [
+   "M81 Dwarf A",
+   "PGC023521"
+  ]
+ },
+ "kdg_056": {
+  "other_name": [
+   "KKH51",
+   "PGC026972",
+   "dw0930+1959"
+  ]
+ },
+ "kdg_061": {
+  "other_name": [
+   "KK 81",
+   "MAILYAN 047",
+   "PGC028731"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "kdg_063": {
+  "other_name": [
+   "DDO071",
+   "KK83",
+   "MAILYAN 049",
+   "PGC029257",
+   "UGC05428"
+  ]
+ },
+ "kdg_064": {
+  "other_name": [
+   "KK 85",
+   "MAILYAN 050",
+   "PGC029388",
+   "UGC05442"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dSph"
+ },
+ "kdg_073": {
+  "other_name": [
+   "PGC 032667"
+  ]
+ },
+ "kdg_074": {
+  "other_name": [
+   "KKH066",
+   "PGC033305"
+  ]
+ },
+ "kdg_215": {
+  "ref_discovery": [
+   "Karachentseva1968CoBAO..39...61K"
+  ],
+  "other_name": [
+   "LSBC F575-05",
+   "dw1255+1912",
+   "PGC 044055",
+   "F575-v3"
+  ]
+ },
+ "kk_016": {
+  "other_name": [
+   "PGC166064",
+   "AGC111977"
+  ]
+ },
+ "kk_017": {
+  "other_name": [
+   "PGC166065",
+   "AGC111164"
+  ]
+ },
+ "kk_027": {
+  "other_name": [
+   "AM0319-662",
+   "PGC 166073"
+  ]
+ },
+ "kk_035": {
+  "other_name": [
+   "PGC 166077"
+  ]
+ },
+ "kk_069": {
+  "other_name": [
+   "PGC166095",
+   "dw0852+3347"
+  ]
+ },
+ "kk_070": {
+  "other_name": [
+   "PGC166096",
+   "dw0855+3333"
+  ]
+ },
+ "kk_077": {
+  "discovery_year": 1994,
+  "other_name": [
+   "PGC166101",
+   "A0946+67"
+  ],
+  "type": "dSph",
+  "ref_discovery": [
+   "Karachentsev1994A&AT....6....1K"
+  ]
+ },
+ "kk_109": {
+  "other_name": [
+   "PGC166115"
+  ]
+ },
+ "kk_132": {
+  "other_name": [
+   "PGC166127"
+  ]
+ },
+ "kk_135": {
+  "other_name": [
+   "PGC 166130"
+  ]
+ },
+ "kk_144": {
+  "other_name": [
+   "PGC166137"
+  ]
+ },
+ "kk_151": {
+  "other_name": [
+   "PGC041314"
+  ]
+ },
+ "kk_152": {
+  "other_name": [
+   "PGC041701",
+   "AGC223236"
+  ]
+ },
+ "kk_160": {
+  "other_name": [
+   "dw1243p4339",
+   "PGC166142"
+  ]
+ },
+ "kk_165": {
+  "other_name": [
+   "BTS156",
+   "PGC166145",
+   "dw1248+3158"
+  ]
+ },
+ "kk_166": {
+  "other_name": [
+   "PGC 166146"
+  ]
+ },
+ "kk_176": {
+  "other_name": [
+   "PGC 044681",
+   "LEDA 44681"
+  ]
+ },
+ "kk_177": {
+  "other_name": [
+   "IC 4107",
+   "PGC 087149"
+  ]
+ },
+ "kk_180": {
+  "other_name": [
+   "PGC 086645"
+  ]
+ },
+ "kk_182": {
+  "discovery_year": 1998,
+  "other_name": [
+   "Cen6",
+   "PGC166152"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dIrr"
+ },
+ "kk_186": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC 166155",
+   "Hydra B"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K",
+   "Karachentsev2025PASA...42...26K",
+   "MutluPakdil2026arXiv261040765M"
+  ],
+  "type": "Tr"
+ },
+ "kk_189": {
+  "discovery_year": 1998,
+  "other_name": [
+   "Centaurus A-dE1",
+   "PGC166158"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dE"
+ },
+ "kk_191": {
+  "other_name": [
+   "PGC166159",
+   "dw1313+4202"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kk_193": {
+  "other_name": [
+   "PGC166161",
+   "dw1315+4130"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kk_195": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC166163"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dIrr"
+ },
+ "kk_196": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC046663"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dIrr?"
+ },
+ "kk_197": {
+  "discovery_year": 1998,
+  "other_name": [
+   "SGC1319.1-4216"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dE,N"
+ },
+ "kk_200": {
+  "discovery_year": 1998,
+  "other_name": [
+   "AM1321-304",
+   "PGC046885"
+  ],
+  "ref_discovery": [
+   "Matthews1996AJ....111.1098M",
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dE/dIrr"
+ },
+ "kk_203": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC166167"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kk_207": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC166169",
+   "Ursa Major C"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K",
+   "MutluPakdil2026arXiv261040765M"
+  ],
+  "type": "dIrr"
+ },
+ "kk_208": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC166170"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ],
+  "type": "dSph"
+ },
+ "kk_211": {
+  "other_name": [
+   "AM1339-445",
+   "[KK98]211",
+   "PGC048515"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kk_213": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC166172"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kk_217": {
+  "other_name": [
+   "PGC166175",
+   "AM 1343-452"
+  ]
+ },
+ "kk_218": {
+  "discovery_year": 1998,
+  "other_name": [
+   "Centaurus A-dE4",
+   "PGC166176"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kk_221": {
+  "other_name": [
+   "[KK98]221",
+   "PGC166179"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K"
+  ]
+ },
+ "kk_242": {
+  "discovery_year": 1998,
+  "other_name": [
+   "NGC 6503-d1",
+   "PGC 4689184"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K",
+   "Koda2015ApJ...802L..24K"
+  ],
+  "type": "dSph/dIrr"
+ },
+ "kkh_05": {
+  "other_name": [
+   "PGC2807102"
+  ]
+ },
+ "kkh_06": {
+  "discovery_year": 2001,
+  "other_name": [
+   "PGC28 07103"
+  ],
+  "ref_discovery": [
+   "Karachentsev2001A&A...366..428K"
+  ]
+ },
+ "kkh_11": {
+  "other_name": [
+   "PGC168300"
+  ]
+ },
+ "kkh_12": {
+  "other_name": [
+   "PGC2807107"
+  ]
+ },
+ "kkh_18": {
+  "other_name": [
+   "PGC2807110"
+  ]
+ },
+ "kkh_22": {
+  "discovery_year": 2001,
+  "other_name": [
+   "PGC2807114",
+   "LEDA 2807114"
+  ],
+  "ref_discovery": [
+   "Karachentsev2001A&A...366..428K"
+  ]
+ },
+ "kkh_30": {
+  "other_name": [
+   "PGC 095591"
+  ]
+ },
+ "kkh_34": {
+  "other_name": [
+   "PGC 95594",
+   "MAILYAN 13"
+  ]
+ },
+ "kkh_37": {
+  "discovery_year": 2001,
+  "other_name": [
+   "Mailyan 16",
+   "PGC095597"
+  ],
+  "ref_discovery": [
+   "Karachentsev2001A&A...366..428K"
+  ]
+ },
+ "kkh_57": {
+  "discovery_year": 2001,
+  "other_name": [
+   "PGC 2807133",
+   "HS108"
+  ],
+  "ref_discovery": [
+   "Karachentsev2001A&A...366..428K"
+  ]
+ },
+ "kkh_78": {
+  "other_name": [
+   "PGC 2807147",
+   "BTS 113",
+   "SMDG J1217443+332043",
+   "Canes Venatici C (CVn C)"
+  ],
+  "ref_discovery": [
+   "Binggeli1990A&A...228...42B",
+   "Karachentsev2001A&A...366..428K",
+   "Karunakaran2024ApJ...975...91K"
+  ]
+ },
+ "kks_51": {
+  "discovery_year": 2000,
+  "other_name": [
+   "PGC2815819"
+  ],
+  "ref_discovery": [
+   "Karachentseva2000A&AS..146..359K"
+  ],
+  "type": "dE"
+ },
+ "kks_54": {
+  "discovery_year": 2000,
+  "other_name": [
+   "Centaurus A-dE2",
+   "[KK2000] 54",
+   "PGC2815821"
+  ],
+  "ref_discovery": [
+   "Jerjen2000AJ....119..593J",
+   "Karachentseva2000A&AS..146..359K"
+  ]
+ },
+ "kks_55": {
+  "discovery_year": 2000,
+  "other_name": [
+   "[KK2000]55",
+   "PGC2815822"
+  ],
+  "ref_discovery": [
+   "Karachentseva2000A&AS..146..359K"
+  ]
+ },
+ "kks_57": {
+  "discovery_year": 2000,
+  "other_name": [
+   "[KK2000]57",
+   "PGC2815823"
+  ],
+  "ref_discovery": [
+   "Karachentseva2000A&AS..146..359K"
+  ],
+  "type": "dSph"
+ },
+ "kks_58": {
+  "discovery_year": 2000,
+  "other_name": [
+   "Cen A-dE3",
+   "PGC2815824",
+   "[KK2000] 58"
+  ],
+  "ref_discovery": [
+   "Jerjen2000AJ....119..593J",
+   "Karachentseva2000A&AS..146..359K"
+  ]
+ },
+ "kks_59": {
+  "other_name": [
+   "[KK2000] 59",
+   "PGC048937",
+   "HIPASS J1348-53",
+   "ESO 174-G?001"
+  ]
+ },
+ "leda_486718": {
+  "discovery_year": 1987,
+  "ref_discovery": [
+   "Arp1987cspg.book.....A",
+   "Karachentsev2000A&AS..145..415K"
+  ],
+  "other_name": [
+   "AM0316-484"
+  ]
+ },
+ "lv_j0055-2310": {
+  "discovery_year": 2017,
+  "other_name": [
+   "GALEXASC J005501.01-231008.9",
+   "WOC2017-07",
+   "dw0055m2309"
+  ],
+  "ref_discovery": [
+   "Westmeier2017MNRAS.472.4832W",
+   "Karachentsev2021AJ....161..205K"
+  ]
+ },
+ "lv_j0616-5745": {
+  "other_name": [
+   "PGC385975"
+  ]
+ },
+ "lv_j1149+1715": {
+  "other_name": [
+   "PGC1528400",
+   "SDSS J114905.54+171520.5"
+  ]
+ },
+ "lv_j1157+5638": {},
+ "lv_j1157+5638-sat": {
+  "discovery_year": 2017,
+  "ref_discovery": [
+   "Makarova2018MNRAS.474.3221M"
+  ]
+ },
+ "lv_j1158+1535": {},
+ "lv_j1228+4358": {},
+ "lv_j1243p4127": {
+  "other_name": [
+   "dw1243p4127"
+  ]
+ },
+ "lv_j1313p1003": {
+  "other_name": [
+   "LEDA 4573336",
+   "SDSS J131347.30+100311.1"
+  ]
+ },
+ "m_081-d0926+70": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "m_081-d0934+70": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "dSph"
+ },
+ "m_081-d0939+71": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ]
+ },
+ "m_081-d0944+69": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ]
+ },
+ "m_081-d0944+71": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ]
+ },
+ "m_081-d0955+70": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "dSph"
+ },
+ "m_081-d0958+66": {
+  "discovery_year": 2008,
+  "other_name": [
+   "KUG 0945+670",
+   "PGC 28826"
+  ],
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "BCD"
+ },
+ "m_081-d0959+68": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C",
+   "Mouhcine2009MNRAS.399..737M"
+  ],
+  "type": "dIrr/tdl",
+  "other_name": [
+   "Clump II"
+  ]
+ },
+ "m_081-d1005+68": {
+  "discovery_year": 2017,
+  "ref_discovery": [
+   "Smercina2017ApJ...843L...6S"
+  ]
+ },
+ "m_081-d1006+67": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "dSph"
+ },
+ "m_081-d1006+69": {
+  "discovery_year": 2019,
+  "ref_discovery": [
+   "Okamoto2019ApJ...884..128O"
+  ]
+ },
+ "m_081-d1009+68": {
+  "discovery_year": 2019,
+  "ref_discovery": [
+   "Okamoto2019ApJ...884..128O"
+  ]
+ },
+ "m_081-d1014+68": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "dSph"
+ },
+ "m_081-d1015+69": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "dSph"
+ },
+ "m_081-d1028+70": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "BCD"
+ },
+ "m_081-d1041+70": {
+  "discovery_year": 2008,
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "dSph"
+ },
+ "m_081-dw_j0954+6821": {
+  "discovery_year": 2023,
+  "ref_discovery": [
+   "Bell2022ApJ...937L...3B"
+  ]
+ },
+ "m_081-hs_117": {
+  "discovery_year": 1998,
+  "other_name": [
+   "PGC 4689216"
+  ],
+  "ref_discovery": [
+   "Huchtmeier1998A&AS..127..269H"
+  ],
+  "type": "dIrr/dSph"
+ },
+ "m_081-ugc_05497": {
+  "discovery_year": 2008,
+  "other_name": [
+   "d1012+64",
+   "PGC 29735"
+  ],
+  "ref_discovery": [
+   "Chiboucas2009AJ....137.3009C"
+  ],
+  "type": "BCD"
+ },
+ "m_083-dw14": {
+  "discovery_year": 2026,
+  "ref_discovery": [
+   "MutluPakdil2026arXiv261040765M"
+  ],
+  "type": "dIrr"
+ },
+ "m_094-dw1311p4051": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "m_096-df1": {
+  "other_name": [
+   "dw1048p1158"
+  ],
+  "ref_discovery": [
+   "Cohen2018ApJ...868...96C"
+  ],
+  "discovery_year": 2018
+ },
+ "m_096-df_6": {
+  "discovery_year": 2002,
+  "other_name": [
+   "M96-DF6",
+   "NGC 3384-DF6",
+   "PGC 4689210",
+   "Leo I 09",
+   "dw1046p1244"
+  ],
+  "ref_discovery": [
+   "Trentham2002MNRAS.335..712T"
+  ]
+ },
+ "m_096-df_6-dw_1046+1244": {
+  "discovery_year": 2023,
+  "ref_discovery": [
+   "Muller2023A&A...673A.160M"
+  ]
+ },
+ "m_101-df1": {
+  "discovery_year": 2014,
+  "ref_discovery": [
+   "Merritt2014ApJ...787L..37M"
+  ],
+  "other_name": [
+   "dw1403p5356"
+  ]
+ },
+ "m_101-df2": {
+  "discovery_year": 2014,
+  "ref_discovery": [
+   "Merritt2014ApJ...787L..37M"
+  ],
+  "other_name": [
+   "dw1408p5419"
+  ]
+ },
+ "m_101-df3": {
+  "discovery_year": 2014,
+  "ref_discovery": [
+   "Merritt2014ApJ...787L..37M"
+  ],
+  "other_name": [
+   "dw1403p5337"
+  ]
+ },
+ "m_101-dw_9": {
+  "discovery_year": 2017,
+  "ref_discovery": [
+   "Bennet2017ApJ...850..109B",
+   "Bennet2019ApJ...885..153B"
+  ]
+ },
+ "m_101-dw_a": {
+  "discovery_year": 2015,
+  "other_name": [
+   "NGC 5457-DGSAT-1",
+   "dw1406p5344"
+  ],
+  "ref_discovery": [
+   "Karachentsev2015AstBu..70..379K",
+   "Javanmardi2016A&A...588A..89J"
+  ]
+ },
+ "madcash-1": {
+  "discovery_year": 2016,
+  "other_name": [
+   "MADCASH J074238+652501-dw"
+  ],
+  "ref_discovery": [
+   "Carlin2016ApJ...828L...5C",
+   "Carlin2021ApJ...909..211C"
+  ]
+ },
+ "madcash-2": {
+  "discovery_year": 2020,
+  "other_name": [
+   "MADCASH J121007+352635-dw"
+  ],
+  "ref_discovery": [
+   "Carlin2021ApJ...909..211C"
+  ]
+ },
+ "mage_j0609-3225": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Hunter2025ApJ...989...58H"
+  ]
+ },
+ "mage_j1052+3646": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Hunter2025ApJ...989...58H"
+  ]
+ },
+ "mage_j1223+6908": {
+  "discovery_year": 2025,
+  "other_name": [
+   "Euclid LVDw DR1 10"
+  ],
+  "ref_discovery": [
+   "Hunter2025ApJ...989...58H",
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "mage_j1305+3812": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Hunter2025ApJ...989...58H"
+  ]
+ },
+ "mage_j1308+3855": {
+  "discovery_year": 2025,
+  "ref_discovery": [
+   "Hunter2025ApJ...989...58H"
+  ]
+ },
+ "maps_1231p42": {
+  "other_name": [
+   "WSRT-CVN43",
+   "dw1231p4205",
+   "SDSS J123109.09+420533.9"
+  ]
+ },
+ "maps_1249p44": {
+  "other_name": [
+   "WSRT-CVN51",
+   "SDSS J124931.04+442133.3"
+  ]
+ },
+ "mcg+06-27-017": {
+  "other_name": [
+   "PGC 038685"
+  ]
+ },
+ "mcg+09-20-131": {
+  "other_name": [
+   "CGCG 269-049",
+   "PGC039228"
+  ]
+ },
+ "mcg-04-31-038": {
+  "type": "dIrr",
+  "other_name": [
+   "HIPASS J1309-27",
+   "PGC045628"
+  ]
+ },
+ "ngc_0024": {
+  "other_name": [
+   "PGC 701",
+   "ESO 472-016",
+   "UGCA 2"
+  ]
+ },
+ "ngc_0045": {
+  "other_name": [
+   "UGCA 4",
+   "PGC 930",
+   "ESO 473-001",
+   "DDO 223"
+  ]
+ },
+ "ngc_0059": {
+  "other_name": [
+   "KK2",
+   "PGC001034",
+   "ESO539-004"
+  ]
+ },
+ "ngc_0247": {
+  "other_name": [
+   "ESO540-022",
+   "PGC002758",
+   "UGCA011"
+  ]
+ },
+ "ngc_0253-sculptor_26": {
+  "discovery_year": 1997,
+  "ref_discovery": [
+   "Cote1997AJ....114.1313C",
+   "Karachentsev2000A&AS..145..415K"
+  ],
+  "other_name": [
+   "[KKS2000] 02",
+   "LEDA 3097692"
+  ]
+ },
+ "ngc_0253_dw0036m2828": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C",
+   "MutluPakdil2024ApJ...966..188M"
+  ]
+ },
+ "ngc_0404": {
+  "discovery_year": 1784,
+  "other_name": [
+   "PGC004126",
+   "UGC00718"
+  ]
+ },
+ "ngc_0625": {
+  "other_name": [
+   "PGC005896"
+  ]
+ },
+ "ngc_0628-dw0132p1422": {
+  "other_name": [
+   "AGC 112454",
+   "PGC 1456468"
+  ]
+ },
+ "ngc_0628-dw0133p1543": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_0628-dw0134p1438": {
+  "other_name": [
+   "AGC 114027",
+   "PGC 1463377"
+  ]
+ },
+ "ngc_0628-dw0134p1544": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_0628-dw0136p1628": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_0628-dw0137p1607": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_0628-dw0138p1458": {
+  "other_name": [
+   "AGC 112503"
+  ]
+ },
+ "ngc_0628-dw0139p1433": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_0628-dw0140p1556": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_0628-dwa": {
+  "other_name": [
+   "dw0137+1537"
+  ],
+  "ref_discovery": [
+   "Davis2021MNRAS.500.3854D"
+  ],
+  "discovery_year": 2000
+ },
+ "ngc_0628-dwb": {
+  "ref_discovery": [
+   "Davis2021MNRAS.500.3854D"
+  ],
+  "discovery_year": 2000
+ },
+ "ngc_0628-kdg_010": {
+  "other_name": [
+   "dw0143+1541",
+   "PGC 6354"
+  ]
+ },
+ "ngc_0672": {
+  "other_name": [
+   "UGC01256",
+   "PGC006595"
+  ]
+ },
+ "ngc_0784": {
+  "other_name": [
+   "PGC007671",
+   "UGC01501"
+  ]
+ },
+ "ngc_0891": {
+  "other_name": [
+   "PGC009031",
+   "UGC01831"
+  ]
+ },
+ "ngc_0891-tt2009_25": {
+  "discovery_year": 2009,
+  "other_name": [
+   "NGC 891 dwA",
+   "dw0221p4221"
+  ],
+  "ref_discovery": [
+   "Trentham2009MNRAS.398..722T"
+  ],
+  "type": "dE"
+ },
+ "ngc_0891-tt2009_30": {
+  "discovery_year": 2009,
+  "other_name": [
+   "NGC 891 dwB",
+   "dw0222p4242"
+  ],
+  "ref_discovery": [
+   "Trentham2009MNRAS.398..722T"
+  ],
+  "type": "dIrr"
+ },
+ "ngc_0925": {
+  "other_name": [
+   "UGC01913",
+   "PGC009332"
+  ]
+ },
+ "ngc_1023-dw0235p3850": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0237p3836": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0237p3855": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0239p3902": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0239p3903": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0239p3926": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0240p3854": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0240p3922": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0241p3904": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1023-dw0242p3838": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1042": {},
+ "ngc_1291-dw02": {
+  "discovery_year": 2020,
+  "other_name": [
+   "dw0315m4040"
+  ],
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ]
+ },
+ "ngc_1291-dw03": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ],
+  "other_name": [
+   "dw0317m4058"
+  ]
+ },
+ "ngc_1291-dw04": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ],
+  "other_name": [
+   "dw0319m4126"
+  ]
+ },
+ "ngc_1291-dw05": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ],
+  "other_name": [
+   "dw0317m4141"
+  ]
+ },
+ "ngc_1291-dw06": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B",
+   "MorshidiEsslinger1999MNRAS.304..297M"
+  ],
+  "other_name": [
+   "dw0317m4141",
+   "F301-056"
+  ]
+ },
+ "ngc_1291-dw08": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ],
+  "other_name": [
+   "dw0317m4142"
+  ]
+ },
+ "ngc_1291-dw09": {
+  "discovery_year": 2020,
+  "other_name": [
+   "dw0309m4104"
+  ],
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ]
+ },
+ "ngc_1291-dw10": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ],
+  "other_name": [
+   "dw0325m4113"
+  ]
+ },
+ "ngc_1291-dw12": {
+  "discovery_year": 2020,
+  "other_name": [
+   "dw0318m4211"
+  ],
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ]
+ },
+ "ngc_1291-dw13": {
+  "discovery_year": 2020,
+  "ref_discovery": [
+   "Byun2020ApJ...891...18B"
+  ],
+  "other_name": [
+   "dw0320m4048"
+  ]
+ },
+ "ngc_1311": {
+  "other_name": [
+   "PGC012460",
+   "ESO200-007"
+  ]
+ },
+ "ngc_1313": {
+  "other_name": [
+   "PGC 012286",
+   "ESO 082-011"
+  ]
+ },
+ "ngc_1560": {
+  "other_name": [
+   "PGC015488",
+   "UGC03060"
+  ]
+ },
+ "ngc_1569": {
+  "other_name": [
+   "PGC015345",
+   "UGC03056"
+  ]
+ },
+ "ngc_1592": {
+  "other_name": [
+   "ESO 421-002",
+   "PGC 15292"
+  ]
+ },
+ "ngc_1705": {
+  "other_name": [
+   "PGC 16282",
+   "ESO 158-013"
+  ]
+ },
+ "ngc_1792": {
+  "discovery_year": 2022,
+  "other_name": [
+   "PGC 16709",
+   "ESO 305-006"
+  ]
+ },
+ "ngc_1800": {
+  "other_name": [
+   "PGC 16744",
+   "ESO 422-030"
+  ]
+ },
+ "ngc_1808-dw0506m3739": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1808-dw0507m3629": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1808-dw0507m3739": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1808-dw0507m3744": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1808-dw0507m3800": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1808-dw0508m3617": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1808-dw0508m3808": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_1827": {
+  "discovery_year": 2022,
+  "other_name": [
+   "PGC 16849",
+   "ESO 362-006"
+  ]
+ },
+ "ngc_2188": {
+  "other_name": [
+   "ESO 364-037",
+   "PGC 018536"
+  ]
+ },
+ "ngc_2366": {
+  "other_name": [
+   "DDO 42",
+   "PGC021102"
+  ]
+ },
+ "ngc_2683": {
+  "other_name": [
+   "PGC 024930",
+   "UGC 04641"
+  ]
+ },
+ "ngc_2683-dw1": {
+  "other_name": [
+   "LV 0853+3318",
+   "dw0853+3318"
+  ],
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Karachentsev2015AstBu..70..379K"
+  ]
+ },
+ "ngc_2903-dw0929p2213": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_2903-dw0932p1952": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_2903-dw0936p2135": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_2903-hi-1": {
+  "other_name": [
+   "dw0930+2143"
+  ],
+  "ref_discovery": [
+   "Irwin2009ApJ...692.1447I"
+  ],
+  "discovery_year": 2008
+ },
+ "ngc_2903-lsbc_d565-09": {
+  "other_name": [
+   "dw0933+2030"
+  ]
+ },
+ "ngc_2915": {
+  "other_name": [
+   "PGC 026761",
+   "ESO 037-003"
+  ]
+ },
+ "ngc_2976": {
+  "other_name": [
+   "PGC028120",
+   "UGC05221"
+  ]
+ },
+ "ngc_3077": {
+  "other_name": [
+   "PGC029146",
+   "UGC05398"
+  ]
+ },
+ "ngc_3115-dw1000m0741": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1000m0821": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1000m0831": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1002m0642": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1002m0818": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1004m0657": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1004m0737": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1006m0730": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1006m0730-n2": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1006m0732": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1007m0715": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1007m0830": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-dw1007m0835": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3115-kksg_17": {
+  "other_name": [
+   "dw1001m0814",
+   "PGC029033"
+  ]
+ },
+ "ngc_3115-kksg_18": {
+  "discovery_year": 2022,
+  "other_name": [
+   "dw1005m0758",
+   "NGC3115B",
+   "NGC 3115 dw01",
+   "PGC029300"
+  ]
+ },
+ "ngc_3115-mcg-01-26-009": {
+  "other_name": [
+   "PGC029038",
+   "dw1001m0631"
+  ]
+ },
+ "ngc_3351": {
+  "other_name": [
+   "PGC032007",
+   "MESSIER095",
+   "UGC05850"
+  ]
+ },
+ "ngc_3377": {
+  "other_name": [
+   "PGC032249",
+   "UGC05899"
+  ]
+ },
+ "ngc_3379-dw1042p1359": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1043p1410": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1043p1415": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1044p1351": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1044p1351b": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1044p1356": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1044p1359": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1047p1153": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1047p1258": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1048p1154": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1048p1259": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1048p1303": {
+  "discovery_year": 2022,
+  "other_name": [
+   "dw1048+13",
+   "M96-DF10"
+  ],
+  "ref_discovery": [
+   "Muller2018A&A...615A.105M"
+  ]
+ },
+ "ngc_3379-dw1048p1407": {
+  "other_name": [
+   "AGC200596",
+   "PGC032348"
+  ]
+ },
+ "ngc_3379-dw1049p1233": {
+  "discovery_year": 2018,
+  "ref_discovery": [
+   "Muller2018A&A...615A.105M"
+  ],
+  "other_name": [
+   "M96-DF5",
+   "dw1049+12b"
+  ]
+ },
+ "ngc_3379-dw1049p1247": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Muller2018A&A...615A.105M"
+  ],
+  "other_name": [
+   "dw1049+12a"
+  ]
+ },
+ "ngc_3379-dw1050p1213": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1050p1236": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3379-dw1051p1406": {
+  "other_name": [
+   "AGC 205540"
+  ]
+ },
+ "ngc_3379-dw1052p1102": {
+  "other_name": [
+   "AGC 202456",
+   "PGC 1388083"
+  ]
+ },
+ "ngc_3379-fs_04": {
+  "discovery_year": 1990,
+  "other_name": [
+   "PGC031877",
+   "AGC200532",
+   "dw1042p1220"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F"
+  ]
+ },
+ "ngc_3379-kk_093": {
+  "other_name": [
+   "FS14",
+   "PGC083333",
+   "M96-DF11",
+   "dw1046p1401"
+  ]
+ },
+ "ngc_3379-kk_094": {
+  "other_name": [
+   "M96-DF8",
+   "FS21",
+   "AGC201972",
+   "PGC083339",
+   "dw1046p1259"
+  ]
+ },
+ "ngc_3379-kk_096": {
+  "other_name": [
+   "M96-DF4",
+   "PGC166107",
+   "dw1050+1221"
+  ]
+ },
+ "ngc_3379-leg_05": {
+  "other_name": [
+   "FS01",
+   "PGC083286",
+   "dw1039p1238",
+   "AGC202019"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F",
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_09": {
+  "other_name": [
+   "FS05",
+   "PGC083321",
+   "dw1042+1208",
+   "AGC202020"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F",
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_13": {
+  "other_name": [
+   "FS09",
+   "PGC083326",
+   "AGC202024"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F",
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_14": {
+  "other_name": [
+   "FS13",
+   "PGC083329",
+   "M96-DF09",
+   "AGC202025"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F",
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_16": {
+  "other_name": [
+   "FS15",
+   "dw1046+1145",
+   "PGC4689213",
+   "AGC202026"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F",
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_17": {
+  "other_name": [
+   "AGC202027",
+   "dw1046+1219",
+   "FS17",
+   "PGC083336"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F",
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_19": {
+  "other_name": [
+   "FS20",
+   "PGC083338",
+   "dw1046+1247"
+  ],
+  "ref_discovery": [
+   "Ferguson1990AJ....100....1F",
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_21": {
+  "other_name": [
+   "AGC201975",
+   "PGC4689200",
+   "dw1047+1257"
+  ],
+  "ref_discovery": [
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-leg_26": {
+  "other_name": [
+   "PGC4689214",
+   "dw1051+1250"
+  ],
+  "ref_discovery": [
+   "Karachentsev2004ARep...48..267K"
+  ]
+ },
+ "ngc_3379-lsbc_d640-11": {
+  "other_name": [
+   "dw1051+1320"
+  ]
+ },
+ "ngc_3379-m96-df2": {
+  "other_name": [
+   "dw1047+1202"
+  ],
+  "ref_discovery": [
+   "Cohen2018ApJ...868...96C"
+  ]
+ },
+ "ngc_3379-m96-df7": {
+  "other_name": [
+   "dw1047p1248",
+   "[TT2002] 10"
+  ],
+  "ref_discovery": [
+   "Trentham2002MNRAS.335..712T"
+  ]
+ },
+ "ngc_3384": {
+  "other_name": [
+   "PGC032292",
+   "UGC05911"
+  ]
+ },
+ "ngc_3412": {
+  "other_name": [
+   "PGC032508",
+   "UGC05952"
+  ]
+ },
+ "ngc_3489": {
+  "other_name": [
+   "UGC06082",
+   "PGC033160"
+  ]
+ },
+ "ngc_3521-dw1104p0004": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C",
+   "Karachentsev2022AJ....163..234K"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_3521-dw1104p0005": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C",
+   "Karachentsev2022AJ....163..234K"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_3521-dw1106m0052": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C",
+   "Karachentsev2022AJ....163..234K"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_3521-dw1109m0016": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_3521-dw1110p0037": {
+  "other_name": [
+   "SDSS J111029.56+003700.7"
+  ],
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_3521-dw1111p0049": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C",
+   "Karachentsev2022AJ....163..234K"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_3521-dwtbg": {
+  "other_name": [
+   "dw110m0011"
+  ],
+  "ref_discovery": [
+   "Karachentsev2020Ap.....63....5K"
+  ],
+  "discovery_year": 2020
+ },
+ "ngc_3521-kksg_20": {
+  "other_name": [
+   "MGC16030",
+   "PGC135770",
+   "dw1104p0003"
+  ]
+ },
+ "ngc_3521-kksg_22": {
+  "other_name": [
+   "dw1106m0126"
+  ]
+ },
+ "ngc_3521-sat": {
+  "other_name": [
+   "dw1105p0006"
+  ]
+ },
+ "ngc_3593": {
+  "other_name": [
+   "UGC 6272",
+   "PGC 34257"
+  ]
+ },
+ "ngc_3623": {
+  "other_name": [
+   "PGC 34612",
+   "MESSIER 65",
+   "UGC 06328"
+  ]
+ },
+ "ngc_3627-dw1114p1238": {
+  "other_name": [
+   "AGC 202256"
+  ],
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3627-dw1118p1233": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3627-dw1118p1348": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3627-dw1119p1157": {
+  "other_name": [
+   "AGC 202257"
+  ]
+ },
+ "ngc_3627-dw1119p1404": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3627-dw1119p1417": {
+  "other_name": [
+   "AGC215354"
+  ]
+ },
+ "ngc_3627-dw1119p1419": {
+  "other_name": [
+   "AGC215286"
+  ]
+ },
+ "ngc_3627-dw1120p1332": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3627-dw1120p1337": {
+  "discovery_year": 2015,
+  "ref_discovery": [
+   "Jennings2015ApJ...812L..10J",
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3627-dw1121p1326": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_3627-dw1122p1258": {
+  "other_name": [
+   "AGC 213436"
+  ]
+ },
+ "ngc_3627-dw1123p1342": {
+  "other_name": [
+   "AGC 215414"
+  ]
+ },
+ "ngc_3627-dw1124p1240": {
+  "discovery_year": 2022,
+  "other_name": [
+   "AGC 215415"
+  ]
+ },
+ "ngc_3628": {
+  "other_name": [
+   "PGC 34697",
+   "UGC 6350"
+  ]
+ },
+ "ngc_3738": {
+  "other_name": [
+   "PGC035856",
+   "UGC06565"
+  ]
+ },
+ "ngc_3741": {
+  "discovery_year": 1828,
+  "other_name": [
+   "PGC035878",
+   "UGC06572"
+  ]
+ },
+ "ngc_4068": {
+  "other_name": [
+   "PGC 038148",
+   "UGC 07047"
+  ]
+ },
+ "ngc_4151": {
+  "other_name": [
+   "UGC07166",
+   "PGC038739"
+  ],
+  "type": "Sab"
+ },
+ "ngc_4236": {
+  "other_name": [
+   "PGC 39346",
+   "UGC 7306"
+  ]
+ },
+ "ngc_4242": {
+  "other_name": [
+   "PGC039423",
+   "UGC07323"
+  ]
+ },
+ "ngc_4244": {
+  "other_name": [
+   "PGC 39422",
+   "UGC 7322"
+  ]
+ },
+ "ngc_4248": {
+  "other_name": [
+   "PGC039461",
+   "UGC 07335"
+  ]
+ },
+ "ngc_4248-dw1220+4649": {
+  "other_name": [
+   "PGC 5057020",
+   "[KKH2007]J1220+4649"
+  ]
+ },
+ "ngc_4248-kkh_2011_s11": {
+  "other_name": [
+   "dw1220+4729"
+  ]
+ },
+ "ngc_4248-lv_j1218+4655": {
+  "other_name": [
+   "PGC4320422"
+  ]
+ },
+ "ngc_4395": {
+  "other_name": [
+   "PGC040596",
+   "UGC07524"
+  ]
+ },
+ "ngc_4424": {},
+ "ngc_4449": {
+  "other_name": [
+   "PGC040973",
+   "UGC07592"
+  ]
+ },
+ "ngc_4455": {
+  "other_name": [
+   "AGC007603",
+   "PGC041066",
+   "UGC07603"
+  ]
+ },
+ "ngc_4517": {
+  "other_name": [
+   "PGC 41618",
+   "UGC 7694"
+  ]
+ },
+ "ngc_4517-dw1227p0136": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4517-dw1231p0140": {
+  "other_name": [
+   "PGC 41395",
+   "CGCG 014-054"
+  ]
+ },
+ "ngc_4517-dw1232p0015": {
+  "other_name": [
+   "EVCC0839",
+   "PGC1161319"
+  ]
+ },
+ "ngc_4517-dw1236m0025": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4517-dw1238m0035": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4517-dw1238m0105": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4517-dw1238p0028": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4517-kdg_171": {
+  "other_name": [
+   "dw1239m0039",
+   "PGC042294"
+  ]
+ },
+ "ngc_4562": {
+  "discovery_year": 2022,
+  "other_name": [
+   "PGC 41955",
+   "UGC 7758"
+  ]
+ },
+ "ngc_4565-dw1234p2531": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4565-dw1237p2602": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4592": {
+  "other_name": [
+   "PGC 42336",
+   "UGC 7819"
+  ]
+ },
+ "ngc_4594-dgsat_2": {
+  "discovery_year": 2015,
+  "other_name": [
+   "Sombrero DwA",
+   "dw1239-1120"
+  ],
+  "ref_discovery": [
+   "Javanmardi2016A&A...588A..89J",
+   "Karachentsev2020Ap.....63....5K"
+  ]
+ },
+ "ngc_4594-dgsat_3": {
+  "discovery_year": 2015,
+  "other_name": [
+   "N4594-DGSAT-3",
+   "dw1239-1113"
+  ],
+  "ref_discovery": [
+   "Javanmardi2016A&A...588A..89J"
+  ]
+ },
+ "ngc_4594-dw1": {
+  "discovery_year": 1983,
+  "other_name": [
+   "N4594DW1",
+   "dw1239-1143"
+  ],
+  "ref_discovery": [
+   "Caldwell1983AJ.....88..804C"
+  ],
+  "type": "dE, N"
+ },
+ "ngc_4594-dw1239m1159": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4594-dw1240m1118": {
+  "discovery_year": 2022,
+  "other_name": [
+   "PGC042428"
+  ],
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4594-kksg_29": {
+  "discovery_year": 2000,
+  "ref_discovery": [
+   "Karachentsev2000A&AS..145..415K"
+  ],
+  "other_name": [
+   "PGC042120"
+  ],
+  "type": "dIrr"
+ },
+ "ngc_4594-kksg_31": {
+  "discovery_year": 2000,
+  "ref_discovery": [
+   "Karachentsev2000A&AS..145..415K"
+  ],
+  "type": "N-dSph"
+ },
+ "ngc_4594-kksg_32": {
+  "discovery_year": 2000,
+  "other_name": [
+   "PGC 3097710",
+   "dw1239-1144",
+   "NGC 4594-DGSAT-1"
+  ],
+  "ref_discovery": [
+   "Karachentsev2000A&AS..145..415K",
+   "Javanmardi2016A&A...588A..89J"
+  ]
+ },
+ "ngc_4594-kksg_33": {
+  "discovery_year": 2000,
+  "ref_discovery": [
+   "Karachentsev2000A&AS..145..415K"
+  ],
+  "type": "dSph"
+ },
+ "ngc_4594-kksg_37": {
+  "discovery_year": 2000,
+  "ref_discovery": [
+   "Karachentsev2000A&AS..145..415K"
+  ],
+  "type": "N-dSph"
+ },
+ "ngc_4594-lv_j1235-1104": {
+  "other_name": [
+   "PGC970397"
+  ],
+  "type": "BCD"
+ },
+ "ngc_4605-dw1245+6158": {
+  "other_name": [
+   "SMDG J1245495+615810",
+   "dw1245p6158"
+  ],
+  "ref_discovery": [
+   "Karachentsev2022AstBu..77..372K",
+   "Li2026ApJ..1002...75L"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_4618": {
+  "other_name": [
+   "VV073",
+   "PGC042575",
+   "UGC07853"
+  ]
+ },
+ "ngc_4627": {
+  "other_name": [
+   "PGC042620",
+   "UGC07860"
+  ]
+ },
+ "ngc_4631-bts_151": {
+  "other_name": [
+   "dw1243+3228",
+   "PGC2832120",
+   "HSC-6"
+  ]
+ },
+ "ngc_4631-dw1": {
+  "other_name": [
+   "dw1240p3247"
+  ],
+  "ref_discovery": [
+   "Karachentsev2014arXiv1401.2719K",
+   "MartinezDelgado2015AJ....150..116M",
+   "Javanmardi2016A&A...588A..89J",
+   "Tanaka2017ApJ...842..127T",
+   "Carlsten2020ApJ...891..144C"
+  ],
+  "discovery_year": 2014
+ },
+ "ngc_4631-dw1236p3336": {
+  "other_name": [
+   "AGC229090",
+   "MAPS1236+33",
+   "WSRT-CVN13"
+  ]
+ },
+ "ngc_4631-dw1239p3230": {
+  "ref_discovery": [
+   "Carlsten2020ApJ...891..144C"
+  ],
+  "discovery_year": 2019
+ },
+ "ngc_4631-dw1239p3251": {
+  "ref_discovery": [
+   "Carlsten2020ApJ...891..144C"
+  ],
+  "discovery_year": 2019
+ },
+ "ngc_4631-dw2": {
+  "other_name": [
+   "DGSAT-2",
+   "dw1242p3237",
+   "HSC-2"
+  ],
+  "ref_discovery": [
+   "Karachentsev2014arXiv1401.2719K",
+   "MartinezDelgado2015AJ....150..116M",
+   "Javanmardi2016A&A...588A..89J",
+   "Tanaka2017ApJ...842..127T",
+   "Carlsten2020ApJ...891..144C"
+  ],
+  "discovery_year": 2014
+ },
+ "ngc_4631-dw3": {
+  "other_name": [
+   "HSC-1",
+   "dw1242+3227",
+   "DGSAT-1"
+  ],
+  "ref_discovery": [
+   "Karachentsev2014arXiv1401.2719K",
+   "MartinezDelgado2015AJ....150..116M",
+   "Javanmardi2016A&A...588A..89J",
+   "Tanaka2017ApJ...842..127T",
+   "Carlsten2020ApJ...891..144C"
+  ],
+  "discovery_year": 2014
+ },
+ "ngc_4631-hsc-10": {
+  "other_name": [
+   "dw1242+3158"
+  ],
+  "ref_discovery": [
+   "Tanaka2017ApJ...842..127T"
+  ],
+  "discovery_year": 2017
+ },
+ "ngc_4631-hsc-9": {
+  "other_name": [
+   "dw1240+3216"
+  ],
+  "ref_discovery": [
+   "Tanaka2017ApJ...842..127T"
+  ],
+  "discovery_year": 2017
+ },
+ "ngc_4631-lv_j1241+3251": {
+  "other_name": [
+   "PGC100707",
+   "dw1241+3251",
+   "HSC-8"
+  ]
+ },
+ "ngc_4707": {
+  "other_name": [
+   "DDO150",
+   "PGC043255",
+   "UGC07971"
+  ]
+ },
+ "ngc_4765": {
+  "other_name": [
+   "PGC043775",
+   "UGC08018"
+  ]
+ },
+ "ngc_4826-dw1252p2215": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ]
+ },
+ "ngc_4826-dw1300p1843": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "other_name": [
+   "dw1300p1843"
+  ]
+ },
+ "ngc_4861": {
+  "other_name": [
+   "IC3961",
+   "UGC08098",
+   "PGC044536"
+  ]
+ },
+ "ngc_5011_c": {
+  "other_name": [
+   "PGC045917"
+  ],
+  "type": "dE, N",
+  "ref_discovery": [
+   "Saviane2007AJ....133.1756S"
+  ]
+ },
+ "ngc_5023": {
+  "other_name": [
+   "PGC045849",
+   "UGC08286"
+  ]
+ },
+ "ngc_5055-dw1310p4153": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_5055-dw1315p4123": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_5055-dw1321p4226": {
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "discovery_year": 2022
+ },
+ "ngc_5055-dwtbg1": {
+  "other_name": [
+   "dw1312+4158"
+  ],
+  "ref_discovery": [
+   "Karachentsev2020Ap.....63....5K"
+  ],
+  "discovery_year": 2000
+ },
+ "ngc_5068": {
+  "other_name": [
+   "PGC046400",
+   "UGCA345",
+   "ESO576-029"
+  ]
+ },
+ "ngc_5102": {
+  "other_name": [
+   "PGC 046674",
+   "ESO382-050"
+  ]
+ },
+ "ngc_5194": {
+  "other_name": [
+   "M51a",
+   "PGC047404",
+   "UGC08493"
+  ]
+ },
+ "ngc_5194_dw1328p4703": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "type": "dSph"
+ },
+ "ngc_5194_dw1330p4731": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "Carlsten2022ApJ...933...47C"
+  ],
+  "type": "dSph"
+ },
+ "ngc_5195": {
+  "other_name": [
+   "M51b",
+   "PGC047413",
+   "UGC08494"
+  ]
+ },
+ "ngc_5204": {
+  "other_name": [
+   "PGC 47368",
+   "UGC 8490"
+  ]
+ },
+ "ngc_5206": {
+  "other_name": [
+   "PGC047762",
+   "ESO220-018"
+  ]
+ },
+ "ngc_5237": {
+  "other_name": [
+   "PGC048139",
+   "ESO270-022"
+  ]
+ },
+ "ngc_5238": {
+  "other_name": [
+   "PGC 047853",
+   "UGC 8565"
+  ]
+ },
+ "ngc_5253": {
+  "other_name": [
+   "PGC048334",
+   "UGCA369",
+   "ESO445-004"
+  ]
+ },
+ "ngc_5264": {
+  "other_name": [
+   "DDO242",
+   "ESO445-012",
+   "PGC048467",
+   "UGCA370"
+  ]
+ },
+ "ngc_5408": {
+  "other_name": [
+   "PGC050073",
+   "ESO325-047"
+  ]
+ },
+ "ngc_5474": {
+  "other_name": [
+   "PGC050216",
+   "UGC09013"
+  ]
+ },
+ "ngc_5477": {
+  "other_name": [
+   "DDO186",
+   "PGC050262",
+   "UGC09018"
+  ]
+ },
+ "ngc_5585": {
+  "other_name": [
+   "PGC051210",
+   "UGC09179"
+  ]
+ },
+ "ngc_6503": {
+  "other_name": [
+   "PGC060921",
+   "UGC11012"
+  ]
+ },
+ "ngc_6744-dwtbg_a": {
+  "other_name": [
+   "dw1905-6316"
+  ]
+ },
+ "ngc_6789": {
+  "other_name": [
+   "PGC063000",
+   "UGC11425",
+   "KK 245"
+  ]
+ },
+ "ngc_7793": {
+  "discovery_year": 1826,
+  "other_name": [
+   "PGC073049",
+   "ESO349-012"
+  ],
+  "type": "SA(s)d"
+ },
+ "pgc_0001242": {
+  "type": "BCD"
+ },
+ "pgc_0020125": {
+  "other_name": [
+   "Argo Dwarf Irregular",
+   "AM 0704-582",
+   "FG202"
+  ]
+ },
+ "pgc_0034671": {
+  "other_name": [
+   "dw1119p5543"
+  ]
+ },
+ "pgc_0042730": {
+  "type": "dSph"
+ },
+ "pgc_0051659": {
+  "other_name": [
+   "HIPASS J1428-46"
+  ]
+ },
+ "pgc_0100170": {
+  "other_name": [
+   "KK023",
+   "PGC2584179",
+   "DWINGELOO1"
+  ],
+  "type": "SBbc"
+ },
+ "pgc_0101479": {
+  "other_name": [
+   "MAGE J1259+3456"
+  ]
+ },
+ "pgc_0138836": {
+  "other_name": [
+   "[GH81]0554+07",
+   "[KM96]A0554+0728"
+  ]
+ },
+ "pgc_0166124": {
+  "discovery_year": 1998,
+  "other_name": [
+   "KK125",
+   "Euclid LVDw DR1 11"
+  ],
+  "ref_discovery": [
+   "Karachentseva1998A&AS..127..409K",
+   "Euclid_Gatto2026arXiv261116025E"
+  ]
+ },
+ "pgc_0166192": {
+  "other_name": [
+   "KK 251"
+  ]
+ },
+ "pgc_0166193": {
+  "other_name": [
+   "KK 252"
+  ]
+ },
+ "pgc_0170257": {},
+ "pgc_039646": {
+  "other_name": [
+   "VCC331",
+   "AGC220354"
+  ]
+ },
+ "pgc_0704814": {},
+ "pgc_0725719": {},
+ "pgc_1059300": {},
+ "pgc_2601822": {
+  "other_name": [
+   "KKR 55"
+  ]
+ },
+ "pgc_3272767": {},
+ "pgc_4560429": {},
+ "pgc_4561602": {},
+ "pisces_a": {
+  "discovery_year": 2014,
+  "ref_discovery": [
+   "Tollerud2015ApJ...798L..21T",
+   "Sand2015ApJ...806...95S"
+  ],
+  "other_name": [
+   "GALFA-Dw1"
+  ]
+ },
+ "pisces_b": {
+  "discovery_year": 2014,
+  "ref_discovery": [
+   "Tollerud2015ApJ...798L..21T",
+   "Sand2015ApJ...806...95S"
+  ],
+  "other_name": [
+   "GALFA-Dw2"
+  ]
+ },
+ "sbs_1224+533": {
+  "other_name": [
+   "PGC040750"
+  ]
+ },
+ "scl-mm-dw1": {
+  "discovery_year": 2014,
+  "ref_discovery": [
+   "Sand2014ApJ...793L...7S"
+  ],
+  "other_name": [
+   "dw0047m2623"
+  ]
+ },
+ "scl-mm-dw2": {
+  "discovery_year": 2016,
+  "other_name": [
+   "NGC 253-dw2",
+   "dw0050m2444"
+  ],
+  "ref_discovery": [
+   "Toloba2016ApJ...816L...5T",
+   "Romanowsky2016MNRAS.457L.103R"
+  ]
+ },
+ "scl-mm-dw3": {
+  "discovery_year": 2021,
+  "other_name": [
+   "Donatiello II"
+  ],
+  "ref_discovery": [
+   "MartinezDelgado2021A&A...652A..48M",
+   "MutluPakdil2022ApJ...926...77M"
+  ]
+ },
+ "scl-mm-dw4": {
+  "discovery_year": 2022,
+  "ref_discovery": [
+   "MutluPakdil2022ApJ...926...77M"
+  ]
+ },
+ "scl-mm-dw5": {
+  "discovery_year": 2023,
+  "ref_discovery": [
+   "MutluPakdil2022ApJ...926...77M"
+  ]
+ },
+ "sculptor-de1": {
+  "discovery_year": 1997,
+  "other_name": [
+   "Sc22",
+   "PGC3097727"
+  ],
+  "ref_discovery": [
+   "Cote1997AJ....114.1313C"
+  ],
+  "type": "dE"
+ },
+ "ugc_00064": {
+  "other_name": [
+   "PGC000591"
+  ]
+ },
+ "ugc_00288": {
+  "other_name": [
+   "PGC001777"
+  ]
+ },
+ "ugc_00685": {
+  "other_name": [
+   "PGC 003974"
+  ]
+ },
+ "ugc_01104": {
+  "other_name": [
+   "PGC005761"
+  ]
+ },
+ "ugc_01171": {
+  "other_name": [
+   "PGC 6150",
+   "AGC 1171"
+  ]
+ },
+ "ugc_01176": {
+  "discovery_year": 2022,
+  "other_name": [
+   "DDO 13",
+   "KDG 8",
+   "PGC 6174"
+  ]
+ },
+ "ugc_01281": {
+  "other_name": [
+   "PGC006699"
+  ]
+ },
+ "ugc_01703": {
+  "other_name": [
+   "PGC 008484"
+  ]
+ },
+ "ugc_01807": {
+  "other_name": [
+   "PGC 008947"
+  ]
+ },
+ "ugc_02157": {
+  "other_name": [
+   "PGC 10124"
+  ]
+ },
+ "ugc_02165": {
+  "other_name": [
+   "PGC 10180"
+  ]
+ },
+ "ugc_02684": {
+  "other_name": [
+   "PGC012514"
+  ]
+ },
+ "ugc_02716": {
+  "other_name": [
+   "PGC012719"
+  ]
+ },
+ "ugc_02773": {
+  "other_name": [
+   "KK028",
+   "PGC013115"
+  ]
+ },
+ "ugc_02905": {
+  "other_name": [
+   "PGC014149"
+  ]
+ },
+ "ugc_03600": {
+  "other_name": [
+   "PGC019871"
+  ]
+ },
+ "ugc_03698": {
+  "other_name": [
+   "PGC020264"
+  ]
+ },
+ "ugc_04483": {
+  "other_name": [
+   "PGC024213"
+  ]
+ },
+ "ugc_04918": {
+  "other_name": [
+   "PGC026348"
+  ],
+  "type": "Im-N"
+ },
+ "ugc_05086": {
+  "other_name": [
+   "PGC027115"
+  ],
+  "type": "dSph"
+ },
+ "ugc_05423": {
+  "other_name": [
+   "PGC029284",
+   "MESSIER081 DWARF B"
+  ]
+ },
+ "ugc_05812": {
+  "other_name": [
+   "PGC 31801"
+  ]
+ },
+ "ugc_05944": {
+  "other_name": [
+   "PGC032471"
+  ]
+ },
+ "ugc_05983": {
+  "discovery_year": 2025,
+  "other_name": [
+   "KIG0447",
+   "PGC032617",
+   "MAGE J1052+3635"
+  ]
+ },
+ "ugc_06451": {
+  "other_name": [
+   "PGC 035264"
+  ]
+ },
+ "ugc_06456": {
+  "other_name": [
+   "PGC 035286",
+   "VII Zw 403"
+  ]
+ },
+ "ugc_06541": {
+  "other_name": [
+   "PGC 035684"
+  ]
+ },
+ "ugc_06757": {
+  "other_name": [
+   "PGC 036758"
+  ]
+ },
+ "ugc_07242": {
+  "other_name": [
+   "PGC039058",
+   "KKH 77"
+  ]
+ },
+ "ugc_07298": {
+  "other_name": [
+   "PGC039316"
+  ]
+ },
+ "ugc_07356": {
+  "other_name": [
+   "KDG 101",
+   "PGC039615"
+  ]
+ },
+ "ugc_07490": {
+  "other_name": [
+   "DDO122",
+   "PGC040367"
+  ]
+ },
+ "ugc_07596": {
+  "other_name": [
+   "PGC 041036"
+  ]
+ },
+ "ugc_07605": {
+  "other_name": [
+   "PGC 041048"
+  ]
+ },
+ "ugc_07636": {
+  "other_name": [
+   "PGC041258"
+  ]
+ },
+ "ugc_07678": {
+  "other_name": [
+   "PGC041522"
+  ]
+ },
+ "ugc_07929": {
+  "other_name": [
+   "PGC 042985",
+   "EVCC 1137",
+   "dw1245+2125"
+  ]
+ },
+ "ugc_07950": {
+  "other_name": [
+   "PGC043124",
+   "HARO36",
+   "dw1246p5136"
+  ]
+ },
+ "ugc_08215": {
+  "other_name": [
+   "PGC045506"
+  ]
+ },
+ "ugc_08245": {
+  "other_name": [
+   "PGC 045546"
+  ]
+ },
+ "ugc_08313": {
+  "other_name": [
+   "PGC045992"
+  ]
+ },
+ "ugc_08638": {
+  "other_name": [
+   "PGC 048280"
+  ]
+ },
+ "ugc_08833": {
+  "other_name": [
+   "PGC049452"
+  ]
+ },
+ "ugc_08882": {
+  "other_name": [
+   "PGC049636"
+  ]
+ },
+ "ugc_09405": {
+  "other_name": [
+   "PGC052142",
+   "DDO194"
+  ]
+ },
+ "ugc_11411": {
+  "other_name": [
+   "PGC 062814"
+  ]
+ },
+ "ugc_12894": {
+  "other_name": [
+   "PGC000035"
+  ]
+ },
+ "ugca_092": {
+  "other_name": [
+   "PGC015439"
+  ]
+ },
+ "ugca_105": {
+  "other_name": [
+   "PGC016957"
+  ]
+ },
+ "ugca_281": {
+  "other_name": [
+   "PGC040665"
+  ]
+ },
+ "ugca_287": {
+  "type": "dIrr",
+  "other_name": [
+   "MCG-02-32-015",
+   "PGC041743"
+  ]
+ },
+ "ugca_292": {
+  "other_name": [
+   "PGC 042275",
+   "dw1238p3245",
+   "CVn I dwA"
+  ]
+ },
+ "ugca_309": {
+  "discovery_year": 2025,
+  "other_name": [
+   "PGC044121",
+   "MAGE J1256+3439",
+   "BTS162"
+  ]
+ },
+ "ugca_319": {
+  "other_name": [
+   "PGC 044982"
+  ]
+ },
+ "ugca_337": {
+  "other_name": [
+   "PGC045897",
+   "KKH 82"
+  ],
+  "ref_discovery": [
+   "Karachentsev2001A&A...366..428K"
+  ]
+ },
+ "ugca_365": {
+  "other_name": [
+   "ESO444-078",
+   "PGC048029"
+  ]
+ },
+ "ugca_442": {
+  "other_name": [
+   "PGC072228",
+   "ESO471-006"
+  ]
+ },
+ "circinus": {
+  "other_name": [
+   "ESO097-013",
+   "HIPASS J1413-65",
+   "PGC050779"
+  ]
+ },
+ "eso_300-014": {
+  "other_name": [
+   "PGC 11812"
+  ]
+ },
+ "ic_5332": {
+  "other_name": [
+   "PGC 71775"
+  ]
+ },
+ "m_031": {
+  "other_name": [
+   "Andromeda"
+  ]
+ },
+ "m_033": {
+  "other_name": [
+   "Triangulum",
+   "NGC 598",
+   "UGC 1117"
+  ],
+  "type": "Sc"
+ },
+ "m_081": {
+  "other_name": [
+   "NGC 3031",
+   "UGC 5318",
+   "PGC 28630",
+   "MCG+12-10-010",
+   "Bode's Galaxy"
+  ]
+ },
+ "m_082": {
+  "other_name": [
+   "NGC 3034",
+   "PGC 028655",
+   "UGC 05322"
+  ]
+ },
+ "m_083": {
+  "other_name": [
+   "ESO444-081",
+   "NGC5236",
+   "PGC048082",
+   "UGCA366"
+  ]
+ },
+ "maffei_1": {
+  "other_name": [
+   "PGC009892",
+   "UGCA034"
+  ]
+ },
+ "maffei_2": {
+  "other_name": [
+   "PGC010217",
+   "UGCA039"
+  ]
+ },
+ "ngc_0253": {
+  "discovery_year": 1783,
+  "other_name": [
+   "ESO474-029",
+   "PGC002789",
+   "UGCA013"
+  ]
+ },
+ "ngc_0628": {
+  "other_name": [
+   "PGC 5974",
+   "UGC 1149",
+   "MESSIER074"
+  ]
+ },
+ "ngc_1023": {
+  "other_name": [
+   "PGC 10123",
+   "UGC 2154"
+  ],
+  "type": "E-S0"
+ },
+ "ngc_1291": {
+  "other_name": [
+   "PGC 12209"
+  ]
+ },
+ "ngc_1637": {
+  "other_name": [
+   "UGCA 93",
+   "PGC 15821"
+  ]
+ },
+ "ngc_1808": {
+  "other_name": [
+   "PGC 16779",
+   "ESO 305-008"
+  ],
+  "type": "E-S0"
+ },
+ "ngc_2403": {
+  "other_name": [
+   "PGC021396",
+   "UGC03918"
+  ]
+ },
+ "ngc_2787": {
+  "other_name": [
+   "UGC04914"
+  ]
+ },
+ "ngc_2903": {
+  "other_name": [
+   "PGC 027077",
+   "UGC 05079"
+  ]
+ },
+ "ngc_3037": {
+  "other_name": [
+   "PGC 28381",
+   "ESO 499-010"
+  ]
+ },
+ "ngc_3115": {
+  "other_name": [
+   "PGC 29265",
+   "UGCA 199"
+  ]
+ },
+ "ngc_3344": {
+  "other_name": [
+   "PGC031968",
+   "UGC05840"
+  ]
+ },
+ "ngc_3379": {
+  "other_name": [
+   "MESSIER105",
+   "PGC 32256",
+   "UGC 5902"
+  ]
+ },
+ "ngc_3432": {
+  "other_name": [
+   "UGC05986",
+   "VV011",
+   "PGC032643"
+  ]
+ },
+ "ngc_3521": {
+  "other_name": [
+   "PGC033550"
+  ]
+ },
+ "ngc_3556": {
+  "other_name": [
+   "MESSIER108",
+   "PGC034030"
+  ]
+ },
+ "ngc_3621": {
+  "other_name": [
+   "PGC034554",
+   "ESO377-037",
+   "UGCA232"
+  ]
+ },
+ "ngc_3627": {
+  "other_name": [
+   "MESSIER066",
+   "PGC 34695",
+   "UGC 6346"
+  ]
+ },
+ "ngc_4258": {
+  "other_name": [
+   "PGC039600",
+   "MESSIER106",
+   "UGC07353"
+  ]
+ },
+ "ngc_4565": {
+  "other_name": [
+   "PGC 42038",
+   "UGC 7772"
+  ],
+  "type": "E-S0"
+ },
+ "ngc_4594": {
+  "discovery_year": 1781,
+  "other_name": [
+   "M 104",
+   "PGC 042407",
+   "UGCA 293"
+  ]
+ },
+ "ngc_4605": {
+  "other_name": [
+   "PGC042408",
+   "UGC07831"
+  ]
+ },
+ "ngc_4631": {
+  "other_name": [
+   "PGC042637"
+  ]
+ },
+ "ngc_4656": {
+  "other_name": [
+   "PGC042863"
+  ]
+ },
+ "ngc_4826": {
+  "other_name": [
+   "M 64",
+   "PGC044182",
+   "UGC08062"
+  ]
+ },
+ "ngc_4945": {
+  "other_name": [
+   "ESO219-024",
+   "PGC045279"
+  ]
+ },
+ "ngc_5055": {
+  "other_name": [
+   "MESSIER063",
+   "PGC046153",
+   "UGC08334"
+  ]
+ },
+ "ngc_5128": {
+  "other_name": [
+   "Arp153",
+   "Centaurus A",
+   "ESO270-009",
+   "PGC046957"
+  ]
+ },
+ "ngc_6744": {
+  "other_name": [
+   "PGC 062836"
+  ]
+ },
+ "ngc_6946": {
+  "other_name": [
+   "PGC 65001",
+   "UGC 11597"
+  ]
+ },
+ "ngc_7090": {
+  "other_name": [
+   "ESO 188-012",
+   "PGC 67045"
+  ]
+ },
+ "ngc_7424": {
+  "other_name": [
+   "PGC 70096",
+   "ESO 346-019"
+  ]
+ },
+ "ngc_7713": {
+  "other_name": [
+   "ESO 347-028",
+   "PGC 71866"
+  ]
+ }
+}

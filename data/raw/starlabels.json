@@ -1,0 +1,8607 @@
+{
+  "Acamar": [
+    "Q66477106",
+    {
+      "en": "Theta Eridani",
+      "ar": "آخر النهر (نجم)",
+      "ru": "тета Эридана",
+      "es": "Theta Eridani",
+      "zh": "天园六",
+      "ja": "アカマル",
+      "pt": "Theta2 Eridani",
+      "de": "Theta Eridani",
+      "fr": "Theta Eridani"
+    },
+    [
+      {
+        "lo": "50.212",
+        "hi": "52.0386",
+        "star": "Q66477106",
+        "v": "51.1253",
+        "unit": "Q12129",
+        "hip": "HIP 13847"
+      }
+    ]
+  ],
+  "Achernar": [
+    "Q12183",
+    {
+      "fr": "Achernar",
+      "en": "Achernar",
+      "es": "Achernar",
+      "de": "Achernar",
+      "hi": "आकरनार तारा",
+      "ja": "アケルナル",
+      "pt": "Achernar",
+      "ru": "Ахернар",
+      "zh": "水委一",
+      "ar": "السلبار"
+    },
+    [
+      {
+        "star": "Q12183",
+        "v": "44.0917107583774",
+        "unit": "Q12129",
+        "hip": "HIP 7588"
+      }
+    ]
+  ],
+  "Achird": [
+    "Q13605",
+    {
+      "fr": "Achird",
+      "de": "Achird",
+      "en": "Achird",
+      "ar": "ظهر الناقة",
+      "es": "Achird",
+      "ja": "カシオペヤ座イータ星",
+      "pt": "Achird",
+      "ru": "эта Кассиопеи",
+      "zh": "王良三"
+    },
+    [
+      {
+        "lo": "5.9172",
+        "hi": "5.9288",
+        "star": "Q13605",
+        "v": "5.923",
+        "unit": "Q12129",
+        "hip": "HIP 3821"
+      }
+    ]
+  ],
+  "Acrab": [
+    "Q66477350",
+    {
+      "en": "Acrab",
+      "de": "Akrab",
+      "fr": "Acrab",
+      "ar": "عقرب (نجم)"
+    },
+    [
+      {
+        "lo": "202",
+        "hi": "480",
+        "star": "Q66477350",
+        "v": "341",
+        "unit": "Q12129",
+        "hip": "HIP 78820"
+      }
+    ]
+  ],
+  "Acubens": [
+    "Q13768",
+    {
+      "fr": "Alpha Cancri",
+      "en": "Alpha Cancri",
+      "de": "Acubens",
+      "es": "Acubens",
+      "ja": "かに座アルファ星",
+      "pt": "Alpha Cancri",
+      "ru": "альфа Рака",
+      "zh": "柳宿增三",
+      "ar": "الزبانى"
+    },
+    [
+      {
+        "lo": "53.5969",
+        "hi": "55.5111",
+        "star": "Q13768",
+        "v": "54.554",
+        "unit": "Q12129",
+        "hip": "HIP 44066"
+      }
+    ]
+  ],
+  "Adhafera": [
+    "Q14207",
+    {
+      "fr": "Zeta Leonis",
+      "en": "Zeta Leonis",
+      "de": "Aldhafera",
+      "es": "Aldhafera",
+      "pt": "Zeta Leonis",
+      "ar": "الضفيرة",
+      "zh": "軒轅十一",
+      "ja": "アダフェラ",
+      "ru": "дзета Льва"
+    },
+    [
+      {
+        "lo": "69.7737",
+        "hi": "72.6997",
+        "star": "Q14207",
+        "v": "71.2367",
+        "unit": "Q12129",
+        "hip": "HIP 50335"
+      }
+    ]
+  ],
+  "Adhara": [
+    "Q13414",
+    {
+      "ar": "العذارى",
+      "hi": "ऍप्सिलन महाश्वान तारा",
+      "ja": "アダラ",
+      "pt": "Epsilon Canis Majoris",
+      "ru": "Адара",
+      "zh": "弧矢七"
+    },
+    [
+      {
+        "lo": "400",
+        "hi": "460",
+        "star": "Q13414",
+        "v": "430",
+        "unit": "Q531",
+        "hip": "HIP 33579"
+      }
+    ]
+  ],
+  "Adhil": [
+    "Q356632",
+    {
+      "ru": "Адхил",
+      "fr": "Adhil",
+      "en": "Xi Andromedae",
+      "zh": "仙女座ξ",
+      "pt": "Adhil",
+      "de": "Adhil",
+      "ja": "アディル",
+      "ar": "الذيل",
+      "es": "Adhil"
+    },
+    [
+      {
+        "lo": "67.991",
+        "hi": "68.955",
+        "star": "Q356632",
+        "v": "68.473",
+        "unit": "Q12129",
+        "hip": "HIP 6411"
+      }
+    ]
+  ],
+  "Ain": [
+    "Q405857",
+    {
+      "fr": "Aïn",
+      "en": "Ain",
+      "zh": "毕宿一",
+      "pt": "Ain",
+      "de": "Ain",
+      "ar": "العين",
+      "ja": "アイン",
+      "es": "Ain",
+      "ru": "эпсилон Тельца"
+    },
+    [
+      {
+        "lo": "44.3679",
+        "hi": "45.0559",
+        "star": "Q405857",
+        "v": "44.7119",
+        "unit": "Q12129",
+        "hip": "HIP 20889"
+      }
+    ]
+  ],
+  "Ainalrami": [
+    "Q10893105",
+    {
+      "zh": "六分儀座ν",
+      "ja": "アイナルラミ"
+    },
+    [
+      {
+        "lo": "511.5927",
+        "hi": "576.1333",
+        "star": "Q10893105",
+        "v": "543.863",
+        "unit": "Q12129",
+        "hip": "HIP 92761"
+      }
+    ]
+  ],
+  "Aladfar": [
+    "Q1570903",
+    {
+      "pt": "Eta Lyrae",
+      "ru": "эта Лиры",
+      "es": "Eta Lyrae",
+      "zh": "輦道二",
+      "ja": "こと座イータ星",
+      "ar": "أظفار",
+      "en": "Aladfar",
+      "de": "Aladfar"
+    },
+    [
+      {
+        "lo": "245.2658",
+        "hi": "280.704",
+        "star": "Q1570903",
+        "v": "262.9849",
+        "unit": "Q12129",
+        "hip": "HIP 94481"
+      }
+    ]
+  ],
+  "Alasia": [
+    "Q1563195",
+    {
+      "en": "Alasia",
+      "es": "Alasia",
+      "fr": "Alasia",
+      "de": "Alasia",
+      "pt": "Alasia",
+      "ru": "Alasia"
+    },
+    [
+      {
+        "lo": "41.642",
+        "hi": "41.732",
+        "star": "Q1563195",
+        "v": "41.687",
+        "unit": "Q12129",
+        "hip": "HIP 90004"
+      }
+    ]
+  ],
+  "Albaldah": [
+    "Q14044",
+    {
+      "es": "Albaldah",
+      "ja": "アルバルダ",
+      "pt": "Pi Sagittarii",
+      "ru": "пи Стрельца",
+      "zh": "建三",
+      "ar": "بلدة",
+      "en": "Albaldah",
+      "de": "Albaldah"
+    },
+    [
+      {
+        "lo": "99.2352",
+        "hi": "117.3322",
+        "star": "Q14044",
+        "v": "108.2837",
+        "unit": "Q12129",
+        "hip": "HIP 94141"
+      }
+    ]
+  ],
+  "Albali": [
+    "Q1501569",
+    {
+      "pt": "Epsilon Aquarii",
+      "fr": "Epsilon Aquarii",
+      "en": "Epsilon Aquarii",
+      "es": "Albali",
+      "de": "Albali",
+      "ar": "البالع",
+      "ja": "みずがめ座イプシロン星",
+      "zh": "女一",
+      "ru": "эпсилон Водолея"
+    },
+    [
+      {
+        "lo": "72.7467",
+        "hi": "76.9327",
+        "star": "Q1501569",
+        "v": "74.8397",
+        "unit": "Q12129",
+        "hip": "HIP 102618"
+      }
+    ]
+  ],
+  "Albireo": [
+    "Q13018",
+    {
+      "fr": "Beta Cygni A",
+      "en": "Beta Cygni A",
+      "de": "Beta Cygni A",
+      "es": "Beta Cygni A",
+      "ru": "бета Лебедя А",
+      "zh": "天鹅座β"
+    },
+    [
+      {
+        "lo": "94.424",
+        "hi": "106.59",
+        "star": "Q13018",
+        "v": "100.507",
+        "unit": "Q12129",
+        "hip": "HIP 95947"
+      }
+    ]
+  ],
+  "Alchiba": [
+    "Q15702",
+    {
+      "fr": "Alchiba",
+      "en": "Alchiba",
+      "de": "Alchiba",
+      "ar": "الخباء",
+      "es": "Alchiba",
+      "ja": "アルキバ",
+      "pt": "Alchiba",
+      "zh": "右辖",
+      "ru": "альфа Ворона"
+    },
+    [
+      {
+        "lo": "14.9365",
+        "hi": "15.0173",
+        "star": "Q15702",
+        "v": "14.9769",
+        "unit": "Q12129",
+        "hip": "HIP 59199"
+      }
+    ]
+  ],
+  "Alcor": [
+    "Q13088",
+    {
+      "fr": "Alcor",
+      "en": "Alcor",
+      "es": "Alcor",
+      "de": "Alkor",
+      "ja": "アルコル",
+      "ru": "Алькор",
+      "ar": "السها",
+      "pt": "80 Ursae Majoris",
+      "zh": "開陽增一"
+    },
+    [
+      {
+        "lo": "24.6288",
+        "hi": "24.7966",
+        "star": "Q13088",
+        "v": "24.7127",
+        "unit": "Q12129",
+        "hip": "HIP 65477"
+      }
+    ]
+  ],
+  "Alcyone": [
+    "Q13425",
+    {
+      "fr": "Alcyone",
+      "en": "Alcyone",
+      "de": "Alkione",
+      "es": "Alcíone",
+      "ru": "Альциона",
+      "zh": "昴宿六",
+      "pt": "Alcyone",
+      "hi": "अम्बा तारा",
+      "ar": "نير الثريا",
+      "ja": "アルキオネ"
+    },
+    [
+      {
+        "star": "Q13425",
+        "v": "370",
+        "unit": "Q531",
+        "hip": "HIP 17702"
+      }
+    ]
+  ],
+  "Aldebaran": [
+    "Q12170",
+    {
+      "fr": "Aldébaran",
+      "ar": "الدبران",
+      "es": "Aldebarán",
+      "hi": "रोहिणी",
+      "ja": "アルデバラン",
+      "pt": "Aldebarã",
+      "ru": "Альдебаран",
+      "th": "ดาวอัลดิบาแรน",
+      "zh": "畢宿五"
+    },
+    [
+      {
+        "lo": "20.11",
+        "hi": "20.75",
+        "star": "Q12170",
+        "v": "20.43",
+        "unit": "Q12129",
+        "hip": "HIP 21421"
+      }
+    ]
+  ],
+  "Alderamin": [
+    "Q13259",
+    {
+      "en": "Alpha Cephei",
+      "ru": "Альдерамин",
+      "fr": "Alpha Cephei",
+      "de": "Alderamin",
+      "ar": "الذراع الأيمن",
+      "es": "Alderamin",
+      "hi": "अल्फ़ा सॅफ़ॅई तारा",
+      "ja": "アルデラミン",
+      "pt": "Alpha Cephei",
+      "zh": "天鉤五",
+      "th": "อัลฟา ซีฟิอัส"
+    },
+    [
+      {
+        "lo": "15.02",
+        "hi": "15.06",
+        "star": "Q13259",
+        "v": "15.04",
+        "unit": "Q12129",
+        "hip": "HIP 105199"
+      }
+    ]
+  ],
+  "Aldhanab": [
+    "Q1434407",
+    {
+      "pt": "Gamma Gruis",
+      "ru": "гамма Журавля",
+      "fr": "Gamma Gruis",
+      "es": "Aldhanab",
+      "en": "Gamma Gruis",
+      "de": "Aldhanab",
+      "ja": "アルダナブ",
+      "zh": "天鶴座γ",
+      "ar": "الذنب"
+    },
+    [
+      {
+        "lo": "54.5322",
+        "hi": "57.7768",
+        "star": "Q1434407",
+        "v": "56.1545",
+        "unit": "Q12129",
+        "hip": "HIP 108085"
+      }
+    ]
+  ],
+  "Aldhibah": [
+    "Q15713",
+    {
+      "fr": "Zeta Draconis",
+      "es": "Aldhibah",
+      "de": "Aldhibah",
+      "en": "Zeta Draconis",
+      "pt": "Zeta Draconis",
+      "zh": "上弼",
+      "ja": "りゅう座ゼータ星",
+      "ru": "22 Дракона"
+    },
+    [
+      {
+        "lo": "118.8183",
+        "hi": "136.6937",
+        "star": "Q15713",
+        "v": "127.756",
+        "unit": "Q12129",
+        "hip": "HIP 83895"
+      }
+    ]
+  ],
+  "Aldulfin": [
+    "Q1186990",
+    {
+      "fr": "Epsilon Delphini",
+      "en": "Epsilon Delphini",
+      "zh": "败瓜一",
+      "pt": "Epsilon Delphini",
+      "de": "Epsilon Delphini",
+      "ar": "ذنب الدلفين",
+      "ja": "いるか座イプシロン星",
+      "es": "Deneb Dulfim",
+      "ru": "эпсилон Дельфина"
+    },
+    [
+      {
+        "lo": "109.6644",
+        "hi": "114.6796",
+        "star": "Q1186990",
+        "v": "112.172",
+        "unit": "Q12129",
+        "hip": "HIP 101421"
+      }
+    ]
+  ],
+  "Alfirk": [
+    "Q13264",
+    {
+      "en": "Beta Cephei A",
+      "fr": "Beta Cephei A",
+      "de": "Beta Cephei A",
+      "ru": "бета Цефея A",
+      "pt": "Beta Cephei A",
+      "ar": "بيتا قيفاوس A",
+      "es": "Beta Cephei A",
+      "ja": "ケフェウス座ベータ星A"
+    },
+    []
+  ],
+  "Algedi": [
+    "Q77155",
+    {
+      "zh": "牛宿二",
+      "pt": "Alpha2 Capricorni",
+      "fr": "Alpha2 Capricorni",
+      "ru": "альфа² Козерога",
+      "en": "Alpha2 Capricorni",
+      "ja": "やぎ座アルファ2星",
+      "de": "Alpha2 Capricorni",
+      "es": "Alpha2 Capricorni"
+    },
+    [
+      {
+        "lo": "33.2447",
+        "hi": "33.6137",
+        "star": "Q77155",
+        "v": "33.4292",
+        "unit": "Q12129",
+        "hip": "HIP 100064"
+      }
+    ]
+  ],
+  "Algenib": [
+    "Q954716",
+    {
+      "hi": "गामा पॅगासाई तारा",
+      "pt": "Gamma Pegasi",
+      "fr": "Gamma Pegasi",
+      "ru": "Альгениб",
+      "es": "Gamma Pegasi",
+      "en": "Gamma Pegasi",
+      "de": "Algenib",
+      "ja": "アルゲニブ",
+      "ar": "Gamma Pegasi",
+      "zh": "壁宿一"
+    },
+    [
+      {
+        "lo": "135.0447",
+        "hi": "152.8333",
+        "star": "Q954716",
+        "v": "143.939",
+        "unit": "Q12129",
+        "hip": "HIP 1067"
+      }
+    ]
+  ],
+  "Algieba": [
+    "Q66477100",
+    {
+      "en": "Gamma Leonis",
+      "ru": "Альгиеба",
+      "hi": "गामा लियोनिस तारा",
+      "ar": "جبهة الأسد",
+      "es": "Algieba",
+      "fr": "Gamma Leonis",
+      "zh": "軒轅十二",
+      "pt": "Gamma1 Leonis",
+      "ja": "アルギエバ",
+      "de": "Algieba"
+    },
+    [
+      {
+        "lo": "39.1",
+        "hi": "40.7",
+        "star": "Q66477100",
+        "v": "39.9",
+        "unit": "Q12129",
+        "hip": "HIP 50583"
+      }
+    ]
+  ],
+  "Algol": [
+    "Q13080",
+    {
+      "fr": "Algol",
+      "ar": "رأس الغول",
+      "hi": "मायावती तारा",
+      "ja": "アルゴル",
+      "pt": "Beta Persei",
+      "ru": "Алголь",
+      "zh": "大陵五",
+      "th": "ดาวแอลกอล"
+    },
+    [
+      {
+        "lo": "91",
+        "hi": "95",
+        "star": "Q13080",
+        "v": "93",
+        "unit": "Q531",
+        "hip": "HIP 14576"
+      }
+    ]
+  ],
+  "Algorab": [
+    "Q15698",
+    {
+      "fr": "Delta Corvi",
+      "ar": "الغراب",
+      "de": "Algorab",
+      "en": "Delta Corvi",
+      "es": "Algorab",
+      "ja": "アルゴラブ",
+      "pt": "Algorab",
+      "zh": "軫宿三",
+      "ru": "дельта Ворона"
+    },
+    [
+      {
+        "lo": "25.9985",
+        "hi": "26.5501",
+        "star": "Q15698",
+        "v": "26.2743",
+        "unit": "Q12129",
+        "hip": "HIP 60965"
+      }
+    ]
+  ],
+  "Alhena": [
+    "Q14238",
+    {
+      "fr": "Gamma Geminorum",
+      "en": "Gamma Geminorum",
+      "de": "Alhena",
+      "ru": "Альхена",
+      "es": "Alhena",
+      "hi": "गामा जॅमिनोरम तारा",
+      "ja": "アルヘナ",
+      "pt": "Alhena",
+      "zh": "井宿三",
+      "ar": "الهنعة"
+    },
+    [
+      {
+        "lo": "101",
+        "hi": "117",
+        "star": "Q14238",
+        "v": "109",
+        "unit": "Q531",
+        "hip": "HIP 31681"
+      }
+    ]
+  ],
+  "Alioth": [
+    "Q13091",
+    {
+      "fr": "Epsilon Ursae Majoris",
+      "en": "Alioth",
+      "de": "Alioth",
+      "ar": "الإلية",
+      "es": "Alioth",
+      "hi": "अंगिरस तारा",
+      "ja": "アリオト",
+      "pt": "Epsilon Ursae Majoris",
+      "ru": "Алиот",
+      "zh": "玉衡"
+    },
+    [
+      {
+        "lo": "23.1801",
+        "hi": "25.3453",
+        "star": "Q13091",
+        "v": "24.2627",
+        "unit": "Q12129",
+        "hip": "HIP 62956"
+      }
+    ]
+  ],
+  "Aljanah": [
+    "Q13328",
+    {
+      "fr": "Epsilon Cygni",
+      "en": "Epsilon Cygni",
+      "ar": "جناح الغراب الأيسر",
+      "de": "Epsilon Cygni",
+      "es": "Giennah",
+      "hi": "ऍप्सिलन सिगनाए तारा",
+      "ja": "アルジェナー",
+      "pt": "Epsilon Cygni",
+      "zh": "天津九",
+      "ru": "эпсилон Лебедя"
+    },
+    [
+      {
+        "lo": "22.6571",
+        "hi": "23.6639",
+        "star": "Q13328",
+        "v": "23.1605",
+        "unit": "Q12129",
+        "hip": "HIP 102488"
+      }
+    ]
+  ],
+  "Alkaid": [
+    "Q13093",
+    {
+      "de": "Alkaid",
+      "en": "Alkaid",
+      "fr": "Eta Ursae Majoris",
+      "ar": "القائد",
+      "es": "Benetnasch",
+      "hi": "मारीचि तारा",
+      "ja": "アルカイド",
+      "pt": "Eta Ursae Majoris",
+      "ru": "Бенетнаш",
+      "zh": "瑤光"
+    },
+    [
+      {
+        "star": "Q13093",
+        "v": "100",
+        "unit": "Q531",
+        "hip": "HIP 67301"
+      }
+    ]
+  ],
+  "Alkalurops": [
+    "Q1504634",
+    {
+      "pt": "Mu1 Boötis",
+      "ru": "мю Волопаса",
+      "en": "Mu¹ Boötis",
+      "es": "Alkalurops",
+      "de": "Alkalurops",
+      "zh": "七公六",
+      "fr": "Mu¹ Bootis",
+      "ja": "うしかい座ミュー星"
+    },
+    [
+      {
+        "lo": "36.5136",
+        "hi": "38.7424",
+        "star": "Q1504634",
+        "v": "37.628",
+        "unit": "Q12129",
+        "hip": "HIP 75411"
+      }
+    ]
+  ],
+  "Alkaphrah": [
+    "Q1542929",
+    {
+      "pt": "Kappa Ursae Majoris",
+      "de": "Kappa Ursae Majoris",
+      "fr": "Kappa Ursae Majoris",
+      "ru": "Талита Южная",
+      "en": "Kappa Ursae Majoris",
+      "es": "Talitha Australis",
+      "ar": "القفزة الثالث الجنوبي",
+      "zh": "大熊座κ",
+      "ja": "おおぐま座カッパ星"
+    },
+    []
+  ],
+  "Alkarab": [
+    "Q5176760",
+    {
+      "en": "Upsilon Pegasi",
+      "zh": "飛馬座υ",
+      "es": "Ípsilon Pegasi",
+      "pt": "Upsilon Pegasi",
+      "fr": "Upsilon Pegasi",
+      "de": "Upsilon Pegasi",
+      "ja": "ペガスス座ウプシロン星",
+      "ru": "ипсилон Пегаса"
+    },
+    [
+      {
+        "lo": "53.071",
+        "hi": "53.846",
+        "star": "Q5176760",
+        "v": "53.4585",
+        "unit": "Q12129",
+        "hip": "HIP 115623"
+      }
+    ]
+  ],
+  "Alkes": [
+    "Q1759080",
+    {
+      "pt": "Alpha Crateris",
+      "de": "Alpha Crateris",
+      "en": "Alpha Crateris",
+      "es": "Alkes",
+      "ru": "альфа Чаши",
+      "fr": "Alpha Crateris",
+      "ja": "アルケス",
+      "ar": "الكأس",
+      "zh": "翼宿一"
+    },
+    [
+      {
+        "lo": "48.6829",
+        "hi": "49.5041",
+        "star": "Q1759080",
+        "v": "49.0935",
+        "unit": "Q12129",
+        "hip": "HIP 53740"
+      }
+    ]
+  ],
+  "Almaaz": [
+    "Q13222",
+    {
+      "fr": "Epsilon Aurigae",
+      "en": "Epsilon Aurigae",
+      "de": "Almaaz",
+      "es": "Almaaz",
+      "ja": "アル・マーズ",
+      "pt": "Epsilon Aurigae",
+      "ru": "эпсилон Возничего",
+      "zh": "柱一",
+      "ar": "ماعز"
+    },
+    [
+      {
+        "star": "Q13222",
+        "v": "2000",
+        "unit": "Q531",
+        "hip": "HIP 23416"
+      }
+    ]
+  ],
+  "Alnair": [
+    "Q854042",
+    {
+      "hi": "अल्फ़ा ग्रुईस तारा",
+      "pt": "Alpha Gruis",
+      "ru": "Альнаир",
+      "fr": "Alpha Gruis",
+      "es": "Al Nair",
+      "de": "Al Nair",
+      "ja": "アルナイル",
+      "zh": "鶴一",
+      "ar": "النير",
+      "en": "Alnair"
+    },
+    [
+      {
+        "lo": "100.3",
+        "hi": "101.7",
+        "star": "Q854042",
+        "v": "101",
+        "unit": "Q531",
+        "hip": "HIP 109268"
+      }
+    ]
+  ],
+  "Alnasl": [
+    "Q10288214",
+    {
+      "pt": "Gamma2 Sagittarii",
+      "en": "Gamma2 Sagittarii",
+      "ja": "アルナスル",
+      "ar": "النصل",
+      "de": "Gamma2 Sagittarii",
+      "es": "Nash",
+      "ru": "гамма² Стрельца",
+      "fr": "Gamma2 Sagittarii"
+    },
+    [
+      {
+        "lo": "30.2442",
+        "hi": "31.7334",
+        "star": "Q10288214",
+        "v": "30.9888",
+        "unit": "Q12129",
+        "hip": "HIP 88635"
+      }
+    ]
+  ],
+  "Alnilam": [
+    "Q13070",
+    {
+      "fr": "Alnilam",
+      "en": "Alnilam",
+      "de": "Alnilam",
+      "es": "Alnilam",
+      "ar": "النظام",
+      "hi": "ऍप्सिलन ओरायोनिस तारा",
+      "ja": "アルニラム",
+      "pt": "Epsilon Orionis",
+      "ru": "Альнилам",
+      "zh": "參宿二",
+      "th": "อัลนิลแลม"
+    },
+    [
+      {
+        "lo": "296",
+        "hi": "436",
+        "star": "Q13070",
+        "v": "366",
+        "unit": "Q12129",
+        "hip": "HIP 26311"
+      }
+    ]
+  ],
+  "Alnitak": [
+    "Q13076",
+    {
+      "fr": "Alnitak",
+      "en": "Alnitak",
+      "ar": "النطاق",
+      "de": "Alnitak",
+      "es": "Alnitak",
+      "hi": "ज़ेटा ओरायोनिस तारा",
+      "ja": "アルニタク",
+      "pt": "Zeta Orionis",
+      "ru": "Альнитак",
+      "zh": "參宿一",
+      "th": "อัลนิแทค"
+    },
+    [
+      {
+        "star": "Q13076",
+        "v": "1260",
+        "unit": "Q531",
+        "hip": "HIP 26727"
+      }
+    ]
+  ],
+  "Alniyat": [
+    "Q1036361",
+    {
+      "es": "Al Niyat",
+      "ru": "сигма Скорпиона",
+      "fr": "Sigma Scorpii",
+      "en": "Sigma Scorpii",
+      "zh": "心宿一",
+      "de": "Sigma Scorpii",
+      "ja": "さそり座シグマ星",
+      "pt": "Sigma Scorpii",
+      "ar": "النياط سيغما"
+    },
+    [
+      {
+        "lo": "197",
+        "hi": "227",
+        "star": "Q1036361",
+        "v": "212",
+        "unit": "Q12129",
+        "hip": "HIP 80112"
+      }
+    ]
+  ],
+  "Alphard": [
+    "Q13577",
+    {
+      "fr": "Alphard",
+      "en": "Alphard",
+      "de": "Alphard",
+      "ru": "Альфард",
+      "ar": "الفرد",
+      "es": "Alfard",
+      "hi": "अलफ़र्द तारा",
+      "ja": "アルファルド",
+      "pt": "Alpha Hydrae",
+      "zh": "星宿一"
+    },
+    []
+  ],
+  "Alphecca": [
+    "Q14046",
+    {
+      "de": "Gemma",
+      "fr": "Alphecca",
+      "en": "Alphecca",
+      "es": "Alphecca",
+      "hi": "अल्फ़ा उत्तरकिरीट तारा",
+      "ja": "アルフェッカ",
+      "pt": "Alpha Coronae Borealis",
+      "ru": "альфа Северной Короны",
+      "zh": "北冕座α",
+      "ar": "نير الفكة"
+    },
+    [
+      {
+        "star": "Q14046",
+        "v": "74.7",
+        "unit": "Q531",
+        "hip": "HIP 76267"
+      }
+    ]
+  ],
+  "Alpheratz": [
+    "Q13039",
+    {
+      "fr": "Alpha Andromedae",
+      "en": "Alpha Andromedae",
+      "de": "Sirrah",
+      "es": "Alpheratz",
+      "ar": "سرة الفرس",
+      "hi": "अल्फ़ा ऐन्ड्रौमिडे तारा",
+      "ja": "アルフェラッツ",
+      "pt": "Alpha Andromedae",
+      "ru": "Альферац",
+      "zh": "壁宿二",
+      "th": "แอลฟาแอนดรอมิดา"
+    },
+    [
+      {
+        "lo": "95",
+        "hi": "99",
+        "star": "Q13039",
+        "v": "97",
+        "unit": "Q531",
+        "hip": "HIP 677"
+      }
+    ]
+  ],
+  "Alpherg": [
+    "Q14068",
+    {
+      "fr": "Eta Piscium",
+      "en": "Eta Piscium",
+      "de": "Kullat Nunu",
+      "es": "Kullat Nunu",
+      "ja": "うお座イータ星",
+      "pt": "Eta Piscium",
+      "zh": "右更二",
+      "ru": "эта Рыб",
+      "ar": "إيتا الحوت"
+    },
+    [
+      {
+        "lo": "77.9173",
+        "hi": "88.2827",
+        "star": "Q14068",
+        "v": "83.1",
+        "unit": "Q12129",
+        "hip": "HIP 7097"
+      }
+    ]
+  ],
+  "Alrakis": [
+    "Q1339906",
+    {
+      "pt": "Mu Draconis",
+      "ru": "мю Дракона",
+      "en": "Mu Draconis",
+      "es": "Arrakis",
+      "de": "Alrakis",
+      "ar": "الراقص",
+      "zh": "天棓增九",
+      "fr": "Mu Draconis",
+      "ja": "りゅう座ミュー星"
+    },
+    []
+  ],
+  "Alrescha": [
+    "Q14072",
+    {
+      "de": "Alrischa",
+      "fr": "Alpha Piscium",
+      "en": "Alpha Piscium",
+      "es": "Alrisha",
+      "ru": "Альриша",
+      "pt": "Alpha Piscium",
+      "ar": "الرشاء",
+      "zh": "外屏七",
+      "ja": "うお座アルファ星"
+    },
+    []
+  ],
+  "Alruba": [
+    "Q10848431",
+    {
+      "es": "HD 161693",
+      "en": "HD 161693"
+    },
+    [
+      {
+        "lo": "138.7998",
+        "hi": "141.171",
+        "star": "Q10848431",
+        "v": "139.9854",
+        "unit": "Q12129",
+        "hip": "HIP 86782"
+      }
+    ]
+  ],
+  "Alsafi": [
+    "Q311489",
+    {
+      "pt": "Sigma Draconis",
+      "ru": "сигма Дракона",
+      "fr": "Sigma Draconis",
+      "en": "Sigma Draconis",
+      "es": "Sigma Draconis",
+      "de": "σ Draconis",
+      "ja": "りゅう座シグマ星",
+      "zh": "天廚二",
+      "ar": "الصافي"
+    },
+    [
+      {
+        "lo": "5.7614",
+        "hi": "5.7662",
+        "star": "Q311489",
+        "v": "5.7638",
+        "unit": "Q12129",
+        "hip": "HIP 96100"
+      }
+    ]
+  ],
+  "Alsciaukat": [
+    "Q1842355",
+    {
+      "de": "Alsciaukat",
+      "en": "31 Lyncis",
+      "es": "Alsciaukat",
+      "zh": "上台增四",
+      "fr": "31 Lyncis",
+      "ru": "31 Рыси",
+      "pt": "31 Lyncis",
+      "ja": "やまねこ座31番星"
+    },
+    [
+      {
+        "lo": "113.9721",
+        "hi": "124.2961",
+        "star": "Q1842355",
+        "v": "119.1341",
+        "unit": "Q12129",
+        "hip": "HIP 41075"
+      }
+    ]
+  ],
+  "Alsephina": [
+    "Q1048396",
+    {
+      "hi": "डॅल्टा वलोरम तारा",
+      "pt": "Delta Velorum",
+      "ru": "дельта Парусов",
+      "fr": "Delta Velorum",
+      "en": "Delta Velorum",
+      "es": "Delta Velorum",
+      "de": "Delta Velorum",
+      "ja": "アルセフィナ",
+      "zh": "天社三"
+    },
+    []
+  ],
+  "Alshain": [
+    "Q428417",
+    {
+      "de": "Beta Aquilae A",
+      "en": "Beta Aquilae A",
+      "es": "Beta Aquilae A",
+      "fr": "Beta Aquilae A",
+      "pt": "Beta Aquilae A",
+      "ru": "бета Орла A"
+    },
+    [
+      {
+        "lo": "13.3108",
+        "hi": "13.4402",
+        "star": "Q428417",
+        "v": "13.3755",
+        "unit": "Q12129",
+        "hip": "HIP 98036"
+      }
+    ]
+  ],
+  "Alshat": [
+    "Q676853",
+    {
+      "de": "Alshat",
+      "en": "Nu Capricorni",
+      "es": "Alshat",
+      "pt": "Nu Capricorni",
+      "zh": "牛宿增七",
+      "fr": "Nu Capricorni",
+      "ru": "ню Козерога",
+      "ja": "やぎ座ニュー星",
+      "ar": "الشاة"
+    },
+    [
+      {
+        "lo": "81.0667",
+        "hi": "83.2219",
+        "star": "Q676853",
+        "v": "82.1443",
+        "unit": "Q12129",
+        "hip": "HIP 100310"
+      }
+    ]
+  ],
+  "Altair": [
+    "Q12975",
+    {
+      "fr": "Altaïr",
+      "en": "Altair",
+      "de": "Altair",
+      "ar": "النسر الطائر",
+      "es": "Altair",
+      "hi": "श्रवण तारा",
+      "ja": "アルタイル",
+      "pt": "Altair",
+      "ru": "Альтаир",
+      "zh": "河鼓二"
+    },
+    [
+      {
+        "star": "Q12975",
+        "v": "17",
+        "unit": "Q531",
+        "hip": "HIP 97649"
+      }
+    ]
+  ],
+  "Altais": [
+    "Q434054",
+    {
+      "fr": "Delta Draconis",
+      "en": "Delta Draconis",
+      "pt": "Delta Draconis",
+      "de": "Altais",
+      "ar": "التيس",
+      "zh": "天廚一",
+      "es": "Altais",
+      "ja": "りゅう座デルタ星",
+      "ru": "дельта Дракона"
+    },
+    [
+      {
+        "lo": "29.8443",
+        "hi": "30.1259",
+        "star": "Q434054",
+        "v": "29.9851",
+        "unit": "Q12129",
+        "hip": "HIP 94376"
+      }
+    ]
+  ],
+  "Alterf": [
+    "Q438320",
+    {
+      "fr": "Lambda Leonis",
+      "ar": "الطرف",
+      "en": "Lambda Leonis",
+      "pt": "Lambda Leonis",
+      "de": "Alterf",
+      "es": "Alterf",
+      "ja": "アルテルフ",
+      "ru": "лямбда Льва"
+    },
+    [
+      {
+        "lo": "111.7486",
+        "hi": "116.6794",
+        "star": "Q438320",
+        "v": "114.214",
+        "unit": "Q12129",
+        "hip": "HIP 46750"
+      }
+    ]
+  ],
+  "Aludra": [
+    "Q13416",
+    {
+      "fr": "Eta Canis Majoris",
+      "de": "Aldura",
+      "en": "Eta Canis Majoris",
+      "es": "Aludra",
+      "zh": "弧矢二",
+      "pt": "Aludra",
+      "ja": "アルドラ",
+      "ar": "العذرة",
+      "hi": "एटा महाश्वान तारा",
+      "ru": "эта Большого Пса"
+    },
+    []
+  ],
+  "Alula Australis": [
+    "Q66531057",
+    {
+      "en": "Xi Ursae Majoris",
+      "ar": "القفزة الأولى الجنوبية",
+      "fr": "Xi Ursae Majoris",
+      "zh": "下台二",
+      "ja": "おおぐま座クシー星",
+      "ru": "Алула Южная",
+      "de": "Xi Ursae Majoris",
+      "pt": "Xi Ursae Majoris",
+      "es": "Alula Australis"
+    },
+    [
+      {
+        "lo": "27.1",
+        "hi": "27.5",
+        "star": "Q66531057",
+        "v": "27.3",
+        "unit": "Q531",
+        "hip": "HIP 55203"
+      }
+    ]
+  ],
+  "Alula Borealis": [
+    "Q66476690",
+    {
+      "en": "Nu Ursae Majoris",
+      "es": "Alula Borealis",
+      "ar": "القفزة الأولى الشمالية",
+      "zh": "下台一",
+      "fr": "Nu Ursae Majoris",
+      "de": "Ny Ursae Majoris",
+      "ja": "おおぐま座ニュー星",
+      "pt": "Nu Ursae Majoris",
+      "ru": "Алула Северная"
+    },
+    [
+      {
+        "lo": "67.3727",
+        "hi": "72.9575",
+        "star": "Q66476690",
+        "v": "70.1651",
+        "unit": "Q12129",
+        "hip": "HIP 55219"
+      }
+    ]
+  ],
+  "Alya": [
+    "Q66477300",
+    {
+      "en": "tet01 Ser",
+      "de": "tet01 Ser",
+      "fr": "tet01 Ser"
+    },
+    [
+      {
+        "lo": "39.6221",
+        "hi": "40.5411",
+        "star": "Q66477300",
+        "v": "40.0816",
+        "unit": "Q12129",
+        "hip": "HIP 92946"
+      }
+    ]
+  ],
+  "Alzirr": [
+    "Q450766",
+    {
+      "fr": "Xi Geminorum",
+      "en": "Xi Geminorum",
+      "zh": "井宿四",
+      "pt": "Xi Geminorum",
+      "de": "Alzirr",
+      "es": "Alzir",
+      "ja": "アルジル",
+      "ru": "кси Близнецов",
+      "ar": "الزر"
+    },
+    [
+      {
+        "lo": "18.3732",
+        "hi": "18.5344",
+        "star": "Q450766",
+        "v": "18.4538",
+        "unit": "Q12129",
+        "hip": "HIP 32362"
+      }
+    ]
+  ],
+  "Amadioha": [
+    "Q2339345",
+    {
+      "en": "Amadioha",
+      "ru": "HD 43197"
+    },
+    [
+      {
+        "lo": "62.3917",
+        "hi": "62.4743",
+        "star": "Q2339345",
+        "v": "62.433",
+        "unit": "Q12129",
+        "hip": "HIP 29550"
+      }
+    ]
+  ],
+  "Ancha": [
+    "Q337846",
+    {
+      "de": "Ancha",
+      "en": "Theta Aquarii",
+      "es": "Ancha",
+      "fr": "Theta Aquarii",
+      "pt": "Theta Aquarii",
+      "ja": "みずがめ座シータ星",
+      "ru": "тета Водолея",
+      "zh": "泣二"
+    },
+    [
+      {
+        "lo": "58.0125",
+        "hi": "59.0197",
+        "star": "Q337846",
+        "v": "58.5161",
+        "unit": "Q12129",
+        "hip": "HIP 110003"
+      }
+    ]
+  ],
+  "Angetenar": [
+    "Q538594",
+    {
+      "ar": "عرجة النهر",
+      "en": "Tau2 Eridani",
+      "pt": "Tau2 Eridani",
+      "de": "Angetenar",
+      "es": "Tau2 Eridani",
+      "fr": "Tau2 Eridani",
+      "ja": "アンゲテナル",
+      "ru": "тау² Эридана"
+    },
+    [
+      {
+        "lo": "58.7802",
+        "hi": "60.317",
+        "star": "Q538594",
+        "v": "59.5486",
+        "unit": "Q12129",
+        "hip": "HIP 13288"
+      }
+    ]
+  ],
+  "Aniara": [
+    "Q4039836",
+    {
+      "en": "Aniara",
+      "ru": "HD 102956"
+    },
+    [
+      {
+        "lo": "122.1418",
+        "hi": "122.6842",
+        "star": "Q4039836",
+        "v": "122.413",
+        "unit": "Q12129",
+        "hip": "HIP 57820"
+      }
+    ]
+  ],
+  "Ankaa": [
+    "Q14251",
+    {
+      "fr": "Alpha Phoenicis",
+      "en": "Alpha Phoenicis",
+      "de": "Ankaa",
+      "ar": "العنقاء",
+      "es": "Ankaa",
+      "hi": "अल्फ़ा फ़ीनाइसिस तारा",
+      "ja": "ほうおう座アルファ星",
+      "pt": "Alpha Phoenicis",
+      "ru": "Анкаа",
+      "zh": "火鳥六"
+    },
+    [
+      {
+        "lo": "24.5942",
+        "hi": "25.5082",
+        "star": "Q14251",
+        "v": "25.0512",
+        "unit": "Q12129",
+        "hip": "HIP 2081"
+      }
+    ]
+  ],
+  "Anser": [
+    "Q138916",
+    {
+      "de": "Alpha Vulpeculae",
+      "en": "Alpha Vulpeculae",
+      "es": "Anser",
+      "fr": "Alpha Vulpeculae",
+      "ja": "アンサー (恒星)",
+      "pt": "Alpha Vulpeculae",
+      "zh": "齐增五",
+      "ru": "альфа Лисички"
+    },
+    [
+      {
+        "lo": "88.2002",
+        "hi": "89.9926",
+        "star": "Q138916",
+        "v": "89.0964",
+        "unit": "Q12129",
+        "hip": "HIP 95771"
+      }
+    ]
+  ],
+  "Antares": [
+    "Q12166",
+    {
+      "fr": "Antarès",
+      "ar": "قلب العقرب",
+      "de": "Antares",
+      "es": "Antares",
+      "hi": "ज्येष्ठा तारा",
+      "ja": "アンタレス",
+      "pt": "Antares",
+      "ru": "Антарес",
+      "zh": "心宿二",
+      "th": "ดาวปาริชาต",
+      "en": "Antares"
+    },
+    [
+      {
+        "lo": "460",
+        "hi": "648",
+        "star": "Q12166",
+        "v": "554",
+        "unit": "Q531",
+        "hip": "HIP 80763"
+      }
+    ]
+  ],
+  "Arcalís": [
+    "Q4039845",
+    {
+      "ru": "HD 131496",
+      "en": "HD 131496"
+    },
+    [
+      {
+        "lo": "132.0711",
+        "hi": "132.9349",
+        "star": "Q4039845",
+        "v": "132.503",
+        "unit": "Q12129",
+        "hip": "HIP 72845"
+      }
+    ]
+  ],
+  "Arcturus": [
+    "Q12985",
+    {
+      "fr": "Arcturus",
+      "en": "Arcturus",
+      "de": "Arcturus",
+      "es": "Arturo",
+      "ar": "السماك الرامح",
+      "hi": "स्वाति तारा",
+      "ja": "アークトゥルス",
+      "pt": "Arcturo",
+      "ru": "Арктур",
+      "th": "ดาวดวงแก้ว",
+      "zh": "大角星"
+    },
+    [
+      {
+        "lo": "36.4",
+        "hi": "37",
+        "star": "Q12985",
+        "v": "36.7",
+        "unit": "Q531",
+        "hip": "HIP 69673"
+      }
+    ]
+  ],
+  "Arkab Posterior": [
+    "Q671815",
+    {
+      "de": "Arkab Posterior",
+      "es": "Arkab Posterior",
+      "fr": "Beta2 Sagittarii",
+      "ja": "アルカブ・ポステリオル",
+      "en": "Beta2 Sagittarii",
+      "pt": "Beta2 Sagittarii",
+      "ru": "бета² Стрельца"
+    },
+    [
+      {
+        "lo": "42.3033",
+        "hi": "43.3087",
+        "star": "Q671815",
+        "v": "42.806",
+        "unit": "Q12129",
+        "hip": "HIP 95294"
+      }
+    ]
+  ],
+  "Arkab Prior": [
+    "Q671833",
+    {
+      "pt": "Beta1 Sagittarii A",
+      "de": "Beta1 Sagittarii A",
+      "es": "Beta1 Sagittarii A",
+      "fr": "Beta1 Sagittarii A",
+      "ru": "бета¹ Стрельца A",
+      "en": "Beta1 Sagittarii A",
+      "ja": "いて座ベータ1星A"
+    },
+    [
+      {
+        "lo": "76.0484",
+        "hi": "84.2748",
+        "star": "Q671833",
+        "v": "80.1616",
+        "unit": "Q12129",
+        "hip": "HIP 95241"
+      }
+    ]
+  ],
+  "Arneb": [
+    "Q693059",
+    {
+      "fr": "Alpha Leporis",
+      "en": "Alpha Leporis",
+      "zh": "廁一",
+      "pt": "Alpha Leporis",
+      "ru": "Арнеб",
+      "de": "Arneb",
+      "ja": "アルネブ",
+      "ar": "الأرنب",
+      "es": "Arneb",
+      "hi": "अल्फ़ा लेपोरिस तारा"
+    },
+    []
+  ],
+  "Ascella": [
+    "Q14037",
+    {
+      "en": "Zeta Sagittarii",
+      "fr": "Zeta Sagittarii",
+      "de": "Zeta Sagittarii",
+      "es": "Askella",
+      "pt": "Zeta Sagittarii",
+      "ja": "アスケラ",
+      "zh": "斗宿六",
+      "ru": "дзета Стрельца"
+    },
+    []
+  ],
+  "Asellus Australis": [
+    "Q15706",
+    {
+      "fr": "Delta Cancri",
+      "en": "Delta Cancri",
+      "de": "Asellus Australis",
+      "es": "Asellus Australis",
+      "pt": "Delta Cancri",
+      "ru": "дельта Рака",
+      "zh": "鬼宿四",
+      "ja": "かに座デルタ星"
+    },
+    [
+      {
+        "lo": "41.6427",
+        "hi": "42.2953",
+        "star": "Q15706",
+        "v": "41.969",
+        "unit": "Q12129",
+        "hip": "HIP 42911"
+      }
+    ]
+  ],
+  "Asellus Borealis": [
+    "Q15707",
+    {
+      "fr": "Gamma Cancri",
+      "en": "Gamma Cancri",
+      "de": "Asellus Borealis",
+      "es": "Asellus Borealis",
+      "ja": "かに座ガンマ星",
+      "pt": "Gamma Cancri",
+      "ru": "гамма Рака",
+      "zh": "鬼宿三"
+    },
+    [
+      {
+        "lo": "53.0925",
+        "hi": "54.1857",
+        "star": "Q15707",
+        "v": "53.6391",
+        "unit": "Q12129",
+        "hip": "HIP 42806"
+      }
+    ]
+  ],
+  "Ashlesha": [
+    "Q1028788",
+    {
+      "pt": "Epsilon Hydrae",
+      "fr": "Epsilon Hydrae",
+      "en": "Epsilon Hydrae",
+      "es": "Épsilon Hydrae",
+      "zh": "柳宿五",
+      "de": "Epsilon Hydrae",
+      "ja": "うみへび座イプシロン星",
+      "ru": "эпсилон Гидры"
+    },
+    []
+  ],
+  "Aspidiske": [
+    "Q14247",
+    {
+      "fr": "Iota Carinae",
+      "en": "Iota Carinae",
+      "de": "Turais",
+      "es": "Aspidiske",
+      "hi": "आयोटा कराइनी तारा",
+      "ja": "アスピディスケ",
+      "pt": "Iota Carinae",
+      "ru": "Турайс",
+      "zh": "海石二"
+    },
+    []
+  ],
+  "Asterope": [
+    "Q60525024",
+    {
+      "de": "21 Tauri",
+      "fr": "21 Tauri",
+      "ru": "21 Тельца",
+      "es": "21 Tauri",
+      "zh": "金牛座21"
+    },
+    [
+      {
+        "lo": "135.3149",
+        "hi": "138.4591",
+        "star": "Q60525024",
+        "v": "136.887",
+        "unit": "Q12129",
+        "hip": "HIP 17579"
+      }
+    ]
+  ],
+  "Athebyne": [
+    "Q2744137",
+    {
+      "pt": "Eta Draconis A",
+      "fr": "Eta Draconis A",
+      "es": "Eta Draconis A",
+      "en": "Eta Draconis A",
+      "de": "Eta Draconis A",
+      "ru": "эта Дракона A"
+    },
+    [
+      {
+        "lo": "26.8855",
+        "hi": "27.6457",
+        "star": "Q2744137",
+        "v": "27.2656",
+        "unit": "Q12129",
+        "hip": "HIP 80331"
+      }
+    ]
+  ],
+  "Atik": [
+    "Q755863",
+    {
+      "fr": "Omicron Persei",
+      "en": "Omicron Persei",
+      "pt": "Omicron Persei",
+      "de": "Omicron Persei",
+      "ar": "عاتق الثريا",
+      "es": "Atik",
+      "zh": "英仙座ο",
+      "ru": "омикрон Персея",
+      "ja": "ペルセウス座オミクロン星"
+    },
+    [
+      {
+        "lo": "327",
+        "hi": "415",
+        "star": "Q755863",
+        "v": "371",
+        "unit": "Q12129",
+        "hip": "HIP 17448"
+      }
+    ]
+  ],
+  "Atlas": [
+    "Q13427",
+    {
+      "fr": "Atlas",
+      "en": "Atlas",
+      "de": "Atlas",
+      "es": "Atlas",
+      "ar": "أطلس",
+      "ru": "Атлас",
+      "zh": "昴宿七",
+      "ja": "アトラス",
+      "hi": "वर्षयंती तारा"
+    },
+    [
+      {
+        "lo": "110.8169",
+        "hi": "126.4535",
+        "star": "Q13427",
+        "v": "118.6352",
+        "unit": "Q12129",
+        "hip": "HIP 17847"
+      }
+    ]
+  ],
+  "Atria": [
+    "Q14242",
+    {
+      "fr": "Alpha Trianguli Australis",
+      "en": "Alpha Trianguli Australis",
+      "de": "Atria",
+      "es": "Atria",
+      "hi": "अल्फ़ा ट्राऐंगुलाइ ऑस्ट्रालिस तारा",
+      "ja": "アトリア",
+      "pt": "Alpha Trianguli Australis",
+      "zh": "三角形三",
+      "ru": "альфа Южного Треугольника"
+    },
+    []
+  ],
+  "Avior": [
+    "Q14256",
+    {
+      "fr": "Avior",
+      "en": "Avior",
+      "de": "Avior",
+      "es": "Avior",
+      "ru": "Авиор",
+      "zh": "海石一",
+      "pt": "Epsilon Carinae",
+      "hi": "ऍप्सिलन कराइनी तारा",
+      "ja": "アヴィオール",
+      "ar": "تدوير السفينة"
+    },
+    []
+  ],
+  "Axólotl": [
+    "Q1196026",
+    {
+      "en": "Axólotl",
+      "de": "Axólotl",
+      "fr": "Axólotl",
+      "es": "HD 224693",
+      "zh": "HD 224693",
+      "ja": "HD 224693"
+    },
+    [
+      {
+        "lo": "94.2727",
+        "hi": "94.7713",
+        "star": "Q1196026",
+        "v": "94.522",
+        "unit": "Q12129",
+        "hip": "HIP 118319"
+      }
+    ]
+  ],
+  "Ayeyarwady": [
+    "Q4039884",
+    {
+      "en": "Ayeyarwady"
+    },
+    [
+      {
+        "lo": "161.0129",
+        "hi": "162.3091",
+        "star": "Q4039884",
+        "v": "161.661",
+        "unit": "Q12129",
+        "hip": "HIP 13993"
+      }
+    ]
+  ],
+  "Azelfafage": [
+    "Q793644",
+    {
+      "en": "Pi1 Cygni",
+      "de": "Azelfafage",
+      "es": "Pi1 Cygni",
+      "pt": "Pi1 Cygni",
+      "fr": "Pi1 Cygni",
+      "ja": "はくちょう座パイ1星",
+      "zh": "天鵝座π",
+      "ru": "пи¹ Лебедя"
+    },
+    []
+  ],
+  "Azha": [
+    "Q793731",
+    {
+      "ar": "أدحي النعام",
+      "zh": "天苑六",
+      "pt": "Eta Eridani",
+      "de": "Eta Eridani",
+      "es": "Eta Eridani",
+      "en": "Eta Eridani",
+      "ru": "эта Эридана",
+      "fr": "Eta Eridani",
+      "ja": "アザー",
+      "hi": "एटा ऍरिडानी तारा"
+    },
+    [
+      {
+        "lo": "40.9937",
+        "hi": "41.5901",
+        "star": "Q793731",
+        "v": "41.2919",
+        "unit": "Q12129",
+        "hip": "HIP 13701"
+      }
+    ]
+  ],
+  "Azmidi": [
+    "Q1077129",
+    {
+      "pt": "Xi Puppis",
+      "fr": "Xi Puppis",
+      "es": "Azmidiske",
+      "en": "Xi Puppis",
+      "de": "Xi Puppis",
+      "zh": "弧矢增十七",
+      "ja": "とも座カイ星",
+      "ru": "кси Кормы"
+    },
+    [
+      {
+        "lo": "283.4163",
+        "hi": "341.9159",
+        "star": "Q1077129",
+        "v": "312.6661",
+        "unit": "Q12129",
+        "hip": "HIP 38170"
+      }
+    ]
+  ],
+  "Baekdu": [
+    "Q25389864",
+    {
+      "ru": "8 Малой Медведицы",
+      "fr": "8 Ursae Minoris",
+      "en": "8 Ursae Minoris",
+      "de": "8 Ursae Minoris",
+      "es": "8 Ursae Minoris",
+      "pt": "8 Ursae Minoris",
+      "ja": "こぐま座8番星",
+      "zh": "小熊座8"
+    },
+    [
+      {
+        "lo": "162.8128",
+        "hi": "163.5692",
+        "star": "Q25389864",
+        "v": "163.191",
+        "unit": "Q12129",
+        "hip": "HIP 73136"
+      }
+    ]
+  ],
+  "Barnard's Star": [
+    "Q14268",
+    {
+      "fr": "étoile de Barnard",
+      "en": "Barnard's Star",
+      "de": "Barnards Pfeilstern",
+      "ar": "نجم السهم",
+      "es": "Estrella de Barnard",
+      "hi": "बारनर्ड का तारा",
+      "ja": "バーナード星",
+      "pt": "Estrela de Barnard",
+      "ru": "Звезда Барнарда",
+      "th": "ดาวเบอร์นาร์ด",
+      "zh": "巴納德星"
+    },
+    [
+      {
+        "lo": "1.8256",
+        "hi": "1.8276",
+        "star": "Q14268",
+        "v": "1.8266",
+        "unit": "Q12129",
+        "hip": "HIP 87937"
+      }
+    ]
+  ],
+  "Baten Kaitos": [
+    "Q810765",
+    {
+      "fr": "Zeta Ceti",
+      "en": "Zeta Ceti",
+      "zh": "鯨魚座ζ",
+      "pt": "Zeta Ceti",
+      "de": "Baten Kaitos",
+      "ar": "بطن قيطس",
+      "ja": "バテン・カイトス",
+      "es": "Baten Kaitos",
+      "ru": "дзета Кита"
+    },
+    [
+      {
+        "lo": "76.3915",
+        "hi": "78.9245",
+        "star": "Q810765",
+        "v": "77.658",
+        "unit": "Q12129",
+        "hip": "HIP 8645"
+      }
+    ]
+  ],
+  "Beemim": [
+    "Q5174808",
+    {
+      "en": "Upsilon3 Eridani",
+      "pt": "Upsilon3 Eridani",
+      "fr": "Upsilon3 Eridani",
+      "zh": "波江座43",
+      "de": "Upsilon3 Eridani",
+      "ja": "エリダヌス座ウプシロン3星",
+      "es": "Upsilon3 Eridani",
+      "ru": "43 Эридана"
+    },
+    [
+      {
+        "lo": "88.9107",
+        "hi": "90.8313",
+        "star": "Q5174808",
+        "v": "89.871",
+        "unit": "Q12129",
+        "hip": "HIP 20535"
+      }
+    ]
+  ],
+  "Beid": [
+    "Q814649",
+    {
+      "ar": "بيض",
+      "en": "Omicron1 Eridani",
+      "de": "Beid",
+      "fr": "Omicron1 Eridani",
+      "pt": "Omicron Eridani",
+      "es": "Omicron1 Eridani",
+      "zh": "波江座ο",
+      "ja": "ベイド",
+      "ru": "омикрон¹ Эридана"
+    },
+    [
+      {
+        "lo": "38.0393",
+        "hi": "38.5605",
+        "star": "Q814649",
+        "v": "38.2999",
+        "unit": "Q12129",
+        "hip": "HIP 19587"
+      }
+    ]
+  ],
+  "Belel": [
+    "Q4039880",
+    {
+      "en": "Belel"
+    },
+    [
+      {
+        "lo": "120.2485",
+        "hi": "120.7975",
+        "star": "Q4039880",
+        "v": "120.523",
+        "unit": "Q12129",
+        "hip": "HIP 95124"
+      }
+    ]
+  ],
+  "Bélénos": [
+    "Q1148644",
+    {
+      "en": "HD 8574",
+      "es": "HD 8574",
+      "fr": "Bélénos",
+      "de": "Bélénos",
+      "ru": "HD 8574"
+    },
+    [
+      {
+        "lo": "44.7882",
+        "hi": "44.8758",
+        "star": "Q1148644",
+        "v": "44.832",
+        "unit": "Q12129",
+        "hip": "HIP 6643"
+      }
+    ]
+  ],
+  "Bellatrix": [
+    "Q13066",
+    {
+      "fr": "Bellatrix",
+      "en": "Bellatrix",
+      "de": "Bellatrix",
+      "es": "Bellatrix",
+      "ar": "المرزم",
+      "hi": "बॅलाट्रिक्स तारा",
+      "ja": "ベラトリックス",
+      "pt": "Bellatrix",
+      "ru": "Беллатрикс",
+      "zh": "参宿五"
+    },
+    [
+      {
+        "lo": "112",
+        "hi": "130",
+        "star": "Q13066",
+        "v": "121",
+        "unit": "Q12129",
+        "hip": "HIP 25336"
+      }
+    ]
+  ],
+  "Betelgeuse": [
+    "Q12124",
+    {
+      "fr": "Bételgeuse",
+      "de": "Beteigeuze",
+      "ar": "منكب الجوزاء",
+      "es": "Betelgeuse",
+      "ja": "ベテルギウス",
+      "pt": "Betelgeuse",
+      "ru": "Бетельгейзе",
+      "th": "ดาวบีเทลจุส",
+      "zh": "參宿四",
+      "en": "Betelgeuse",
+      "hi": "आर्द्रा तारा"
+    },
+    [
+      {
+        "star": "Q12124",
+        "v": "548",
+        "unit": "Q531",
+        "hip": "HIP 27989"
+      }
+    ]
+  ],
+  "Bharani": [
+    "Q854835",
+    {
+      "fr": "Bharani",
+      "en": "Bharani",
+      "zh": "胃宿三",
+      "pt": "41 Arietis",
+      "de": "Bharani",
+      "es": "Bharani",
+      "ja": "おひつじ座41番星",
+      "ru": "41 Овна"
+    },
+    [
+      {
+        "lo": "45.9994",
+        "hi": "48.5078",
+        "star": "Q854835",
+        "v": "47.2536",
+        "unit": "Q12129",
+        "hip": "HIP 13209"
+      }
+    ]
+  ],
+  "Bibhā": [
+    "Q1563440",
+    {
+      "en": "Bibhā",
+      "es": "HD 86081",
+      "fr": "HD 86081"
+    },
+    [
+      {
+        "lo": "103.1148",
+        "hi": "103.5332",
+        "star": "Q1563440",
+        "v": "103.324",
+        "unit": "Q12129",
+        "hip": "HIP 48711"
+      }
+    ]
+  ],
+  "Biham": [
+    "Q800204",
+    {
+      "fr": "Theta Pegasi",
+      "en": "Theta Pegasi",
+      "zh": "危宿二",
+      "pt": "Theta Pegasi",
+      "de": "Baham",
+      "ar": "سعد البهام",
+      "ja": "ペガスス座シータ星",
+      "es": "Baham",
+      "ru": "тета Пегаса"
+    },
+    [
+      {
+        "lo": "26.3611",
+        "hi": "28.0343",
+        "star": "Q800204",
+        "v": "27.1977",
+        "unit": "Q12129",
+        "hip": "HIP 109427"
+      }
+    ]
+  ],
+  "Bosona": [
+    "Q4039897",
+    {
+      "en": "Bosona"
+    },
+    [
+      {
+        "lo": "147.2578",
+        "hi": "148.4382",
+        "star": "Q4039897",
+        "v": "147.848",
+        "unit": "Q12129",
+        "hip": "HIP 107251"
+      }
+    ]
+  ],
+  "Botein": [
+    "Q894687",
+    {
+      "ru": "дельта Овна",
+      "fr": "Delta Arietis",
+      "en": "Delta Arietis",
+      "zh": "天阴四",
+      "pt": "Delta Arietis",
+      "de": "Botein",
+      "ar": "البطين",
+      "es": "Botein",
+      "ja": "ボテイン"
+    },
+    [
+      {
+        "lo": "50.1667",
+        "hi": "50.9809",
+        "star": "Q894687",
+        "v": "50.5738",
+        "unit": "Q12129",
+        "hip": "HIP 14838"
+      }
+    ]
+  ],
+  "Brachium": [
+    "Q15719",
+    {
+      "fr": "Sigma Librae",
+      "en": "Sigma Librae",
+      "de": "Sigma Librae",
+      "es": "Brachium",
+      "ja": "ブラキウム",
+      "pt": "Sigma Librae",
+      "ru": "сигма Весов",
+      "zh": "折威七",
+      "ar": "سيغما الميزان",
+      "hi": "सिग्मा लीब्राए तारा"
+    },
+    [
+      {
+        "lo": "77.8552",
+        "hi": "81.651",
+        "star": "Q15719",
+        "v": "79.7531",
+        "unit": "Q12129",
+        "hip": "HIP 73714"
+      }
+    ]
+  ],
+  "Bubup": [
+    "Q4039928",
+    {
+      "en": "Bubup"
+    },
+    [
+      {
+        "lo": "38.0194",
+        "hi": "38.0686",
+        "star": "Q4039928",
+        "v": "38.044",
+        "unit": "Q12129",
+        "hip": "HIP 26380"
+      }
+    ]
+  ],
+  "Buna": [
+    "Q851182",
+    {
+      "ru": "HD 16175",
+      "es": "HD 16175",
+      "ja": "ブナ",
+      "en": "HD 16175"
+    },
+    [
+      {
+        "lo": "59.8986",
+        "hi": "60.0994",
+        "star": "Q851182",
+        "v": "59.999",
+        "unit": "Q12129",
+        "hip": "HIP 12191"
+      }
+    ]
+  ],
+  "Bunda": [
+    "Q1005366",
+    {
+      "en": "Xi Aquarii",
+      "zh": "天垒城一",
+      "pt": "Xi Aquarii",
+      "de": "Xi Aquarii",
+      "es": "Xi Aquarii",
+      "fr": "Xi Aquarii",
+      "ru": "кси Водолея",
+      "ja": "みずがめ座クシー星"
+    },
+    [
+      {
+        "lo": "54.4341",
+        "hi": "55.2607",
+        "star": "Q1005366",
+        "v": "54.8474",
+        "unit": "Q12129",
+        "hip": "HIP 106786"
+      }
+    ]
+  ],
+  "Canopus": [
+    "Q12189",
+    {
+      "fr": "Canopus",
+      "en": "Canopus",
+      "de": "Canopus",
+      "ar": "سهيل",
+      "es": "Canopus",
+      "hi": "अगस्ति तारा",
+      "ja": "カノープス",
+      "pt": "Canopus",
+      "ru": "Канопус",
+      "th": "ดาวคาโนปัส",
+      "zh": "老人星"
+    },
+    [
+      {
+        "lo": "290",
+        "hi": "330",
+        "star": "Q12189",
+        "v": "310",
+        "unit": "Q531",
+        "hip": "HIP 30438"
+      }
+    ]
+  ],
+  "Capella": [
+    "Q12970",
+    {
+      "fr": "Capella",
+      "en": "Capella",
+      "de": "Capella",
+      "ar": "العيوق",
+      "es": "Capella",
+      "hi": "ब्रह्महृदय तारा",
+      "ja": "カペラ",
+      "pt": "Capella",
+      "ru": "Капелла",
+      "th": "ดาวคาเพลลา",
+      "zh": "五車二"
+    },
+    [
+      {
+        "star": "Q12970",
+        "v": "13",
+        "unit": "Q12129",
+        "hip": "HIP 24608"
+      }
+    ]
+  ],
+  "Caph": [
+    "Q13594",
+    {
+      "fr": "Caph",
+      "en": "Beta Cassiopeiae",
+      "de": "Caph",
+      "es": "Caph",
+      "hi": "बेटा कैसिओपिये तारा",
+      "ja": "カフ",
+      "pt": "Beta Cassiopeiae",
+      "ru": "Каф",
+      "zh": "王良一",
+      "ar": "الكف الخصيب"
+    },
+    [
+      {
+        "star": "Q13594",
+        "v": "54.4",
+        "unit": "Q531",
+        "hip": "HIP 746"
+      }
+    ]
+  ],
+  "Castor": [
+    "Q13029",
+    {
+      "fr": "Castor",
+      "en": "Castor",
+      "de": "Castor",
+      "es": "Cástor",
+      "ru": "Кастор",
+      "zh": "北河二",
+      "ar": "رأس التوأم المقدم",
+      "pt": "Castor",
+      "hi": "पुनर्वसु-कैस्टर तारा",
+      "ja": "カストル",
+      "th": "ดาวแคสเตอร์"
+    },
+    [
+      {
+        "star": "Q13029",
+        "v": "49.8",
+        "unit": "Q531",
+        "hip": "HIP 36850"
+      }
+    ]
+  ],
+  "Castula": [
+    "Q5097587",
+    {
+      "en": "Upsilon2 Cassiopeiae",
+      "pt": "Upsilon2 Cassiopeiae",
+      "fr": "Upsilon2 Cassiopeiae",
+      "de": "Upsilon2 Cassiopeiae",
+      "ja": "カシオペヤ座ウプシロン2星",
+      "es": "Upsilon2 Cassiopeiae",
+      "ru": "ипсилон² Кассиопеи"
+    },
+    [
+      {
+        "lo": "59.763",
+        "hi": "60.383",
+        "star": "Q5097587",
+        "v": "60.073",
+        "unit": "Q12129",
+        "hip": "HIP 4422"
+      }
+    ]
+  ],
+  "Cebalrai": [
+    "Q1052228",
+    {
+      "ru": "бета Змееносца",
+      "fr": "Beta Ophiuchi",
+      "en": "Beta Ophiuchi",
+      "pt": "Beta Ophiuchi",
+      "de": "Cebalrai",
+      "ar": "كلب الراعي",
+      "zh": "宗正一",
+      "es": "Cebalrai",
+      "ja": "ケバルライ"
+    },
+    [
+      {
+        "lo": "25.36",
+        "hi": "25.6234",
+        "star": "Q1052228",
+        "v": "25.4917",
+        "unit": "Q12129",
+        "hip": "HIP 86742"
+      }
+    ]
+  ],
+  "Ceibo": [
+    "Q963556",
+    {
+      "en": "Ceibo",
+      "es": "Ceibo",
+      "fr": "HD 63454"
+    },
+    [
+      {
+        "lo": "37.6428",
+        "hi": "37.6752",
+        "star": "Q963556",
+        "v": "37.659",
+        "unit": "Q12129",
+        "hip": "HIP 37284"
+      }
+    ]
+  ],
+  "Celaeno": [
+    "Q13445",
+    {
+      "fr": "16 Tauri",
+      "en": "Celaeno",
+      "de": "Celaeno",
+      "es": "Celeno",
+      "ar": "سالينو",
+      "ja": "ケラエノ",
+      "ru": "Целено",
+      "zh": "昴宿增九",
+      "pt": "Celaeno"
+    },
+    [
+      {
+        "lo": "129.8021",
+        "hi": "136.0351",
+        "star": "Q13445",
+        "v": "132.9186",
+        "unit": "Q12129",
+        "hip": "HIP 17489"
+      }
+    ]
+  ],
+  "Cervantes": [
+    "Q667504",
+    {
+      "fr": "Mu Arae",
+      "es": "Cervantes",
+      "de": "My Arae",
+      "ja": "セルバンテス",
+      "ar": "مو المجمرة",
+      "pt": "Mu Arae",
+      "ru": "мю Жертвенника",
+      "en": "Mu Arae",
+      "th": "มู แท่นบูชา",
+      "zh": "天壇座μ"
+    },
+    [
+      {
+        "lo": "15.582",
+        "hi": "15.626",
+        "star": "Q667504",
+        "v": "15.604",
+        "unit": "Q12129",
+        "hip": "HIP 86796"
+      }
+    ]
+  ],
+  "Chalawan": [
+    "Q236654",
+    {
+      "ru": "47 Большой Медведицы",
+      "fr": "47 Ursae Majoris",
+      "en": "47 Ursae Majoris",
+      "zh": "天牢三",
+      "pt": "47 Ursae Majoris",
+      "de": "47 Ursae Majoris",
+      "ar": "الدب الأكبر 47",
+      "ja": "おおぐま座47番星",
+      "es": "47 Ursae Majoris",
+      "th": "47 หมีใหญ่"
+    },
+    [
+      {
+        "lo": "13.7678",
+        "hi": "13.8256",
+        "star": "Q236654",
+        "v": "13.7967",
+        "unit": "Q12129",
+        "hip": "HIP 53721"
+      }
+    ]
+  ],
+  "Chamukuy": [
+    "Q6145898",
+    {
+      "es": "Theta2 Tauri",
+      "pt": "Theta2 Tauri",
+      "de": "Theta2 Tauri",
+      "fr": "Theta2 Tauri",
+      "en": "Theta2 Tauri",
+      "ru": "тета² Тельца",
+      "ja": "チャムクイ"
+    },
+    [
+      {
+        "lo": "45.06",
+        "hi": "46.63",
+        "star": "Q6145898",
+        "v": "45.845",
+        "unit": "Q12129",
+        "hip": "HIP 20894"
+      }
+    ]
+  ],
+  "Chechia": [
+    "Q1535862",
+    {
+      "en": "Chechia",
+      "es": "HD 192699",
+      "fr": "HD 192699"
+    },
+    [
+      {
+        "lo": "72.6981",
+        "hi": "73.0059",
+        "star": "Q1535862",
+        "v": "72.852",
+        "unit": "Q12129",
+        "hip": "HIP 99894"
+      }
+    ]
+  ],
+  "Chertan": [
+    "Q14206",
+    {
+      "fr": "Theta Leonis",
+      "en": "Theta Leonis",
+      "de": "Chertan",
+      "es": "Chertan",
+      "ru": "тета Льва",
+      "zh": "西次相",
+      "pt": "Theta Leonis",
+      "ar": "الخرت",
+      "ja": "シェルタン"
+    },
+    [
+      {
+        "lo": "48.432",
+        "hi": "50.0126",
+        "star": "Q14206",
+        "v": "49.2223",
+        "unit": "Q12129",
+        "hip": "HIP 54879"
+      }
+    ]
+  ],
+  "Citadelle": [
+    "Q4039858",
+    {
+      "fr": "Citadelle",
+      "en": "Citadelle",
+      "de": "Citadelle",
+      "ru": "HD 1502"
+    },
+    [
+      {
+        "lo": "190.9808",
+        "hi": "193.5012",
+        "star": "Q4039858",
+        "v": "192.241",
+        "unit": "Q12129",
+        "hip": "HIP 1547"
+      }
+    ]
+  ],
+  "Citalá": [
+    "Q1563369",
+    {
+      "en": "Citalá",
+      "es": "HD 52265",
+      "fr": "Citalá",
+      "de": "Citalá"
+    },
+    [
+      {
+        "lo": "29.898",
+        "hi": "29.938",
+        "star": "Q1563369",
+        "v": "29.918",
+        "unit": "Q12129",
+        "hip": "HIP 33719"
+      }
+    ]
+  ],
+  "Cocibolca": [
+    "Q1367671",
+    {
+      "en": "HD 4208",
+      "es": "HD 4208",
+      "fr": "HD 4208"
+    },
+    [
+      {
+        "lo": "34.0705",
+        "hi": "34.1453",
+        "star": "Q1367671",
+        "v": "34.1079",
+        "unit": "Q12129",
+        "hip": "HIP 3479"
+      }
+    ]
+  ],
+  "Copernicus": [
+    "Q66477294",
+    {
+      "en": "rho01 Cnc",
+      "fr": "rho01 Cnc",
+      "de": "rho01 Cnc",
+      "ru": "55 Рака"
+    },
+    [
+      {
+        "lo": "12.5732",
+        "hi": "12.5979",
+        "star": "Q66477294",
+        "v": "12.5855",
+        "unit": "Q12129",
+        "hip": "HIP 43587"
+      }
+    ]
+  ],
+  "Cor Caroli": [
+    "Q13176",
+    {
+      "fr": "Alpha² Canum Venaticorum",
+      "en": "Alpha2 Canum Venaticorum",
+      "de": "Alpha² Canum Venaticorum",
+      "es": "Alpha² Canum Venaticorum",
+      "pt": "Alpha² Canum Venaticorum",
+      "ru": "альфа² Гончих Псов",
+      "zh": "常陳一",
+      "ar": "ألفا² السلوقيان",
+      "ja": "りょうけん座アルファ2星"
+    },
+    [
+      {
+        "lo": "36.8027",
+        "hi": "38.4823",
+        "star": "Q13176",
+        "v": "37.6425",
+        "unit": "Q12129",
+        "hip": "HIP 63125"
+      }
+    ]
+  ],
+  "Cujam": [
+    "Q1759003",
+    {
+      "pt": "Omega Herculis",
+      "de": "Omega Herculis",
+      "fr": "Omega Herculis",
+      "en": "Omega Herculis",
+      "es": "Kajam",
+      "zh": "武仙座ω",
+      "ja": "クヤム",
+      "ru": "омега Геркулеса"
+    },
+    [
+      {
+        "lo": "75.3492",
+        "hi": "77.2828",
+        "star": "Q1759003",
+        "v": "76.316",
+        "unit": "Q12129",
+        "hip": "HIP 80463"
+      }
+    ]
+  ],
+  "Cursa": [
+    "Q13350",
+    {
+      "ar": "الكرسي",
+      "ja": "クルサ",
+      "pt": "Beta Eridani",
+      "ru": "бета Эридана",
+      "zh": "玉井三",
+      "en": "Cursa",
+      "de": "Cursa"
+    },
+    [
+      {
+        "lo": "27.3175",
+        "hi": "27.8617",
+        "star": "Q13350",
+        "v": "27.5896",
+        "unit": "Q12129",
+        "hip": "HIP 23875"
+      }
+    ]
+  ],
+  "Dabih": [
+    "Q11078478",
+    {
+      "zh": "摩羯座β"
+    },
+    [
+      {
+        "lo": "155.3103",
+        "hi": "185.2369",
+        "star": "Q11078478",
+        "v": "170.2736",
+        "unit": "Q12129",
+        "hip": "HIP 100345"
+      }
+    ]
+  ],
+  "Dalim": [
+    "Q15704",
+    {
+      "fr": "Alpha Fornacis",
+      "en": "Alpha Fornacis",
+      "es": "Fornacis",
+      "ja": "ろ座アルファ星",
+      "pt": "Alpha Fornacis",
+      "ru": "альфа Печи",
+      "zh": "天爐座α",
+      "de": "Alpha Fornacis"
+    },
+    [
+      {
+        "lo": "13.9732",
+        "hi": "14.0248",
+        "star": "Q15704",
+        "v": "13.999",
+        "unit": "Q12129",
+        "hip": "HIP 14879"
+      }
+    ]
+  ],
+  "Deneb": [
+    "Q12179",
+    {
+      "fr": "Deneb",
+      "en": "Deneb",
+      "de": "Deneb",
+      "ar": "ذنب الدجاجة",
+      "es": "Deneb",
+      "hi": "हंस तारा",
+      "ja": "デネブ",
+      "pt": "Deneb",
+      "ru": "Денеб",
+      "zh": "天津四"
+    },
+    [
+      {
+        "star": "Q12179",
+        "v": "1640",
+        "unit": "Q531",
+        "hip": "HIP 102098"
+      }
+    ]
+  ],
+  "Deneb Algedi": [
+    "Q1054991",
+    {
+      "pt": "Delta Capricorni",
+      "fr": "Delta Capricorni",
+      "en": "Delta Capricorni",
+      "es": "Deneb Algedi",
+      "de": "Deneb Algedi",
+      "ja": "やぎ座デルタ星",
+      "ar": "ذنب الجدي",
+      "zh": "垒壁阵四",
+      "ru": "дельта Козерога"
+    },
+    [
+      {
+        "lo": "11.5909",
+        "hi": "11.6809",
+        "star": "Q1054991",
+        "v": "11.6359",
+        "unit": "Q12129",
+        "hip": "HIP 107556"
+      }
+    ]
+  ],
+  "Denebola": [
+    "Q13015",
+    {
+      "fr": "Denebola",
+      "en": "Denebola",
+      "de": "Denebola",
+      "es": "Denébola",
+      "ru": "Денебола",
+      "zh": "五帝座一",
+      "pt": "Denebola",
+      "hi": "उत्तर फाल्गुनी तारा",
+      "ar": "الصرفة",
+      "ja": "デネボラ"
+    },
+    [
+      {
+        "lo": "10.982",
+        "hi": "11.2",
+        "star": "Q13015",
+        "v": "11.091",
+        "unit": "Q12129",
+        "hip": "HIP 57632"
+      }
+    ]
+  ],
+  "Diadem": [
+    "Q1150389",
+    {
+      "de": "Alpha Comae Berenices",
+      "fr": "Alpha Comae Berenices",
+      "es": "Diadem",
+      "en": "Alpha Comae Berenices",
+      "zh": "東上將",
+      "ru": "Альфа Волос Вероники",
+      "ja": "ディアデム",
+      "pt": "Alpha Comae Berenices"
+    },
+    []
+  ],
+  "Dingolay": [
+    "Q4039954",
+    {
+      "en": "Dingolay"
+    },
+    [
+      {
+        "lo": "138.7577",
+        "hi": "139.8443",
+        "star": "Q4039954",
+        "v": "139.301",
+        "unit": "Q12129",
+        "hip": "HIP 54158"
+      }
+    ]
+  ],
+  "Diphda": [
+    "Q13170",
+    {
+      "fr": "Beta Ceti",
+      "en": "Beta Ceti",
+      "de": "Deneb Kaitos",
+      "es": "Deneb Kaitos",
+      "ar": "الضفدع الثاني",
+      "hi": "बेटा सॅटाए तारा",
+      "ja": "デネブ・カイトス",
+      "pt": "Beta Ceti",
+      "ru": "бета Кита",
+      "zh": "土司空"
+    },
+    []
+  ],
+  "Dofida": [
+    "Q1563120",
+    {
+      "en": "HD 117618",
+      "es": "HD 117618",
+      "fr": "HD 117618",
+      "ja": "ドフィダ"
+    },
+    [
+      {
+        "lo": "37.6446",
+        "hi": "37.7054",
+        "star": "Q1563120",
+        "v": "37.675",
+        "unit": "Q12129",
+        "hip": "HIP 66047"
+      }
+    ]
+  ],
+  "Dschubba": [
+    "Q14248",
+    {
+      "ru": "дельта Скорпиона",
+      "fr": "Delta Scorpii",
+      "en": "Delta Scorpii",
+      "de": "Dschubba",
+      "es": "Dschubba",
+      "hi": "डॅल्टा स्कोर्पाए तारा",
+      "ja": "ジュバ",
+      "pt": "Dschubba",
+      "zh": "房宿三",
+      "ar": "جبهة العقرب"
+    },
+    [
+      {
+        "lo": "200",
+        "hi": "248",
+        "star": "Q14248",
+        "v": "224",
+        "unit": "Q12129",
+        "hip": "HIP 78401"
+      }
+    ]
+  ],
+  "Dubhe": [
+    "Q13084",
+    {
+      "de": "Dubhe",
+      "fr": "Alpha Ursae Majoris",
+      "en": "Dubhe",
+      "es": "Dubhe",
+      "ru": "Дубхе",
+      "ar": "الدبة",
+      "hi": "क्रतु तारा",
+      "ja": "ドゥベー",
+      "pt": "Alpha Ursae Majoris",
+      "zh": "天樞",
+      "th": "แอลฟาหมีใหญ่"
+    },
+    [
+      {
+        "lo": "37",
+        "hi": "38.4",
+        "star": "Q13084",
+        "v": "37.7",
+        "unit": "Q12129",
+        "hip": "HIP 54061"
+      }
+    ]
+  ],
+  "Dziban": [
+    "Q75920520",
+    {
+      "ru": "Пси¹ Дракона A"
+    },
+    [
+      {
+        "lo": "21.217",
+        "hi": "21.627",
+        "star": "Q75920520",
+        "v": "21.422",
+        "unit": "Q12129",
+        "hip": "HIP 86614"
+      }
+    ]
+  ],
+  "Ebla": [
+    "Q5629329",
+    {},
+    [
+      {
+        "lo": "28.7981",
+        "hi": "28.8457",
+        "star": "Q5629329",
+        "v": "28.8219",
+        "unit": "Q12129",
+        "hip": "HIP 114322"
+      }
+    ]
+  ],
+  "Edasich": [
+    "Q611329",
+    {
+      "ar": "الذيخ",
+      "de": "Edasich",
+      "en": "Iota Draconis",
+      "es": "Edasich",
+      "fr": "Iota Draconis",
+      "ja": "りゅう座イオタ星",
+      "pt": "Iota Draconis",
+      "ru": "йота Дракона",
+      "zh": "左樞"
+    },
+    [
+      {
+        "lo": "30.6228",
+        "hi": "30.8704",
+        "star": "Q611329",
+        "v": "30.7466",
+        "unit": "Q12129",
+        "hip": "HIP 75458"
+      }
+    ]
+  ],
+  "Electra": [
+    "Q13429",
+    {
+      "fr": "17 Tauri",
+      "en": "Electra",
+      "de": "Elektra",
+      "es": "Electra",
+      "ru": "Электра",
+      "ar": "إلكترا",
+      "zh": "昴宿一",
+      "ja": "エレクトラ",
+      "pt": "Electra",
+      "hi": "दुला तारा"
+    },
+    [
+      {
+        "lo": "107.9653",
+        "hi": "121.8115",
+        "star": "Q13429",
+        "v": "114.8884",
+        "unit": "Q12129",
+        "hip": "HIP 17499"
+      }
+    ]
+  ],
+  "Elgafar": [
+    "Q1089316",
+    {
+      "pt": "Phi Virginis",
+      "en": "Phi Virginis",
+      "zh": "亢宿三",
+      "fr": "Phi Virginis",
+      "de": "Phi Virginis",
+      "ja": "エルガファール",
+      "es": "Phi Virginis",
+      "ru": "фи Девы"
+    },
+    [
+      {
+        "lo": "37.028",
+        "hi": "37.378",
+        "star": "Q1089316",
+        "v": "37.203",
+        "unit": "Q12129",
+        "hip": "HIP 70755"
+      }
+    ]
+  ],
+  "Elkurud": [
+    "Q1743778",
+    {
+      "de": "Al Kurud",
+      "en": "Theta Columbae",
+      "pt": "Theta Columbae",
+      "zh": "孫二",
+      "es": "Theta Columbae",
+      "fr": "Theta Columbae",
+      "ja": "はと座シータ星",
+      "ru": "тета Голубя"
+    },
+    [
+      {
+        "lo": "235.6449",
+        "hi": "243.6151",
+        "star": "Q1743778",
+        "v": "239.63",
+        "unit": "Q12129",
+        "hip": "HIP 29034"
+      }
+    ]
+  ],
+  "Elnath": [
+    "Q13508",
+    {
+      "fr": "Beta Tauri",
+      "en": "Beta Tauri",
+      "de": "Elnath",
+      "es": "Elnath",
+      "hi": "बीटा टाओरी तारा",
+      "ja": "エルナト",
+      "pt": "Beta Tauri",
+      "ru": "Нат",
+      "zh": "五車五",
+      "ar": "النطح"
+    },
+    [
+      {
+        "lo": "132",
+        "hi": "136",
+        "star": "Q13508",
+        "v": "134",
+        "unit": "Q531",
+        "hip": "HIP 25428"
+      }
+    ]
+  ],
+  "Eltanin": [
+    "Q14246",
+    {
+      "fr": "Gamma Draconis",
+      "en": "Gamma Draconis",
+      "de": "Etamin",
+      "es": "Etamin",
+      "hi": "गामा ड्रेकोनिस तारा",
+      "ja": "エルタニン",
+      "pt": "Gamma Draconis",
+      "ru": "Этамин",
+      "zh": "天棓四",
+      "ar": "غاما التنين"
+    },
+    []
+  ],
+  "Emiw": [
+    "Q4039946",
+    {
+      "en": "Emiw"
+    },
+    [
+      {
+        "lo": "36.089",
+        "hi": "36.131",
+        "star": "Q4039946",
+        "v": "36.11",
+        "unit": "Q12129",
+        "hip": "HIP 5529"
+      }
+    ]
+  ],
+  "Enif": [
+    "Q14255",
+    {
+      "fr": "Enif",
+      "en": "Epsilon Pegasi",
+      "de": "Enif",
+      "ar": "الأنف",
+      "es": "Enif",
+      "hi": "ऍप्सिलन पॅगासाई तारा",
+      "ja": "エニフ",
+      "pt": "Epsilon Pegasi",
+      "ru": "эпсилон Пегаса",
+      "zh": "危宿三"
+    },
+    [
+      {
+        "star": "Q14255",
+        "v": "670",
+        "unit": "Q531",
+        "hip": "HIP 107315"
+      }
+    ]
+  ],
+  "Errai": [
+    "Q13265",
+    {
+      "en": "Gamma Cephei",
+      "fr": "Gamma Cephei",
+      "de": "Gamma Cephei",
+      "es": "Errai",
+      "ar": "الراعي",
+      "pt": "Gamma Cephei",
+      "ru": "гамма Цефея",
+      "th": "แกมมา ซีฟิอัส",
+      "zh": "少衛增八",
+      "ja": "ケフェウス座ガンマ星"
+    },
+    [
+      {
+        "lo": "13.762",
+        "hi": "13.818",
+        "star": "Q13265",
+        "v": "13.79",
+        "unit": "Q12129",
+        "hip": "HIP 116727"
+      }
+    ]
+  ],
+  "Fafnir": [
+    "Q1152871",
+    {
+      "ja": "りゅう座42番星",
+      "ru": "42 Дракона",
+      "en": "42 Draconis",
+      "es": "42 Draconis",
+      "zh": "扶筐增二",
+      "de": "42 Draconis",
+      "fr": "42 Draconis",
+      "pt": "42 Draconis"
+    },
+    [
+      {
+        "lo": "89.761",
+        "hi": "91.137",
+        "star": "Q1152871",
+        "v": "90.449",
+        "unit": "Q12129",
+        "hip": "HIP 90344"
+      }
+    ]
+  ],
+  "Fang": [
+    "Q2538697",
+    {
+      "pt": "Pi Scorpii",
+      "ja": "さそり座パイ星",
+      "fr": "Pi Scorpii",
+      "ru": "пи Скорпиона",
+      "en": "Pi Scorpii",
+      "es": "Pi Scorpii",
+      "zh": "房宿一",
+      "de": "Pi Scorpii"
+    },
+    []
+  ],
+  "Fawaris": [
+    "Q76446510",
+    {
+      "ru": "дельта Лебедя A"
+    },
+    [
+      {
+        "lo": "49.1585",
+        "hi": "53.3719",
+        "star": "Q76446510",
+        "v": "51.2652",
+        "unit": "Q12129",
+        "hip": "HIP 97165"
+      }
+    ]
+  ],
+  "Felis": [
+    "Q5629380",
+    {},
+    [
+      {
+        "lo": "154.8832",
+        "hi": "167.4272",
+        "star": "Q5629380",
+        "v": "161.1552",
+        "unit": "Q12129",
+        "hip": "HIP 48615"
+      }
+    ]
+  ],
+  "Felixvarela": [
+    "Q3269937",
+    {
+      "ja": "BD-17°63",
+      "en": "BD-17°63",
+      "fr": "BD-17°63",
+      "de": "BD-17°63",
+      "pt": "BD-17°63",
+      "ru": "BD-17°63"
+    },
+    [
+      {
+        "lo": "34.4905",
+        "hi": "34.5409",
+        "star": "Q3269937",
+        "v": "34.5157",
+        "unit": "Q12129",
+        "hip": "HIP 2247"
+      }
+    ]
+  ],
+  "Flegetonte": [
+    "Q1563074",
+    {
+      "ru": "HD 102195",
+      "ja": "プレゲトン",
+      "en": "HD 102195"
+    },
+    [
+      {
+        "lo": "29.3385",
+        "hi": "29.3755",
+        "star": "Q1563074",
+        "v": "29.357",
+        "unit": "Q12129",
+        "hip": "HIP 57370"
+      }
+    ]
+  ],
+  "Fomalhaut": [
+    "Q76446963",
+    {
+      "en": "Fomalhaut A",
+      "ru": "Фомальгаут A"
+    },
+    [
+      {
+        "lo": "7.676",
+        "hi": "7.732",
+        "star": "Q76446963",
+        "v": "7.704",
+        "unit": "Q12129",
+        "hip": "HIP 113368"
+      }
+    ]
+  ],
+  "Formosa": [
+    "Q4039831",
+    {
+      "zh": "麗",
+      "en": "Formosa"
+    },
+    [
+      {
+        "lo": "137.6653",
+        "hi": "138.7887",
+        "star": "Q4039831",
+        "v": "138.227",
+        "unit": "Q12129",
+        "hip": "HIP 56508"
+      }
+    ]
+  ],
+  "Fulu": [
+    "Q2663502",
+    {
+      "pt": "Zeta Cassiopeiae",
+      "fr": "Zeta Cassiopeiae",
+      "ru": "дзета Кассиопеи",
+      "es": "Zeta Cassiopeiae",
+      "en": "Zeta Cassiopeiae",
+      "zh": "附路",
+      "de": "Zeta Cassiopeiae",
+      "ja": "カシオペヤ座ゼータ星"
+    },
+    [
+      {
+        "lo": "104.8792",
+        "hi": "112.751",
+        "star": "Q2663502",
+        "v": "108.8151",
+        "unit": "Q12129",
+        "hip": "HIP 2920"
+      }
+    ]
+  ],
+  "Fumalsamakah": [
+    "Q1473907",
+    {
+      "fr": "Beta Piscium",
+      "en": "Beta Piscium",
+      "zh": "霹雳一",
+      "pt": "Beta Piscium",
+      "de": "Fum as-Samaka",
+      "es": "Fum al Samakah",
+      "ja": "うお座ベータ星",
+      "ru": "бета Рыб",
+      "ar": "فم السمكة"
+    },
+    [
+      {
+        "lo": "125.6539",
+        "hi": "133.8673",
+        "star": "Q1473907",
+        "v": "129.7606",
+        "unit": "Q12129",
+        "hip": "HIP 113889"
+      }
+    ]
+  ],
+  "Funi": [
+    "Q4039840",
+    {},
+    [
+      {
+        "lo": "67.8787",
+        "hi": "68.0153",
+        "star": "Q4039840",
+        "v": "67.947",
+        "unit": "Q12129",
+        "hip": "HIP 61177"
+      }
+    ]
+  ],
+  "Furud": [
+    "Q13418",
+    {
+      "fr": "Zeta Canis Majoris",
+      "en": "Zeta Canis Majoris",
+      "de": "Furud",
+      "es": "Furud",
+      "ru": "дзета Большого Пса",
+      "pt": "Zeta Canis Majoris",
+      "ar": "فرد الكلب الأكبر",
+      "ja": "フルド",
+      "zh": "大犬座ζ"
+    },
+    [
+      {
+        "lo": "100.379",
+        "hi": "110.321",
+        "star": "Q13418",
+        "v": "105.35",
+        "unit": "Q12129",
+        "hip": "HIP 30122"
+      }
+    ]
+  ],
+  "Fuyue": [
+    "Q2701537",
+    {
+      "fr": "G Scorpii",
+      "es": "G Scorpii",
+      "en": "G Scorpii",
+      "zh": "傅說",
+      "ru": "G Скорпиона",
+      "ja": "さそり座G星",
+      "de": "G Scorpii"
+    },
+    [
+      {
+        "lo": "40.1728",
+        "hi": "40.6876",
+        "star": "Q2701537",
+        "v": "40.4302",
+        "unit": "Q12129",
+        "hip": "HIP 87261"
+      }
+    ]
+  ],
+  "Gacrux": [
+    "Q14233",
+    {
+      "fr": "Gacrux",
+      "en": "Gacrux",
+      "de": "Gacrux",
+      "es": "Gacrux",
+      "hi": "गेक्रक्स तारा",
+      "ja": "ガクルックス",
+      "pt": "Gacrux",
+      "ru": "Гакрукс",
+      "zh": "十字架一",
+      "ar": "غاما نُعَيْم"
+    },
+    [
+      {
+        "lo": "86",
+        "hi": "90",
+        "star": "Q14233",
+        "v": "88",
+        "unit": "Q531",
+        "hip": "HIP 61084"
+      }
+    ]
+  ],
+  "Gakyid": [
+    "Q4039951",
+    {},
+    [
+      {
+        "lo": "83.4514",
+        "hi": "83.8066",
+        "star": "Q4039951",
+        "v": "83.629",
+        "unit": "Q12129",
+        "hip": "HIP 42446"
+      }
+    ]
+  ],
+  "Giausar": [
+    "Q1347243",
+    {
+      "de": "Lambda Draconis",
+      "en": "Lambda Draconis",
+      "es": "Gianfar",
+      "fr": "Lambda Draconis",
+      "pt": "Lambda Draconis",
+      "zh": "上輔",
+      "ru": "лямбда Дракона",
+      "ja": "りゅう座ラムダ星"
+    },
+    [
+      {
+        "lo": "113.7286",
+        "hi": "117.5974",
+        "star": "Q1347243",
+        "v": "115.663",
+        "unit": "Q12129",
+        "hip": "HIP 56211"
+      }
+    ]
+  ],
+  "Gienah": [
+    "Q15694",
+    {
+      "fr": "Gamma Corvi",
+      "en": "Gamma Corvi",
+      "de": "Gamma Corvi",
+      "ar": "جناح الغراب الأيمن",
+      "es": "Gienah Gurab",
+      "ja": "ギェナー",
+      "pt": "Gamma Corvi",
+      "zh": "軫宿一",
+      "ru": "гамма Ворона"
+    },
+    [
+      {
+        "star": "Q15694",
+        "v": "47.1",
+        "unit": "Q12129",
+        "hip": "HIP 59803"
+      }
+    ]
+  ],
+  "Ginan": [
+    "Q1347720",
+    {
+      "fr": "Epsilon Crucis",
+      "en": "Epsilon Crucis",
+      "zh": "南十字座ε",
+      "pt": "Epsilon Crucis",
+      "de": "Epsilon Crucis",
+      "es": "Juxta Crucem",
+      "ru": "эпсилон Южного Креста",
+      "ja": "みなみじゅうじ座イプシロン星"
+    },
+    [
+      {
+        "lo": "69.8924",
+        "hi": "70.9536",
+        "star": "Q1347720",
+        "v": "70.423",
+        "unit": "Q12129",
+        "hip": "HIP 60260"
+      }
+    ]
+  ],
+  "Gomeisa": [
+    "Q13420",
+    {
+      "fr": "Beta Canis Minoris",
+      "en": "Beta Canis Minoris",
+      "de": "Gomeisa",
+      "es": "Gomeisa",
+      "ar": "الغميصاء",
+      "pt": "Beta Canis Minoris",
+      "ru": "Гомейса",
+      "zh": "南河二",
+      "ja": "ゴメイサ"
+    },
+    [
+      {
+        "lo": "46.1818",
+        "hi": "52.0814",
+        "star": "Q13420",
+        "v": "49.1316",
+        "unit": "Q12129",
+        "hip": "HIP 36188"
+      }
+    ]
+  ],
+  "Grumium": [
+    "Q1758971",
+    {
+      "pt": "Xi Draconis",
+      "de": "Xi Draconis",
+      "fr": "Xi Draconis",
+      "en": "Xi Draconis",
+      "es": "Grumium",
+      "zh": "天棓一",
+      "ja": "りゅう座クシー星",
+      "ru": "кси Дракона"
+    },
+    [
+      {
+        "lo": "34.2745",
+        "hi": "34.5479",
+        "star": "Q1758971",
+        "v": "34.4112",
+        "unit": "Q12129",
+        "hip": "HIP 87585"
+      }
+    ]
+  ],
+  "Gudja": [
+    "Q3303840",
+    {
+      "pt": "Kappa Serpentis",
+      "es": "Kappa Serpentis",
+      "en": "Kappa Serpentis",
+      "fr": "Kappa Serpentis",
+      "de": "Kappa Serpentis",
+      "ja": "へび座カッパ星",
+      "ru": "каппа Змеи",
+      "zh": "周增八"
+    },
+    [
+      {
+        "lo": "96.1329",
+        "hi": "105.8689",
+        "star": "Q3303840",
+        "v": "101.0009",
+        "unit": "Q12129",
+        "hip": "HIP 77450"
+      }
+    ]
+  ],
+  "Gumala": [
+    "Q1280098",
+    {
+      "en": "Gumala"
+    },
+    [
+      {
+        "lo": "27.5106",
+        "hi": "27.5674",
+        "star": "Q1280098",
+        "v": "27.539",
+        "unit": "Q12129",
+        "hip": "HIP 94645"
+      }
+    ]
+  ],
+  "Guniibuu": [
+    "Q1327863",
+    {
+      "pt": "36 Ophiuchi",
+      "ru": "36 Змееносца",
+      "fr": "36 Ophiuchi",
+      "en": "36 Ophiuchi",
+      "es": "36 Ophiuchi",
+      "zh": "蛇夫座36",
+      "de": "36 Ophiuchi",
+      "ja": "グニイブウ"
+    },
+    [
+      {
+        "lo": "5.9524",
+        "hi": "5.9682",
+        "star": "Q1327863",
+        "v": "5.9603",
+        "unit": "Q12129",
+        "hip": "HIP 84405"
+      }
+    ]
+  ],
+  "Hadar": [
+    "Q13175",
+    {
+      "en": "Beta Centauri",
+      "fr": "Beta Centauri",
+      "de": "Beta Centauri",
+      "es": "Hadar",
+      "ru": "Хадар",
+      "zh": "馬腹一",
+      "ar": "الوزن",
+      "pt": "Beta Centauri",
+      "hi": "मित्रक तारा",
+      "ja": "ハダル"
+    },
+    [
+      {
+        "lo": "-475",
+        "hi": "575",
+        "star": "Q13175",
+        "v": "50",
+        "unit": "Q531",
+        "hip": "HIP 68702"
+      }
+    ]
+  ],
+  "Haedus": [
+    "Q13232",
+    {
+      "fr": "Eta Aurigae",
+      "en": "Eta Aurigae",
+      "es": "Eta Aurigae",
+      "pt": "Eta Aurigae",
+      "zh": "柱三",
+      "de": "Eta Aurigae",
+      "ja": "ぎょしゃ座イータ星",
+      "ru": "эта Возничего"
+    },
+    [
+      {
+        "lo": "69.9451",
+        "hi": "72.7001",
+        "star": "Q13232",
+        "v": "71.3226",
+        "unit": "Q12129",
+        "hip": "HIP 23767"
+      }
+    ]
+  ],
+  "Hamal": [
+    "Q13213",
+    {
+      "fr": "Hamal",
+      "en": "Alpha Arietis",
+      "de": "Hamal",
+      "es": "Hamal",
+      "hi": "अल्फ़ा अरायटिस तारा",
+      "ja": "ハマル",
+      "pt": "Alpha Arietis",
+      "ru": "Хамаль",
+      "zh": "娄宿三",
+      "ar": "الناطح"
+    },
+    [
+      {
+        "star": "Q13213",
+        "v": "20.2",
+        "unit": "Q12129",
+        "hip": "HIP 9884"
+      }
+    ]
+  ],
+  "Hassaleh": [
+    "Q13225",
+    {
+      "fr": "Iota Aurigae",
+      "en": "Iota Aurigae",
+      "ar": "الكعب ذو العنان",
+      "de": "Iota Aurigae",
+      "es": "Hassaleh",
+      "ja": "ぎょしゃ座イオタ星",
+      "pt": "Iota Aurigae",
+      "ru": "йота Возничего",
+      "zh": "五車一"
+    },
+    [
+      {
+        "lo": "130.6806",
+        "hi": "145.2154",
+        "star": "Q13225",
+        "v": "137.948",
+        "unit": "Q12129",
+        "hip": "HIP 23015"
+      }
+    ]
+  ],
+  "Hatysa": [
+    "Q14029",
+    {
+      "en": "Iota Orionis",
+      "fr": "Iota Orionis",
+      "de": "Iota Orionis",
+      "ru": "Наир Аль Саиф",
+      "es": "Hatysa",
+      "ja": "ハチサ",
+      "pt": "Hatysa",
+      "zh": "伐三",
+      "hi": "आयोटा ओरायोनिस तारा",
+      "ar": "نير السيف"
+    },
+    []
+  ],
+  "Helvetios": [
+    "Q14265",
+    {
+      "de": "51 Pegasi",
+      "fr": "51 Pegasi",
+      "en": "51 Pegasi",
+      "es": "51 Pegasi",
+      "ja": "ペガスス座51番星",
+      "pt": "51 Pegasi",
+      "ru": "51 Пегаса",
+      "th": "51 ม้าบิน",
+      "zh": "飛馬座51",
+      "ar": "51 بيغاسوس"
+    },
+    [
+      {
+        "lo": "15.5084",
+        "hi": "15.5456",
+        "star": "Q14265",
+        "v": "15.527",
+        "unit": "Q12129",
+        "hip": "HIP 113357"
+      }
+    ]
+  ],
+  "Heze": [
+    "Q14199",
+    {
+      "fr": "Zeta Virginis",
+      "en": "Zeta Virginis",
+      "de": "Zeta Virginis",
+      "es": "Heze",
+      "pt": "Zeta Virginis",
+      "zh": "角宿二",
+      "ja": "ヘゼ",
+      "ru": "дзета Девы"
+    },
+    [
+      {
+        "lo": "22.685",
+        "hi": "23.033",
+        "star": "Q14199",
+        "v": "22.859",
+        "unit": "Q12129",
+        "hip": "HIP 66249"
+      }
+    ]
+  ],
+  "Hoggar": [
+    "Q4039911",
+    {
+      "en": "Hoggar"
+    },
+    [
+      {
+        "lo": "185.5151",
+        "hi": "187.0769",
+        "star": "Q4039911",
+        "v": "186.296",
+        "unit": "Q12129",
+        "hip": "HIP 21109"
+      }
+    ]
+  ],
+  "Homam": [
+    "Q607426",
+    {
+      "ar": "سعد الهمام",
+      "de": "Zeta Pegasi",
+      "en": "Zeta Pegasi",
+      "es": "Homam",
+      "fr": "Zeta Pegasi",
+      "ja": "ペガスス座ゼータ星",
+      "pt": "Zeta Pegasi",
+      "zh": "雷電一",
+      "ru": "дзета Пегаса"
+    },
+    [
+      {
+        "lo": "68.2635",
+        "hi": "71.8151",
+        "star": "Q607426",
+        "v": "70.0393",
+        "unit": "Q12129",
+        "hip": "HIP 112029"
+      }
+    ]
+  ],
+  "Hunahpú": [
+    "Q4039957",
+    {},
+    [
+      {
+        "lo": "112.8673",
+        "hi": "113.4667",
+        "star": "Q4039957",
+        "v": "113.167",
+        "unit": "Q12129",
+        "hip": "HIP 55174"
+      }
+    ]
+  ],
+  "Hunor": [
+    "Q1367682",
+    {
+      "de": "Hunor",
+      "ru": "HAT-P-2",
+      "en": "Hunor",
+      "es": "HD 147506",
+      "fr": "Hunor",
+      "ja": "フノル"
+    },
+    [
+      {
+        "lo": "128.3221",
+        "hi": "128.7119",
+        "star": "Q1367682",
+        "v": "128.517",
+        "unit": "Q12129",
+        "hip": "HIP 80076"
+      }
+    ]
+  ],
+  "Iklil": [
+    "Q32233",
+    {
+      "pt": "Rho Scorpii",
+      "fr": "Rho Scorpii",
+      "ru": "ро Скорпиона",
+      "en": "Rho Scorpii",
+      "es": "Rho Scorpii",
+      "de": "Rho Scorpii",
+      "ja": "さそり座ロー星",
+      "zh": "房宿二",
+      "ar": "إكليل (نجم)"
+    },
+    [
+      {
+        "lo": "131.0827",
+        "hi": "142.0733",
+        "star": "Q32233",
+        "v": "136.578",
+        "unit": "Q12129",
+        "hip": "HIP 78104"
+      }
+    ]
+  ],
+  "Illyrian": [
+    "Q4039950",
+    {},
+    [
+      {
+        "lo": "126.1507",
+        "hi": "127.1613",
+        "star": "Q4039950",
+        "v": "126.656",
+        "unit": "Q12129",
+        "hip": "HIP 47087"
+      }
+    ]
+  ],
+  "Imai": [
+    "Q333243",
+    {
+      "pt": "Delta Crucis",
+      "de": "Decrux",
+      "ru": "Декрукс",
+      "fr": "Delta Crucis",
+      "en": "Delta Crucis",
+      "es": "Decrux",
+      "zh": "十字架四",
+      "ja": "みなみじゅうじ座デルタ星",
+      "ar": "دلتا نعيم"
+    },
+    [
+      {
+        "lo": "125.6013",
+        "hi": "153.4127",
+        "star": "Q333243",
+        "v": "139.507",
+        "unit": "Q12129",
+        "hip": "HIP 59747"
+      }
+    ]
+  ],
+  "Inquill": [
+    "Q717005",
+    {
+      "en": "Inquill",
+      "es": "HD 156411",
+      "fr": "HD 156411"
+    },
+    [
+      {
+        "lo": "55.5963",
+        "hi": "55.7277",
+        "star": "Q717005",
+        "v": "55.662",
+        "unit": "Q12129",
+        "hip": "HIP 84787"
+      }
+    ]
+  ],
+  "Intan": [
+    "Q2088212",
+    {
+      "en": "Intan"
+    },
+    [
+      {
+        "lo": "47.6897",
+        "hi": "47.7479",
+        "star": "Q2088212",
+        "v": "47.7188",
+        "unit": "Q12129",
+        "hip": "HIP 15578"
+      }
+    ]
+  ],
+  "Intercrus": [
+    "Q1563433",
+    {
+      "ru": "41 Рыси",
+      "en": "41 Lyncis",
+      "zh": "上台增七",
+      "ja": "やまねこ座41番星",
+      "es": "HD 81688",
+      "fr": "HD 81688"
+    },
+    [
+      {
+        "lo": "84.1828",
+        "hi": "85.0752",
+        "star": "Q1563433",
+        "v": "84.629",
+        "unit": "Q12129",
+        "hip": "HIP 46471"
+      }
+    ]
+  ],
+  "Itonda": [
+    "Q1563263",
+    {
+      "en": "Itonda",
+      "es": "HD 208487",
+      "fr": "HD 208487"
+    },
+    [
+      {
+        "lo": "44.8447",
+        "hi": "44.9673",
+        "star": "Q1563263",
+        "v": "44.906",
+        "unit": "Q12129",
+        "hip": "HIP 108375"
+      }
+    ]
+  ],
+  "Izar": [
+    "Q13255",
+    {
+      "fr": "Epsilon Bootis",
+      "en": "Epsilon Boötis",
+      "ar": "الإزار",
+      "de": "Epsilon Boötis",
+      "es": "Izar",
+      "ja": "イザール",
+      "pt": "Epsilon Boötis",
+      "ru": "эпсилон Волопаса",
+      "zh": "梗河一"
+    },
+    [
+      {
+        "lo": "195",
+        "hi": "211",
+        "star": "Q13255",
+        "v": "203",
+        "unit": "Q531",
+        "hip": "HIP 72105"
+      }
+    ]
+  ],
+  "Jabbah": [
+    "Q165577",
+    {
+      "de": "Jabbah",
+      "en": "Nu Scorpii",
+      "es": "Nu Scorpii",
+      "fr": "Nu Scorpii",
+      "pt": "Nu Scorpii",
+      "zh": "鍵閉",
+      "ja": "さそり座ニュー星",
+      "ru": "ню Скорпиона",
+      "ar": "إكليل الجبهة"
+    },
+    [
+      {
+        "lo": "326",
+        "hi": "424",
+        "star": "Q165577",
+        "v": "375",
+        "unit": "Q12129",
+        "hip": "HIP 79374"
+      }
+    ]
+  ],
+  "Jishui": [
+    "Q5174964",
+    {
+      "en": "Omicron Geminorum",
+      "pt": "Omicron Geminorum",
+      "es": "Ómicron Geminorum",
+      "ru": "омикрон Близнецов",
+      "zh": "北河增二",
+      "fr": "Omicron Geminorum",
+      "de": "Omicron Geminorum",
+      "ja": "ふたご座オミクロン星"
+    },
+    [
+      {
+        "lo": "51.3851",
+        "hi": "52.0609",
+        "star": "Q5174964",
+        "v": "51.723",
+        "unit": "Q12129",
+        "hip": "HIP 37265"
+      }
+    ]
+  ],
+  "Kaffaljidhma": [
+    "Q15819",
+    {
+      "fr": "Gamma Ceti",
+      "en": "Gamma Ceti",
+      "de": "Kaffaljidhm",
+      "ar": "الكف الجذماء",
+      "es": "Kaffaljidhma",
+      "pt": "Gamma Ceti",
+      "zh": "鯨魚座γ",
+      "ru": "гамма Кита",
+      "ja": "くじら座ガンマ星"
+    },
+    []
+  ],
+  "Kalausi": [
+    "Q260362",
+    {
+      "en": "Kalausi",
+      "es": "HD 83443",
+      "fr": "HD 83443"
+    },
+    [
+      {
+        "lo": "40.8245",
+        "hi": "40.8775",
+        "star": "Q260362",
+        "v": "40.851",
+        "unit": "Q12129",
+        "hip": "HIP 47202"
+      }
+    ]
+  ],
+  "Kamuy": [
+    "Q18643707",
+    {},
+    [
+      {
+        "lo": "135.0976",
+        "hi": "135.6584",
+        "star": "Q18643707",
+        "v": "135.378",
+        "unit": "Q12129",
+        "hip": "HIP 79219"
+      }
+    ]
+  ],
+  "Kang": [
+    "Q1082809",
+    {
+      "pt": "Kappa Virginis",
+      "en": "Kappa Virginis",
+      "zh": "亢宿一",
+      "ru": "каппа Девы",
+      "fr": "Kappa Virginis",
+      "de": "Kappa Virginis",
+      "ja": "おとめ座カッパ星",
+      "es": "Kappa Virginis"
+    },
+    [
+      {
+        "lo": "85.0876",
+        "hi": "87.5078",
+        "star": "Q1082809",
+        "v": "86.2977",
+        "unit": "Q12129",
+        "hip": "HIP 69427"
+      }
+    ]
+  ],
+  "Karaka": [
+    "Q22086881",
+    {
+      "en": "Karaka",
+      "fr": "Karaka"
+    },
+    [
+      {
+        "lo": "40.6029",
+        "hi": "40.6451",
+        "star": "Q22086881",
+        "v": "40.624",
+        "unit": "Q12129",
+        "hip": "HIP 76351"
+      }
+    ]
+  ],
+  "Kaus Australis": [
+    "Q14034",
+    {
+      "en": "Epsilon Sagittarii",
+      "fr": "Epsilon Sagittarii",
+      "de": "Epsilon Sagittarii",
+      "es": "Kaus Australis",
+      "ru": "Каус Аустралис",
+      "zh": "箕宿三",
+      "pt": "Epsilon Sagittarii",
+      "hi": "ऍप्सिलन सैजिटेरियाइ तारा",
+      "ar": "القوس الجنوبي",
+      "ja": "カウス・アウストラリス"
+    },
+    []
+  ],
+  "Kaus Borealis": [
+    "Q14040",
+    {
+      "en": "Lambda Sagittarii",
+      "fr": "Lambda Sagittarii",
+      "de": "Lambda Sagittarii",
+      "es": "Kaus Borealis",
+      "pt": "Lambda Sagittarii",
+      "ar": "القوس الشمالي",
+      "zh": "斗宿二",
+      "ja": "カウス・ボレアリス",
+      "ru": "лямбда Стрельца"
+    },
+    [
+      {
+        "lo": "23.1838",
+        "hi": "23.4148",
+        "star": "Q14040",
+        "v": "23.2993",
+        "unit": "Q12129",
+        "hip": "HIP 90496"
+      }
+    ]
+  ],
+  "Kaus Media": [
+    "Q14038",
+    {
+      "en": "Delta Sagittarii",
+      "fr": "Delta Sagittarii",
+      "de": "Delta Sagittarii",
+      "es": "Kaus Medius",
+      "pt": "Delta Sagittarii",
+      "ja": "カウス・メディア",
+      "ar": "وسط القوس",
+      "zh": "箕宿二",
+      "ru": "дельта Стрельца"
+    },
+    [
+      {
+        "lo": "119.6589",
+        "hi": "135.2211",
+        "star": "Q14038",
+        "v": "127.44",
+        "unit": "Q12129",
+        "hip": "HIP 89931"
+      }
+    ]
+  ],
+  "Kaveh": [
+    "Q844949",
+    {
+      "en": "HD 175541",
+      "es": "HD 175541",
+      "fr": "HD 175541",
+      "ja": "グリーゼ736"
+    },
+    [
+      {
+        "lo": "130.3339",
+        "hi": "131.2061",
+        "star": "Q844949",
+        "v": "130.77",
+        "unit": "Q12129",
+        "hip": "HIP 92895"
+      }
+    ]
+  ],
+  "Keid": [
+    "Q1052822",
+    {
+      "pt": "40 Eridani",
+      "fr": "40 Eridani A",
+      "ru": "40 Эридана A",
+      "es": "40 Eridani",
+      "en": "40 Eridani A",
+      "de": "Keid",
+      "ja": "エリダヌス座40番星",
+      "ar": "القيض",
+      "zh": "波江座40"
+    },
+    [
+      {
+        "lo": "5.0068",
+        "hi": "5.0128",
+        "star": "Q1052822",
+        "v": "5.0098",
+        "unit": "Q12129",
+        "hip": "HIP 19849"
+      }
+    ]
+  ],
+  "Khambalia": [
+    "Q968611",
+    {
+      "es": "Lambda Virginis",
+      "en": "Lambda Virginis",
+      "pt": "Lambda Virginis",
+      "zh": "亢宿四",
+      "ru": "лямбда Девы",
+      "fr": "Lambda Virginis",
+      "de": "Lambda Virginis",
+      "ja": "カンバリア"
+    },
+    [
+      {
+        "lo": "53.6255",
+        "hi": "54.9251",
+        "star": "Q968611",
+        "v": "54.2753",
+        "unit": "Q12129",
+        "hip": "HIP 69974"
+      }
+    ]
+  ],
+  "Kitalpha": [
+    "Q15711",
+    {
+      "en": "Alpha Equulei",
+      "fr": "Alpha Equulei",
+      "de": "Kitalpha",
+      "ar": "قطعة الفرس",
+      "es": "Kitalpha",
+      "ja": "キタルファ",
+      "pt": "Alpha Equulei",
+      "zh": "虚宿二",
+      "ru": "альфа Малого Коня",
+      "hi": "ऐल्फ़ा इक्वूलिआइ तारा"
+    },
+    [
+      {
+        "lo": "57.3238",
+        "hi": "58.9654",
+        "star": "Q15711",
+        "v": "58.1446",
+        "unit": "Q12129",
+        "hip": "HIP 104987"
+      }
+    ]
+  ],
+  "Kochab": [
+    "Q14059",
+    {
+      "fr": "Beta Ursae Minoris",
+      "en": "Beta Ursae Minoris",
+      "de": "Kochab",
+      "ar": "أنور الفرقدين",
+      "es": "Kochab",
+      "hi": "बेटा ध्रुवमत्स्य तारा",
+      "ja": "コカブ",
+      "ru": "Кохаб",
+      "zh": "北極二",
+      "pt": "Beta Ursae Minoris"
+    },
+    [
+      {
+        "lo": "39.94",
+        "hi": "40.34",
+        "star": "Q14059",
+        "v": "40.14",
+        "unit": "Q12129",
+        "hip": "HIP 72607"
+      }
+    ]
+  ],
+  "Koeia": [
+    "Q3124864",
+    {
+      "en": "Koeia",
+      "ja": "HIP 12961"
+    },
+    [
+      {
+        "lo": "23.4154",
+        "hi": "23.4308",
+        "star": "Q3124864",
+        "v": "23.4231",
+        "unit": "Q12129",
+        "hip": "HIP 12961"
+      }
+    ]
+  ],
+  "Kornephoros": [
+    "Q13337",
+    {
+      "fr": "Beta Herculis",
+      "en": "Beta Herculis",
+      "de": "Beta Herculis",
+      "es": "Kornephoros",
+      "ja": "コルネフォロス",
+      "pt": "Beta Herculis",
+      "ru": "бета Геркулеса",
+      "zh": "天市右垣一",
+      "ar": "بيتا الجاثي"
+    },
+    [
+      {
+        "lo": "43.4116",
+        "hi": "47.488",
+        "star": "Q13337",
+        "v": "45.4498",
+        "unit": "Q12129",
+        "hip": "HIP 80816"
+      }
+    ]
+  ],
+  "Kraz": [
+    "Q15697",
+    {
+      "fr": "Beta Corvi",
+      "de": "Beta Corvi",
+      "en": "Beta Corvi",
+      "es": "Kraz",
+      "ja": "クラズ",
+      "pt": "Beta Corvi",
+      "ru": "бета Ворона",
+      "zh": "軫宿四"
+    },
+    [
+      {
+        "lo": "44.9626",
+        "hi": "45.9262",
+        "star": "Q15697",
+        "v": "45.4444",
+        "unit": "Q12129",
+        "hip": "HIP 61359"
+      }
+    ]
+  ],
+  "Kurhah": [
+    "Q1758998",
+    {
+      "pt": "Xi Cephei",
+      "de": "Alkurah",
+      "es": "Alkurhah",
+      "en": "Xi Cephei",
+      "ar": "القرحة",
+      "zh": "天鉤六",
+      "fr": "Xi Cephei",
+      "ja": "ケフェウス座クシー星",
+      "ru": "17 Цефея"
+    },
+    []
+  ],
+  "La Superba": [
+    "Q785840",
+    {
+      "de": "La Superba",
+      "en": "La Superba",
+      "es": "La Superba",
+      "fr": "La Superba",
+      "ja": "ラスペルバ",
+      "pt": "Y Canum Venaticorum",
+      "ru": "Y Гончих Псов",
+      "zh": "獵犬座Y"
+    },
+    [
+      {
+        "lo": "293.5496",
+        "hi": "327.1444",
+        "star": "Q785840",
+        "v": "310.347",
+        "unit": "Q12129",
+        "hip": "HIP 62223"
+      }
+    ]
+  ],
+  "Larawag": [
+    "Q14249",
+    {
+      "fr": "Epsilon Scorpii",
+      "en": "Epsilon Scorpii",
+      "de": "Epsilon Scorpii",
+      "es": "Wei",
+      "pt": "Epsilon Scorpii",
+      "hi": "ऍप्सिलन स्कोर्पाए तारा",
+      "zh": "尾宿二",
+      "ja": "ウェイ",
+      "ru": "эпсилон Скорпиона"
+    },
+    [
+      {
+        "lo": "23.6974",
+        "hi": "25.167",
+        "star": "Q14249",
+        "v": "24.4322",
+        "unit": "Q12129",
+        "hip": "HIP 82396"
+      }
+    ]
+  ],
+  "Lesath": [
+    "Q431136",
+    {
+      "de": "Lesath",
+      "ar": "اللسعة",
+      "en": "Upsilon Scorpii",
+      "es": "Lesath",
+      "fr": "Upsilon Scorpii",
+      "ja": "レサト",
+      "pt": "Lesath",
+      "zh": "尾宿九",
+      "ru": "ипсилон Скорпиона"
+    },
+    []
+  ],
+  "Libertas": [
+    "Q1509518",
+    {
+      "pt": "Xi Aquilae",
+      "de": "Xi Aquilae",
+      "ja": "リベルタス",
+      "fr": "Xi Aquilae",
+      "ru": "кси Орла",
+      "en": "Xi Aquilae",
+      "es": "Xi Aquilae",
+      "zh": "河鼓增八"
+    },
+    [
+      {
+        "lo": "56.7552",
+        "hi": "57.4108",
+        "star": "Q1509518",
+        "v": "57.083",
+        "unit": "Q12129",
+        "hip": "HIP 97938"
+      }
+    ]
+  ],
+  "Liesma": [
+    "Q1519496",
+    {
+      "ru": "HD 118203",
+      "en": "HD 118203",
+      "es": "HD 118203",
+      "fr": "HD 118203"
+    },
+    [
+      {
+        "lo": "91.8925",
+        "hi": "92.1975",
+        "star": "Q1519496",
+        "v": "92.045",
+        "unit": "Q12129",
+        "hip": "HIP 66192"
+      }
+    ]
+  ],
+  "Lilii Borea": [
+    "Q2718994",
+    {
+      "en": "39 Arietis",
+      "es": "39 Arietis",
+      "zh": "胃宿二",
+      "fr": "39 Arietis",
+      "de": "Lilii Borea",
+      "ja": "おひつじ座39番星",
+      "pt": "39 Arietis",
+      "ru": "39 Овна"
+    },
+    [
+      {
+        "lo": "52.1757",
+        "hi": "52.8719",
+        "star": "Q2718994",
+        "v": "52.5238",
+        "unit": "Q12129",
+        "hip": "HIP 13061"
+      }
+    ]
+  ],
+  "Lionrock": [
+    "Q4039898",
+    {
+      "en": "Lionrock",
+      "ar": "Lionrock"
+    },
+    [
+      {
+        "lo": "111.1563",
+        "hi": "111.9377",
+        "star": "Q4039898",
+        "v": "111.547",
+        "unit": "Q12129",
+        "hip": "HIP 110813"
+      }
+    ]
+  ],
+  "Lucilinburhuc": [
+    "Q1077243",
+    {
+      "de": "Lucilinburhuc",
+      "en": "HD 45350",
+      "fr": "Lucilinburhuc",
+      "ru": "HD 45350",
+      "es": "HD 45350"
+    },
+    [
+      {
+        "lo": "46.9051",
+        "hi": "47.0309",
+        "star": "Q1077243",
+        "v": "46.968",
+        "unit": "Q12129",
+        "hip": "HIP 30860"
+      }
+    ]
+  ],
+  "Lusitânia": [
+    "Q1536404",
+    {
+      "en": "HD 45652",
+      "es": "HD 45652",
+      "fr": "HD 45652",
+      "ja": "HD 45652"
+    },
+    [
+      {
+        "lo": "34.8793",
+        "hi": "34.9347",
+        "star": "Q1536404",
+        "v": "34.907",
+        "unit": "Q12129",
+        "hip": "HIP 30905"
+      }
+    ]
+  ],
+  "Maasym": [
+    "Q1536950",
+    {
+      "de": "Lambda Herculis",
+      "ar": "المعصم",
+      "en": "Lambda Herculis",
+      "es": "Maasym",
+      "pt": "Lambda Herculis",
+      "zh": "武仙座λ",
+      "fr": "Lambda Herculis",
+      "ja": "マシム",
+      "ru": "лямбда Геркулеса"
+    },
+    [
+      {
+        "lo": "119.2262",
+        "hi": "121.9038",
+        "star": "Q1536950",
+        "v": "120.565",
+        "unit": "Q12129",
+        "hip": "HIP 85693"
+      }
+    ]
+  ],
+  "Macondo": [
+    "Q1514419",
+    {},
+    [
+      {
+        "lo": "28.4678",
+        "hi": "28.5022",
+        "star": "Q1514419",
+        "v": "28.485",
+        "unit": "Q12129",
+        "hip": "HIP 52521"
+      }
+    ]
+  ],
+  "Mago": [
+    "Q2510077",
+    {},
+    [
+      {
+        "lo": "121.4203",
+        "hi": "121.9117",
+        "star": "Q2510077",
+        "v": "121.666",
+        "unit": "Q12129",
+        "hip": "HIP 24003"
+      }
+    ]
+  ],
+  "Mahasim": [
+    "Q13227",
+    {
+      "fr": "Theta Aurigae",
+      "en": "Theta Aurigae",
+      "es": "Theta Aurigae",
+      "de": "Theta Aurigae",
+      "ru": "тета Возничего",
+      "zh": "五车四",
+      "pt": "Theta Aurigae",
+      "ja": "ぎょしゃ座シータ星"
+    },
+    []
+  ],
+  "Mahsati": [
+    "Q4039861",
+    {
+      "en": "Mahsati",
+      "de": "Mahsati",
+      "fr": "Mahsati"
+    },
+    [
+      {
+        "lo": "163.9384",
+        "hi": "165.0096",
+        "star": "Q4039861",
+        "v": "164.474",
+        "unit": "Q12129",
+        "hip": "HIP 82651"
+      }
+    ]
+  ],
+  "Maia": [
+    "Q13434",
+    {
+      "fr": "Maïa",
+      "en": "Maia",
+      "de": "Maia",
+      "es": "Maia",
+      "ru": "Майя",
+      "ar": "مايا",
+      "ja": "マイア",
+      "pt": "Maia",
+      "zh": "昴宿四",
+      "hi": "अभ्रयंती तारा"
+    },
+    [
+      {
+        "lo": "97.9078",
+        "hi": "113.1072",
+        "star": "Q13434",
+        "v": "105.5075",
+        "unit": "Q12129",
+        "hip": "HIP 17573"
+      }
+    ]
+  ],
+  "Markab": [
+    "Q14262",
+    {
+      "de": "Markab",
+      "fr": "Markab",
+      "ar": "منكب الفرس",
+      "es": "Markab",
+      "hi": "अल्फ़ा पॅगासाई तारा",
+      "ja": "マルカブ",
+      "pt": "Markab",
+      "ru": "Маркаб",
+      "zh": "室宿一",
+      "en": "Alpha Pegasi"
+    },
+    [
+      {
+        "star": "Q14262",
+        "v": "140",
+        "unit": "Q531",
+        "hip": "HIP 113963"
+      }
+    ]
+  ],
+  "Markeb": [
+    "Q14259",
+    {
+      "de": "Kappa Velorum",
+      "fr": "Kappa Velorum",
+      "en": "Kappa Velorum",
+      "es": "Kappa Velorum",
+      "hi": "कापा वलोरम तारा",
+      "ja": "マルケブ",
+      "pt": "Kappa Velorum",
+      "zh": "天社五",
+      "ru": "каппа Парусов"
+    },
+    [
+      {
+        "lo": "166",
+        "hi": "184",
+        "star": "Q14259",
+        "v": "175",
+        "unit": "Q12129",
+        "hip": "HIP 45941"
+      }
+    ]
+  ],
+  "Marsic": [
+    "Q1851733",
+    {
+      "es": "Kappa Herculis A",
+      "de": "Kappa Herculis A",
+      "en": "Kappa Herculis A",
+      "fr": "Kappa Herculis A",
+      "pt": "Kappa Herculis A",
+      "ja": "ヘルクレス座カッパ星A"
+    },
+    [
+      {
+        "lo": "119.4106",
+        "hi": "122.0994",
+        "star": "Q1851733",
+        "v": "120.755",
+        "unit": "Q12129",
+        "hip": "HIP 79043"
+      }
+    ]
+  ],
+  "Matar": [
+    "Q1417104",
+    {
+      "pt": "Eta Pegasi",
+      "fr": "Eta Pegasi",
+      "es": "Matar",
+      "en": "Eta Pegasi",
+      "de": "Matar",
+      "ja": "ペガスス座イータ星",
+      "ar": "سعد المطر",
+      "zh": "离宫四",
+      "ru": "эта Пегаса"
+    },
+    [
+      {
+        "lo": "57.5811",
+        "hi": "62.6769",
+        "star": "Q1417104",
+        "v": "60.129",
+        "unit": "Q12129",
+        "hip": "HIP 112158"
+      }
+    ]
+  ],
+  "Mebsuta": [
+    "Q1416569",
+    {
+      "pt": "Epsilon Geminorum",
+      "fr": "Epsilon Geminorum",
+      "es": "Mebsuta",
+      "en": "Epsilon Geminorum",
+      "de": "Mebsuta",
+      "zh": "井宿五",
+      "ja": "メブスタ",
+      "ru": "эпсилон Близнецов",
+      "ar": "مبسوطة"
+    },
+    []
+  ],
+  "Megrez": [
+    "Q850779",
+    {
+      "hi": "अत्रि तारा",
+      "pt": "Delta Ursae Majoris",
+      "ru": "Мегрец",
+      "fr": "Delta Ursae Majoris",
+      "en": "Megrez",
+      "es": "Megrez",
+      "de": "Megrez",
+      "ja": "メグレズ",
+      "ar": "Delta Ursae Majoris",
+      "zh": "天權"
+    },
+    [
+      {
+        "lo": "24.6772",
+        "hi": "24.9162",
+        "star": "Q850779",
+        "v": "24.7967",
+        "unit": "Q12129",
+        "hip": "HIP 59774"
+      }
+    ]
+  ],
+  "Meissa": [
+    "Q14219",
+    {
+      "fr": "Meissa",
+      "en": "Meissa",
+      "de": "Heka",
+      "ar": "الميسان",
+      "es": "Meissa",
+      "ja": "メイサ",
+      "pt": "Lambda Orionis",
+      "ru": "лямбда Ориона",
+      "zh": "獵戶座λ",
+      "hi": "मृगशीर्ष तारा"
+    },
+    [
+      {
+        "star": "Q14219",
+        "v": "320",
+        "unit": "Q12129",
+        "hip": "HIP 26207"
+      }
+    ]
+  ],
+  "Mekbuda": [
+    "Q502119",
+    {
+      "pt": "Zeta Geminorum",
+      "ru": "Мекбуда",
+      "fr": "Zeta Geminorum",
+      "es": "Mekbuda",
+      "en": "Zeta Geminorum",
+      "de": "Mekbuda",
+      "zh": "井宿七",
+      "ja": "ふたご座ゼータ星",
+      "ar": "مقبوضة"
+    },
+    [
+      {
+        "lo": "302.3702",
+        "hi": "348.4798",
+        "star": "Q502119",
+        "v": "325.425",
+        "unit": "Q12129",
+        "hip": "HIP 34088"
+      }
+    ]
+  ],
+  "Meleph": [
+    "Q1193008",
+    {
+      "pt": "Epsilon Cancri A",
+      "ru": "Эпсилон Рака A",
+      "en": "Epsilon Cancri A",
+      "fr": "Epsilon Cancri A",
+      "de": "Epsilon Cancri A",
+      "es": "Epsilon Cancri A"
+    },
+    [
+      {
+        "lo": "186.1168",
+        "hi": "191.6908",
+        "star": "Q1193008",
+        "v": "188.9038",
+        "unit": "Q12129",
+        "hip": "HIP 42556"
+      }
+    ]
+  ],
+  "Menkalinan": [
+    "Q13219",
+    {
+      "fr": "Beta Aurigae",
+      "en": "Beta Aurigae",
+      "de": "Menkalinan",
+      "es": "Menkalinan",
+      "ja": "メンカリナン",
+      "pt": "Beta Aurigae",
+      "ru": "бета Возничего",
+      "zh": "五车三",
+      "ar": "منكب ذي العنان"
+    },
+    []
+  ],
+  "Menkar": [
+    "Q13173",
+    {
+      "en": "Alpha Ceti",
+      "fr": "Alpha Ceti",
+      "de": "Menkar",
+      "es": "Menkar",
+      "zh": "天囷一",
+      "pt": "Alpha Ceti",
+      "ja": "メンカル",
+      "ru": "Менкар",
+      "hi": "अल्फ़ा सॅटाए तारा",
+      "ar": "منخر قيطس"
+    },
+    [
+      {
+        "lo": "241",
+        "hi": "257",
+        "star": "Q13173",
+        "v": "249",
+        "unit": "Q531",
+        "hip": "HIP 14135"
+      }
+    ]
+  ],
+  "Menkent": [
+    "Q14225",
+    {
+      "fr": "Theta Centauri",
+      "en": "Menkent",
+      "de": "Menkent",
+      "es": "Menkent",
+      "hi": "थेटा सॅन्टौरी तारा",
+      "ja": "メンケント",
+      "pt": "Theta Centauri",
+      "ru": "Менкент",
+      "zh": "庫樓三",
+      "ar": "منكب قنطورس"
+    },
+    [
+      {
+        "lo": "17.96",
+        "hi": "18.1",
+        "star": "Q14225",
+        "v": "18.03",
+        "unit": "Q12129",
+        "hip": "HIP 68933"
+      }
+    ]
+  ],
+  "Menkib": [
+    "Q1194275",
+    {
+      "pt": "Xi Persei",
+      "de": "Xi Persei",
+      "ja": "ペルセウス座クシー星",
+      "fr": "Xi Persei",
+      "es": "Menchib",
+      "en": "Xi Persei",
+      "zh": "卷舌三",
+      "ar": "منكب حامل رأس الغول",
+      "ru": "кси Персея"
+    },
+    [
+      {
+        "lo": "429",
+        "hi": "543",
+        "star": "Q1194275",
+        "v": "486",
+        "unit": "Q12129",
+        "hip": "HIP 18614"
+      }
+    ]
+  ],
+  "Merak": [
+    "Q13096",
+    {
+      "fr": "Beta Ursae Majoris",
+      "en": "Merak",
+      "de": "Merak",
+      "es": "Merak",
+      "ar": "المراق",
+      "hi": "पुलह तारा",
+      "ja": "メラク",
+      "pt": "Beta Ursae Majoris",
+      "ru": "Мерак",
+      "zh": "天璇"
+    },
+    [
+      {
+        "lo": "25.1475",
+        "hi": "26.6619",
+        "star": "Q13096",
+        "v": "25.9047",
+        "unit": "Q12129",
+        "hip": "HIP 53910"
+      }
+    ]
+  ],
+  "Merga": [
+    "Q228635",
+    {
+      "en": "38 Boötis",
+      "zh": "玄戈增二",
+      "pt": "38 Bootis",
+      "de": "38 Bootis",
+      "es": "Merga",
+      "fr": "38 Bootis",
+      "ja": "うしかい座38番星",
+      "ru": "38 Волопаса"
+    },
+    [
+      {
+        "lo": "47.9351",
+        "hi": "48.0969",
+        "star": "Q228635",
+        "v": "48.016",
+        "unit": "Q12129",
+        "hip": "HIP 72487"
+      }
+    ]
+  ],
+  "Meridiana": [
+    "Q972979",
+    {
+      "es": "Alfecca Meridiana",
+      "de": "Alpha Coronae Australis",
+      "en": "Alpha Coronae Australis",
+      "fr": "Alpha Coronae Australis",
+      "ja": "メリディアナ",
+      "pt": "Alpha Coronae Australis",
+      "zh": "南冕座α",
+      "ru": "альфа Южной Короны",
+      "ar": "Alpha Coronae Australis"
+    },
+    [
+      {
+        "lo": "36.4303",
+        "hi": "37.4021",
+        "star": "Q972979",
+        "v": "36.9162",
+        "unit": "Q12129",
+        "hip": "HIP 94114"
+      }
+    ]
+  ],
+  "Merope": [
+    "Q13436",
+    {
+      "fr": "Mérope",
+      "en": "Merope",
+      "de": "Merope",
+      "es": "Merope",
+      "ru": "Меропа",
+      "ar": "مروب",
+      "zh": "昴宿五",
+      "ja": "メローペ",
+      "pt": "Mérope",
+      "hi": "मेघयंती तारा"
+    },
+    [
+      {
+        "lo": "100.7476",
+        "hi": "110.2652",
+        "star": "Q13436",
+        "v": "105.5064",
+        "unit": "Q12129",
+        "hip": "HIP 17608"
+      }
+    ]
+  ],
+  "Mesarthim": [
+    "Q970572",
+    {
+      "de": "Mesarthim",
+      "en": "Gamma Arietis",
+      "es": "Mesarthim",
+      "fr": "Mesarthim",
+      "pt": "Gamma1 Arietis",
+      "ru": "гамма Овна",
+      "zh": "娄宿二",
+      "ar": "أخفى الشرطين",
+      "ja": "おひつじ座ガンマ星"
+    },
+    []
+  ],
+  "Miaplacidus": [
+    "Q13174",
+    {
+      "en": "Beta Carinae",
+      "fr": "Beta Carinae",
+      "de": "Miaplacidus",
+      "es": "Miaplacidus",
+      "hi": "बीटा कराइनी तारा",
+      "ja": "ミアプラキドゥス",
+      "pt": "Beta Carinae",
+      "ru": "бета Киля",
+      "zh": "南船五",
+      "ar": "المياه الساكنة"
+    },
+    [
+      {
+        "lo": "112.8",
+        "hi": "113.6",
+        "star": "Q13174",
+        "v": "113.2",
+        "unit": "Q531",
+        "hip": "HIP 45238"
+      }
+    ]
+  ],
+  "Mimosa": [
+    "Q13105",
+    {
+      "en": "Mimosa",
+      "fr": "Beta Crucis",
+      "de": "Becrux",
+      "es": "Becrux",
+      "hi": "त्रिशंकु शिर तारा",
+      "ja": "ミモザ",
+      "pt": "Becrux",
+      "ru": "Бекрукс",
+      "zh": "十字架三",
+      "ar": "ميموزا"
+    },
+    [
+      {
+        "lo": "78",
+        "hi": "92",
+        "star": "Q13105",
+        "v": "85",
+        "unit": "Q12129",
+        "hip": "HIP 62434"
+      }
+    ]
+  ],
+  "Minchir": [
+    "Q1028837",
+    {
+      "pt": "Sigma Hydrae",
+      "de": "Sigma Hydrae",
+      "fr": "Sigma Hydrae",
+      "es": "Al Minliar al Shuja",
+      "en": "Sigma Hydrae",
+      "zh": "柳宿二",
+      "ja": "うみへび座シグマ星",
+      "ru": "сигма Гидры"
+    },
+    [
+      {
+        "lo": "106.5837",
+        "hi": "126.1151",
+        "star": "Q1028837",
+        "v": "116.3494",
+        "unit": "Q12129",
+        "hip": "HIP 42402"
+      }
+    ]
+  ],
+  "Minelauva": [
+    "Q14200",
+    {
+      "fr": "Delta Virginis",
+      "en": "Delta Virginis",
+      "de": "Delta Virginis",
+      "es": "Minelava",
+      "pt": "Delta Virginis",
+      "ar": "العواء",
+      "zh": "東次相",
+      "ja": "ミネラウバ",
+      "ru": "дельта Девы"
+    },
+    [
+      {
+        "lo": "56.6204",
+        "hi": "58.2792",
+        "star": "Q14200",
+        "v": "57.4498",
+        "unit": "Q12129",
+        "hip": "HIP 63090"
+      }
+    ]
+  ],
+  "Mintaka": [
+    "Q680341",
+    {
+      "ar": "المنطقة",
+      "ja": "ミンタカ",
+      "pt": "Delta Orionis",
+      "ru": "Минтака",
+      "zh": "參宿三",
+      "th": "มินตากา",
+      "fr": "Delta Orionis",
+      "en": "Mintaka"
+    },
+    []
+  ],
+  "Mira": [
+    "Q12965",
+    {
+      "fr": "Mira",
+      "en": "Mira",
+      "ar": "أعجوبة قيطس",
+      "de": "Mira",
+      "es": "Mira",
+      "ja": "ミラ",
+      "pt": "Mira",
+      "ru": "Мира",
+      "th": "ดาวไมรา",
+      "zh": "蒭藁增二"
+    },
+    [
+      {
+        "lo": "82",
+        "hi": "102",
+        "star": "Q12965",
+        "v": "92",
+        "unit": "Q12129",
+        "hip": "HIP 10826"
+      }
+    ]
+  ],
+  "Mirach": [
+    "Q13043",
+    {
+      "fr": "Mirach",
+      "en": "Beta Andromedae",
+      "de": "Mirach",
+      "es": "Mirach",
+      "ru": "Мирах",
+      "zh": "奎宿九",
+      "pt": "Beta Andromedae",
+      "hi": "बेटा ऐन्ड्रौमिडे तारा",
+      "ja": "ミラク",
+      "ar": "جنب المرأة المسلسلة"
+    },
+    [
+      {
+        "lo": "190",
+        "hi": "208",
+        "star": "Q13043",
+        "v": "199",
+        "unit": "Q531",
+        "hip": "HIP 5447"
+      }
+    ]
+  ],
+  "Miram": [
+    "Q1434398",
+    {
+      "pt": "Eta Persei",
+      "fr": "Eta Persei",
+      "en": "Eta Persei",
+      "es": "Miram",
+      "de": "Miram",
+      "ja": "ペルセウス座イータ星",
+      "zh": "天船一",
+      "ru": "эта Персея"
+    },
+    [
+      {
+        "lo": "216.5869",
+        "hi": "258.9129",
+        "star": "Q1434398",
+        "v": "237.7499",
+        "unit": "Q12129",
+        "hip": "HIP 13268"
+      }
+    ]
+  ],
+  "Mirfak": [
+    "Q13790",
+    {
+      "de": "Mirfak",
+      "fr": "Mirfak",
+      "en": "Alpha Persei",
+      "es": "Mirfak",
+      "ru": "Мирфак",
+      "zh": "天船三",
+      "ar": "المرفق",
+      "pt": "Alpha Persei",
+      "hi": "अल्फ़ा परसई तारा",
+      "ja": "ペルセウス座アルファ星"
+    },
+    [
+      {
+        "lo": "152",
+        "hi": "160",
+        "star": "Q13790",
+        "v": "156",
+        "unit": "Q12129",
+        "hip": "HIP 15863"
+      }
+    ]
+  ],
+  "Mirzam": [
+    "Q13415",
+    {
+      "fr": "Beta Canis Majoris",
+      "en": "Beta Canis Majoris",
+      "de": "Murzim",
+      "es": "Murzim",
+      "ru": "Мирцам",
+      "zh": "軍市一",
+      "pt": "Beta Canis Majoris",
+      "hi": "बेटा महाश्वान तारा",
+      "ja": "ミルザム",
+      "ar": "مرزم العبور"
+    },
+    [
+      {
+        "lo": "146",
+        "hi": "156",
+        "star": "Q13415",
+        "v": "151",
+        "unit": "Q12129",
+        "hip": "HIP 30324"
+      }
+    ]
+  ],
+  "Misam": [
+    "Q1758874",
+    {
+      "pt": "Kappa Persei",
+      "de": "Misam",
+      "ja": "ペルセウス座カッパ星",
+      "fr": "Kappa Persei",
+      "es": "Kappa Persei",
+      "en": "Kappa Persei",
+      "zh": "大陵四",
+      "ru": "каппа Персея"
+    },
+    [
+      {
+        "lo": "34.6134",
+        "hi": "34.9968",
+        "star": "Q1758874",
+        "v": "34.8051",
+        "unit": "Q12129",
+        "hip": "HIP 14668"
+      }
+    ]
+  ],
+  "Mizar": [
+    "Q66477109",
+    {
+      "ar": "المئزر",
+      "ru": "Мицар",
+      "pt": "Zeta Ursae Majoris",
+      "ja": "ミザール",
+      "fr": "Mizar",
+      "zh": "開陽",
+      "hi": "वशिष्ठ और अरुंधती तारे"
+    },
+    []
+  ],
+  "Mönch": [
+    "Q1460292",
+    {
+      "ru": "HD 130322",
+      "en": "HD 130322",
+      "es": "HD 130322",
+      "fr": "HD 130322",
+      "ja": "メンヒ"
+    },
+    [
+      {
+        "lo": "31.8863",
+        "hi": "31.9397",
+        "star": "Q1460292",
+        "v": "31.913",
+        "unit": "Q12129",
+        "hip": "HIP 72339"
+      }
+    ]
+  ],
+  "Mothallah": [
+    "Q1302050",
+    {
+      "de": "Alpha Trianguli",
+      "en": "Alpha Trianguli",
+      "es": "Metallah",
+      "fr": "Alpha Trianguli",
+      "pt": "Alpha Trianguli",
+      "zh": "婁宿增六",
+      "ru": "альфа Треугольника",
+      "ja": "さんかく座アルファ星"
+    },
+    [
+      {
+        "lo": "19.2703",
+        "hi": "19.6925",
+        "star": "Q1302050",
+        "v": "19.4814",
+        "unit": "Q12129",
+        "hip": "HIP 8796"
+      }
+    ]
+  ],
+  "Mouhoun": [
+    "Q4039915",
+    {
+      "en": "Mouhoun"
+    },
+    [
+      {
+        "lo": "131.3298",
+        "hi": "131.9502",
+        "star": "Q4039915",
+        "v": "131.64",
+        "unit": "Q12129",
+        "hip": "HIP 22491"
+      }
+    ]
+  ],
+  "Muliphein": [
+    "Q617675",
+    {
+      "de": "Gamma Canis Majoris",
+      "en": "Gamma Canis Majoris",
+      "es": "Muliphein",
+      "fr": "Gamma Canis Majoris",
+      "ja": "ムリフェイン",
+      "pt": "Gamma Canis Majoris",
+      "ru": "гамма Большого Пса",
+      "zh": "天狼增四",
+      "ar": "محلفين"
+    },
+    [
+      {
+        "lo": "92.5434",
+        "hi": "99.491",
+        "star": "Q617675",
+        "v": "96.0172",
+        "unit": "Q12129",
+        "hip": "HIP 34045"
+      }
+    ]
+  ],
+  "Muphrid": [
+    "Q14020",
+    {
+      "en": "Eta Boötis",
+      "fr": "Eta Bootis",
+      "de": "Mufrid",
+      "es": "Mufrid",
+      "pt": "Eta Boötis",
+      "ru": "эта Волопаса",
+      "zh": "右攝提一",
+      "ar": "مفرد الرامح",
+      "ja": "うしかい座イータ星"
+    },
+    []
+  ],
+  "Muscida": [
+    "Q956651",
+    {
+      "de": "Muscida",
+      "en": "Omicron Ursae Majoris",
+      "es": "Muscida",
+      "fr": "Omicron Ursae Majoris",
+      "pt": "Omicron Ursae Majoris",
+      "zh": "內階一",
+      "ja": "おおぐま座オミクロン星",
+      "ru": "Омикрон Большой Медведицы"
+    },
+    [
+      {
+        "lo": "55.3089",
+        "hi": "56.2143",
+        "star": "Q956651",
+        "v": "55.7616",
+        "unit": "Q12129",
+        "hip": "HIP 41704"
+      }
+    ]
+  ],
+  "Musica": [
+    "Q204485",
+    {
+      "zh": "司非增二",
+      "ru": "18 Дельфина",
+      "de": "Musica",
+      "ja": "いるか座18番星",
+      "es": "18 Delphini",
+      "fr": "Musica",
+      "pt": "18 Delphini",
+      "en": "Música"
+    },
+    [
+      {
+        "lo": "75.6003",
+        "hi": "76.8437",
+        "star": "Q204485",
+        "v": "76.222",
+        "unit": "Q12129",
+        "hip": "HIP 103527"
+      }
+    ]
+  ],
+  "Nahn": [
+    "Q2403461",
+    {
+      "pt": "Xi Cancri",
+      "en": "Xi Cancri",
+      "fr": "Xi Cancri",
+      "de": "Xi Cancri",
+      "ja": "かに座クシー星",
+      "es": "Xi Cancri",
+      "ru": "кси Рака",
+      "zh": "轩辕增廿四"
+    },
+    [
+      {
+        "lo": "119.8088",
+        "hi": "130.0672",
+        "star": "Q2403461",
+        "v": "124.938",
+        "unit": "Q12129",
+        "hip": "HIP 44946"
+      }
+    ]
+  ],
+  "Naos": [
+    "Q13200",
+    {
+      "fr": "Zeta Puppis",
+      "en": "Zeta Puppis",
+      "ar": "سهيل حضار",
+      "de": "Naos",
+      "es": "Naos",
+      "hi": "ज़ेटा पपिस तारा",
+      "ja": "ナオス",
+      "pt": "Zeta Puppis",
+      "ru": "дзета Кормы",
+      "zh": "弧矢增二十二"
+    },
+    []
+  ],
+  "Nashira": [
+    "Q1571085",
+    {
+      "pt": "Gamma Capricorni",
+      "de": "Nashira",
+      "fr": "Gamma Capricorni",
+      "en": "Gamma Capricorni",
+      "es": "Nashira",
+      "ar": "سعد ناشرة",
+      "zh": "壘壁陣三",
+      "ja": "やぎ座ガンマ星",
+      "ru": "гамма Козерога"
+    },
+    [
+      {
+        "lo": "50.4923",
+        "hi": "54.1995",
+        "star": "Q1571085",
+        "v": "52.3459",
+        "unit": "Q12129",
+        "hip": "HIP 106985"
+      }
+    ]
+  ],
+  "Násti": [
+    "Q1521069",
+    {
+      "ru": "HD 68988",
+      "en": "HD 68988",
+      "es": "HD 68988",
+      "fr": "HD 68988"
+    },
+    [
+      {
+        "lo": "60.3064",
+        "hi": "60.4676",
+        "star": "Q1521069",
+        "v": "60.387",
+        "unit": "Q12129",
+        "hip": "HIP 40687"
+      }
+    ]
+  ],
+  "Natasha": [
+    "Q5178792",
+    {
+      "en": "Natasha"
+    },
+    [
+      {
+        "lo": "33.5088",
+        "hi": "33.5432",
+        "star": "Q5178792",
+        "v": "33.526",
+        "unit": "Q12129",
+        "hip": "HIP 48235"
+      }
+    ]
+  ],
+  "Nekkar": [
+    "Q14025",
+    {
+      "en": "Beta Boötis",
+      "fr": "Beta Bootis",
+      "de": "Nekkar",
+      "ar": "البقار",
+      "es": "Nekkar",
+      "pt": "Beta Boötis",
+      "ru": "бета Волопаса",
+      "zh": "七公增五",
+      "ja": "うしかい座ベータ星"
+    },
+    [
+      {
+        "lo": "71.3764",
+        "hi": "72.7366",
+        "star": "Q14025",
+        "v": "72.0565",
+        "unit": "Q12129",
+        "hip": "HIP 73555"
+      }
+    ]
+  ],
+  "Nembus": [
+    "Q242272",
+    {
+      "ru": "51 Андромеды",
+      "fr": "51 Andromedae",
+      "zh": "天大将军三",
+      "ja": "ネンブス",
+      "pt": "51 Andromedae"
+    },
+    [
+      {
+        "lo": "53.3306",
+        "hi": "54.4926",
+        "star": "Q242272",
+        "v": "53.9116",
+        "unit": "Q12129",
+        "hip": "HIP 7607"
+      }
+    ]
+  ],
+  "Nenque": [
+    "Q1367631",
+    {
+      "en": "HD 6434",
+      "es": "HD 6434",
+      "fr": "HD 6434"
+    },
+    [
+      {
+        "lo": "42.2076",
+        "hi": "42.2972",
+        "star": "Q1367631",
+        "v": "42.2524",
+        "unit": "Q12129",
+        "hip": "HIP 5054"
+      }
+    ]
+  ],
+  "Nervia": [
+    "Q1563359",
+    {
+      "en": "Nervia",
+      "de": "Nervia",
+      "fr": "Nervia",
+      "ru": "HD 49674",
+      "es": "HD 49674",
+      "hi": "नेर्विया"
+    },
+    [
+      {
+        "lo": "42.8389",
+        "hi": "42.9191",
+        "star": "Q1563359",
+        "v": "42.879",
+        "unit": "Q12129",
+        "hip": "HIP 32916"
+      }
+    ]
+  ],
+  "Nganurganity": [
+    "Q2715812",
+    {
+      "pt": "Sigma Canis Majoris",
+      "ja": "ウヌルグナイト",
+      "fr": "Sigma Canis Majoris",
+      "en": "Sigma Canis Majoris",
+      "es": "Sigma Canis Majoris",
+      "zh": "大犬座σ",
+      "de": "Sigma Canis Majoris",
+      "ru": "сигма Большого Пса"
+    },
+    []
+  ],
+  "Nihal": [
+    "Q830887",
+    {
+      "ru": "Нихал",
+      "fr": "Beta Leporis",
+      "en": "Beta Leporis",
+      "pt": "Beta Leporis",
+      "de": "Nihal",
+      "ja": "ニハル",
+      "es": "Nihal",
+      "zh": "厕二",
+      "ar": "النهال"
+    },
+    [
+      {
+        "lo": "47.4465",
+        "hi": "48.3863",
+        "star": "Q830887",
+        "v": "47.9164",
+        "unit": "Q12129",
+        "hip": "HIP 25606"
+      }
+    ]
+  ],
+  "Nikawiy": [
+    "Q4039849",
+    {
+      "en": "HD 136418",
+      "ru": "HD 136418"
+    },
+    [
+      {
+        "lo": "104.8003",
+        "hi": "105.1617",
+        "star": "Q4039849",
+        "v": "104.981",
+        "unit": "Q12129",
+        "hip": "HIP 74961"
+      }
+    ]
+  ],
+  "Nosaxa": [
+    "Q2088788",
+    {
+      "en": "Nosaxa"
+    },
+    [
+      {
+        "lo": "90.7213",
+        "hi": "90.9887",
+        "star": "Q2088788",
+        "v": "90.855",
+        "unit": "Q12129",
+        "hip": "HIP 31895"
+      }
+    ]
+  ],
+  "Nunki": [
+    "Q14036",
+    {
+      "en": "Sigma Sagittarii",
+      "fr": "Sigma Sagittarii",
+      "de": "Nunki",
+      "es": "Nunki",
+      "hi": "सिग्मा सैजिटेरियाइ तारा",
+      "ja": "ヌンキ",
+      "pt": "Sigma Sagittarii",
+      "zh": "斗宿四",
+      "ru": "сигма Стрельца"
+    },
+    [
+      {
+        "lo": "69",
+        "hi": "71",
+        "star": "Q14036",
+        "v": "70",
+        "unit": "Q12129",
+        "hip": "HIP 92855"
+      }
+    ]
+  ],
+  "Nusakan": [
+    "Q830861",
+    {
+      "ru": "бета Северной Короны",
+      "fr": "Beta Coronae Borealis",
+      "en": "Beta Coronae Borealis",
+      "pt": "Beta Coronae Borealis",
+      "de": "Beta Coronae Borealis",
+      "es": "Nusakan",
+      "zh": "貫索三",
+      "ja": "かんむり座ベータ星",
+      "ar": "بيتا الاكليل الجنوبي"
+    },
+    [
+      {
+        "lo": "34.5652",
+        "hi": "37.0536",
+        "star": "Q830861",
+        "v": "35.8094",
+        "unit": "Q12129",
+        "hip": "HIP 75695"
+      }
+    ]
+  ],
+  "Nushagak": [
+    "Q1327736",
+    {
+      "en": "Nushagak",
+      "es": "HD 17156",
+      "fr": "HD 17156"
+    },
+    [
+      {
+        "lo": "77.3279",
+        "hi": "77.5401",
+        "star": "Q1327736",
+        "v": "77.434",
+        "unit": "Q12129",
+        "hip": "HIP 13192"
+      }
+    ]
+  ],
+  "Ogma": [
+    "Q1141712",
+    {
+      "ru": "Огма",
+      "en": "HD 149026",
+      "es": "HD 149026",
+      "fr": "HD 149026",
+      "ja": "オグマ"
+    },
+    [
+      {
+        "lo": "76.1239",
+        "hi": "76.3121",
+        "star": "Q1141712",
+        "v": "76.218",
+        "unit": "Q12129",
+        "hip": "HIP 80838"
+      }
+    ]
+  ],
+  "Okab": [
+    "Q13212",
+    {
+      "fr": "Zeta Aquilae",
+      "en": "Zeta Aquilae",
+      "de": "Zeta Aquilae",
+      "es": "Zeta Aquilae",
+      "pt": "Zeta Aquilae",
+      "zh": "天鷹座ζ",
+      "ja": "わし座ゼータ星",
+      "ru": "17 Орла",
+      "ar": "ذنب العقاب"
+    },
+    [
+      {
+        "lo": "25.9167",
+        "hi": "26.3943",
+        "star": "Q13212",
+        "v": "26.1555",
+        "unit": "Q12129",
+        "hip": "HIP 93747"
+      }
+    ]
+  ],
+  "Paikauhale": [
+    "Q1571090",
+    {
+      "pt": "Tau Scorpii",
+      "de": "Tau Scorpii",
+      "ja": "さそり座タウ星",
+      "ru": "тау Скорпиона",
+      "fr": "Tau Scorpii",
+      "es": "Tau Scorpii",
+      "en": "Tau Scorpii",
+      "zh": "心宿三",
+      "ar": "النياط تاو"
+    },
+    []
+  ],
+  "Peacock": [
+    "Q14240",
+    {
+      "fr": "Peacock",
+      "en": "Peacock",
+      "de": "Peacock",
+      "es": "Peacock",
+      "hi": "अल्फ़ा पैवोनिस तारा",
+      "ja": "ピーコック",
+      "pt": "Alpha Pavonis",
+      "zh": "孔雀十一",
+      "ru": "альфа Павлина"
+    },
+    [
+      {
+        "star": "Q14240",
+        "v": "56.2",
+        "unit": "Q12129",
+        "hip": "HIP 100751"
+      }
+    ]
+  ],
+  "Phact": [
+    "Q15709",
+    {
+      "fr": "Alpha Columbae",
+      "en": "Alpha Columbae",
+      "de": "Phakt",
+      "ar": "الفاختة",
+      "es": "Phact",
+      "ja": "ファクト",
+      "pt": "Alpha Columbae",
+      "ru": "альфа Голубя",
+      "zh": "丈人一"
+    },
+    [
+      {
+        "lo": "84.288",
+        "hi": "91.1382",
+        "star": "Q15709",
+        "v": "87.7131",
+        "unit": "Q12129",
+        "hip": "HIP 26634"
+      }
+    ]
+  ],
+  "Phecda": [
+    "Q13099",
+    {
+      "en": "Phecda",
+      "fr": "Gamma Ursae Majoris",
+      "de": "Phekda",
+      "ar": "الفخذة",
+      "es": "Phecda",
+      "hi": "पुलस्त्य तारा",
+      "ja": "フェクダ",
+      "pt": "Gamma Ursae Majoris",
+      "ru": "Фекда",
+      "zh": "天璣"
+    },
+    [
+      {
+        "lo": "32.7413",
+        "hi": "35.0849",
+        "star": "Q13099",
+        "v": "33.9131",
+        "unit": "Q12129",
+        "hip": "HIP 58001"
+      }
+    ]
+  ],
+  "Pherkad": [
+    "Q14061",
+    {
+      "ar": "أخفى الفرقدين",
+      "es": "Pherkad",
+      "hi": "गामा ध्रुवमत्स्य तारा",
+      "ja": "こぐま座ガンマ星",
+      "pt": "Gamma Ursae Minoris",
+      "ru": "Феркад",
+      "zh": "北極一",
+      "en": "Pherkad",
+      "de": "Pherkad"
+    },
+    [
+      {
+        "lo": "211.3745",
+        "hi": "258.2523",
+        "star": "Q14061",
+        "v": "234.8134",
+        "unit": "Q12129",
+        "hip": "HIP 75097"
+      }
+    ]
+  ],
+  "Phoenicia": [
+    "Q1563243",
+    {
+      "en": "Phoenicia",
+      "zh": "天鹰座V1703",
+      "ru": "V1703 Орла",
+      "es": "1RXS J201359.8-005214",
+      "fr": "1RXS J201359.8-005214",
+      "ja": "HD 192263",
+      "de": "HD 192263"
+    },
+    [
+      {
+        "lo": "19.6211",
+        "hi": "19.6389",
+        "star": "Q1563243",
+        "v": "19.63",
+        "unit": "Q12129",
+        "hip": "HIP 99711"
+      }
+    ]
+  ],
+  "Piautos": [
+    "Q2609439",
+    {
+      "pt": "Lambda Cancri",
+      "ja": "かに座ラムダ星",
+      "en": "Lambda Cancri",
+      "fr": "Lambda Cancri",
+      "de": "Lambda Cancri",
+      "es": "Lambda Cancri",
+      "ru": "лямбда Рака",
+      "zh": "爟二"
+    },
+    [
+      {
+        "lo": "172.5622",
+        "hi": "176.0998",
+        "star": "Q2609439",
+        "v": "174.331",
+        "unit": "Q12129",
+        "hip": "HIP 40881"
+      }
+    ]
+  ],
+  "Pincoya": [
+    "Q2087215",
+    {},
+    [
+      {
+        "lo": "39.9648",
+        "hi": "40.0772",
+        "star": "Q2087215",
+        "v": "40.021",
+        "unit": "Q12129",
+        "hip": "HIP 88414"
+      }
+    ]
+  ],
+  "Pipirima": [
+    "Q5177897",
+    {
+      "en": "Mu² Scorpii",
+      "pt": "Mu2 Scorpii",
+      "fr": "Mu2 Scorpii",
+      "de": "Mu2 Scorpii",
+      "ru": "мю² Скорпиона",
+      "es": "Mu² Scorpii",
+      "zh": "尾宿增二"
+    },
+    [
+      {
+        "lo": "164.5",
+        "hi": "174.5",
+        "star": "Q5177897",
+        "v": "169.5",
+        "unit": "Q12129",
+        "hip": "HIP 82545"
+      }
+    ]
+  ],
+  "Pleione": [
+    "Q13440",
+    {
+      "fr": "Pléioné",
+      "en": "Pleione",
+      "de": "Pleione",
+      "es": "Pléyone",
+      "ru": "Плейона",
+      "ar": "بلييوني",
+      "zh": "昴宿增十二",
+      "ja": "プレイオネ",
+      "hi": "चुपुणिका तारा"
+    },
+    [
+      {
+        "lo": "126.0663",
+        "hi": "132.9037",
+        "star": "Q13440",
+        "v": "129.485",
+        "unit": "Q12129",
+        "hip": "HIP 17851"
+      }
+    ]
+  ],
+  "Poerava": [
+    "Q1563301",
+    {
+      "en": "Poerava",
+      "es": "HD 23127"
+    },
+    [
+      {
+        "lo": "55.8875",
+        "hi": "56.0165",
+        "star": "Q1563301",
+        "v": "55.952",
+        "unit": "Q12129",
+        "hip": "HIP 116084"
+      }
+    ]
+  ],
+  "Polaris": [
+    "Q12980",
+    {
+      "fr": "Polaris",
+      "en": "Polaris",
+      "es": "Estrella Polar",
+      "ja": "ポラリス",
+      "zh": "北极星",
+      "ar": "الجدي",
+      "ru": "Полярная звезда",
+      "pt": "Polaris",
+      "de": "Polarstern",
+      "hi": "पोलारिस",
+      "th": "ดาวเหนือ"
+    },
+    [
+      {
+        "lo": "402",
+        "hi": "462",
+        "star": "Q12980",
+        "v": "432",
+        "unit": "Q531",
+        "hip": "HIP 11767"
+      }
+    ]
+  ],
+  "Polaris Australis": [
+    "Q584553",
+    {
+      "pt": "Sigma Octantis",
+      "ru": "сигма Октанта",
+      "fr": "Sigma Octantis",
+      "es": "Polaris Australis",
+      "en": "Sigma Octantis",
+      "de": "Polaris Australis",
+      "ja": "はちぶんぎ座シグマ星",
+      "zh": "南極座σ",
+      "ar": "سيغما أوكتانيس"
+    },
+    [
+      {
+        "lo": "89.5861",
+        "hi": "90.5859",
+        "star": "Q584553",
+        "v": "90.086",
+        "unit": "Q12129",
+        "hip": "HIP 104382"
+      }
+    ]
+  ],
+  "Polis": [
+    "Q2482706",
+    {
+      "en": "Mu Sagittarii",
+      "es": "Polis",
+      "pt": "Mu Sagittarii",
+      "zh": "斗宿一",
+      "fr": "Mu Sagittarii",
+      "de": "Mu Sagittarii",
+      "ja": "ポリス",
+      "ru": "мю Стрельца"
+    },
+    []
+  ],
+  "Pollux": [
+    "Q13028",
+    {
+      "fr": "Pollux",
+      "es": "Pólux",
+      "ru": "Поллукс",
+      "zh": "北河三",
+      "ar": "رأس التوأم المؤخر",
+      "pt": "Pólux",
+      "hi": "पुनर्वसु-पॅलक्स तारा",
+      "ja": "ポルックス",
+      "th": "ดาวพอลลักซ์"
+    },
+    [
+      {
+        "lo": "9.34",
+        "hi": "11.34",
+        "star": "Q13028",
+        "v": "10.34",
+        "unit": "Q12129",
+        "hip": "HIP 37826"
+      }
+    ]
+  ],
+  "Porrima": [
+    "Q66477101",
+    {
+      "en": "Gamma Virginis",
+      "de": "Gamma Virginis",
+      "pt": "Gamma Virginis",
+      "fr": "Gamma Virginis",
+      "es": "Gamma Virginis",
+      "ru": "гамма Девы",
+      "zh": "東上相",
+      "ja": "ポリマ"
+    },
+    [
+      {
+        "lo": "11.9469",
+        "hi": "12.0935",
+        "star": "Q66477101",
+        "v": "12.0202",
+        "unit": "Q12129",
+        "hip": "HIP 61941"
+      }
+    ]
+  ],
+  "Praecipua": [
+    "Q235926",
+    {
+      "ru": "46 Малого Льва",
+      "fr": "46 Leonis Minoris",
+      "en": "46 Leonis Minoris",
+      "pt": "46 Leonis Minoris",
+      "de": "46 Leonis Minoris",
+      "ja": "こじし座46番星",
+      "es": "Praecipua",
+      "zh": "势四"
+    },
+    [
+      {
+        "lo": "30.212",
+        "hi": "30.5394",
+        "star": "Q235926",
+        "v": "30.3757",
+        "unit": "Q12129",
+        "hip": "HIP 53229"
+      }
+    ]
+  ],
+  "Prima Hyadum": [
+    "Q1493218",
+    {
+      "en": "Gamma Tauri",
+      "zh": "毕宿四",
+      "pt": "Gamma Tauri",
+      "de": "Gamma Tauri",
+      "es": "Hyadum I",
+      "fr": "Gamma Tauri",
+      "ja": "プリマヒヤドゥム",
+      "ru": "гамма Тельца"
+    },
+    [
+      {
+        "lo": "45.7684",
+        "hi": "46.5486",
+        "star": "Q1493218",
+        "v": "46.1585",
+        "unit": "Q12129",
+        "hip": "HIP 20205"
+      }
+    ]
+  ],
+  "Procyon": [
+    "Q13034",
+    {
+      "fr": "Procyon",
+      "en": "Procyon",
+      "de": "Prokyon",
+      "es": "Procyon",
+      "ru": "Процион",
+      "zh": "南河三",
+      "ar": "الشعرى الشامية",
+      "pt": "Prócion",
+      "hi": "प्रस्वा तारा",
+      "ja": "プロキオン"
+    },
+    [
+      {
+        "star": "Q13034",
+        "v": "11.4",
+        "unit": "Q531",
+        "hip": "HIP 37279"
+      }
+    ]
+  ],
+  "Proxima Centauri": [
+    "Q14266",
+    {
+      "fr": "Proxima Centauri",
+      "en": "Proxima Centauri",
+      "ar": "قنطورس الأقرب",
+      "de": "Proxima Centauri",
+      "es": "Próxima Centauri",
+      "hi": "प्रॉक्सिमा सेन्टॉरी",
+      "ja": "プロキシマ・ケンタウリ",
+      "pt": "Proxima Centauri",
+      "ru": "Проксима Центавра",
+      "th": "พร็อกซิมาคนครึ่งม้า",
+      "zh": "比邻星"
+    },
+    [
+      {
+        "lo": "-3.6981",
+        "hi": "6.3019",
+        "star": "Q14266",
+        "v": "1.3019",
+        "unit": "Q12129",
+        "hip": "HIP 70890"
+      }
+    ]
+  ],
+  "Ran": [
+    "Q194394",
+    {
+      "es": "Épsilon Eridani",
+      "ja": "ラン",
+      "hi": "ऍप्सिलन ऍरिडानी तारा",
+      "pt": "Epsilon Eridani",
+      "ru": "эпсилон Эридана",
+      "zh": "天苑四",
+      "ar": "إبسيلون النهر",
+      "en": "Epsilon Eridani",
+      "de": "Epsilon Eridani"
+    },
+    [
+      {
+        "lo": "3.2184",
+        "hi": "3.2212",
+        "star": "Q194394",
+        "v": "3.2198",
+        "unit": "Q12129",
+        "hip": "HIP 16537"
+      }
+    ]
+  ],
+  "Rana": [
+    "Q1146399",
+    {
+      "pt": "Delta Eridani",
+      "ru": "Рана",
+      "fr": "Delta Eridani",
+      "es": "Rana",
+      "en": "Delta Eridani",
+      "de": "Delta Eridani",
+      "zh": "天苑三",
+      "ja": "ラナ"
+    },
+    [
+      {
+        "lo": "9.0728",
+        "hi": "9.1048",
+        "star": "Q1146399",
+        "v": "9.0888",
+        "unit": "Q12129",
+        "hip": "HIP 17378"
+      }
+    ]
+  ],
+  "Rasalas": [
+    "Q1153864",
+    {
+      "pt": "Mu Leonis",
+      "fr": "Mu Leonis",
+      "es": "Rasalas",
+      "en": "Mu Leonis",
+      "de": "Rasalas",
+      "ar": "رأس الأسد الشمالي",
+      "zh": "軒轅十",
+      "ru": "мю Льва",
+      "ja": "ラサラス"
+    },
+    [
+      {
+        "lo": "38.0286",
+        "hi": "38.6082",
+        "star": "Q1153864",
+        "v": "38.3184",
+        "unit": "Q12129",
+        "hip": "HIP 48455"
+      }
+    ]
+  ],
+  "Rasalgethi": [
+    "Q13177",
+    {
+      "fr": "Alpha Herculis",
+      "en": "Alpha Herculis",
+      "de": "Ras Algethi",
+      "es": "Ras Algethi",
+      "ru": "альфа Геркулеса",
+      "zh": "帝座",
+      "pt": "Ras Algethi",
+      "ja": "ラス・アルゲティ",
+      "ar": "رأس الجاثي"
+    },
+    [
+      {
+        "star": "Q13177",
+        "v": "110",
+        "unit": "Q12129",
+        "hip": "HIP 84345"
+      }
+    ]
+  ],
+  "Rasalhague": [
+    "Q13504",
+    {
+      "fr": "Alpha Ophiuchi",
+      "en": "Alpha Ophiuchi",
+      "de": "Ras Alhague",
+      "ar": "رأس الحواء",
+      "es": "Ras Alhague",
+      "hi": "अल्फ़ा ऑफ़ीयूकी तारा",
+      "ja": "ラスアルハゲ",
+      "pt": "Alpha Ophiuchi",
+      "ru": "Рас Альхаге",
+      "zh": "蛇夫座α"
+    },
+    []
+  ],
+  "Rastaban": [
+    "Q1321897",
+    {
+      "pt": "Beta Draconis",
+      "fr": "Beta Draconis",
+      "en": "Beta Draconis",
+      "es": "Alwaid",
+      "de": "Alwaid",
+      "ar": "رأس الثعبان",
+      "zh": "天棓三",
+      "ru": "бета Дракона",
+      "ja": "りゅう座ベータ星"
+    },
+    [
+      {
+        "lo": "113.8313",
+        "hi": "130.4227",
+        "star": "Q1321897",
+        "v": "122.127",
+        "unit": "Q12129",
+        "hip": "HIP 85670"
+      }
+    ]
+  ],
+  "Regulus": [
+    "Q13013",
+    {
+      "fr": "Alpha Leonis A",
+      "en": "Alpha Leonis A",
+      "de": "Regulus",
+      "ar": "نجم المليك",
+      "es": "Alpha Leonis A",
+      "hi": "मघा तारा",
+      "ja": "レグルス",
+      "pt": "Régulo",
+      "ru": "Регул",
+      "zh": "軒轅十四"
+    },
+    [
+      {
+        "lo": "23.313",
+        "hi": "24.205",
+        "star": "Q13013",
+        "v": "23.759",
+        "unit": "Q12129",
+        "hip": "HIP 49669"
+      }
+    ]
+  ],
+  "Revati": [
+    "Q5177231",
+    {
+      "en": "Zeta Piscium A",
+      "pt": "Zeta Piscium A",
+      "zh": "外屏三",
+      "ja": "うお座ゼータ星A",
+      "de": "Zeta Piscium A",
+      "fr": "Zeta Piscium A",
+      "es": "Zeta Piscium A"
+    },
+    [
+      {
+        "lo": "40.1341",
+        "hi": "40.7973",
+        "star": "Q5177231",
+        "v": "40.4657",
+        "unit": "Q12129",
+        "hip": "HIP 5737"
+      }
+    ]
+  ],
+  "Rigel": [
+    "Q12126",
+    {
+      "fr": "Rigel",
+      "en": "Rigel",
+      "de": "Rigel",
+      "ar": "رجل الجبار",
+      "es": "Rigel",
+      "hi": "राजन्य तारा",
+      "ja": "リゲル",
+      "pt": "Rígel",
+      "ru": "Ригель",
+      "th": "ดาวไรเจล",
+      "zh": "參宿七"
+    },
+    [
+      {
+        "lo": "780",
+        "hi": "940",
+        "star": "Q12126",
+        "v": "860",
+        "unit": "Q531",
+        "hip": "HIP 24436"
+      }
+    ]
+  ],
+  "Rigil Kentaurus": [
+    "Q2090157",
+    {
+      "fr": "Alpha Centauri A",
+      "de": "Alpha Centauri A",
+      "en": "Alpha Centauri A",
+      "ru": "Альфа Центавра A",
+      "pt": "Alpha Centauri A",
+      "es": "Alpha Centauri A",
+      "ja": "リギル・ケンタウルス",
+      "hi": "अल्फ़ा सेन्टॉरी ए"
+    },
+    [
+      {
+        "lo": "4.358",
+        "hi": "4.372",
+        "star": "Q2090157",
+        "v": "4.365",
+        "unit": "Q531",
+        "hip": "HIP 71683"
+      }
+    ]
+  ],
+  "Rosalíadecastro": [
+    "Q844620",
+    {
+      "de": "Rosalíadecastro",
+      "ru": "Росалиядекастро",
+      "en": "Rosalíadecastro",
+      "fr": "Rosalíadecastro",
+      "pt": "Rosalíadecastro",
+      "ja": "ロサリアデカストロ",
+      "es": "Rosalíadecastro"
+    },
+    [
+      {
+        "lo": "73.246",
+        "hi": "73.512",
+        "star": "Q844620",
+        "v": "73.379",
+        "unit": "Q12129",
+        "hip": "HIP 81022"
+      }
+    ]
+  ],
+  "Rotanev": [
+    "Q13522",
+    {
+      "fr": "Rotanev",
+      "en": "Rotanev",
+      "de": "Rotanev",
+      "es": "Rotanev",
+      "ja": "いるか座ベータ星",
+      "pt": "Beta Delphini",
+      "ru": "бета Дельфина",
+      "zh": "瓠瓜四"
+    },
+    []
+  ],
+  "Ruchbah": [
+    "Q13597",
+    {
+      "fr": "Delta Cassiopeiae",
+      "en": "Delta Cassiopeiae",
+      "de": "Delta Cassiopeiae",
+      "ar": "الركبة",
+      "es": "Ksora",
+      "pt": "Delta Cassiopeiae",
+      "ru": "Рукбах",
+      "zh": "閣道三",
+      "ja": "カシオペヤ座デルタ星"
+    },
+    [
+      {
+        "lo": "30.8309",
+        "hi": "31.6111",
+        "star": "Q13597",
+        "v": "31.221",
+        "unit": "Q12129",
+        "hip": "HIP 6686"
+      }
+    ]
+  ],
+  "Rukbat": [
+    "Q911232",
+    {
+      "de": "Alpha Sagittarii",
+      "ar": "Alpha Sagittarii",
+      "en": "Alpha Sagittarii",
+      "es": "Rukbat",
+      "pt": "Alpha Sagittarii",
+      "zh": "天淵三",
+      "fr": "Alpha Sagittarii",
+      "ru": "альфа Стрельца",
+      "ja": "ルクバト",
+      "hi": "अल्फ़ा सैजिटेरियाइ तारा"
+    },
+    [
+      {
+        "lo": "54.3406",
+        "hi": "56.103",
+        "star": "Q911232",
+        "v": "55.2218",
+        "unit": "Q12129",
+        "hip": "HIP 95347"
+      }
+    ]
+  ],
+  "Sabik": [
+    "Q670536",
+    {
+      "de": "Sabik",
+      "ar": "سابق",
+      "en": "Eta Ophiuchi",
+      "es": "Sabik",
+      "fr": "Eta Ophiuchi",
+      "ja": "サビク",
+      "pt": "Eta Ophiuchi",
+      "zh": "蛇夫座η",
+      "ru": "эта Змееносца"
+    },
+    []
+  ],
+  "Saclateni": [
+    "Q793510",
+    {
+      "ru": "дзета Возничего",
+      "fr": "Zeta Aurigae",
+      "en": "Zeta Aurigae",
+      "zh": "柱二",
+      "pt": "Zeta Aurigae",
+      "de": "Azaleh",
+      "ja": "ぎょしゃ座ゼータ星",
+      "es": "Azaleh"
+    },
+    []
+  ],
+  "Sadachbia": [
+    "Q1146408",
+    {
+      "pt": "Gamma Aquarii",
+      "fr": "Gamma Aquarii",
+      "en": "Gamma Aquarii",
+      "es": "Sadachbia",
+      "de": "Sadachbia",
+      "ar": "سعد الأخبية",
+      "zh": "坟墓二",
+      "ru": "гамма Водолея",
+      "ja": "みずがめ座ガンマ星"
+    },
+    [
+      {
+        "lo": "37.8095",
+        "hi": "39.5445",
+        "star": "Q1146408",
+        "v": "38.677",
+        "unit": "Q12129",
+        "hip": "HIP 110395"
+      }
+    ]
+  ],
+  "Sadalbari": [
+    "Q66477278",
+    {
+      "en": "Mu Pegasi",
+      "ru": "мю Пегаса",
+      "fr": "Mu Pegasi",
+      "es": "Sadalbari",
+      "ar": "سعد بارع",
+      "zh": "離宮二",
+      "pt": "Mu Pegasi",
+      "de": "Sadalbari",
+      "ja": "ペガスス座ミュー星"
+    },
+    [
+      {
+        "lo": "34.336",
+        "hi": "34.7868",
+        "star": "Q66477278",
+        "v": "34.5614",
+        "unit": "Q12129",
+        "hip": "HIP 112748"
+      }
+    ]
+  ],
+  "Sadalmelik": [
+    "Q13246",
+    {
+      "fr": "Alpha Aquarii",
+      "en": "Alpha Aquarii",
+      "ar": "سعد الملك",
+      "de": "Sadalmelik",
+      "es": "Sadalmelik",
+      "ja": "サダルメリク",
+      "pt": "Alpha Aquarii",
+      "ru": "альфа Водолея",
+      "zh": "危宿一",
+      "hi": "अल्फ़ा अक्वेरी तारा"
+    },
+    [
+      {
+        "lo": "72.3938",
+        "hi": "82.5752",
+        "star": "Q13246",
+        "v": "77.4845",
+        "unit": "Q12129",
+        "hip": "HIP 109074"
+      }
+    ]
+  ],
+  "Sadalsuud": [
+    "Q13243",
+    {
+      "fr": "Beta Aquarii",
+      "en": "Beta Aquarii",
+      "ar": "سعد السعود",
+      "de": "Sadalsuud",
+      "es": "Beta Aquarii",
+      "ja": "サダルスウド",
+      "pt": "Beta Aquarii",
+      "ru": "бета Водолея",
+      "zh": "虚宿一"
+    },
+    [
+      {
+        "lo": "130.2714",
+        "hi": "152.9666",
+        "star": "Q13243",
+        "v": "141.619",
+        "unit": "Q12129",
+        "hip": "HIP 106278"
+      }
+    ]
+  ],
+  "Sadr": [
+    "Q13327",
+    {
+      "en": "Gamma Cygni",
+      "ar": "صدر الدجاجة",
+      "de": "Sadr",
+      "es": "Sadr",
+      "fr": "Sadr",
+      "hi": "गामा सिगनाए तारा",
+      "ja": "サドル",
+      "pt": "Gamma Cygni",
+      "ru": "гамма Лебедя",
+      "zh": "天津一"
+    },
+    [
+      {
+        "star": "Q13327",
+        "v": "560",
+        "unit": "Q12129",
+        "hip": "HIP 100453"
+      }
+    ]
+  ],
+  "Sagarmatha": [
+    "Q2024008",
+    {
+      "en": "HD 100777",
+      "es": "HD 100777",
+      "fr": "HD 100777",
+      "ja": "サガルマータ"
+    },
+    [
+      {
+        "lo": "49.5359",
+        "hi": "49.6761",
+        "star": "Q2024008",
+        "v": "49.606",
+        "unit": "Q12129",
+        "hip": "HIP 56572"
+      }
+    ]
+  ],
+  "Saiph": [
+    "Q14028",
+    {
+      "en": "Saiph",
+      "fr": "Saïph",
+      "de": "Saiph",
+      "ar": "الركبة اليمنى",
+      "es": "Saiph",
+      "hi": "कापा ओरायोनिस तारा",
+      "ja": "サイフ",
+      "pt": "Saiph",
+      "ru": "Саиф",
+      "zh": "参宿六"
+    },
+    [
+      {
+        "lo": "205",
+        "hi": "285",
+        "star": "Q14028",
+        "v": "245",
+        "unit": "Q12129",
+        "hip": "HIP 27366"
+      }
+    ]
+  ],
+  "Salm": [
+    "Q1359966",
+    {
+      "de": "Tau Pegasi",
+      "en": "Tau Pegasi",
+      "es": "Tau Pegasi",
+      "pt": "Tau Pegasi",
+      "zh": "飛馬座τ",
+      "fr": "Tau Pegasi",
+      "ru": "тау Пегаса",
+      "ja": "ペガスス座タウ星"
+    },
+    [
+      {
+        "lo": "48.0098",
+        "hi": "48.5402",
+        "star": "Q1359966",
+        "v": "48.275",
+        "unit": "Q12129",
+        "hip": "HIP 115250"
+      }
+    ]
+  ],
+  "Sāmaya": [
+    "Q2088803",
+    {
+      "en": "Sāmaya"
+    },
+    [
+      {
+        "lo": "92.7537",
+        "hi": "93.1043",
+        "star": "Q2088803",
+        "v": "92.929",
+        "unit": "Q12129",
+        "hip": "HIP 106824"
+      }
+    ]
+  ],
+  "Sarin": [
+    "Q13347",
+    {
+      "fr": "Delta Herculis",
+      "en": "Delta Herculis",
+      "de": "Delta Herculis",
+      "es": "Sarin",
+      "pt": "Delta Herculis",
+      "zh": "武仙座δ",
+      "ru": "дельта Геркулеса",
+      "ja": "サリン (恒星)"
+    },
+    [
+      {
+        "lo": "23.4171",
+        "hi": "23.6629",
+        "star": "Q13347",
+        "v": "23.54",
+        "unit": "Q12129",
+        "hip": "HIP 84379"
+      }
+    ]
+  ],
+  "Sceptrum": [
+    "Q243233",
+    {
+      "fr": "53 Eridani",
+      "en": "53 Eridani",
+      "de": "53 Eridani",
+      "es": "53 Eridani",
+      "pt": "53 Eridanus",
+      "ja": "セプトルム",
+      "zh": "九斿增四",
+      "ru": "53 Эридана"
+    },
+    [
+      {
+        "lo": "34.4283",
+        "hi": "34.8313",
+        "star": "Q243233",
+        "v": "34.6298",
+        "unit": "Q12129",
+        "hip": "HIP 21594"
+      }
+    ]
+  ],
+  "Scheat": [
+    "Q14258",
+    {
+      "de": "Scheat",
+      "fr": "Scheat",
+      "en": "Beta Pegasi",
+      "ar": "الساعد",
+      "es": "Scheat",
+      "hi": "बेटा पॅगासाई तारा",
+      "ja": "シェアト",
+      "pt": "Beta Pegasi",
+      "ru": "бета Пегаса",
+      "zh": "室宿二"
+    },
+    [
+      {
+        "lo": "190",
+        "hi": "208",
+        "star": "Q14258",
+        "v": "199",
+        "unit": "Q531",
+        "hip": "HIP 113881"
+      }
+    ]
+  ],
+  "Schedar": [
+    "Q13108",
+    {
+      "en": "Alpha Cassiopeiae",
+      "fr": "Schédar",
+      "de": "Schedar",
+      "es": "Schedar",
+      "ru": "Шедар",
+      "zh": "王良四",
+      "pt": "Alpha Cassiopeiae",
+      "hi": "अल्फ़ा कैसिओपिये तारा",
+      "ar": "صدر ذات الكرسي",
+      "ja": "シェダル"
+    },
+    [
+      {
+        "lo": "68.4552",
+        "hi": "73.4794",
+        "star": "Q13108",
+        "v": "70.9673",
+        "unit": "Q12129",
+        "hip": "HIP 3179"
+      }
+    ]
+  ],
+  "Secunda Hyadum": [
+    "Q42297791",
+    {
+      "en": "Delta1 Tauri",
+      "ja": "セクンダ・ヒヤドゥム",
+      "de": "Hyadum II",
+      "zh": "毕宿三",
+      "es": "Hyadum II",
+      "pt": "Delta1 Tauri",
+      "fr": "Delta1 Tauri",
+      "ru": "дельта¹ Тельца"
+    },
+    [
+      {
+        "lo": "48.6872",
+        "hi": "49.7908",
+        "star": "Q42297791",
+        "v": "49.239",
+        "unit": "Q12129",
+        "hip": "HIP 20455"
+      }
+    ]
+  ],
+  "Segin": [
+    "Q13602",
+    {
+      "fr": "Epsilon Cassiopeiae",
+      "en": "Epsilon Cassiopeiae",
+      "de": "Epsilon Cassiopeiae",
+      "es": "Epsilon Cassiopeiae",
+      "pt": "Epsilon Cassiopeiae",
+      "ru": "Сегин",
+      "zh": "閣道二",
+      "ja": "カシオペヤ座イプシロン星"
+    },
+    [
+      {
+        "lo": "137.7119",
+        "hi": "147.8521",
+        "star": "Q13602",
+        "v": "142.782",
+        "unit": "Q12129",
+        "hip": "HIP 8886"
+      }
+    ]
+  ],
+  "Seginus": [
+    "Q14022",
+    {
+      "en": "Gamma Boötis",
+      "fr": "Gamma Bootis",
+      "de": "Seginus",
+      "es": "Seginus",
+      "ja": "うしかい座ガンマ星",
+      "pt": "Gamma Boötis",
+      "zh": "招摇",
+      "ru": "гамма Волопаса"
+    },
+    [
+      {
+        "lo": "26.1991",
+        "hi": "26.5539",
+        "star": "Q14022",
+        "v": "26.3765",
+        "unit": "Q12129",
+        "hip": "HIP 71075"
+      }
+    ]
+  ],
+  "Sham": [
+    "Q379214",
+    {
+      "fr": "Alpha Sagittae",
+      "de": "Alpha Sagittae",
+      "en": "Alpha Sagittae",
+      "es": "Sham",
+      "pt": "Alpha Sagittae",
+      "ru": "альфа Стрелы",
+      "zh": "左旗一",
+      "ja": "や座アルファ星"
+    },
+    [
+      {
+        "lo": "129.0687",
+        "hi": "132.8733",
+        "star": "Q379214",
+        "v": "130.971",
+        "unit": "Q12129",
+        "hip": "HIP 96757"
+      }
+    ]
+  ],
+  "Shama": [
+    "Q1250747",
+    {
+      "en": "HD 99109",
+      "es": "HD 99109",
+      "fr": "HD 99109"
+    },
+    [
+      {
+        "lo": "54.9606",
+        "hi": "55.0634",
+        "star": "Q1250747",
+        "v": "55.012",
+        "unit": "Q12129",
+        "hip": "HIP 55664"
+      }
+    ]
+  ],
+  "Sharjah": [
+    "Q2572936",
+    {
+      "en": "Sharjah",
+      "es": "HIP 79431",
+      "fr": "HIP 79431"
+    },
+    [
+      {
+        "lo": "14.5689",
+        "hi": "14.5811",
+        "star": "Q2572936",
+        "v": "14.575",
+        "unit": "Q12129",
+        "hip": "HIP 79431"
+      }
+    ]
+  ],
+  "Shaula": [
+    "Q13023",
+    {
+      "fr": "Lambda Scorpii",
+      "en": "Lambda Scorpii",
+      "de": "Shaula",
+      "es": "Shaula",
+      "ru": "Шаула",
+      "zh": "尾宿八",
+      "pt": "Shaula",
+      "hi": "मूल तारा",
+      "ar": "الشولة",
+      "ja": "シャウラ"
+    },
+    []
+  ],
+  "Sheliak": [
+    "Q13352",
+    {
+      "fr": "Beta Lyrae",
+      "en": "Beta Lyrae",
+      "de": "Sheliak",
+      "es": "Beta Lyrae",
+      "ru": "Шелиак",
+      "zh": "渐台二",
+      "pt": "Beta Lyrae",
+      "ar": "الشلياق",
+      "ja": "シェリアク"
+    },
+    [
+      {
+        "lo": "263.7362",
+        "hi": "292.0978",
+        "star": "Q13352",
+        "v": "277.917",
+        "unit": "Q12129",
+        "hip": "HIP 92420"
+      }
+    ]
+  ],
+  "Sheratan": [
+    "Q13215",
+    {
+      "fr": "Beta Arietis",
+      "en": "Beta Arietis",
+      "ar": "أنور الشرطين",
+      "de": "Sheratan",
+      "es": "Sheratan",
+      "pt": "Beta Arietis",
+      "ru": "бета Овна",
+      "zh": "娄宿一",
+      "ja": "シェラタン"
+    },
+    [
+      {
+        "lo": "17.8",
+        "hi": "18.2",
+        "star": "Q13215",
+        "v": "18",
+        "unit": "Q12129",
+        "hip": "HIP 8903"
+      }
+    ]
+  ],
+  "Sika": [
+    "Q4039886",
+    {
+      "en": "Sika"
+    },
+    [
+      {
+        "lo": "59.8662",
+        "hi": "60.0624",
+        "star": "Q4039886",
+        "v": "59.9643",
+        "unit": "Q12129",
+        "hip": "HIP 95262"
+      }
+    ]
+  ],
+  "Sirius": [
+    "Q13415844",
+    {
+      "ru": "Сириус A",
+      "en": "Sirius A",
+      "de": "Sirius A",
+      "fr": "Sirius A",
+      "es": "Sirius A",
+      "pt": "Sirius A",
+      "zh": "天狼星A",
+      "ja": "シリウスA"
+    },
+    [
+      {
+        "lo": "8.564",
+        "hi": "8.636",
+        "star": "Q13415844",
+        "v": "8.6",
+        "unit": "Q531",
+        "hip": "HIP 32349"
+      }
+    ]
+  ],
+  "Situla": [
+    "Q1759022",
+    {
+      "pt": "Kappa Aquarii",
+      "de": "Situla",
+      "es": "Kappa Aquarii",
+      "en": "Kappa Aquarii",
+      "fr": "Situla",
+      "ru": "каппа Водолея",
+      "ja": "みずがめ座カッパ星"
+    },
+    [
+      {
+        "lo": "67.4988",
+        "hi": "68.4178",
+        "star": "Q1759022",
+        "v": "67.9583",
+        "unit": "Q12129",
+        "hip": "HIP 111710"
+      }
+    ]
+  ],
+  "Skat": [
+    "Q13250",
+    {
+      "fr": "Delta Aquarii",
+      "en": "Delta Aquarii",
+      "ar": "الساق",
+      "de": "Delta Aquarii",
+      "es": "Skat",
+      "ja": "スカト",
+      "pt": "Delta Aquarii",
+      "ru": "дельта Водолея",
+      "zh": "羽林軍廿六"
+    },
+    [
+      {
+        "lo": "41.038",
+        "hi": "45.374",
+        "star": "Q13250",
+        "v": "43.206",
+        "unit": "Q12129",
+        "hip": "HIP 113136"
+      }
+    ]
+  ],
+  "Solaris": [
+    "Q1041152",
+    {
+      "pt": "BD+14°4559",
+      "ru": "BD+14°4559",
+      "en": "Solaris",
+      "fr": "BD+14°4559",
+      "de": "BD+14°4559",
+      "es": "BD+14°4559",
+      "ja": "BD+14°4559"
+    },
+    [
+      {
+        "lo": "49.2604",
+        "hi": "49.3416",
+        "star": "Q1041152",
+        "v": "49.301",
+        "unit": "Q12129",
+        "hip": "HIP 104780"
+      }
+    ]
+  ],
+  "Spica": [
+    "Q13008",
+    {
+      "fr": "Alpha Virginis",
+      "en": "Spica",
+      "de": "Spica",
+      "ar": "السماك الأعزل",
+      "es": "Espiga",
+      "hi": "चित्रा तारा",
+      "ja": "スピカ",
+      "pt": "Espiga",
+      "ru": "Спика",
+      "zh": "角宿一",
+      "th": "ดาวรวงข้าว"
+    },
+    [
+      {
+        "lo": "73",
+        "hi": "113",
+        "star": "Q13008",
+        "v": "93",
+        "unit": "Q12129",
+        "hip": "HIP 65474"
+      }
+    ]
+  ],
+  "Stribor": [
+    "Q384330",
+    {
+      "en": "HD 75898",
+      "es": "HD 75898",
+      "fr": "HD 75898"
+    },
+    [
+      {
+        "lo": "77.8575",
+        "hi": "78.2585",
+        "star": "Q384330",
+        "v": "78.058",
+        "unit": "Q12129",
+        "hip": "HIP 43674"
+      }
+    ]
+  ],
+  "Sualocin": [
+    "Q13527",
+    {
+      "fr": "Sualocin",
+      "en": "Sualocin",
+      "de": "Sualocin",
+      "ru": "альфа Дельфина",
+      "es": "Sualocin",
+      "pt": "Alpha Delphini",
+      "zh": "海豚座α",
+      "ja": "スアロキン"
+    },
+    [
+      {
+        "lo": "70.9766",
+        "hi": "74.692",
+        "star": "Q13527",
+        "v": "72.8343",
+        "unit": "Q12129",
+        "hip": "HIP 101958"
+      }
+    ]
+  ],
+  "Subra": [
+    "Q637953",
+    {
+      "de": "Subra",
+      "en": "Omicron Leonis",
+      "es": "Subra",
+      "fr": "Omicron Leonis",
+      "pt": "Omicron Leonis",
+      "zh": "獅子座ο",
+      "ja": "スブラ",
+      "ru": "14 Льва"
+    },
+    [
+      {
+        "lo": "40.9152",
+        "hi": "41.7376",
+        "star": "Q637953",
+        "v": "41.3264",
+        "unit": "Q12129",
+        "hip": "HIP 47508"
+      }
+    ]
+  ],
+  "Suhail": [
+    "Q14245",
+    {
+      "fr": "Lambda Velorum",
+      "en": "Lambda Velorum",
+      "de": "Lambda Velorum",
+      "es": "Suhail",
+      "pt": "Lambda Velorum",
+      "hi": "लाम्डा वलोरम तारा",
+      "zh": "天記",
+      "ja": "アル・スハイル・アル・ワズン",
+      "ru": "лямбда Парусов",
+      "ar": "سهيل رقاش"
+    },
+    []
+  ],
+  "Sulafat": [
+    "Q1334044",
+    {
+      "pt": "Gamma lyrae",
+      "ru": "гамма Лиры",
+      "fr": "Gamma Lyrae",
+      "en": "Gamma Lyrae",
+      "es": "Gamma lyrae",
+      "de": "Sulafat",
+      "ja": "スラファト",
+      "ar": "السلحفاة",
+      "zh": "漸台三"
+    },
+    [
+      {
+        "lo": "191.7905",
+        "hi": "210.9815",
+        "star": "Q1334044",
+        "v": "201.386",
+        "unit": "Q12129",
+        "hip": "HIP 93194"
+      }
+    ]
+  ],
+  "Syrma": [
+    "Q2144471",
+    {
+      "en": "Iota Virginis",
+      "es": "Syrma",
+      "de": "Syrma",
+      "zh": "亢宿二",
+      "fr": "Iota Virginis",
+      "pt": "Iota Virginis",
+      "ja": "シュルマ",
+      "ru": "йота Девы"
+    },
+    [
+      {
+        "lo": "21.8872",
+        "hi": "22.1644",
+        "star": "Q2144471",
+        "v": "22.0258",
+        "unit": "Q12129",
+        "hip": "HIP 69701"
+      }
+    ]
+  ],
+  "Tabit": [
+    "Q14216",
+    {
+      "fr": "Pi3 Orionis",
+      "en": "Pi3 Orionis",
+      "de": "Pi³ Orionis",
+      "es": "Tabit",
+      "ja": "タビト",
+      "pt": "Pi3 Orionis",
+      "zh": "參旗六",
+      "ru": "пи³ Ориона"
+    },
+    [
+      {
+        "lo": "8.01",
+        "hi": "8.0388",
+        "star": "Q14216",
+        "v": "8.0244",
+        "unit": "Q12129",
+        "hip": "HIP 22449"
+      }
+    ]
+  ],
+  "Taiyangshou": [
+    "Q1071577",
+    {
+      "fr": "Chi Ursae Majoris",
+      "en": "Chi Ursae Majoris",
+      "zh": "太陽守",
+      "pt": "Chi Ursae Majoris",
+      "de": "Chi Ursae Majoris",
+      "es": "Al Kaphrah",
+      "ja": "おおぐま座カイ星",
+      "ru": "хи Большой Медведицы"
+    },
+    [
+      {
+        "lo": "60.4158",
+        "hi": "61.252",
+        "star": "Q1071577",
+        "v": "60.8339",
+        "unit": "Q12129",
+        "hip": "HIP 57399"
+      }
+    ]
+  ],
+  "Taiyi": [
+    "Q48733639",
+    {
+      "en": "8 Draconis",
+      "zh": "內廚二",
+      "ja": "りゅう座8番星",
+      "de": "8 Draconis",
+      "fr": "8 Draconis",
+      "es": "8 Draconis",
+      "pt": "8 Draconis",
+      "ru": "8 Дракона"
+    },
+    [
+      {
+        "lo": "29.3724",
+        "hi": "29.5096",
+        "star": "Q48733639",
+        "v": "29.441",
+        "unit": "Q12129",
+        "hip": "HIP 63076"
+      }
+    ]
+  ],
+  "Talitha": [
+    "Q1501930",
+    {
+      "pt": "Iota Ursae Majoris",
+      "ru": "Талита Северная",
+      "fr": "Iota Ursae Majoris",
+      "en": "Iota Ursae Majoris",
+      "es": "Talitha Borealis",
+      "de": "Iota Ursae Majoris",
+      "ar": "القفزة الثالث الشمالي",
+      "zh": "大熊座ι",
+      "ja": "おおぐま座イオタ星"
+    },
+    []
+  ],
+  "Tania Australis": [
+    "Q66477363",
+    {
+      "en": "Mu Ursae Majoris",
+      "fr": "Mu Ursae Majoris",
+      "ar": "القفزة الثانية الجنوبية",
+      "ru": "Танийа Южная",
+      "es": "Tania Australis",
+      "pt": "Mu Ursae Majoris",
+      "zh": "大熊座μ",
+      "ja": "おおぐま座ミュー星",
+      "de": "My Ursae Majoris"
+    },
+    [
+      {
+        "lo": "54.9424",
+        "hi": "57.4254",
+        "star": "Q66477363",
+        "v": "56.1839",
+        "unit": "Q12129",
+        "hip": "HIP 50801"
+      }
+    ]
+  ],
+  "Tania Borealis": [
+    "Q1414755",
+    {
+      "pt": "Lambda Ursae Majoris",
+      "ru": "Танийа Северная",
+      "fr": "Lambda Ursae Majoris",
+      "en": "Lambda Ursae Majoris",
+      "es": "Tania Borealis",
+      "de": "Lambda Ursae Majoris",
+      "ar": "القفزة الثانية الشمالية",
+      "zh": "大熊座λ",
+      "ja": "おおぐま座ラムダ星"
+    },
+    [
+      {
+        "lo": "64.2827",
+        "hi": "74.0353",
+        "star": "Q1414755",
+        "v": "69.159",
+        "unit": "Q12129",
+        "hip": "HIP 50372"
+      }
+    ]
+  ],
+  "Tapecue": [
+    "Q3776489",
+    {},
+    [
+      {
+        "lo": "32.4983",
+        "hi": "32.5355",
+        "star": "Q3776489",
+        "v": "32.5169",
+        "unit": "Q12129",
+        "hip": "HIP 38041"
+      }
+    ]
+  ],
+  "Tarazed": [
+    "Q13206",
+    {
+      "fr": "Gamma Aquilae",
+      "en": "Gamma Aquilae",
+      "de": "Tarazed",
+      "es": "Tarazed",
+      "pt": "Gamma Aquilae",
+      "ru": "Таразед",
+      "zh": "河鼓三",
+      "ja": "タラゼド"
+    },
+    [
+      {
+        "lo": "166.464",
+        "hi": "191.324",
+        "star": "Q13206",
+        "v": "178.894",
+        "unit": "Q12129",
+        "hip": "HIP 97278"
+      }
+    ]
+  ],
+  "Tarf": [
+    "Q13766",
+    {
+      "fr": "Beta Cancri",
+      "ar": "طرف السرطان",
+      "de": "Tarf",
+      "en": "Beta Cancri",
+      "es": "Altarf",
+      "ja": "かに座ベータ星",
+      "pt": "Beta Cancri",
+      "ru": "бета Рака",
+      "zh": "柳宿增十",
+      "hi": "बीटा कैंक्राई तारा"
+    },
+    [
+      {
+        "lo": "95.9069",
+        "hi": "102.0619",
+        "star": "Q13766",
+        "v": "98.9844",
+        "unit": "Q12129",
+        "hip": "HIP 40526"
+      }
+    ]
+  ],
+  "Taygeta": [
+    "Q13439",
+    {
+      "fr": "19 Tauri",
+      "en": "Taygeta",
+      "de": "Taygeta",
+      "es": "Taygeta",
+      "ru": "Тайгета",
+      "ar": "تايغيتا",
+      "ja": "タイゲタ",
+      "pt": "Taygeta",
+      "zh": "昴宿二",
+      "hi": "नितत्नी तारा"
+    },
+    [
+      {
+        "lo": "100.3491",
+        "hi": "109.1969",
+        "star": "Q13439",
+        "v": "104.773",
+        "unit": "Q12129",
+        "hip": "HIP 17531"
+      }
+    ]
+  ],
+  "Tegmine": [
+    "Q15708",
+    {
+      "es": "Tegmine",
+      "ja": "かに座ゼータ星",
+      "pt": "Zeta Cancri",
+      "zh": "水位四",
+      "ru": "дзета Рака",
+      "en": "Tegmine",
+      "de": "Tegmine",
+      "fr": "Tegmine"
+    },
+    []
+  ],
+  "Tejat": [
+    "Q66497320",
+    {
+      "en": "Mu Geminorum",
+      "ja": "テジャト",
+      "pt": "Mu Geminorum",
+      "es": "Tejat Posterior",
+      "de": "My Geminorum",
+      "fr": "Mu Geminorum",
+      "zh": "井宿一",
+      "ru": "мю Близнецов"
+    },
+    []
+  ],
+  "Terebellum": [
+    "Q1720188",
+    {
+      "de": "Omega Sagittarii",
+      "en": "Omega Sagittarii",
+      "es": "Omega Sagittarii",
+      "pt": "Omega Sagittarii",
+      "zh": "狗国一",
+      "fr": "Omega Sagittarii",
+      "ja": "テレベラム",
+      "ru": "58 Стрельца",
+      "ar": "أوميكا الرامي"
+    },
+    [
+      {
+        "lo": "23.107",
+        "hi": "23.714",
+        "star": "Q1720188",
+        "v": "23.4105",
+        "unit": "Q12129",
+        "hip": "HIP 98066"
+      }
+    ]
+  ],
+  "Theemin": [
+    "Q2141642",
+    {
+      "pt": "Upsilon2 Eridani",
+      "de": "Theemin",
+      "fr": "Upsilon2 Eridani",
+      "en": "Upsilon2 Eridani",
+      "es": "Upsilon2 Eridani",
+      "ja": "テーミン",
+      "zh": "天园十二",
+      "ru": "ипсилон² Эридана"
+    },
+    [
+      {
+        "lo": "64.2717",
+        "hi": "65.1773",
+        "star": "Q2141642",
+        "v": "64.7245",
+        "unit": "Q12129",
+        "hip": "HIP 21393"
+      }
+    ]
+  ],
+  "Thuban": [
+    "Q15714",
+    {
+      "fr": "Alpha Draconis",
+      "en": "Thuban",
+      "de": "Thuban",
+      "es": "Thuban",
+      "ru": "Тубан",
+      "zh": "右樞",
+      "pt": "Thuban",
+      "ar": "الثعبان",
+      "ja": "りゅう座アルファ星"
+    },
+    [
+      {
+        "lo": "78.6025",
+        "hi": "81.1981",
+        "star": "Q15714",
+        "v": "79.9003",
+        "unit": "Q12129",
+        "hip": "HIP 68756"
+      }
+    ]
+  ],
+  "Tiaki": [
+    "Q14244",
+    {
+      "fr": "Beta Gruis",
+      "en": "Beta Gruis",
+      "de": "Beta Gruis",
+      "es": "Beta Gruis",
+      "hi": "बेटा ग्रुईस तारा",
+      "ja": "ティアキ",
+      "pt": "Beta Gruis",
+      "ru": "бета Журавля",
+      "zh": "鶴二"
+    },
+    []
+  ],
+  "Tianguan": [
+    "Q196848",
+    {
+      "ru": "дзета Тельца",
+      "fr": "Zeta Tauri",
+      "en": "Zeta Tauri",
+      "zh": "天關",
+      "pt": "Zeta Tauri",
+      "de": "Zeta Tauri",
+      "ar": "زيتا الثور",
+      "es": "Zeta Tauri",
+      "ja": "おうし座ゼータ星"
+    },
+    [
+      {
+        "star": "Q196848",
+        "v": "140",
+        "unit": "Q12129",
+        "hip": "HIP 26451"
+      }
+    ]
+  ],
+  "Tianyi": [
+    "Q48733945",
+    {
+      "en": "7 Draconis",
+      "zh": "內廚一",
+      "ja": "りゅう座7番星",
+      "de": "7 Draconis",
+      "fr": "7 Draconis",
+      "es": "7 Draconis",
+      "pt": "7 Draconis",
+      "ru": "7 Дракона"
+    },
+    [
+      {
+        "lo": "233.8456",
+        "hi": "239.6064",
+        "star": "Q48733945",
+        "v": "236.726",
+        "unit": "Q12129",
+        "hip": "HIP 62423"
+      }
+    ]
+  ],
+  "Timir": [
+    "Q4039865",
+    {
+      "en": "Timir",
+      "ja": "ティミル"
+    },
+    [
+      {
+        "lo": "70.2909",
+        "hi": "70.4951",
+        "star": "Q4039865",
+        "v": "70.393",
+        "unit": "Q12129",
+        "hip": "HIP 80687"
+      }
+    ]
+  ],
+  "Titawin": [
+    "Q848579",
+    {
+      "pt": "Upsilon Andromedae",
+      "ru": "Глизе 61",
+      "fr": "Upsilon Andromedae",
+      "es": "Upsilon Andromedae",
+      "en": "Upsilon Andromedae",
+      "th": "อิปไซลอนแอนดรอมิดา",
+      "de": "Ypsilon Andromedae",
+      "ja": "アンドロメダ座υ",
+      "zh": "天大将军六",
+      "ar": "أُبسلون المرأة المسلسلة"
+    },
+    [
+      {
+        "lo": "13.4404",
+        "hi": "13.516",
+        "star": "Q848579",
+        "v": "13.4782",
+        "unit": "Q12129",
+        "hip": "HIP 7513"
+      }
+    ]
+  ],
+  "Toliman": [
+    "Q1052548",
+    {
+      "fr": "Alpha Centauri B",
+      "en": "Alpha Centauri B",
+      "de": "Alpha Centauri B",
+      "ru": "Альфа Центавра B",
+      "es": "Alpha Centauri B",
+      "pt": "Alpha Centauri B",
+      "ja": "トリマン"
+    },
+    [
+      {
+        "star": "Q1052548",
+        "v": "1.295",
+        "unit": "Q12129",
+        "hip": "HIP 71681"
+      }
+    ]
+  ],
+  "Tonatiuh": [
+    "Q377850",
+    {
+      "de": "Tonatiuh",
+      "ru": "Тонатиу",
+      "en": "HD 104985",
+      "es": "HD 104985",
+      "fr": "HD 104985"
+    },
+    [
+      {
+        "lo": "100.3364",
+        "hi": "101.1136",
+        "star": "Q377850",
+        "v": "100.725",
+        "unit": "Q12129",
+        "hip": "HIP 58952"
+      }
+    ]
+  ],
+  "Torcular": [
+    "Q1339867",
+    {
+      "de": "Omikron Piscium",
+      "en": "Omicron Piscium",
+      "es": "Torcularis Septentrionalis",
+      "fr": "Omicron Piscium",
+      "pt": "Omicron Piscium",
+      "zh": "右更四",
+      "ja": "うお座オミクロン星",
+      "ru": "омикрон Рыб"
+    },
+    [
+      {
+        "lo": "78.9976",
+        "hi": "80.6244",
+        "star": "Q1339867",
+        "v": "79.811",
+        "unit": "Q12129",
+        "hip": "HIP 8198"
+      }
+    ]
+  ],
+  "Tupã": [
+    "Q1563085",
+    {
+      "en": "HD 108147",
+      "es": "HD 108147",
+      "fr": "HD 108147"
+    },
+    [
+      {
+        "lo": "38.798",
+        "hi": "38.846",
+        "star": "Q1563085",
+        "v": "38.822",
+        "unit": "Q12129",
+        "hip": "HIP 60644"
+      }
+    ]
+  ],
+  "Tupi": [
+    "Q1410318",
+    {
+      "en": "Tupi",
+      "es": "HD 23079",
+      "fr": "HD 23079"
+    },
+    [
+      {
+        "lo": "33.4642",
+        "hi": "33.5078",
+        "star": "Q1410318",
+        "v": "33.486",
+        "unit": "Q12129",
+        "hip": "HIP 17096"
+      }
+    ]
+  ],
+  "Tureis": [
+    "Q14055",
+    {
+      "fr": "Rho Puppis",
+      "en": "Rho Puppis",
+      "es": "Rho Puppis",
+      "zh": "弧矢增卅二",
+      "ja": "トゥレイス",
+      "pt": "Rho Puppis",
+      "de": "Tureis",
+      "ru": "ро Кормы"
+    },
+    [
+      {
+        "lo": "19.3628",
+        "hi": "19.5478",
+        "star": "Q14055",
+        "v": "19.4553",
+        "unit": "Q12129",
+        "hip": "HIP 39757"
+      }
+    ]
+  ],
+  "Ukdah": [
+    "Q942373",
+    {
+      "es": "Iota Hydrae",
+      "pt": "Iota Hydrae",
+      "en": "Iota Hydrae",
+      "fr": "Iota Hydrae",
+      "zh": "星宿四",
+      "de": "Iota Hydrae",
+      "ja": "うみへび座イオタ星",
+      "ru": "йота Гидры"
+    },
+    [
+      {
+        "lo": "76.435",
+        "hi": "78.5376",
+        "star": "Q942373",
+        "v": "77.4863",
+        "unit": "Q12129",
+        "hip": "HIP 47431"
+      }
+    ]
+  ],
+  "Uklun": [
+    "Q1077218",
+    {
+      "en": "HD 102117",
+      "es": "HD 102117",
+      "fr": "HD 102117",
+      "ja": "ウクルン"
+    },
+    [
+      {
+        "lo": "39.4153",
+        "hi": "39.4707",
+        "star": "Q1077218",
+        "v": "39.443",
+        "unit": "Q12129",
+        "hip": "HIP 57291"
+      }
+    ]
+  ],
+  "Unukalhai": [
+    "Q1333626",
+    {
+      "pt": "Alpha Serpentis",
+      "fr": "Alpha Serpentis",
+      "en": "Alpha Serpentis",
+      "es": "Unukalhai",
+      "de": "Unukalhai",
+      "ja": "ウヌクアルハイ",
+      "ar": "عنق الحية",
+      "zh": "天市右垣七",
+      "ru": "альфа Змеи"
+    },
+    [
+      {
+        "lo": "22.5136",
+        "hi": "22.9978",
+        "star": "Q1333626",
+        "v": "22.7557",
+        "unit": "Q12129",
+        "hip": "HIP 77070"
+      }
+    ]
+  ],
+  "Uruk": [
+    "Q1563311",
+    {
+      "en": "HD 231701",
+      "es": "HD 231701",
+      "fr": "HD 231701"
+    },
+    [
+      {
+        "lo": "108.2847",
+        "hi": "108.6613",
+        "star": "Q1563311",
+        "v": "108.473",
+        "unit": "Q12129",
+        "hip": "HIP 96078"
+      }
+    ]
+  ],
+  "Vega": [
+    "Q3427",
+    {
+      "fr": "Véga",
+      "en": "Vega",
+      "de": "Wega",
+      "es": "Vega",
+      "ar": "Vega",
+      "hi": "अभिजित् तारा",
+      "ja": "ベガ",
+      "pt": "Vega",
+      "ru": "Вега",
+      "zh": "織女一",
+      "th": "ดาวเวกา"
+    },
+    [
+      {
+        "lo": "7.64",
+        "hi": "7.7",
+        "star": "Q3427",
+        "v": "7.67",
+        "unit": "Q12129",
+        "hip": "HIP 91262"
+      }
+    ]
+  ],
+  "Veritate": [
+    "Q940004",
+    {
+      "en": "14 Andromedae",
+      "es": "14 Andromedae",
+      "ja": "アンドロメダ座14番星",
+      "ru": "14 Андромеды",
+      "zh": "螣蛇增九",
+      "fr": "14 Andromedae",
+      "de": "Veritate",
+      "pt": "14 Andromedae"
+    },
+    [
+      {
+        "lo": "74.7252",
+        "hi": "76.1532",
+        "star": "Q940004",
+        "v": "75.4392",
+        "unit": "Q12129",
+        "hip": "HIP 116076"
+      }
+    ]
+  ],
+  "Vindemiatrix": [
+    "Q14198",
+    {
+      "fr": "Vindemiatrix",
+      "en": "Vindemiatrix",
+      "de": "Vindemiatrix",
+      "es": "Vindemiatrix",
+      "ja": "ヴィンデミアトリックス",
+      "pt": "Epsilon Virginis",
+      "ru": "Виндемиатрикс",
+      "zh": "東次將"
+    },
+    [
+      {
+        "lo": "32.8916",
+        "hi": "33.3094",
+        "star": "Q14198",
+        "v": "33.1005",
+        "unit": "Q12129",
+        "hip": "HIP 63608"
+      }
+    ]
+  ],
+  "Wazn": [
+    "Q830856",
+    {
+      "ru": "бета Голубя",
+      "fr": "Beta Columbae",
+      "en": "Beta Columbae",
+      "zh": "子二",
+      "pt": "Beta Columbae",
+      "de": "Beta Columbae",
+      "es": "Wazn",
+      "ja": "はと座ベータ星"
+    },
+    [
+      {
+        "lo": "26.9988",
+        "hi": "27.1962",
+        "star": "Q830856",
+        "v": "27.0975",
+        "unit": "Q12129",
+        "hip": "HIP 27628"
+      }
+    ]
+  ],
+  "Wezen": [
+    "Q13411",
+    {
+      "fr": "Delta Canis Majoris",
+      "en": "Delta Canis Majoris",
+      "de": "Delta Canis Majoris",
+      "es": "Wezen",
+      "hi": "डॅल्टा महाश्वान तारा",
+      "ja": "ウェズン",
+      "pt": "Delta Canis Majoris",
+      "ru": "Везен",
+      "zh": "弧矢一",
+      "ar": "الوزن"
+    },
+    []
+  ],
+  "Wurren": [
+    "Q196843",
+    {
+      "en": "Zeta Phoenicis",
+      "zh": "鳳凰座ζ",
+      "pt": "Zeta Phoenicis",
+      "de": "Zeta Phoenicis",
+      "es": "Zeta Phoenicis",
+      "fr": "Zeta Phoenicis",
+      "ja": "ほうおう座ゼータ星",
+      "ru": "дзета Феникса"
+    },
+    [
+      {
+        "lo": "86.4613",
+        "hi": "91.9827",
+        "star": "Q196843",
+        "v": "89.222",
+        "unit": "Q12129",
+        "hip": "HIP 5348"
+      }
+    ]
+  ],
+  "Xamidimura": [
+    "Q775489",
+    {
+      "en": "Mu1 Scorpii",
+      "es": "Mu1 Scorpii",
+      "fr": "Mu1 Scorpii",
+      "ru": "мю¹ Скорпиона",
+      "zh": "尾宿一",
+      "pt": "Mu1 Scorpii",
+      "de": "Mu1 Scorpii"
+    },
+    []
+  ],
+  "Xihe": [
+    "Q2074615",
+    {
+      "zh": "羲和恆星"
+    },
+    [
+      {
+        "lo": "132.272",
+        "hi": "133.11",
+        "star": "Q2074615",
+        "v": "132.691",
+        "unit": "Q12129",
+        "hip": "HIP 91852"
+      }
+    ]
+  ],
+  "Xuange": [
+    "Q1784175",
+    {
+      "pt": "Lambda Boötis",
+      "de": "Lambda Bootis",
+      "fr": "Lambda Bootis",
+      "ru": "лямбда Волопаса",
+      "en": "Lambda Boötis",
+      "es": "Lambda Bootis",
+      "zh": "玄戈星",
+      "ja": "うしかい座ラムダ星"
+    },
+    [
+      {
+        "lo": "30.553",
+        "hi": "30.8184",
+        "star": "Q1784175",
+        "v": "30.6857",
+        "unit": "Q12129",
+        "hip": "HIP 69732"
+      }
+    ]
+  ],
+  "Yed Posterior": [
+    "Q1347738",
+    {
+      "fr": "Epsilon Ophiuchi",
+      "en": "Epsilon Ophiuchi",
+      "zh": "天市右垣十",
+      "pt": "Epsilon Ophiuchi",
+      "de": "Epsilon Ophiuchi",
+      "ar": "مؤخر يد الحواء",
+      "es": "Yed Posterior",
+      "ja": "イェド・ポステリオル",
+      "ru": "эпсилон Змееносца"
+    },
+    [
+      {
+        "lo": "32.5706",
+        "hi": "32.974",
+        "star": "Q1347738",
+        "v": "32.7723",
+        "unit": "Q12129",
+        "hip": "HIP 79882"
+      }
+    ]
+  ],
+  "Yed Prior": [
+    "Q543080",
+    {
+      "fr": "Delta Ophiuchi",
+      "ar": "مقدم يد الحواء",
+      "de": "Delta Ophiuchi",
+      "en": "Delta Ophiuchi",
+      "es": "Yed Prior",
+      "ja": "イェド・プリオル",
+      "pt": "Delta Ophiuchi",
+      "zh": "天市右垣九",
+      "ru": "дельта Змееносца"
+    },
+    [
+      {
+        "lo": "47.6964",
+        "hi": "50.2886",
+        "star": "Q543080",
+        "v": "48.9925",
+        "unit": "Q12129",
+        "hip": "HIP 79593"
+      }
+    ]
+  ],
+  "Yildun": [
+    "Q14066",
+    {
+      "en": "Delta Ursae Minoris",
+      "de": "Delta Ursae Minoris",
+      "es": "Yildun",
+      "pt": "Delta Ursae Minoris",
+      "zh": "勾陳二",
+      "fr": "Yildun",
+      "ja": "こぐま座デルタ星",
+      "ru": "дельта Малой Медведицы",
+      "ar": "يلدز"
+    },
+    [
+      {
+        "lo": "55.6395",
+        "hi": "56.2161",
+        "star": "Q14066",
+        "v": "55.9278",
+        "unit": "Q12129",
+        "hip": "HIP 85822"
+      }
+    ]
+  ],
+  "Zaniah": [
+    "Q146922",
+    {
+      "fr": "Eta Virginis",
+      "en": "Eta Virginis",
+      "zh": "左执法",
+      "pt": "Eta Virginis",
+      "de": "Zaniah",
+      "ar": "زاوية العذراء",
+      "es": "Zaniah",
+      "ru": "эта Девы",
+      "ja": "ザニア"
+    },
+    [
+      {
+        "lo": "71.6935",
+        "hi": "80.1765",
+        "star": "Q146922",
+        "v": "75.935",
+        "unit": "Q12129",
+        "hip": "HIP 60129"
+      }
+    ]
+  ],
+  "Zaurak": [
+    "Q166815",
+    {
+      "fr": "Gamma Eridani",
+      "en": "Gamma Eridani",
+      "pt": "Gamma Eridani",
+      "de": "Zaurak",
+      "ar": "الزورق",
+      "zh": "天苑一",
+      "es": "Zaurak",
+      "ru": "гамма Эридана",
+      "ja": "ザウラク",
+      "hi": "गामा ऍरिडानी तारा"
+    },
+    [
+      {
+        "lo": "58.0383",
+        "hi": "59.5977",
+        "star": "Q166815",
+        "v": "58.818",
+        "unit": "Q12129",
+        "hip": "HIP 18543"
+      }
+    ]
+  ],
+  "Zavijava": [
+    "Q14201",
+    {
+      "fr": "Beta Virginis",
+      "de": "Beta Virginis",
+      "ar": "زاوية العواء",
+      "es": "Zavijava",
+      "ja": "ザヴィヤヴァ",
+      "pt": "Beta Virginis",
+      "ru": "Завийява",
+      "zh": "右執法",
+      "hi": "बेटा वर्जिनिस तारा",
+      "en": "Beta Virginis"
+    },
+    [
+      {
+        "lo": "10.9784",
+        "hi": "11.0252",
+        "star": "Q14201",
+        "v": "11.0018",
+        "unit": "Q12129",
+        "hip": "HIP 57757"
+      }
+    ]
+  ],
+  "Zhang": [
+    "Q5175375",
+    {
+      "en": "Upsilon1 Hydrae",
+      "zh": "张宿一",
+      "es": "Ípsilon1 Hydrae",
+      "pt": "Upsilon1 Hydrae",
+      "fr": "Upsilon1 Hydrae",
+      "de": "Upsilon1 Hydrae",
+      "ja": "うみへび座ウプシロン1星",
+      "ru": "ипсилон¹ Гидры"
+    },
+    [
+      {
+        "lo": "74.2305",
+        "hi": "78.1353",
+        "star": "Q5175375",
+        "v": "76.1829",
+        "unit": "Q12129",
+        "hip": "HIP 48356"
+      }
+    ]
+  ],
+  "Zibal": [
+    "Q5174820",
+    {
+      "en": "Zeta Eridani",
+      "de": "Zeta Eridani",
+      "fr": "Zeta Eridani",
+      "pt": "Zeta Eridani",
+      "ru": "дзета Эридана",
+      "zh": "天苑五",
+      "ja": "ジバル",
+      "es": "Zeta Eridani"
+    },
+    [
+      {
+        "lo": "36.3231",
+        "hi": "36.6829",
+        "star": "Q5174820",
+        "v": "36.503",
+        "unit": "Q12129",
+        "hip": "HIP 15197"
+      }
+    ]
+  ],
+  "Zosma": [
+    "Q14204",
+    {
+      "fr": "Delta Leonis",
+      "en": "Delta Leonis",
+      "de": "Delta Leonis",
+      "ar": "ظهر الأسد",
+      "es": "Duhr",
+      "ja": "ゾズマ",
+      "pt": "Delta Leonis",
+      "ru": "дельта Льва",
+      "zh": "西上相"
+    },
+    [
+      {
+        "lo": "17.433",
+        "hi": "17.953",
+        "star": "Q14204",
+        "v": "17.693",
+        "unit": "Q12129",
+        "hip": "HIP 54872"
+      }
+    ]
+  ],
+  "Zubenelgenubi": [
+    "Q12065240",
+    {
+      "fr": "Alpha2 Librae",
+      "pt": "Alpha2 Librae",
+      "en": "Alpha2 Librae",
+      "es": "Alpha2 Librae",
+      "ru": "9 Весов",
+      "ja": "てんびん座アルファ2星"
+    },
+    []
+  ],
+  "Zubenelhakrabi": [
+    "Q13811",
+    {
+      "fr": "Gamma Librae",
+      "en": "Gamma Librae",
+      "de": "Zuben-el-Akrab",
+      "es": "Zubenelakrab",
+      "pt": "Gamma Librae",
+      "ru": "гамма Весов",
+      "zh": "天秤座γ",
+      "ja": "ズベン・エル・ハクラビ",
+      "ar": "زبان العقرب (غاما)"
+    },
+    [
+      {
+        "lo": "49.8",
+        "hi": "50.6",
+        "star": "Q13811",
+        "v": "50.2",
+        "unit": "Q12129",
+        "hip": "HIP 76333"
+      }
+    ]
+  ],
+  "Zubeneschamali": [
+    "Q13053",
+    {
+      "fr": "Beta Librae",
+      "en": "Beta Librae",
+      "de": "Zuben-el-schemali",
+      "es": "Zubeneschamali",
+      "ar": "الزبان الشمالي",
+      "ja": "ズベンエシャマリ",
+      "pt": "Beta Librae",
+      "ru": "бета Весов",
+      "zh": "氐宿四",
+      "hi": "बीटा लीब्राए तारा"
+    },
+    [
+      {
+        "lo": "56.3",
+        "hi": "57.3",
+        "star": "Q13053",
+        "v": "56.8",
+        "unit": "Q12129",
+        "hip": "HIP 74785"
+      }
+    ]
+  ]
+}

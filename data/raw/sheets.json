@@ -1,0 +1,2670 @@
+{
+ "mercury": [
+  "Discoverer:      Unknown",
+  "Discovery Date:  Prehistoric",
+  "Minimum (10^6 km)            77.3",
+  "Maximum (10^6 km)           221.9",
+  "Maximum (seconds of arc)    13.0",
+  "Minimum (seconds of arc)     4.5",
+  "Maximum visual magnitude            -2.43",
+  "Distance from Earth (10^6 km)         91.69",
+  "Apparent diameter (seconds of arc)   11.0",
+  "Semimajor axis (AU)                  0.38709893",
+  "Orbital eccentricity                 0.20563069",
+  "Orbital inclination (deg)            7.00487",
+  "Longitude of ascending node (deg)   48.33167",
+  "Longitude of perihelion (deg)       77.45645",
+  "Mean Longitude (deg)               252.25084",
+  "Right Ascension: 281.010 - 0.033T",
+  "Declination    :  61.414 - 0.005T",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Dipole field strength: 0.002 Gauss-Rh^3",
+  "Dipole tilt to rotational axis: 0.0 degrees",
+  "Dipole Offset: 0.17 Rh",
+  "Surface (1 Rh) field strength: 0.0025 - 0.007 Gauss",
+  "Surface pressure: <~5 x 10^-15 bar (0.005 picobar)",
+  "Average temperature: 440 K (167 C) (590-725 K, sunward side)",
+  "Total mass of atmosphere: <~10000 kg",
+  "Atmospheric composition (Column abundances in 10^6 per cm^2):",
+  "Sodium 12,000-200,000; Magnesium 100,000; Oxygen <40,000; Hydrogen 5000, Potassium 800-1300,",
+  "Calcium 300-1000; Iron <300; Aluminum 15; and",
+  "possible trace amounts of Argon (Ar), Carbon Dioxide (CO2),",
+  "Water (H2O), Nitrogen (N2), Xenon (Xe), Krypton (Kr),",
+  [
+   [
+    "",
+    "Mercury",
+    "Earth",
+    "Ratio (Mercury/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "0.33010",
+    "5.9722",
+    "0.0553"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "6.083",
+    "108.321",
+    "0.0562"
+   ],
+   [
+    "Equatorial radius (km)",
+    "2440.5",
+    "6378.1",
+    "0.383"
+   ],
+   [
+    "Polar radius (km)",
+    "2438.3",
+    "6356.8",
+    "0.384"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "2439.7",
+    "6371.0",
+    "0.383"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.0009",
+    "0.00335",
+    "0.269"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "5429",
+    "5513",
+    "0.985"
+   ],
+   [
+    "Surface gravity (mean) (m/s 2 )",
+    "3.70",
+    "9.82",
+    "0.378"
+   ],
+   [
+    "Surface acceleration (eq.) (m/s 2 )",
+    "3.70",
+    "9.78",
+    "0.378"
+   ],
+   [
+    "Surface acceleration (pole) (m/s 2 )",
+    "3.71",
+    "9.83",
+    "0.377"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "4.3",
+    "11.2",
+    "0.384"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "0.022032",
+    "0.39860",
+    "0.0553"
+   ],
+   [
+    "Bond albedo",
+    "0.068",
+    "0.294",
+    "0.231"
+   ],
+   [
+    "Geometric albedo",
+    "0.142",
+    "0.434",
+    "0.327"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-0.613",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "9082.7",
+    "1361.0",
+    "6.674"
+   ],
+   [
+    "Black-body temperature (K)",
+    "439.6",
+    "254.0",
+    "1.731"
+   ],
+   [
+    "Topographic range (km)",
+    "7",
+    "20",
+    "0.350"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.35",
+    "0.3308",
+    "1.058"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "50.3",
+    "1082.63",
+    "0.055"
+   ],
+   [
+    "Number of natural satellites",
+    "0",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "No",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Mercury",
+    "Earth",
+    "Ratio (Mercury/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "57.909",
+    "149.598",
+    "0.387"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "87.969",
+    "365.256",
+    "0.241"
+   ],
+   [
+    "Tropical orbit period (days)",
+    "87.968",
+    "365.242",
+    "0.241"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "46.000",
+    "147.095",
+    "0.313"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "69.818",
+    "152.100",
+    "0.459"
+   ],
+   [
+    "Synodic period (days)",
+    "115.88",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "47.36",
+    "29.78",
+    "1.590"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "58.97",
+    "30.29",
+    "1.947"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "38.86",
+    "29.29",
+    "1.327"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "7.004",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.2056",
+    "0.0167",
+    "12.311"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "1407.6",
+    "23.9345",
+    "58.785"
+   ],
+   [
+    "Length of day (hrs)",
+    "4222.6",
+    "24.0000",
+    "175.942"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "0.034",
+    "23.44",
+    "0.001"
+   ],
+   [
+    "Inclination of equator (deg)",
+    "0.034",
+    "23.44",
+    "0.001"
+   ]
+  ]
+ ],
+ "venus": [
+  "Discoverer:      Unknown",
+  "Discovery Date:  Prehistoric",
+  "Minimum (10^6 km)            38.2",
+  "Maximum (10^6 km)           261.0",
+  "Maximum (seconds of arc)    66.1",
+  "Minimum (seconds of arc)     9.7",
+  "Maximum visual magnitude            -4.8",
+  "Distance from Earth (10^6 km)         41.39",
+  "Apparent diameter (seconds of arc)   60.0",
+  "Semimajor axis (AU)                  0.72333199",
+  "Orbital eccentricity                 0.00677323",
+  "Orbital inclination (deg)            3.39471",
+  "Longitude of ascending node (deg)   76.68069",
+  "Longitude of perihelion (deg)      131.53298",
+  "Mean Longitude (deg)               181.97973",
+  "Right Ascension: 272.76",
+  "Declination    :  67.16",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Surface pressure: 92 bars",
+  "Surface density: ~65. kg/m^3",
+  "Scale height: 15.9 km",
+  "Total mass of atmosphere:  ~4.8 x 10^20 kg",
+  "Average temperature: 737 K (464 C)",
+  "Diurnal temperature range: ~0",
+  "Wind speeds: 0.3 to 1.0 m/s (surface)",
+  "Mean molecular weight: 43.45",
+  "Major:       96.5% Carbon Dioxide (CO2), 3.5% Nitrogen (N2)",
+  "Minor (ppm): Sulfur Dioxide (SO2) - 150; Argon (Ar) - 70; Water (H2O) - 20;",
+  "Carbon Monoxide (CO) - 17; Helium (He) - 12; Neon (Ne) - 7",
+  [
+   [
+    "",
+    "Venus",
+    "Earth",
+    "Ratio (Venus/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "4.8673",
+    "5.9722",
+    "0.815"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "92.843",
+    "108.321",
+    "0.857"
+   ],
+   [
+    "Equatorial radius (km)",
+    "6051.8",
+    "6378.1",
+    "0.949"
+   ],
+   [
+    "Polar radius (km)",
+    "6051.8",
+    "6356.8",
+    "0.952"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "6051.8",
+    "6371.0",
+    "0.950"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.000",
+    "0.00335",
+    "0.0"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "5243",
+    "5513",
+    "0.951"
+   ],
+   [
+    "Surface gravity (mean) (m/s 2 )",
+    "8.87",
+    "9.82",
+    "0.903"
+   ],
+   [
+    "Surface acceleration (eq.) (m/s 2 )",
+    "8.87",
+    "9.78",
+    "0.907"
+   ],
+   [
+    "Surface acceleration (pole) (m/s 2 )",
+    "8.87",
+    "9.83",
+    "0.902"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "10.36",
+    "11.19",
+    "0.926"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "0.32486",
+    "0.39860",
+    "0.815"
+   ],
+   [
+    "Bond albedo",
+    "0.77",
+    "0.294",
+    "2.6"
+   ],
+   [
+    "Geometric albedo",
+    "0.689",
+    "0.434",
+    "1.59"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-4.38",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "2601.3",
+    "1361.0",
+    "1.911"
+   ],
+   [
+    "Black-body temperature (K)",
+    "226.6",
+    "254.0",
+    "0.892"
+   ],
+   [
+    "Topographic range (km)",
+    "13",
+    "20",
+    "0.650"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.337",
+    "0.3308",
+    "1.02"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "4.458",
+    "1082.63",
+    "0.004"
+   ],
+   [
+    "Number of natural satellites",
+    "0",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "No",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Venus",
+    "Earth",
+    "Ratio (Venus/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "108.210",
+    "149.598",
+    "0.723"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "224.701",
+    "365.256",
+    "0.615"
+   ],
+   [
+    "Tropical orbit period (days)",
+    "224.695",
+    "365.242",
+    "0.615"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "107.480",
+    "147.095",
+    "0.731"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "108.941",
+    "152.100",
+    "0.716"
+   ],
+   [
+    "Synodic period (days)",
+    "583.92",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "35.02",
+    "29.78",
+    "1.176"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "35.26",
+    "30.29",
+    "1.164"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "34.78",
+    "29.29",
+    "1.187"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "3.395",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.0068",
+    "0.0167",
+    "0.407"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "-5832.6",
+    "23.9345",
+    "243.690"
+   ],
+   [
+    "Length of day (hrs)",
+    "2802.0",
+    "24.0000",
+    "116.750"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "177.36",
+    "23.44",
+    "-"
+   ],
+   [
+    "Inclination of equator (deg)",
+    "2.64",
+    "23.44",
+    "0.113"
+   ]
+  ]
+ ],
+ "earth": [
+  "Mass (10^24 kg)                 5.9722",
+  "Volume (10^10 km^3)             108.321",
+  "Equatorial radius (km)\t        6378.137",
+  "Polar radius (km)               6356.752",
+  "Volumetric mean radius (km)     6371.000",
+  "Core radius (km)                3485",
+  "Ellipticity (Flattening)        0.003353",
+  "Mean density (kg/m^3)            5513",
+  "Surface gravity (mean) (m/s^2)   9.820",
+  "Surface acceleration (eq) (m/s^2)     9.780",
+  "Surface acceleration (pole) (m/s^2)     9.832",
+  "Escape velocity (km/s)         11.186",
+  "GM (x 10^6 km^3/s^2)               0.39860",
+  "Bond albedo                     0.294",
+  "Geometric albedo                0.434",
+  "V-band magnitude V(1,0)        -3.99",
+  "Solar irradiance (W/m^2)         1361.0",
+  "Black-body temperature (K)       254.0",
+  "Topographic range (km)            20.4",
+  "Moment of inertia (I/MR^2)       0.3308",
+  "J2 (x 10^-6)                    1082.63",
+  "Number of natural satellites       1",
+  "Semimajor axis (10^6 km)         149.598",
+  "Sidereal orbit period (days)    365.256",
+  "Tropical orbit period (days)    365.242",
+  "Perihelion (10^6 km)             147.095",
+  "Aphelion (10^6 km)               152.100",
+  "Mean orbital velocity (km/s)     29.78",
+  "Max. orbital velocity (km/s)     30.29",
+  "Min. orbital velocity (km/s)     29.29",
+  "Orbit inclination (deg)           0.000",
+  "Orbit eccentricity                0.0167",
+  "Sidereal rotation period (hrs)   23.9345",
+  "Length of day (hrs)              24.0000",
+  "Obliquity to orbit (deg)         23.44",
+  "Inclination of equator (deg)     23.44",
+  "Semimajor axis (AU)                  1.00000011",
+  "Orbital eccentricity                 0.01671022",
+  "Orbital inclination (deg)            0.00005",
+  "Longitude of ascending node (deg)  -11.26064",
+  "Longitude of perihelion (deg)      102.94719",
+  "Mean Longitude (deg)               100.46435",
+  "Right Ascension:  0.00 - 0.641T",
+  "Declination    : 90.00 - 0.557T",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Model GSFC-1283",
+  "Dipole field strength: 0.306 Gauss-Re^3",
+  "Dipole offset: 0.076 Re",
+  "Surface (1 Re) field strength: 0.24 - 0.66 Gauss",
+  "Geomagnetic Poles - Model WMM2020",
+  "Geocentric Dipole: 80.65 N, 72.68 W",
+  "Magnetic North Pole: 86.50 N, 164.04 E",
+  "Surface pressure: 1014 mb",
+  "Surface density: 1.217 kg/m^3",
+  "Scale height: 8.5 km",
+  "Total mass of atmosphere:  5.1 x 10^18 kg",
+  "Total mass of hydrosphere:  1.4 x 10^21 kg",
+  "Average temperature:  288 K (15 C)",
+  "Diurnal temperature range: 283 K to 293 K (10 to 20 C)",
+  "Wind speeds: 0 to 100 m/s",
+  "Mean molecular weight: 28.97",
+  "Major      : 78.08% Nitrogen (N2), 20.95% Oxygen (O2),",
+  "Minor (ppm): Argon (Ar) - 9340; Carbon Dioxide (CO2) - 420",
+  "Neon (Ne) - 18.18; Helium (He) - 5.24; CH4 - 1.94",
+  "Krypton (Kr) - 1.14; Hydrogen (H2) - 0.55",
+  "Numbers do not add up to exactly 100% due to roundoff and uncertainty",
+  "Water is highly variable, typically makes up about 1%",
+  []
+ ],
+ "moon": [
+  "Distance from Earth (equator, km)   378,000",
+  "Apparent diameter (seconds of arc)     1896",
+  "Apparent visual magnitude               -12.74",
+  "from the Moon to Earth roughly ranges from 357,000 km to 407,000 km,",
+  "giving velocities ranging from 1.100 to 0.966 km/s.",
+  "Diurnal temperature range (equator): 95 K to 390 K  (~ -290 F to +240 F)",
+  "Total mass of atmosphere:  ~25,000 kg",
+  "Surface pressure (night): 3 x 10^-15 bar  (2 x 10^-12 torr)",
+  "Abundance at surface: 2 x 10^5 particles/cm^3",
+  "Helium 4 (^4He) - 40,000 ; Neon 20 (^20Ne) - 40,000 ; Hydrogen (H2) - 35,000",
+  "Argon 40 (^40Ar) - 30,000 ; Neon 22 (^22Ne) - 5,000 ; Argon 36 (^36Ar) - 2,000",
+  "Methane - 1000 ; Ammonia - 1000 ; Carbon Dioxide (CO2) - 1000",
+  [
+   [
+    "",
+    "Moon",
+    "Earth",
+    "Ratio (Moon/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "0.07346",
+    "5.9724",
+    "0.0123"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "2.1968",
+    "108.321",
+    "0.0203"
+   ],
+   [
+    "Equatorial radius (km)",
+    "1738.1",
+    "6378.1",
+    "0.2725"
+   ],
+   [
+    "Polar radius (km)",
+    "1736.0",
+    "6356.8",
+    "0.2731"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "1737.4",
+    "6371.0",
+    "0.2727"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.0012",
+    "0.00335",
+    "0.36"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "3344",
+    "5514",
+    "0.606"
+   ],
+   [
+    "Surface gravity (m/s 2 )",
+    "1.62",
+    "9.80",
+    "0.165"
+   ],
+   [
+    "Surface acceleration (m/s 2 )",
+    "1.62",
+    "9.78",
+    "0.166"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "2.38",
+    "11.2",
+    "0.213"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "0.00490",
+    "0.39860",
+    "0.0123"
+   ],
+   [
+    "Bond albedo",
+    "0.11",
+    "0.294",
+    "0.37"
+   ],
+   [
+    "Geometric albedo",
+    "0.12",
+    "0.434",
+    "0.28"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-0.08",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "1361.0",
+    "1361.0",
+    "1.000"
+   ],
+   [
+    "Black-body temperature (K)",
+    "270.4",
+    "254.0",
+    "1.065"
+   ],
+   [
+    "Topographic range (km)",
+    "13",
+    "20",
+    "0.650"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.394",
+    "0.3308",
+    "1.191"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "202.7",
+    "1082.63",
+    "0.187"
+   ],
+   [
+    "",
+    "Moon"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "0.3844"
+   ],
+   [
+    "Perigee (10 6 km)*",
+    "0.3633"
+   ],
+   [
+    "Apogee (10 6 km)*",
+    "0.4055"
+   ],
+   [
+    "Revolution period (days)",
+    "27.3217"
+   ],
+   [
+    "Synodic period (days)",
+    "29.53"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "1.022"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "1.082"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "0.970"
+   ],
+   [
+    "Inclination to ecliptic (deg)",
+    "5.145"
+   ],
+   [
+    "Inclination to Earth equator (deg)",
+    "18.28 - 28.58"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.0549"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "655.720"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "6.68"
+   ],
+   [
+    "Recession rate from Earth (cm/yr)",
+    "3.8"
+   ]
+  ]
+ ],
+ "mars": [
+  "Discoverer:      Unknown",
+  "Discovery Date:  Prehistoric",
+  "Minimum (10^6 km)           54.6",
+  "Maximum (10^6 km)          401.4",
+  "Maximum (seconds of arc)   25.6",
+  "Minimum (seconds of arc)    3.5",
+  "Distance from Earth (10^6 km)         78.34",
+  "Apparent diameter (seconds of arc)   17.8",
+  "Apparent visual magnitude            -2.0",
+  "Maximum apparent visual magnitude            -2.94",
+  "Semimajor axis (AU)                  1.52366231",
+  "Orbital eccentricity                 0.09341233",
+  "Orbital inclination (deg)            1.85061",
+  "Longitude of ascending node (deg)   49.57854",
+  "Longitude of perihelion (deg)      336.04084",
+  "Mean Longitude (deg)               355.45332",
+  "Right Ascension: 317.681 - 0.106T",
+  "Declination    :  52.887 - 0.061T",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Surface pressure:  6.36 mb at mean radius (variable from 4.0 to 8.7 mb depending on season)",
+  "[6.9 mb to 9 mb (Viking 1 Lander site)]",
+  "Surface density: ~0.016 +/- 0.006 kg/m^3",
+  "Scale height:  11.0 km",
+  "Total mass of atmosphere: ~2.5 x 10^16 kg",
+  "Average temperature:  ~214 K (-59 C)",
+  "Diurnal temperature range: 184 K to 242 K (-89 to -31 C) (Viking 1 Lander site)",
+  "Wind speeds:  2-7 m/s (summer), 5-10 m/s (fall), 17-30 m/s (dust storm) (Viking Lander sites)",
+  "Mean molecular weight: 43.49",
+  "Major      : Carbon Dioxide (CO2) - 95.1% ; Nitrogen (N2) - 2.59%",
+  "Argon (Ar) - 1.94%; Oxygen (O2) - 0.16%; Carbon Monoxide (CO) - 0.06%",
+  "Minor (ppm): Water (H2O) - 210; Nitrogen Oxide (NO) - 100; Neon (Ne) - 2.5;",
+  "Hydrogen-Deuterium-Oxygen (HDO) - 0.85; Krypton (Kr) - 0.3;",
+  "Xenon (Xe) - 0.08",
+  [
+   [
+    "",
+    "Mars",
+    "Earth",
+    "Ratio (Mars/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "0.64169",
+    "5.9722",
+    "0.107"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "16.312",
+    "108.321",
+    "0.151"
+   ],
+   [
+    "Equatorial radius (km)",
+    "3396.2",
+    "6378.1",
+    "0.532"
+   ],
+   [
+    "Polar radius (km)",
+    "3376.2",
+    "6356.8",
+    "0.531"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "3389.5",
+    "6371.0",
+    "0.532"
+   ],
+   [
+    "Core radius (km)",
+    "1830 **",
+    "3485",
+    "0.525"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.00589",
+    "0.00335",
+    "1.76"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "3934",
+    "5513",
+    "0.714"
+   ],
+   [
+    "Surface gravity (mean) (m/s 2 )",
+    "3.73",
+    "9.82",
+    "0.380"
+   ],
+   [
+    "Surface acceleration (eq) (m/s 2 )",
+    "3.69",
+    "9.78",
+    "0.377"
+   ],
+   [
+    "Surface acceleration (pole) (m/s 2 )",
+    "3.73",
+    "9.83",
+    "0.379"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "5.03",
+    "11.19",
+    "0.450"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "0.042828",
+    "0.39860",
+    "0.107"
+   ],
+   [
+    "Bond albedo",
+    "0.250",
+    "0.294",
+    "0.850"
+   ],
+   [
+    "Geometric albedo",
+    "0.170",
+    "0.434",
+    "0.392"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-1.60",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "586.2",
+    "1361.0",
+    "0.431"
+   ],
+   [
+    "Black-body temperature (K)",
+    "209.8",
+    "254.0",
+    "0.826"
+   ],
+   [
+    "Topographic range (km)",
+    "30",
+    "20",
+    "1.500"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.366",
+    "0.3308",
+    "1.106"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "1960.45",
+    "1082.63",
+    "1.811"
+   ],
+   [
+    "Number of natural satellites",
+    "2",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "No",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Mars",
+    "Earth",
+    "Ratio (Mars/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "227.956",
+    "149.598",
+    "1.524"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "686.980",
+    "365.256",
+    "1.881"
+   ],
+   [
+    "Tropical orbit period * (days)",
+    "686.972",
+    "365.242",
+    "1.881"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "206.650",
+    "147.095",
+    "1.405"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "249.261",
+    "152.100",
+    "1.639"
+   ],
+   [
+    "Synodic period (days)",
+    "779.94",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "24.08",
+    "29.78",
+    "0.809"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "26.50",
+    "30.29",
+    "0.875"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "21.97",
+    "29.29",
+    "0.750"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "1.848",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.0935",
+    "0.0167",
+    "5.599"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "24.6229",
+    "23.9345",
+    "1.029"
+   ],
+   [
+    "Length of day (hrs)",
+    "24.6597",
+    "24.0000",
+    "1.027"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "25.19",
+    "23.44",
+    "1.075"
+   ],
+   [
+    "Inclination of equator (deg)",
+    "25.19",
+    "23.44",
+    "1.075"
+   ],
+   [
+    "",
+    "Phobos",
+    "Deimos"
+   ],
+   [
+    "Semimajor axis* (km)",
+    "9378",
+    "23459"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "0.31891",
+    "1.26244"
+   ],
+   [
+    "Sidereal rotation period (days)",
+    "0.31891",
+    "1.26244"
+   ],
+   [
+    "Orbital inclination (deg)",
+    "1.08",
+    "1.79"
+   ],
+   [
+    "Orbital eccentricity",
+    "0.0151",
+    "0.0005"
+   ],
+   [
+    "Subplanetary axis radius (km)",
+    "13.0",
+    "7.8"
+   ],
+   [
+    "Along-orbit axis radius (km)",
+    "11.4",
+    "6.0"
+   ],
+   [
+    "Polar axis radius (km)",
+    "9.1",
+    "5.1"
+   ],
+   [
+    "Mass (10 15 kg)",
+    "10.6",
+    "2.4"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "1900",
+    "1750"
+   ],
+   [
+    "Geometric albedo",
+    "0.07",
+    "0.08"
+   ],
+   [
+    "Visual magnitude V(1,0)",
+    "+11.8",
+    "+12.89"
+   ],
+   [
+    "Apparent visual magnitude (V 0 )",
+    "11.3",
+    "12.40"
+   ]
+  ]
+ ],
+ "jupiter": [
+  "Discoverer:      Unknown",
+  "Discovery Date:  Prehistoric",
+  "Minimum (10^6 km)          588.5",
+  "Maximum (10^6 km)          968.5",
+  "Maximum (seconds of arc)   50.1",
+  "Minimum (seconds of arc)   30.5",
+  "Distance from Earth (10^6 km)        628.81",
+  "Apparent diameter (seconds of arc)   46.9",
+  "Apparent visual magnitude            -2.7",
+  "Maximum apparent visual magnitude            -2.94",
+  "Semimajor axis (AU)                  5.20336301",
+  "Orbital eccentricity                 0.04839266",
+  "Orbital inclination (deg)            1.30530",
+  "Longitude of ascending node (deg)  100.55615",
+  "Longitude of perihelion (deg)       14.75385",
+  "Mean Longitude (deg)                34.40438",
+  "Right Ascension: 268.057 - 0.006T",
+  "Declination    :  64.495 + 0.002T",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Dipole field strength: 4.30 Gauss-Rj^3",
+  "Dipole tilt to rotational axis: 9.4 degrees",
+  "Longitude of tilt: 200.1 degrees",
+  "Dipole offset: 0.119 Rj",
+  "Surface (1 Rj) field strength: 4.0 - 13.0 Gauss",
+  "Surface Pressure: >>1000 bars",
+  "Temperature at 1 bar: 165 K (-108 C)",
+  "Temperature at 0.1 bar: 112 K (-161 C)",
+  "Density at 1 bar: 0.16 kg/m^3",
+  "Up to 150 m/s (<30 degrees latitude)",
+  "Up to  40 m/s (>30 degrees latitude)",
+  "Scale height: 27 km",
+  "Mean molecular weight: 2.22",
+  "Major:       Molecular hydrogen (H2) - 89.8% (2.0%); Helium (He) - 10.2% (2.0%)",
+  "Minor (ppm): Methane (CH4) - 3000 (1000); Ammonia (NH3) - 260 (40);",
+  "Hydrogen Deuteride (HD) - 28 (10); Ethane (C2H6) - 5.8 (1.5);",
+  "Water (H2O) - 4 (varies with pressure)",
+  "Aerosols:    Ammonia ice, water ice, ammonia hydrosulfide",
+  [
+   [
+    "",
+    "Jupiter",
+    "Earth",
+    "Ratio (Jupiter/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "1,898.13",
+    "5.9722",
+    "317.83"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "143,128",
+    "108.321",
+    "1321.33"
+   ],
+   [
+    "Equatorial radius (1 bar level) (km)",
+    "71,492",
+    "6,378.1",
+    "11.209"
+   ],
+   [
+    "Polar radius (km)",
+    "66,854",
+    "6,356.8",
+    "10.517"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "69,911",
+    "6,371.0",
+    "10.973"
+   ],
+   [
+    "Ellipticity",
+    "0.06487",
+    "0.00335",
+    "19.36"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "1,326",
+    "5,513",
+    "0.241"
+   ],
+   [
+    "Gravity (mean, 1 bar) (m/s 2 )",
+    "25.92",
+    "9.82",
+    "2.640"
+   ],
+   [
+    "Acceleration (eq., 1 bar) (m/s 2 )",
+    "23.12",
+    "9.78",
+    "2.364"
+   ],
+   [
+    "Acceleration (pole, 1 bar) (m/s 2 )",
+    "27.01",
+    "9.83",
+    "2.748"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "59.5",
+    "11.19",
+    "5.32"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "126.687",
+    "0.39860",
+    "317.83"
+   ],
+   [
+    "Bond albedo",
+    "0.343",
+    "0.294",
+    "1.17"
+   ],
+   [
+    "Geometric albedo",
+    "0.538",
+    "0.434",
+    "1.24"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-9.40",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "50.26",
+    "1361.0",
+    "0.037"
+   ],
+   [
+    "Black-body temperature (K)",
+    "109.9",
+    "254.0",
+    "0.433"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.254",
+    "0.3308",
+    "0.768"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "14,736",
+    "1082.63",
+    "13.611"
+   ],
+   [
+    "Number of natural satellites",
+    "95",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "Yes",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Jupiter",
+    "Earth",
+    "Ratio (Jupiter/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "778.479",
+    "149.598",
+    "5.204"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "4,332.589",
+    "365.256",
+    "11.862"
+   ],
+   [
+    "Tropical orbit period (days)",
+    "4,330.595",
+    "365.242",
+    "11.857"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "740.595",
+    "147.095",
+    "5.035"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "816.363",
+    "152.100",
+    "5.367"
+   ],
+   [
+    "Synodic period (days)",
+    "398.88",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "13.06",
+    "29.78",
+    "0.439"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "13.72",
+    "30.29",
+    "0.453"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "12.44",
+    "29.29",
+    "0.425"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "1.304",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.0487",
+    "0.0167",
+    "2.916"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "9.9250*",
+    "23.9345",
+    "0.415"
+   ],
+   [
+    "Length of day (hrs)",
+    "9.9259",
+    "24.0000",
+    "0.414"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "3.13",
+    "23.44",
+    "0.134"
+   ],
+   [
+    "Inclination of equator (deg)",
+    "3.13",
+    "23.44",
+    "0.134"
+   ]
+  ]
+ ],
+ "saturn": [
+  "Discoverer:      Unknown",
+  "Discovery Date:  Prehistoric",
+  "Minimum (10^6 km)         1205.5",
+  "Maximum (10^6 km)         1658.6",
+  "Maximum (seconds of arc)   19.9",
+  "Minimum (seconds of arc)   14.5",
+  "Distance from Earth (10^6 km)       1277.13",
+  "Apparent diameter (seconds of arc)   18.8",
+  "Apparent visual magnitude             0.7",
+  "Maximum apparent visual magnitude             0.43",
+  "Apparent visual magnitude             0.05",
+  "Maximum apparent visual magnitude            -0.55",
+  "Semimajor axis (AU)                  9.53707032",
+  "Orbital eccentricity                 0.05415060",
+  "Orbital inclination (deg)            2.48446",
+  "Longitude of ascending node (deg)  113.71504",
+  "Longitude of perihelion (deg)       92.43194",
+  "Mean Longitude (deg)                49.94432",
+  "Right Ascension: 40.589 - 0.036T",
+  "Declination    : 83.537 - 0.004T",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Dipole field strength: 0.215 Gauss-Rs^3",
+  "Dipole tilt to rotational axis: 0.0",
+  "Dipole offset: 0.038 Rs",
+  "Surface (1 Rs) field strength: 0.18 - 0.84 Gauss",
+  "Surface Pressure: >>1000 bars",
+  "Temperature at 1 bar: 134 K (-139 C)",
+  "Temperature at 0.1 bar: 84 K (-189 C)",
+  "Density at 1 bar: 0.19 kg/m^3",
+  "Up to 400 m/s (<30 degrees latitude)",
+  "Up to 150 m/s (>30 degrees latitude)",
+  "Scale height: 59.5 km",
+  "Mean molecular weight: 2.07",
+  "Major:       Molecular hydrogen (H2) - 96.3% (2.4%); Helium (He) - 3.25% (2.4%)",
+  "Minor (ppm): Methane (CH4) - 4500 (2000); Ammonia",
+  "(NH3) - 125 (75);",
+  "Hydrogen Deuteride (HD) - 110 (58); Ethane",
+  "(C2H6) - 7 (1.5)",
+  "Aerosols:    Ammonia ice, water ice, ammonia hydrosulfide",
+  [
+   [
+    "",
+    "Saturn",
+    "Earth",
+    "Ratio (Saturn/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "568.32",
+    "5.9722",
+    "95.16"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "82,713",
+    "108.321",
+    "763.59"
+   ],
+   [
+    "Equatorial radius (1 bar level) (km)",
+    "60,268",
+    "6,378.1",
+    "9.449"
+   ],
+   [
+    "Polar radius (1 bar level) (km)",
+    "54,364",
+    "6,356.8",
+    "8.552"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "58,232",
+    "6,371.0",
+    "9.140"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.09796",
+    "0.00335",
+    "29.24"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "687",
+    "5,513",
+    "0.125"
+   ],
+   [
+    "Gravity (mean, 1 bar) (m/s 2 )",
+    "11.19",
+    "9.82",
+    "1.140"
+   ],
+   [
+    "Acceleration (eq., 1 bar) (m/s 2 )",
+    "8.96",
+    "9.78",
+    "0.916"
+   ],
+   [
+    "Acceleration (pole, 1 bar) (m/s 2 )",
+    "12.14",
+    "9.83",
+    "1.235"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "35.5",
+    "11.19",
+    "3.172"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "37.931",
+    "0.39860",
+    "95.16"
+   ],
+   [
+    "Bond albedo",
+    "0.342",
+    "0.294",
+    "1.16"
+   ],
+   [
+    "Geometric albedo",
+    "0.499",
+    "0.434",
+    "1.15"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-8.91",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "14.82",
+    "1,361.0",
+    "0.011"
+   ],
+   [
+    "Black-body temperature (K)",
+    "81.0",
+    "254.0",
+    "0.319"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.210",
+    "0.3308",
+    "0.635"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "16,298.",
+    "1082.63",
+    "15.054"
+   ],
+   [
+    "Number of natural satellites",
+    "274",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "Yes",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Saturn",
+    "Earth",
+    "Ratio (Saturn/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "1,432.041",
+    "149.598",
+    "9.573"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "10,755.699",
+    "365.256",
+    "29.447"
+   ],
+   [
+    "Tropical orbit period (days)",
+    "10,746.940",
+    "365.242",
+    "29.424"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "1,357.554",
+    "147.095",
+    "9.229"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "1,506.527",
+    "152.100",
+    "9.905"
+   ],
+   [
+    "Synodic period (days)",
+    "378.09",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "9.67",
+    "29.78",
+    "0.325"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "10.14",
+    "30.29",
+    "0.335"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "9.14",
+    "29.29",
+    "0.312"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "2.486",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.0520",
+    "0.0167",
+    "3.114"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "10.656*",
+    "23.9345",
+    "0.445"
+   ],
+   [
+    "Length of day (hrs)",
+    "10.656",
+    "24.0000",
+    "0.444"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "26.73",
+    "23.44",
+    "1.140"
+   ]
+  ]
+ ],
+ "uranus": [
+  "Discoverer:      William Herschel",
+  "Discovery Date:  13 March 1781",
+  "Minimum (10^6 km)         2580.6",
+  "Maximum (10^6 km)         3153.5",
+  "Maximum (seconds of arc)    4.1",
+  "Minimum (seconds of arc)    3.3",
+  "Distance from Earth (10^6 km)       2721.37",
+  "Apparent diameter (seconds of arc)    3.8",
+  "Apparent visual magnitude             5.57",
+  "Maximum apparent visual magnitude             5.38",
+  "Semimajor axis (AU)                 19.19126393",
+  "Orbital eccentricity                 0.04716771",
+  "Orbital inclination (deg)            0.76986",
+  "Longitude of ascending node (deg)   74.22988",
+  "Longitude of perihelion (deg)      170.96424",
+  "Mean Longitude (deg)               313.23218",
+  "Right Ascension: 257.311",
+  "Declination    : -15.175",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Dipole field strength: 0.228 Gauss-Ru^3",
+  "Dipole tilt to rotational axis: 58.6 degrees",
+  "Longitude of tilt: 53.6 degrees",
+  "Dipole offset: 0.352 Ru",
+  "Surface (1 Ru) field strength: ~0.1 - 1.0 Gauss",
+  "Surface Pressure: >>1000 bars",
+  "Temperature at 1 bar: 76 K (-197 C)",
+  "Temperature at 0.1 bar: 53 K (-220 C)",
+  "Density at 1 bar: 0.42 kg/m^3",
+  "Wind speeds: 0-250 m/s",
+  "Scale height: 27.7 km",
+  "Mean molecular weight: 2.64",
+  "Major:       Molecular hydrogen (H2) - 82.5% (3.3%); Helium (He) - 15.2% (3.3%)",
+  "Methane (CH4) - 2.3%",
+  "Minor (ppm): Hydrogen Deuteride (HD) - 148",
+  "Aerosols:    Ammonia ice, water ice, ammonia hydrosulfide, methane ice(?)",
+  [
+   [
+    "",
+    "Uranus",
+    "Earth",
+    "Ratio (Uranus/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "86.811",
+    "5.9722",
+    "14.54"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "6,833",
+    "108.321",
+    "63.08"
+   ],
+   [
+    "Equatorial radius (1 bar level) (km)",
+    "25,559",
+    "6,378.1",
+    "4.007"
+   ],
+   [
+    "Polar radius (1 bar level) (km)",
+    "24,973",
+    "6,356.8",
+    "3.929"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "25,362",
+    "6,371.0",
+    "3.981"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.02293",
+    "0.00335",
+    "6.84"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "1,270",
+    "5,513",
+    "0.230"
+   ],
+   [
+    "Gravity (mean, 1 bar) (m/s 2 )",
+    "9.01",
+    "9.82",
+    "0.918"
+   ],
+   [
+    "Acceleration (eq., 1 bar) (m/s 2 )",
+    "8.69",
+    "9.78",
+    "0.889"
+   ],
+   [
+    "Acceleration (pole, 1 bar) (m/s 2 )",
+    "9.19",
+    "9.83",
+    "0.935"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "21.3",
+    "11.19",
+    "1.903"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "5.7940",
+    "0.39860",
+    "14.54"
+   ],
+   [
+    "Bond albedo",
+    "0.300",
+    "0.294",
+    "1.020"
+   ],
+   [
+    "Geometric albedo",
+    "0.488",
+    "0.434",
+    "1.12"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-7.11",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "3.69",
+    "1,361.0",
+    "0.0027"
+   ],
+   [
+    "Black-body temperature (K)",
+    "58.1",
+    "254.0",
+    "0.229"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.225",
+    "0.3308",
+    "0.680"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "3343.43",
+    "1082.63",
+    "3.088"
+   ],
+   [
+    "Number of natural satellites",
+    "28",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "Yes",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Uranus",
+    "Earth",
+    "Ratio (Uranus/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "2,867.043",
+    "149.598",
+    "19.165"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "30,685.400",
+    "365.256",
+    "84.011"
+   ],
+   [
+    "Tropical orbit period (days)",
+    "30,588.740",
+    "365.242",
+    "83.749"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "2,732.696",
+    "147.095",
+    "18.578"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "3,001.390",
+    "152.100",
+    "19.733"
+   ],
+   [
+    "Synodic period (days)",
+    "369.66",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "6.79",
+    "29.78",
+    "0.228"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "7.13",
+    "30.29",
+    "0.235"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "6.49",
+    "29.29",
+    "0.222"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "0.770",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.0469",
+    "0.0167",
+    "2.808"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "-17.24*",
+    "23.9345",
+    "0.720"
+   ],
+   [
+    "Length of day (hrs)",
+    "17.24",
+    "24.0000",
+    "0.718"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "97.77",
+    "23.44",
+    "-"
+   ],
+   [
+    "Inclination of equator (deg)",
+    "82.23",
+    "23.44",
+    "3.508"
+   ]
+  ]
+ ],
+ "neptune": [
+  "Discoverer:      Johann Gottfried Galle  (based on predictions by",
+  "Discovery Date:  23 September 1846",
+  "Minimum (10^6 km)         4319.0",
+  "Maximum (10^6 km)         4711.0",
+  "Maximum (seconds of arc)    2.4",
+  "Minimum (seconds of arc)    2.2",
+  "Distance from Earth (10^6 km)       4348.66",
+  "Apparent diameter (seconds of arc)    2.3",
+  "Apparent visual magnitude             7.7",
+  "Maximum apparent visual magnitude             7.67",
+  "Semimajor axis (AU)                 30.06896348",
+  "Orbital eccentricity                 0.00858587",
+  "Orbital inclination (deg)            1.76917",
+  "Longitude of ascending node (deg)  131.72169",
+  "Longitude of perihelion (deg)       44.97135",
+  "Mean Longitude (deg)               304.88003",
+  "Right Ascension: 299.36 + 0.70 sin N",
+  "Declination    :  43.46 - 0.51 cos N",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "N = 357.85 + 52.316T degrees",
+  "Dipole field strength: 0.142 Gauss-Rn^3",
+  "Dipole tilt to rotational axis: 46.9 degrees",
+  "Longitude of tilt: 288 degrees (IAU convention)",
+  "Dipole offset: 0.485 Rn",
+  "Surface (1 Rn) field strength: ~0.1 - 0.9 Gauss",
+  "Surface Pressure: >>1000 bars",
+  "Temperature at 1 bar: 72 K (-201 C)",
+  "Temperature at 0.1 bar: 55 K (-218 C)",
+  "Density at 1 bar: 0.45 kg/m^3",
+  "Wind speeds: 0-580 m/s",
+  "Scale height: 19.1 - 20.3 km",
+  "Mean molecular weight: 2.53 - 2.69",
+  "Major:       Molecular hydrogen (H2) - 80.0% (3.2%); Helium (He) - 19.0% (3.2%);",
+  "Methane (CH4) 1.5% (0.5%)",
+  "Minor (ppm): Hydrogen Deuteride (HD) - 192; Ethane (C2H6) - 1.5",
+  "Aerosols:    Ammonia ice, water ice, ammonia hydrosulfide, methane ice(?)",
+  [
+   [
+    "",
+    "Neptune",
+    "Earth",
+    "Ratio (Neptune/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "102.409",
+    "5.9722",
+    "17.15"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "6,254",
+    "108.321",
+    "57.74"
+   ],
+   [
+    "Equatorial radius (1 bar level) (km)",
+    "24,764",
+    "6,378.1",
+    "3.883"
+   ],
+   [
+    "Polar radius (1 bar level) (km)",
+    "24,341",
+    "6,356.8",
+    "3.829"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "24,622",
+    "6,371.0",
+    "3.865"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.01708",
+    "0.00335",
+    "5.10"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "1,638",
+    "5,513",
+    "0.297"
+   ],
+   [
+    "Gravity (mean, 1 bar) (m/s 2 )",
+    "11.27",
+    "9.82",
+    "1.15"
+   ],
+   [
+    "Acceleration (eq., 1 bar) (m/s 2 )",
+    "11.00",
+    "9.78",
+    "1.12"
+   ],
+   [
+    "Acceleration (pole, 1 bar) (m/s 2 )",
+    "11.41",
+    "9.83",
+    "1.16"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "23.5",
+    "11.19",
+    "2.10"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "6.8351",
+    "0.39860",
+    "17.15"
+   ],
+   [
+    "Bond albedo",
+    "0.290",
+    "0.294",
+    "0.99"
+   ],
+   [
+    "Geometric albedo",
+    "0.442",
+    "0.434",
+    "1.02"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-6.94",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "1.508",
+    "1,361.0",
+    "0.0011"
+   ],
+   [
+    "Black-body temperature (K)",
+    "46.6",
+    "254.3",
+    "0.183"
+   ],
+   [
+    "J 2 (x 10 -6 )",
+    "3411.",
+    "1082.63",
+    "3.151"
+   ],
+   [
+    "Number of natural satellites",
+    "16",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "Yes",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Neptune",
+    "Earth",
+    "Ratio (Neptune/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "4,514.953",
+    "149.598",
+    "30.178"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "60,189.018",
+    "365.256",
+    "164.79"
+   ],
+   [
+    "Tropical orbit period (days)",
+    "59,799.900",
+    "365.242",
+    "163.73"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "4,471.050",
+    "147.095",
+    "30.396"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "4,558.857",
+    "152.100",
+    "29.973"
+   ],
+   [
+    "Synodic period (days)",
+    "367.49",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "5.45",
+    "29.78",
+    "0.183"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "5.47",
+    "30.29",
+    "0.181"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "5.37",
+    "29.29",
+    "0.183"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "1.770",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.0097",
+    "0.0167",
+    "0.581"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "16.11*",
+    "23.9345",
+    "0.673"
+   ],
+   [
+    "Length of day (hrs)",
+    "16.11",
+    "24.0000",
+    "0.671"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "28.32",
+    "23.44",
+    "1.208"
+   ],
+   [
+    "Inclination of equator (deg)",
+    "28.32",
+    "23.44",
+    "1.208"
+   ]
+  ]
+ ],
+ "pluto": [
+  "Discoverer:      Clyde Tombaugh",
+  "Discovery Date:  18 February 1930",
+  "Minimum (10^6 km)         4284.7",
+  "Maximum (10^6 km)         7528.0",
+  "Maximum (seconds of arc)    0.11",
+  "Minimum (seconds of arc)    0.06",
+  "Distance from Earth (10^6 km)       5756.78",
+  "Apparent diameter (seconds of arc)    0.08",
+  "Apparent visual magnitude            15.1",
+  "Maximum apparent visual magnitude            13.65",
+  "Semimajor axis (AU)                 39.48168677",
+  "Orbital eccentricity                 0.24880766",
+  "Orbital inclination (deg)           17.14175",
+  "Longitude of ascending node (deg)  110.30347",
+  "Longitude of perihelion (deg)      224.06676",
+  "Mean longitude (deg)               238.92881",
+  "Right Ascension: 132.99",
+  "Declination    :   -6.16",
+  "Reference Date : 12:00 UT 1 Jan 2000 (JD 2451545.0)",
+  "Surface Pressure: ~13 microbar",
+  "Surface temperature: 24 - 38 K (-247 - -233 C)",
+  "Scale height: ~18 km lower atmosphere, ~50 km above 30 km",
+  "Mean molecular weight: ~28",
+  "Atmospheric composition:  99% Nitrogen (N2), 0.5% Methane (CH4), 0.05% Carbon Monoxide (CO), trace HCN, C2Hx hydrocarbons",
+  "Mean distance from Pluto (km)     19,596",
+  "Sidereal orbit period (days)        6.3872",
+  "Sidereal rotation period (days)     6.3872",
+  "Orbital inclination to Pluto (deg)  0.00005",
+  "Orbital eccentricity                0.0",
+  "Equatorial radius (km)              606",
+  "Mass (10^21 kg)                      1.586",
+  "Mean density (kg/m^3)               1700",
+  "Surface gravity (m/s^2)              0.29",
+  "Escape velocity (km/s)              0.59",
+  "Geometric Albedo                    0.42",
+  "Bond Albedo                         0.25",
+  "Apparent visual magnitude          16.8",
+  [
+   [
+    "",
+    "Pluto",
+    "Earth",
+    "Ratio (Pluto/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "0.01303",
+    "5.9722",
+    "0.0022"
+   ],
+   [
+    "Volume (10 10 km 3 )",
+    "0.702",
+    "108.321",
+    "0.0065"
+   ],
+   [
+    "Equatorial radius (km)",
+    "1188",
+    "6378.1",
+    "0.186"
+   ],
+   [
+    "Polar radius (km)",
+    "1188",
+    "6356.8",
+    "0.187"
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "1188",
+    "6371.0",
+    "0.186"
+   ],
+   [
+    "Ellipticity (Flattening)",
+    "0.0000",
+    "0.00335",
+    "0.0"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "1854",
+    "5513",
+    "0.336"
+   ],
+   [
+    "Surface Gravity (mean) (m/s 2 )",
+    "0.62",
+    "9.82",
+    "0.063"
+   ],
+   [
+    "Surface acceleration (eq.) (m/s 2 )",
+    "0.62",
+    "9.78",
+    "0.063"
+   ],
+   [
+    "Surface acceleration (pole) (m/s 2 )",
+    "0.62",
+    "9.83",
+    "0.063"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "1.21",
+    "11.19",
+    "0.108"
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "0.000870",
+    "0.39860",
+    "0.0022"
+   ],
+   [
+    "Bond albedo",
+    "0.72",
+    "0.294",
+    "2.45"
+   ],
+   [
+    "Geometric albedo",
+    "0.52",
+    "0.434",
+    "1.2"
+   ],
+   [
+    "V-band magnitude V(1,0)",
+    "-1.0",
+    "-3.99",
+    "-"
+   ],
+   [
+    "Solar irradiance (W/m 2 )",
+    "0.873",
+    "1361.0",
+    "0.00064"
+   ],
+   [
+    "Black-body temperature (K)",
+    "37.5",
+    "254.0",
+    "0.147"
+   ],
+   [
+    "Number of natural satellites",
+    "5",
+    "1",
+    ""
+   ],
+   [
+    "Planetary ring system",
+    "No",
+    "No",
+    ""
+   ],
+   [
+    "",
+    "Pluto",
+    "Earth",
+    "Ratio (Pluto/Earth)"
+   ],
+   [
+    "Semimajor axis (10 6 km)",
+    "5869.656",
+    "149.598",
+    "39.236"
+   ],
+   [
+    "Sidereal orbit period (days)",
+    "90,560",
+    "365.256",
+    "247.94"
+   ],
+   [
+    "Tropical orbit period (days)",
+    "Unknown",
+    "365.242",
+    "-"
+   ],
+   [
+    "Perihelion (10 6 km)",
+    "4434.987",
+    "147.095",
+    "30.150"
+   ],
+   [
+    "Aphelion (10 6 km)",
+    "7304.326",
+    "152.100",
+    "48.023"
+   ],
+   [
+    "Synodic period (days)",
+    "366.73",
+    "-",
+    "-"
+   ],
+   [
+    "Mean orbital velocity (km/s)",
+    "4.64",
+    "29.78",
+    "0.156"
+   ],
+   [
+    "Max. orbital velocity (km/s)",
+    "6.10",
+    "30.29",
+    "0.201"
+   ],
+   [
+    "Min. orbital velocity (km/s)",
+    "3.71",
+    "29.29",
+    "0.127"
+   ],
+   [
+    "Orbit inclination (deg)",
+    "17.16",
+    "0.000",
+    "-"
+   ],
+   [
+    "Orbit eccentricity",
+    "0.2444",
+    "0.0167",
+    "14.635"
+   ],
+   [
+    "Sidereal rotation period (hrs)",
+    "-153.2928",
+    "23.9345",
+    "6.405"
+   ],
+   [
+    "Length of day (hrs)",
+    "153.2820",
+    "24.0000",
+    "6.387"
+   ],
+   [
+    "Obliquity to orbit (deg)",
+    "119.51",
+    "23.44",
+    "-"
+   ],
+   [
+    "Inclination of equator (deg)",
+    "57.47",
+    "23.44",
+    "2.452"
+   ],
+   [
+    "",
+    "Semi-Major Axis (km)",
+    "Orbital Period (days)",
+    "Rotation Period (days)",
+    "Mean Diameter (km)",
+    "Geometric Albedo"
+   ],
+   [
+    "Styx (P5)",
+    "42,413",
+    "20.16",
+    "3.24",
+    "10.5",
+    "0.65"
+   ],
+   [
+    "Nix (P2)",
+    "48,690",
+    "24.85",
+    "1.83",
+    "48.4 x 33.8 x 31.4",
+    "0.56"
+   ],
+   [
+    "Kerberos (P4)",
+    "57,750",
+    "32.17",
+    "5.31",
+    "19 x 10 x 9",
+    "0.56"
+   ],
+   [
+    "Hydra (P3)",
+    "64,721",
+    "38.20",
+    "0.43",
+    "62.0 x 36.5 x 29.3",
+    "0.83"
+   ]
+  ]
+ ],
+ "sun": [
+  "Central pressure:     2.477 x 10^11 bar   (2.477 x 10^17 g/cm s^2)",
+  "Central temperature:  1.571 x 10^7 K",
+  "Central density:      1.622 x 10^5 kg/m^3  (1.622 x 10^2 g/cm^3)",
+  "Right Ascension: 286.13",
+  "Declination    :  63.87",
+  "Reference Date : 1.5 Jan 2000 (JD 2451545.0)",
+  "At 1 A.U.(seconds of arc)  1919.",
+  "Maximum (seconds of arc)   1952.",
+  "Minimum (seconds of arc)   1887.",
+  "Mean (10^6 km)              149.6",
+  "Minimum (10^6 km)           147.1",
+  "Maximum (10^6 km)           152.1",
+  "Polar Field:  1 - 2 Gauss",
+  "Sunspots:  3000 Gauss",
+  "Prominences:  10 - 100 Gauss",
+  "Chromospheric plages:  200 Gauss",
+  "Bright chromospheric network:  25 Gauss",
+  "Ephemeral (unipolar) active regions:  20 Gauss",
+  "Surface Gas Pressure (top of photosphere): 0.868 mb",
+  "Pressure at bottom of photosphere (optical depth = 1): 125 mb",
+  "Effective temperature: 5772 K",
+  "Temperature at top of photosphere:  4400 K",
+  "Temperature at bottom of photosphere:  6600 K",
+  "Temperature at top of chromosphere:  ~30,000 K",
+  "Photosphere thickness:  ~500 km",
+  "Chromosphere thickness:  ~2500 km",
+  "Sun Spot Cycle:  11.4 yr.",
+  "Major elements: H - 90.965%, He - 8.889%",
+  "Minor elements (ppm): O - 774, C - 330, Ne - 112, N - 102",
+  "Fe - 43, Mg - 35, Si - 32, S - 15",
+  [
+   [
+    "",
+    "Sun",
+    "Earth",
+    "Ratio (Sun/Earth)"
+   ],
+   [
+    "Mass (10 24 kg)",
+    "1,988,400.",
+    "5.9722",
+    "332,900."
+   ],
+   [
+    "GM (x 10 6 km 3 /s 2 )",
+    "132,712.",
+    "0.39860",
+    "332,900."
+   ],
+   [
+    "Volume (10 12 km 3 )",
+    "1,412,000.",
+    "1.083",
+    "1,304,000."
+   ],
+   [
+    "Volumetric mean radius (km)",
+    "695,700.",
+    "6371.",
+    "109.2"
+   ],
+   [
+    "Mean density (kg/m 3 )",
+    "1408.",
+    "5514.",
+    "0.255"
+   ],
+   [
+    "Surface gravity (eq.) (m/s 2 )",
+    "274.0",
+    "9.78",
+    "28.0"
+   ],
+   [
+    "Escape velocity (km/s)",
+    "617.6",
+    "11.19",
+    "55.2"
+   ],
+   [
+    "Ellipticity",
+    "0.00005",
+    "0.0034",
+    "0.015"
+   ],
+   [
+    "Moment of inertia (I/MR 2 )",
+    "0.070",
+    "0.3308",
+    "0.212"
+   ],
+   [
+    "Visual magnitude V(1,0)",
+    "-26.74",
+    "-3.86",
+    "-"
+   ],
+   [
+    "Absolute magnitude",
+    "+4.83",
+    "",
+    ""
+   ],
+   [
+    "Luminosity (10 24 J/s)",
+    "382.8",
+    "",
+    ""
+   ],
+   [
+    "Mass conversion rate (10 6 kg/s)",
+    "4260.",
+    "",
+    ""
+   ],
+   [
+    "Mean energy production (10 -3 J/kg s)",
+    "0.1925",
+    "",
+    ""
+   ],
+   [
+    "Surface emission (10 6 J/m 2 s)",
+    "62.94",
+    "",
+    ""
+   ],
+   [
+    "Spectral type",
+    "G2 V",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Sun",
+    "Earth",
+    "Ratio (Sun/Earth)"
+   ],
+   [
+    "Sidereal rotation period (hrs)*",
+    "609.12",
+    "23.9345",
+    "25.449"
+   ],
+   [
+    "Obliquity to ecliptic (deg.)",
+    "7.25",
+    "23.44",
+    "0.309"
+   ],
+   [
+    "Speed relative to nearby stars (km/s)",
+    "19.4",
+    "",
+    ""
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,62 @@
+[
+ [
+  "Parameter",
+  "Symbol",
+  "Value",
+  "Reference"
+ ],
+ [
+  "day",
+  "d",
+  "86400 s",
+  ""
+ ],
+ [
+  "Julian year",
+  "y",
+  "365.25 d",
+  "1. (see below)"
+ ],
+ [
+  "Julian century",
+  "Cy",
+  "36525 d",
+  "1. (see below)"
+ ],
+ [
+  "speed of light in vacuum",
+  "c",
+  "299792458 m/s",
+  "2018 CODATA recommended values"
+ ],
+ [
+  "astronomical unit",
+  "au",
+  "149597870700 m",
+  "IAU 2012 Resolution B1"
+ ],
+ [
+  "mean sidereal day",
+  "",
+  "86164.09054 s [ 23:56:04.09054 ]",
+  "1. (see below)"
+ ],
+ [
+  "sidereal year (quasar ref. frame)",
+  "",
+  "365.25636 d",
+  ""
+ ],
+ [
+  "Newtonian constant of gravitation",
+  "G",
+  "6.67430 (± 0.00015) x 10 -11 kg -1 m 3 s -2",
+  "2018 CODATA recommended values"
+ ],
+ [
+  "general precession in longitude",
+  "",
+  "5028.83 (± 0.04) arcsec/Cy",
+  ""
+ ]
+]

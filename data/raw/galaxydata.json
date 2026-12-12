@@ -1,0 +1,9315 @@
+{
+ "aquarius_2": {
+  "qid": "Q25389247",
+  "labels": {
+   "fr": "Verseau 2",
+   "de": "Aquarius-II-Zwerggalaxie",
+   "pt": "Galáxia Anã de Aquário II",
+   "en": "Aquarius II"
+  },
+  "aliases": [
+   "Aquarius II"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "constellation": [
+   "Aquarius"
+  ],
+  "year": 2016
+ },
+ "bootes_1": {
+  "qid": "Q46037",
+  "labels": {
+   "fr": "galaxie naine du Bouvier",
+   "en": "Boötes I",
+   "zh": "牧夫座矮星系",
+   "pt": "Galáxia Anã de Boötes",
+   "de": "Bootes-I-Zwerggalaxie",
+   "ja": "うしかい座矮小銀河",
+   "ru": "Волопас I",
+   "ar": "مجرة العواء القزمة",
+   "es": "Enana de Bootes I"
+  },
+  "aliases": [
+   "Boötes I"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Boötes"
+  ],
+  "year": 1950,
+  "by": "Albert George Wilson",
+  "apparent_v": [
+   12.8,
+   0.1999999999999993,
+   0.20000000000000107
+  ]
+ },
+ "bootes_2": {
+  "qid": "Q2483957",
+  "labels": {
+   "de": "Bootes-II-Zwerggalaxie",
+   "en": "Boötes II",
+   "ja": "うしかい座矮小銀河II",
+   "ru": "Волопас II",
+   "pt": "Galáxia Anã de Boötes II",
+   "ar": "قزمة العواء الثانية",
+   "fr": "Galassia Nana del Boote II",
+   "es": "Enana de Bootes II"
+  },
+  "aliases": [
+   "Boötes II"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Boötes"
+  ],
+  "year": 2007,
+  "apparent_v": [
+   15.4,
+   0.9000000000000004,
+   0.9000000000000004
+  ]
+ },
+ "bootes_3": {
+  "qid": "Q45975",
+  "labels": {
+   "de": "Bootes-III-Zwerggalaxie",
+   "en": "Boötes III",
+   "ja": "うしかい座矮小銀河III",
+   "ru": "Волопас III",
+   "pt": "Galáxia Anã de Boötes III",
+   "ar": "قزمة العواء الثالثة",
+   "fr": "Boötes III",
+   "es": "Galaxia enana de Bootes III"
+  },
+  "aliases": [
+   "Boötes III"
+  ],
+  "morphology": [
+   "dSph?"
+  ],
+  "constellation": [
+   "Boötes"
+  ],
+  "year": 2009,
+  "apparent_v": [
+   12.6,
+   0.5,
+   0.5
+  ]
+ },
+ "canes_venatici_1": {
+  "qid": "Q46034",
+  "labels": {
+   "en": "Canes Venatici I",
+   "pt": "Galáxia Anã de Canes Venatici",
+   "de": "Canes-Venatici-I-Zwerggalaxie",
+   "ja": "りょうけん座矮小銀河",
+   "ru": "Гончие Псы I",
+   "ar": "السلوقيان I",
+   "fr": "Canes Venatici I",
+   "zh": "獵犬座I"
+  },
+  "aliases": [
+   "Canes Venatici I"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   13.1,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "canes_venatici_2": {
+  "qid": "Q35753",
+  "labels": {
+   "en": "Canes Venatici II",
+   "de": "Canes-Venatici-II-Zwerggalaxie",
+   "ru": "Гончие Псы II",
+   "ja": "りょうけん座矮小銀河II",
+   "pt": "Galáxia Anã de Canes Venatici II",
+   "ar": "السلوقيان II",
+   "fr": "Canes Venatici II"
+  },
+  "aliases": [
+   "Canes Venatici II"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   16.1,
+   0.5,
+   0.5000000000000018
+  ]
+ },
+ "columba_1": {
+  "qid": "Q28133218",
+  "labels": {
+   "de": "Columba-I-Zwerggalaxie",
+   "pt": "Galáxia Anã de Columba I",
+   "en": "Columba I",
+   "es": "Columba I",
+   "fr": "Columba I"
+  },
+  "aliases": [
+   "Columba I"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Columba"
+  ],
+  "year": 2015
+ },
+ "coma_berenices_1": {
+  "qid": "Q2476549",
+  "labels": {
+   "fr": "galaxie naine de la Chevelure de Bérénice",
+   "de": "Coma-Berenices-Zwerggalaxie",
+   "en": "Coma Berenices",
+   "ja": "かみのけ座矮小銀河",
+   "ru": "Карликовая галактика в созвездии Волосы Вероники",
+   "pt": "Galáxia Anã de Coma Berenices",
+   "ar": "قزمة الهلبة",
+   "zh": "后髮座矮星系",
+   "es": "Galaxia Enana de Coma"
+  },
+  "aliases": [
+   "Coma Berenices"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   14.1,
+   0.5,
+   0.5
+  ]
+ },
+ "draco_1": {
+  "qid": "Q11566",
+  "labels": {
+   "ru": "Карликовая галактика в Драконе",
+   "fr": "Dragon",
+   "en": "Draco Dwarf",
+   "zh": "天龙座矮星系",
+   "pt": "Galáxia Anã de Draco",
+   "de": "Draco-Zwerggalaxie",
+   "es": "Enana de Draco",
+   "ja": "りゅう座矮小銀河",
+   "ar": "مجرة التنين القزمة"
+  },
+  "aliases": [
+   "Draco Dwarf",
+   "PGC 60095",
+   "UGC 10822"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSphun"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "year": 1954,
+  "by": "Albert George Wilson",
+  "apparent_v": [
+   10.6,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "draco_2": {
+  "qid": "Q29382613",
+  "labels": {
+   "de": "Draco-II-Zwerggalaxie",
+   "pt": "Galáxia Anã de Draco II",
+   "en": "Draco II",
+   "es": "NAME Draco II",
+   "fr": "NAME Draco II"
+  },
+  "aliases": [
+   "Draco II"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "D"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "year": 2015
+ },
+ "eridanus_2": {
+  "qid": "Q19565267",
+  "labels": {
+   "en": "Eridanus II",
+   "fr": "Éridan II",
+   "de": "Eridanus-II-Zwerggalaxie",
+   "pt": "Galáxia Anã de Eridanus II",
+   "ru": "Эридан II"
+  },
+  "aliases": [
+   "Eridanus II"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Eridanus"
+  ],
+  "year": 2015
+ },
+ "grus_1": {
+  "qid": "Q21074978",
+  "labels": {
+   "fr": "Grus I",
+   "de": "Grus-I-Zwerggalaxie",
+   "pt": "Galáxia Anã de Grus I",
+   "en": "Grus I"
+  },
+  "aliases": [
+   "Grus I"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "year": 2015
+ },
+ "grus_2": {
+  "qid": "Q28466085",
+  "labels": {
+   "de": "Grus-II-Zwerggalaxie",
+   "pt": "Galáxia Anã de Grus II",
+   "en": "Grus II",
+   "fr": "Grue II"
+  },
+  "aliases": [
+   "Grus II"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Grus"
+  ],
+  "year": 2015
+ },
+ "horologium_1": {
+  "qid": "Q19565256",
+  "labels": {
+   "en": "Horologium I",
+   "fr": "Horologium I",
+   "de": "Horologium-I-Zwerggalaxie",
+   "pt": "Galáxia Anã de Horologium I"
+  },
+  "aliases": [
+   "Horologium I"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "year": 2015
+ },
+ "hydra_2": {
+  "qid": "Q30927910",
+  "labels": {
+   "pt": "Galáxia Anã de Hydra II",
+   "de": "Hydra II",
+   "en": "Hydra II",
+   "fr": "Hydre II"
+  },
+  "aliases": [
+   "Hydra II"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "year": 2015
+ },
+ "hydrus_1": {
+  "qid": "Q55525286",
+  "labels": {
+   "de": "Hydrus-I-Zwerggalaxie",
+   "en": "Hydrus I",
+   "fr": "Hydre mâle I"
+  },
+  "aliases": [
+   "Hydrus I"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "year": 2018
+ },
+ "leo_1": {
+  "qid": "Q35810",
+  "labels": {
+   "fr": "Leo I",
+   "en": "Leo I",
+   "zh": "獅子座I",
+   "pt": "Leo I",
+   "de": "Leo-I-Zwerggalaxie",
+   "es": "Leo I",
+   "ru": "Карликовая галактика I в созвездии Лев",
+   "ja": "しし座I",
+   "ar": "قزمة الأسد الأولى"
+  },
+  "aliases": [
+   "Leo I",
+   "PGC 29488",
+   "UGC 5470"
+  ],
+  "classification": [
+   "elliptical galaxy",
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSphun"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1950,
+  "by": "Albert George Wilson",
+  "apparent_v": [
+   10.0,
+   0.3000000000000007,
+   0.3000000000000007
+  ]
+ },
+ "leo_2": {
+  "qid": "Q35776",
+  "labels": {
+   "fr": "Leo II",
+   "en": "Leo II",
+   "zh": "獅子II矮星系",
+   "pt": "Leo II",
+   "de": "Leo-II-Zwerggalaxie",
+   "es": "Leo II",
+   "ru": "Карликовая галактика II в созвездии Лев",
+   "ja": "しし座II",
+   "ar": "قزمة الأسد الثانية"
+  },
+  "aliases": [
+   "Leo II",
+   "UGC 6253"
+  ],
+  "morphology": [
+   "E0 pec",
+   "dSphun"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1950,
+  "apparent_v": [
+   12.0,
+   0.3000000000000007,
+   0.3000000000000007
+  ]
+ },
+ "leo_4": {
+  "qid": "Q32868",
+  "labels": {
+   "de": "Leo-IV-Zwerggalaxie",
+   "en": "Leo IV",
+   "ja": "しし座IV",
+   "ru": "Лев IV",
+   "zh": "獅子座IV",
+   "es": "Leo IV",
+   "pt": "Leo IV",
+   "ar": "قزمة الأسد الرابعة",
+   "fr": "Leo IV"
+  },
+  "aliases": [
+   "Leo IV"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   15.1,
+   0.40000000000000036,
+   0.40000000000000036
+  ]
+ },
+ "leo_5": {
+  "qid": "Q32869",
+  "labels": {
+   "de": "Leo-V-Zwerggalaxie",
+   "en": "Leo V",
+   "ja": "しし座V",
+   "ru": "Лев V",
+   "es": "Leo V",
+   "pt": "Leo V",
+   "ar": "الأسد V",
+   "fr": "Leo-V-Zwerggalaxie",
+   "zh": "獅子座V星系"
+  },
+  "aliases": [
+   "Leo V"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 2007,
+  "apparent_v": [
+   16.0,
+   0.3999999999999986,
+   0.40000000000000036
+  ]
+ },
+ "lmc": {
+  "qid": "Q49957",
+  "labels": {
+   "ar": "سحابة ماجلان الكبرى",
+   "en": "Large Magellanic Cloud",
+   "es": "Gran Nube de Magallanes",
+   "fr": "Grand Nuage de Magellan",
+   "hi": "बड़ा मॅजलॅनिक बादल",
+   "ja": "大マゼラン雲",
+   "pt": "Grande Nuvem de Magalhães",
+   "ru": "Большое Магелланово Облако",
+   "th": "เมฆแมเจลแลนใหญ่",
+   "zh": "大麦哲伦星系",
+   "de": "Große Magellansche Wolke"
+  },
+  "aliases": [
+   "Large Magellanic Cloud"
+  ],
+  "classification": [
+   "dwarf galaxy",
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "SB(s)m"
+  ],
+  "constellation": [
+   "Dorado"
+  ],
+  "mass_solar": [
+   13000000000.0,
+   7000000000.0,
+   7000000000.0
+  ],
+  "year": 964,
+  "by": "Abd al-Rahman al-Sufi",
+  "apparent_v": [
+   0.4,
+   0.09999999999999998,
+   0.10000000000000003
+  ]
+ },
+ "pegasus_3": {
+  "qid": "Q30927926",
+  "labels": {
+   "pt": "Galáxia Anã de Pegasus III",
+   "de": "Pegasus III",
+   "en": "Pegasus III",
+   "fr": "Pégase III"
+  },
+  "aliases": [
+   "Pegasus III"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ]
+ },
+ "phoenix_2": {
+  "qid": "Q25377964",
+  "labels": {
+   "fr": "Phénix II",
+   "pt": "Galáxia Anã da Fénix II",
+   "de": "Phoenix-II-Zwerggalaxie",
+   "en": "Phoenix II"
+  },
+  "aliases": [
+   "Phoenix II"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "constellation": [
+   "Phoenix"
+  ]
+ },
+ "pisces_2": {
+  "qid": "Q33326",
+  "labels": {
+   "de": "Pisces-II-Zwerggalaxie",
+   "en": "Pisces II",
+   "ja": "うお座II",
+   "ru": "Рыбы II",
+   "fr": "Pisces II",
+   "pt": "Galáxia Anã de Pisces II",
+   "ar": "قزمة الحوت II",
+   "zh": "雙魚座II"
+  },
+  "aliases": [
+   "Pisces II"
+  ],
+  "morphology": [
+   "dGsp..."
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "year": 2010,
+  "apparent_v": [
+   16.3,
+   0.5,
+   0.5
+  ]
+ },
+ "reticulum_2": {
+  "qid": "Q21600977",
+  "labels": {
+   "fr": "Réticule II",
+   "pt": "Galáxia Anã de Reticulum II",
+   "en": "Reticulum II",
+   "ru": "Сетка 2",
+   "de": "Reticulum-II-Zwerggalaxie",
+   "es": "Reticulum II"
+  },
+  "aliases": [
+   "Reticulum II"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Reticulum"
+  ],
+  "year": 2015,
+  "apparent_v": [
+   17.4
+  ]
+ },
+ "reticulum_3": {
+  "qid": "Q28465988",
+  "labels": {
+   "de": "Reticulum-III-Zwerggalaxie",
+   "pt": "Galáxia Anã de Reticulum III",
+   "en": "Reticulum III",
+   "fr": "Réticule III"
+  },
+  "aliases": [
+   "Reticulum III"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Reticulum"
+  ],
+  "year": 2015
+ },
+ "segue_1": {
+  "qid": "Q1813110",
+  "labels": {
+   "fr": "Segue 1",
+   "en": "Segue 1",
+   "pt": "Segue 1",
+   "de": "Segue 1",
+   "ru": "Segue 1",
+   "ar": "Segue 1",
+   "zh": "Segue 1"
+  },
+  "aliases": [
+   "Segue 1"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   15.3,
+   0.8000000000000007,
+   0.8000000000000007
+  ]
+ },
+ "segue_2": {
+  "qid": "Q2266221",
+  "labels": {
+   "de": "Segue 2",
+   "en": "Segue 2",
+   "ru": "Segue 2",
+   "fr": "Segue 2",
+   "pt": "Segue 2",
+   "ar": "Segue 2",
+   "zh": "Segue 2",
+   "ja": "SEGUE 2"
+  },
+  "aliases": [
+   "Segue 2"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Aries"
+  ],
+  "year": 2007,
+  "apparent_v": [
+   15.2,
+   0.3000000000000007,
+   0.29999999999999893
+  ]
+ },
+ "smc": {
+  "qid": "Q49984",
+  "labels": {
+   "ar": "سحابة ماجلان الصغرى",
+   "en": "Small Magellanic Cloud",
+   "es": "Pequeña Nube de Magallanes",
+   "fr": "Petit Nuage de Magellan",
+   "hi": "छोटा मॅजलॅनिक बादल",
+   "ja": "小マゼラン雲",
+   "pt": "Pequena Nuvem de Magalhães",
+   "ru": "Малое Магелланово Облако",
+   "th": "เมฆแมเจลแลนเล็ก",
+   "zh": "小麦哲伦星系",
+   "de": "Kleine Magellansche Wolke"
+  },
+  "aliases": [
+   "NGC 292",
+   "PGC 3085",
+   "Small Magellanic Cloud"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "constellation": [
+   "Tucana"
+  ],
+  "apparent_v": [
+   2.2,
+   0.19999999999999973,
+   0.20000000000000018
+  ]
+ },
+ "triangulum_2": {
+  "qid": "Q21540346",
+  "labels": {
+   "en": "Triangulum II",
+   "pt": "Galáxia Anã de Triangulum II",
+   "ru": "Треугольник II",
+   "de": "Triangulum II",
+   "fr": "Triangulum II",
+   "es": "Triangulum II"
+  },
+  "aliases": [
+   "Triangulum II"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Triangulum"
+  ],
+  "year": 2015
+ },
+ "tucana_2": {
+  "qid": "Q25377966",
+  "labels": {
+   "fr": "Toucan II",
+   "pt": "Galáxia Anã de Tucana II",
+   "de": "Tucana II",
+   "en": "Tucana II"
+  },
+  "aliases": [
+   "Tucana II"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "year": 2015
+ },
+ "tucana_4": {
+  "qid": "Q28466083",
+  "labels": {
+   "de": "Tucana-IV-Zwerggalaxie",
+   "pt": "Galáxia Anã de Tucana IV",
+   "en": "Tucana IV",
+   "fr": "Toucan IV"
+  },
+  "aliases": [
+   "Tucana IV"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Tucana"
+  ],
+  "year": 2015
+ },
+ "tucana_5": {
+  "qid": "Q28466081",
+  "labels": {
+   "de": "Tucana-V-Zwerggalaxie",
+   "pt": "Galáxia Anã de Tucana V",
+   "en": "Tucana V"
+  },
+  "aliases": [
+   "Tucana V"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Tucana"
+  ],
+  "year": 2015
+ },
+ "ursa_minor_1": {
+  "qid": "Q32883",
+  "labels": {
+   "pt": "Galáxia Anã da Ursa Menor",
+   "zh": "小熊座矮星系",
+   "fr": "galaxie naine de la Petite Ourse",
+   "en": "Ursa Minor Dwarf",
+   "es": "Enana de la Osa Menor",
+   "de": "Ursa-Minor-Zwerggalaxie",
+   "ja": "こぐま座矮小銀河",
+   "ru": "Карликовая галактика в созвездии Малая Медведица",
+   "ar": "قزمة الدب الأصغر"
+  },
+  "aliases": [
+   "PGC 54074",
+   "UGC 9749",
+   "Ursa Minor Dwarf",
+   "Ursa Minor dwarf galaxy"
+  ],
+  "classification": [
+   "dwarf elliptical galaxy"
+  ],
+  "morphology": [
+   "E",
+   "dSph"
+  ],
+  "constellation": [
+   "Ursa Minor"
+  ],
+  "year": 1954,
+  "by": "Albert George Wilson",
+  "apparent_v": [
+   10.6,
+   0.5,
+   0.5
+  ]
+ },
+ "willman_1": {
+  "qid": "Q32882",
+  "labels": {
+   "fr": "Willman 1",
+   "en": "Willman 1",
+   "zh": "威爾曼1",
+   "pt": "Willman 1",
+   "de": "Willman 1",
+   "ru": "Виллман 1",
+   "ar": "Willman 1",
+   "es": "Willman 1"
+  },
+  "aliases": [
+   "Willman 1"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 2004,
+  "apparent_v": [
+   15.2,
+   0.7000000000000011,
+   0.6999999999999993
+  ]
+ },
+ "andromeda_01": {
+  "qid": "Q2727447",
+  "labels": {
+   "fr": "Andromède I",
+   "en": "Andromeda I",
+   "es": "Andrómeda I",
+   "zh": "仙女座I",
+   "de": "Andromeda I",
+   "ru": "Андромеда I",
+   "ja": "アンドロメダ座I",
+   "pt": "Andrômeda I",
+   "ar": "أندروميدا I",
+   "th": "แอนดรอมิดา 1"
+  },
+  "aliases": [
+   "Andromeda I",
+   "PGC 2666"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1970,
+  "by": "Sidney van den Bergh",
+  "apparent_v": [
+   12.7,
+   0.10000000000000142,
+   0.09999999999999964
+  ]
+ },
+ "andromeda_02": {
+  "qid": "Q287905",
+  "labels": {
+   "fr": "Andromeda II",
+   "en": "Andromeda II",
+   "es": "Andrómeda II",
+   "pt": "Andrômeda II",
+   "zh": "仙女座II",
+   "ru": "Андромеда II",
+   "de": "Andromeda II",
+   "ja": "アンドロメダ座II",
+   "ar": "أندروميدا II",
+   "th": "แอนดรอมิดา 2"
+  },
+  "aliases": [
+   "Andromeda II",
+   "PGC 4601"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph",
+   "dGsp..."
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "year": 1970,
+  "by": "Sidney van den Bergh",
+  "apparent_v": [
+   11.7,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "andromeda_03": {
+  "qid": "Q2704275",
+  "labels": {
+   "fr": "Andromeda III",
+   "en": "Andromeda III",
+   "es": "Andrómeda III",
+   "ru": "Андромеда III",
+   "de": "Andromeda III",
+   "zh": "仙女座III",
+   "pt": "Andrômeda III",
+   "ja": "アンドロメダ座III",
+   "ar": "المرأة المسلسلة III",
+   "th": "แอนดรอมิดา 3"
+  },
+  "aliases": [
+   "Andromeda III",
+   "PGC 2121"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1970,
+  "by": "Sidney van den Bergh",
+  "apparent_v": [
+   14.4,
+   0.29999999999999893,
+   0.3000000000000007
+  ]
+ },
+ "andromeda_05": {
+  "qid": "Q2704510",
+  "labels": {
+   "fr": "Andromeda V",
+   "en": "Andromeda V",
+   "ru": "Андромеда V",
+   "de": "Andromeda V",
+   "ja": "アンドロメダ座V",
+   "pt": "Andrômeda V",
+   "zh": "仙女座V",
+   "es": "Andrómeda V",
+   "ar": "المرأة المسلسلة V"
+  },
+  "aliases": [
+   "Andromeda V"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1998,
+  "apparent_v": [
+   15.3,
+   0.1999999999999993,
+   0.20000000000000107
+  ]
+ },
+ "andromeda_09": {
+  "qid": "Q779522",
+  "labels": {
+   "en": "Andromeda IX",
+   "fr": "Andromeda IX",
+   "pt": "Andrômeda IX",
+   "zh": "仙女座IX",
+   "ru": "Андромеда IX",
+   "de": "Andromeda IX",
+   "ja": "アンドロメダ座IX",
+   "ar": "المرأة المسلسلة IX"
+  },
+  "aliases": [
+   "Andromeda IX"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dGsp..."
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2004,
+  "apparent_v": [
+   16.3,
+   1.0999999999999979,
+   1.1000000000000014
+  ]
+ },
+ "andromeda_10": {
+  "qid": "Q4759486",
+  "labels": {
+   "en": "Andromeda X",
+   "zh": "仙女座X",
+   "fr": "Andromeda X",
+   "de": "Andromeda X",
+   "ja": "アンドロメダ座X",
+   "ru": "Андромеда X",
+   "pt": "Andrômeda X",
+   "ar": "المرأة المسلسلة X"
+  },
+  "aliases": [
+   "Andromeda X"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dGsp..."
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2005,
+  "apparent_v": [
+   16.6,
+   1.0,
+   1.0000000000000018
+  ]
+ },
+ "andromeda_11": {
+  "qid": "Q11685797",
+  "labels": {
+   "de": "Andromeda XI",
+   "ru": "Андромеда XI",
+   "en": "Andromeda XI",
+   "fr": "Andromède XI",
+   "pt": "Andrômeda XI",
+   "ar": "المرأة المسلسلة XI"
+  },
+  "aliases": [
+   "Andromeda XI"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   17.5,
+   1.1999999999999993,
+   1.1999999999999993
+  ]
+ },
+ "andromeda_12": {
+  "qid": "Q9151363",
+  "labels": {
+   "de": "Andromeda XII",
+   "ru": "Андромеда XII",
+   "fr": "Andromède XII",
+   "pt": "Andrômeda XII",
+   "en": "Andromeda XII"
+  },
+  "aliases": [
+   "Andromeda XII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   18.3,
+   1.1999999999999993,
+   1.1999999999999993
+  ]
+ },
+ "andromeda_13": {
+  "qid": "Q9151366",
+  "labels": {
+   "de": "Andromeda XIII",
+   "ru": "Андромеда XIII",
+   "fr": "Andromède XIII",
+   "pt": "Andrômeda XIII",
+   "en": "Andromeda XIII"
+  },
+  "aliases": [
+   "Andromeda XIII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   18.1,
+   1.1999999999999993,
+   1.2000000000000028
+  ]
+ },
+ "andromeda_14": {
+  "qid": "Q11685798",
+  "labels": {
+   "de": "Andromeda XIV",
+   "ru": "Андромеда XIV",
+   "en": "Andromeda XIV",
+   "fr": "Andromède XIV",
+   "pt": "Andrômeda XIV"
+  },
+  "aliases": [
+   "Andromeda XIV"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy",
+   "satellite galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "year": 2007,
+  "apparent_v": [
+   15.9,
+   0.4999999999999982,
+   0.5
+  ]
+ },
+ "andromeda_15": {
+  "qid": "Q24451226",
+  "labels": {
+   "pt": "Andrômeda XV",
+   "fr": "Andromède XV",
+   "en": "Andromeda XV",
+   "de": "Andromeda XV",
+   "es": "Andromeda XV"
+  },
+  "aliases": [
+   "Andromeda XV"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "apparent_v": [
+   14.6,
+   0.3000000000000007,
+   0.29999999999999893
+  ]
+ },
+ "andromeda_16": {
+  "qid": "Q24451238",
+  "labels": {
+   "pt": "Andrômeda XVI",
+   "fr": "Andromède XVI",
+   "en": "Andromeda XVI"
+  },
+  "aliases": [
+   "Andromeda XVI"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ]
+ },
+ "andromeda_17": {
+  "qid": "Q24451253",
+  "labels": {
+   "pt": "Andrômeda XVII",
+   "fr": "Andromède XVII",
+   "en": "Andromeda XVII"
+  },
+  "aliases": [
+   "Andromeda XVII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "apparent_v": [
+   15.8,
+   0.3999999999999986,
+   0.40000000000000036
+  ]
+ },
+ "andromeda_18": {
+  "qid": "Q9151369",
+  "labels": {
+   "ru": "Андромеда XVIII",
+   "de": "Andromeda XVIII",
+   "en": "Andromeda XVIII",
+   "fr": "Andromède XVIII",
+   "pt": "Andrômeda XVIII",
+   "es": "Andrómeda XVIII"
+  },
+  "aliases": [
+   "Andromeda XVIII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dG..."
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2008,
+  "apparent_v": [
+   16.0,
+   9.899999999999999,
+   9.9
+  ]
+ },
+ "andromeda_19": {
+  "qid": "Q3249403",
+  "labels": {
+   "en": "Andromeda XIX",
+   "ja": "アンドロメダ座XIX",
+   "ru": "Андромеда XIX",
+   "de": "Andromeda XIX",
+   "fr": "Andromède XIX",
+   "pt": "Andrômeda XIX"
+  },
+  "aliases": [
+   "Andromeda XIX"
+  ],
+  "classification": [
+   "dwarf galaxy",
+   "satellite galaxy"
+  ],
+  "morphology": [
+   "dG..."
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2008,
+  "apparent_v": [
+   15.6,
+   0.5999999999999996,
+   0.5999999999999996
+  ]
+ },
+ "andromeda_20": {
+  "qid": "Q11685799",
+  "labels": {
+   "ru": "Андромеда XX",
+   "de": "Andromeda XX",
+   "en": "Andromeda XX",
+   "fr": "Andromède XX",
+   "pt": "Andrômeda XX"
+  },
+  "aliases": [
+   "Andromeda XX"
+  ],
+  "morphology": [
+   "dG..."
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2008,
+  "apparent_v": [
+   18.2,
+   0.8000000000000007,
+   0.8000000000000007
+  ]
+ },
+ "andromeda_21": {
+  "qid": "Q587807",
+  "labels": {
+   "en": "Andromeda XXI",
+   "ru": "Андромеда XXI",
+   "de": "Andromeda XXI",
+   "fr": "Andromède XXI",
+   "pt": "Andrômeda XXI"
+  },
+  "aliases": [
+   "Andromeda XXI"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2009,
+  "apparent_v": [
+   14.8,
+   0.5999999999999996,
+   0.6000000000000014
+  ]
+ },
+ "andromeda_22": {
+  "qid": "Q4759484",
+  "labels": {
+   "en": "Andromeda XXII",
+   "ja": "アンドロメダ座XXII",
+   "ru": "Андромеда XXII",
+   "de": "Andromeda XXII",
+   "fr": "Andromède XXII",
+   "pt": "Andrômeda XXII"
+  },
+  "aliases": [
+   "Andromeda XXII"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dGsp..."
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "year": 2009,
+  "apparent_v": [
+   18.0,
+   0.8000000000000007,
+   0.8000000000000007
+  ]
+ },
+ "andromeda_23": {
+  "qid": "Q9151374",
+  "labels": {
+   "ru": "Андромеда XXIII",
+   "de": "Andromeda XXIII",
+   "en": "Andromeda XXIII",
+   "fr": "Andromède XXIII",
+   "pt": "Andrômeda XXIII"
+  },
+  "aliases": [
+   "Andromeda XXIII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2011,
+  "apparent_v": [
+   14.2,
+   0.5,
+   0.5
+  ]
+ },
+ "andromeda_24": {
+  "qid": "Q24451277",
+  "labels": {
+   "pt": "Andrômeda XXIV",
+   "fr": "Andromède XXIV",
+   "en": "Andromeda XXIV",
+   "de": "Andromeda XXIV",
+   "es": "Andromeda XXIV"
+  },
+  "aliases": [
+   "Andromeda XXIV"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "apparent_v": [
+   16.3,
+   0.5,
+   0.5
+  ]
+ },
+ "andromeda_25": {
+  "qid": "Q24451286",
+  "labels": {
+   "pt": "Andrômeda XXV",
+   "fr": "Andromède XXV",
+   "en": "Andromeda XXV",
+   "es": "Andromeda XXV",
+   "de": "Andromeda XXV"
+  },
+  "aliases": [
+   "Andromeda XXV"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Cassiopeia"
+  ],
+  "apparent_v": [
+   14.8,
+   0.5,
+   0.5
+  ]
+ },
+ "andromeda_26": {
+  "qid": "Q24451295",
+  "labels": {
+   "pt": "Andrômeda XXVI",
+   "fr": "Andromède XXVI",
+   "en": "Andromeda XXVI",
+   "es": "Andromeda XXVI",
+   "de": "Andromeda XXVI"
+  },
+  "aliases": [
+   "Andromeda XXVI"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Cassiopeia"
+  ],
+  "apparent_v": [
+   17.3,
+   0.5,
+   0.5
+  ]
+ },
+ "andromeda_27": {
+  "qid": "Q24451300",
+  "labels": {
+   "pt": "Andrômeda XXVII",
+   "fr": "Andromède XXVII",
+   "en": "Andromeda XXVII",
+   "de": "Andromeda XXVII",
+   "es": "Andromeda XXVII"
+  },
+  "aliases": [
+   "Andromeda XXVII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "apparent_v": [
+   16.7,
+   0.5,
+   0.5
+  ]
+ },
+ "andromeda_28": {
+  "qid": "Q24451310",
+  "labels": {
+   "pt": "Andrômeda XXVIII",
+   "fr": "Andromède XXVIII",
+   "en": "Andromeda XXVIII",
+   "de": "Andromeda XXVIII",
+   "es": "Andromeda XXVIII"
+  },
+  "aliases": [
+   "Andromeda XXVIII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph?"
+  ],
+  "constellation": [
+   "Pegasus"
+  ],
+  "apparent_v": [
+   15.6,
+   0.9000000000000004,
+   0.9000000000000004
+  ]
+ },
+ "andromeda_29": {
+  "qid": "Q2687550",
+  "labels": {
+   "pt": "Andrômeda XXIX",
+   "fr": "Andromède XXIX",
+   "de": "Andromeda XXIX",
+   "en": "Andromeda XXIX"
+  },
+  "aliases": [
+   "Andromeda XXIX"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Pegasus"
+  ],
+  "apparent_v": [
+   16.0,
+   0.3000000000000007,
+   0.3000000000000007
+  ]
+ },
+ "cassiopeia_2": {
+  "qid": "Q24451390",
+  "labels": {
+   "pt": "Andrômeda XXX",
+   "fr": "Andromède XXX",
+   "en": "Andromeda XXX"
+  },
+  "aliases": [
+   "Andromeda XXX"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ]
+ },
+ "cassiopeia_3": {
+  "qid": "Q24455954",
+  "labels": {
+   "pt": "Andrômeda XXXII",
+   "fr": "Andromède XXXII",
+   "en": "Andromeda XXXII"
+  },
+  "aliases": [
+   "Andromeda XXXII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ]
+ },
+ "ic_0010": {
+  "qid": "Q27994",
+  "labels": {
+   "en": "IC 10",
+   "es": "Galaxia IC 10"
+  },
+  "aliases": [
+   "IC 10",
+   "PGC 1305",
+   "UGC 192"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "irregular galaxy",
+   "starburst galaxy"
+  ],
+  "morphology": [
+   "dIrr IV/BCD",
+   "dIrr"
+  ],
+  "constellation": [
+   "Cassiopeia"
+  ],
+  "year": 1887,
+  "by": "Lewis A. Swift",
+  "apparent_v": [
+   9.5,
+   0.1999999999999993,
+   0.1999999999999993
+  ]
+ },
+ "lacerta_1": {
+  "qid": "Q24451434",
+  "labels": {
+   "pt": "Andrômeda XXXI",
+   "fr": "Andromède XXXI",
+   "en": "Andromeda XXXI"
+  },
+  "aliases": [
+   "Andromeda XXXI"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ]
+ },
+ "m_032": {
+  "qid": "Q13720",
+  "messier": 32,
+  "labels": {
+   "en": "Messier 32",
+   "ar": "مسييه 32",
+   "zh": "M32",
+   "es": "Messier 32",
+   "pt": "Messier 32",
+   "fr": "M32",
+   "de": "Messier 32",
+   "ja": "M32",
+   "th": "เมซีเย 32",
+   "ru": "M 32"
+  },
+  "aliases": [
+   "M 32",
+   "Messier 32",
+   "NGC 221",
+   "PGC 2555",
+   "UGC 452"
+  ],
+  "classification": [
+   "dwarf elliptical galaxy"
+  ],
+  "morphology": [
+   "E2",
+   "cE2"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "mass_solar": [
+   3000000000.0
+  ],
+  "radius_ly": [
+   4000.0
+  ],
+  "year": 1749,
+  "by": "Guillaume Le Gentil",
+  "apparent_v": [
+   8.08,
+   0.05000000000000071,
+   0.05000000000000071
+  ]
+ },
+ "ngc_0147": {
+  "qid": "Q493581",
+  "aliases": [
+   "NGC 147",
+   "PGC 2004",
+   "UGC 326"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy",
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "dSph/dE5",
+   "dGspD..."
+  ],
+  "constellation": [
+   "Cassiopeia"
+  ],
+  "year": 1829,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   9.5,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_0185": {
+  "qid": "Q490334",
+  "aliases": [
+   "NGC 185",
+   "PGC 2329",
+   "UGC 396"
+  ],
+  "classification": [
+   "dwarf elliptical galaxy",
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "dGspD..."
+  ],
+  "constellation": [
+   "Cassiopeia"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.2,
+   0.10000000000000142,
+   0.09999999999999964
+  ]
+ },
+ "pegasus_5": {
+  "qid": "Q122900809",
+  "labels": {
+   "en": "Pegasus V",
+   "fr": "Andromède XXXIV"
+  },
+  "aliases": [
+   "Pegasus V"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy",
+   "satellite galaxy"
+  ],
+  "constellation": [
+   "Pegasus"
+  ],
+  "year": 2022
+ },
+ "perseus_1": {
+  "qid": "Q24456213",
+  "labels": {
+   "pt": "Andrômeda XXXIII",
+   "fr": "Andromède XXXIII",
+   "en": "Andromeda XXXIII"
+  },
+  "aliases": [
+   "Andromeda XXXIII"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ]
+ },
+ "aquarius_1": {
+  "qid": "Q1194660",
+  "labels": {
+   "pt": "Galáxia Anã de Aquário",
+   "ja": "みずがめ座矮小銀河",
+   "fr": "galaxie naine du Verseau",
+   "es": "Enana de Acuario",
+   "en": "Aquarius Dwarf",
+   "ar": "قزمة الدلو",
+   "de": "Aquarius-Zwerggalaxie",
+   "ru": "Карликовая неправильная галактика в Водолее",
+   "zh": "寶瓶座矮星系"
+  },
+  "aliases": [
+   "Aquarius Dwarf",
+   "PGC 65367"
+  ],
+  "morphology": [
+   "dI/dGsp..."
+  ],
+  "constellation": [
+   "Aquarius"
+  ],
+  "year": 1959,
+  "by": "Sidney van den Bergh",
+  "apparent_v": [
+   14.83,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ddo_044": {
+  "qid": "Q60224736",
+  "aliases": [
+   "PGC 21302"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dG:"
+  ],
+  "apparent_v": [
+   14.8,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ddo_099": {
+  "qid": "Q60226353",
+  "aliases": [
+   "PGC 37050",
+   "UGC 6817"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "apparent_v": [
+   13.9,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ddo_113": {
+  "qid": "Q88943365",
+  "morphology": [
+   "10"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "apparent_v": [
+   16.22,
+   0.030000000000001137,
+   0.029999999999997584
+  ]
+ },
+ "ddo_125": {
+  "qid": "Q81871185",
+  "aliases": [
+   "UGC 7577"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "apparent_v": [
+   12.7,
+   0.3000000000000007,
+   0.29999999999999893
+  ]
+ },
+ "ddo_190": {
+  "qid": "Q977442",
+  "labels": {
+   "ar": "DDO 190"
+  },
+  "aliases": [
+   "PGC 51472",
+   "UGC 9240"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Boötes"
+  ],
+  "year": 1959,
+  "by": "Sidney van den Bergh",
+  "apparent_v": [
+   13.17,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "gr_8": {
+  "qid": "Q3093378",
+  "labels": {
+   "fr": "GR8",
+   "en": "GR 8",
+   "zh": "UGC 8901",
+   "pt": "GR 8",
+   "es": "GR 8",
+   "de": "GR 8",
+   "ar": "GR 8"
+  },
+  "aliases": [
+   "GR 8",
+   "PGC 44491",
+   "UGC 8091"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1956,
+  "apparent_v": [
+   14.98,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "hedgehog_dw1322m2053": {
+  "qid": "Q133844219",
+  "labels": {
+   "en": "Hedgehog",
+   "fr": "galaxie du Hérisson"
+  },
+  "aliases": [
+   "Hedgehog"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Virgo"
+  ]
+ },
+ "ic_1613": {
+  "qid": "Q663703",
+  "labels": {
+   "en": "IC 1613"
+  },
+  "aliases": [
+   "IC 1613",
+   "PGC 3844",
+   "UGC 668"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "IB(s)m"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1906,
+  "by": "Max Wolf",
+  "apparent_v": [
+   10.01,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ic_3104": {
+  "qid": "Q3687979",
+  "aliases": [
+   "IC 3104",
+   "PGC 39573"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "constellation": [
+   "Chamaeleon"
+  ],
+  "apparent_v": [
+   12.8
+  ]
+ },
+ "ic_4662": {
+  "qid": "Q3058038",
+  "aliases": [
+   "IC 4662",
+   "PGC 60849",
+   "PGC 60851"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "constellation": [
+   "Pavo"
+  ],
+  "year": 1901,
+  "by": "Robert T. A. Innes",
+  "apparent_v": [
+   11.1,
+   0.3000000000000007,
+   0.29999999999999893
+  ]
+ },
+ "ic_5152": {
+  "qid": "Q2300676",
+  "labels": {
+   "en": "IC 5152"
+  },
+  "aliases": [
+   "IC 5152",
+   "PGC 67908"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "constellation": [
+   "Indus"
+  ],
+  "year": 1899,
+  "by": "DeLisle Stewart",
+  "apparent_v": [
+   10.9
+  ]
+ },
+ "kk_258": {
+  "qid": "Q60249162",
+  "aliases": [
+   "PGC 69468"
+  ],
+  "classification": [
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "dG"
+  ]
+ },
+ "kkr_25": {
+  "qid": "Q11732941",
+  "labels": {
+   "en": "KKR 25",
+   "fr": "KKR 25"
+  },
+  "aliases": [
+   "KKR 25"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "year": 1999,
+  "apparent_v": [
+   15.9,
+   0.20000000000000107,
+   0.20000000000000107
+  ]
+ },
+ "kks_03": {
+  "qid": "Q18672683",
+  "labels": {
+   "en": "KKs 3",
+   "fr": "KKs 3"
+  },
+  "aliases": [
+   "KKs 3",
+   "PGC 9140"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy",
+   "elliptical galaxy"
+  ]
+ },
+ "leo_a": {
+  "qid": "Q587930",
+  "labels": {
+   "en": "Leo A",
+   "fr": "Leo A",
+   "ja": "矮小不規則銀河しし座A",
+   "pt": "Leo A",
+   "ru": "Лев A",
+   "zh": "獅子座A",
+   "de": "Leo A",
+   "es": "Leo A",
+   "ar": "الأسد A"
+  },
+  "aliases": [
+   "Leo A",
+   "PGC 28868",
+   "UGC 5364"
+  ],
+  "morphology": [
+   "IBm",
+   "10"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1942,
+  "by": "Fritz Zwicky",
+  "apparent_v": [
+   13.26,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "leo_p": {
+  "qid": "Q16590126",
+  "labels": {
+   "es": "Leo P",
+   "de": "Galassia Leo P",
+   "fr": "Galassia Leo P",
+   "en": "Leo P",
+   "pt": "Galassia Leo P"
+  },
+  "aliases": [
+   "Leo P"
+  ],
+  "classification": [
+   "brightest cluster galaxy"
+  ],
+  "constellation": [
+   "Leo"
+  ]
+ },
+ "leo_t": {
+  "qid": "Q1356286",
+  "labels": {
+   "de": "Leo-T-Zwerggalaxie",
+   "en": "Leo T",
+   "ru": "Лев T",
+   "ja": "しし座T",
+   "pt": "Leo T",
+   "ar": "الأسد T",
+   "fr": "Leo T",
+   "zh": "狮子座T矮星系",
+   "es": "Leo T"
+  },
+  "aliases": [
+   "Leo T"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dI/dGsp..."
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   15.1,
+   0.5,
+   0.5
+  ]
+ },
+ "ngc_0055": {
+  "qid": "Q50650",
+  "aliases": [
+   "NGC 55",
+   "PGC 1014",
+   "String of Pearls Galaxy"
+  ],
+  "classification": [
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "Irr"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   7.87,
+   0.05999999999999961,
+   0.0600000000000005
+  ]
+ },
+ "ngc_0300": {
+  "qid": "Q490599",
+  "labels": {
+   "en": "NGC 300",
+   "es": "NGC 300"
+  },
+  "aliases": [
+   "NGC 300",
+   "PGC 3238"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sd",
+   "Sc"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   8.13,
+   0.05999999999999872,
+   0.0600000000000005
+  ]
+ },
+ "ngc_3109": {
+  "qid": "Q489940",
+  "labels": {
+   "hi": "ऍनजीसी 3109",
+   "es": "NGC 3109",
+   "en": "NGC 3109"
+  },
+  "aliases": [
+   "NGC 3109",
+   "PGC 29128"
+  ],
+  "classification": [
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "SB(s)m"
+  ],
+  "constellation": [
+   "Hydra"
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   10.04,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_4163": {
+  "qid": "Q1109459",
+  "labels": {
+   "ar": "NGC 4163"
+  },
+  "aliases": [
+   "NGC 4163",
+   "NGC 4167",
+   "PGC 38881",
+   "UGC 7199"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   13.2,
+   0.3000000000000007,
+   0.29999999999999893
+  ]
+ },
+ "ngc_4190": {
+  "qid": "Q1109667",
+  "labels": {
+   "ar": "NGC 4190"
+  },
+  "aliases": [
+   "NGC 4190",
+   "PGC 39023",
+   "UGC 7232"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   13.25
+  ]
+ },
+ "ngc_4214": {
+  "qid": "Q842507",
+  "aliases": [
+   "NGC 4214",
+   "NGC 4228",
+   "PGC 39225",
+   "UGC 7278"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "starburst galaxy"
+  ],
+  "morphology": [
+   "BCD"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.93,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_6822": {
+  "qid": "Q622789",
+  "labels": {
+   "es": "Galaxia de Barnard",
+   "de": "Barnards Galaxie",
+   "hi": "ऍनजीसी ६८२२",
+   "zh": "巴納德星系",
+   "ar": "مجرة برنارد",
+   "en": "Barnard's galaxy"
+  },
+  "aliases": [
+   "Barnard's Galaxy",
+   "Barnard's galaxy",
+   "IC 4895",
+   "NGC 6822",
+   "PGC 63616"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "IB(s)m",
+   "IBm"
+  ],
+  "constellation": [
+   "Sagittarius"
+  ],
+  "year": 1884,
+  "by": "Edward Emerson Barnard",
+  "apparent_v": [
+   8.1,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "pegasus_dirr": {
+  "qid": "Q2731972",
+  "labels": {
+   "pt": "Galáxia Anã Irregular de Pegasus",
+   "fr": "DDO 216",
+   "en": "Pegasus Dwarf Irregular Galaxy",
+   "es": "Enana de Pegaso",
+   "ja": "ペガスス座矮小不規則銀河",
+   "ru": "Карликовая неправильная галактика в Пегасе",
+   "zh": "飛馬座矮不規則星系",
+   "de": "Pegasus Dwarf Irregular Galaxy",
+   "ar": "قزمة الفرس الأعظم غير المنتظمة"
+  },
+  "aliases": [
+   "PGC 71538",
+   "Pegasus Dwarf Irregular Galaxy",
+   "UGC 12613"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Pegasus"
+  ],
+  "year": 1950,
+  "apparent_v": [
+   12.52,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "sextans_a": {
+  "qid": "Q1282228",
+  "labels": {
+   "de": "Sextans A",
+   "en": "Sextans A",
+   "es": "Sextans A",
+   "fr": "Sextans A",
+   "pt": "Sextans A",
+   "zh": "六分儀座A",
+   "ru": "Секстант A",
+   "ar": "السدس A",
+   "ja": "ろくぶんぎ座A"
+  },
+  "aliases": [
+   "Sextans A"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "dwarf irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Sextans"
+  ],
+  "year": 1942,
+  "by": "Fritz Zwicky",
+  "apparent_v": [
+   11.93,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "sextans_b": {
+  "qid": "Q2746406",
+  "labels": {
+   "pt": "Sextans B",
+   "fr": "Sextans B",
+   "en": "Sextans B",
+   "de": "Sextans B",
+   "ru": "Секстант B",
+   "zh": "六分儀座B",
+   "es": "Sextans B",
+   "ar": "السدس B"
+  },
+  "aliases": [
+   "PGC 28913",
+   "Sextans B",
+   "UGC 5373"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "ImIV-V",
+   "10"
+  ],
+  "constellation": [
+   "Sextans"
+  ],
+  "apparent_v": [
+   11.89,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ugc_04879": {
+  "qid": "Q20746200",
+  "labels": {
+   "en": "UGC 4879",
+   "de": "PGC 26142"
+  },
+  "aliases": [
+   "PGC 26142",
+   "UGC 4879"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1959,
+  "apparent_v": [
+   13.2,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "ugc_08508": {
+  "qid": "Q60237372",
+  "aliases": [
+   "PGC 47495",
+   "UGC 8508"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "apparent_v": [
+   13.9,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ugc_09128": {
+  "qid": "Q9364007",
+  "labels": {
+   "en": "UGC 9128",
+   "de": "UGC 9128"
+  },
+  "aliases": [
+   "UGC 9128"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "constellation": [
+   "Boötes"
+  ],
+  "year": 1959,
+  "by": "Sidney van den Bergh",
+  "apparent_v": [
+   14.41,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ugca_086": {
+  "qid": "Q3179814",
+  "aliases": [
+   "PGC 14241"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "SAB(s)m"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ],
+  "year": 1974,
+  "apparent_v": [
+   14.2
+  ]
+ },
+ "uks_2323_326": {
+  "qid": "Q9364017",
+  "labels": {
+   "en": "UKS 2323-326"
+  },
+  "aliases": [
+   "UKS 2323-326"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1978,
+  "apparent_v": [
+   14.23,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "wlm": {
+  "qid": "Q1155745",
+  "labels": {
+   "pt": "Wolf-Lundmark-Melotte",
+   "ru": "Wolf-Lundmark-Melotte",
+   "fr": "galaxie de Wolf-Lundmark-Melotte",
+   "es": "Wolf-Lundmark-Melotte",
+   "en": "Wolf-Lundmark-Melotte",
+   "de": "Wolf-Lundmark-Melotte-Galaxie",
+   "zh": "沃爾夫-隆達馬克-梅洛帝星系",
+   "ar": "وولف-لوندمارك-ميلوت"
+  },
+  "aliases": [
+   "PGC 143",
+   "Wolf-Lundmark-Melotte"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "IB(s)m",
+   "dIrr"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1909,
+  "by": "Max Wolf",
+  "apparent_v": [
+   11.1,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "andromeda_04": {
+  "qid": "Q2025704",
+  "labels": {
+   "pt": "Andrômeda IV",
+   "fr": "Andromeda IV",
+   "en": "Andromeda IV",
+   "ru": "Андромеда IV",
+   "de": "Andromeda IV",
+   "zh": "仙女座IV",
+   "ja": "アンドロメダ座IV",
+   "es": "Andrómeda IV",
+   "ar": "المرأة المسلسلة IV"
+  },
+  "aliases": [
+   "Andromeda IV",
+   "PGC 2544"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1970,
+  "by": "Sidney van den Bergh"
+ },
+ "ddo_006": {
+  "qid": "Q81550520",
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "apparent_v": [
+   15.36,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ddo_046": {
+  "qid": "Q86082881",
+  "aliases": [
+   "UGC 3966"
+  ],
+  "morphology": [
+   "Sm/Im"
+  ],
+  "constellation": [
+   "Lynx"
+  ]
+ },
+ "ddo_053": {
+  "qid": "Q30896094",
+  "labels": {
+   "en": "UGC 4459"
+  },
+  "aliases": [
+   "PGC 24050",
+   "UGC 4459"
+  ],
+  "classification": [
+   "dwarf irregular galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "apparent_v": [
+   14.7,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ddo_078": {
+  "qid": "Q60236690",
+  "aliases": [
+   "PGC 30664"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ]
+ },
+ "ddo_082": {
+  "qid": "Q374476",
+  "aliases": [
+   "PGC 30997",
+   "UGC 5692"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Im/BCD"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "apparent_v": [
+   13.01,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ddo_133": {
+  "qid": "Q81863364",
+  "aliases": [
+   "UGC 7698"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ]
+ },
+ "ddo_153": {
+  "qid": "Q89371245",
+  "labels": {
+   "en": "UGCA 307"
+  },
+  "aliases": [
+   "UGCA 307"
+  ],
+  "morphology": [
+   "dG/Ir"
+  ],
+  "constellation": [
+   "Corvus"
+  ]
+ },
+ "ddo_154": {
+  "qid": "Q1114313",
+  "labels": {
+   "en": "NGC 4789A",
+   "de": "DDO 154"
+  },
+  "aliases": [
+   "NGC 4789A",
+   "PGC 43869",
+   "UGC 8024"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "apparent_v": [
+   13.95,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ddo_165": {
+  "qid": "Q60237024",
+  "aliases": [
+   "PGC 45372",
+   "UGC 8201"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "apparent_v": [
+   13.08,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ddo_167": {
+  "qid": "Q60237131",
+  "aliases": [
+   "PGC 45939",
+   "UGC 8308"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Im/BCD"
+  ]
+ },
+ "ddo_168": {
+  "qid": "Q3547194",
+  "aliases": [
+   "PGC 46039",
+   "UGC 8320"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "apparent_v": [
+   13.02,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ddo_169": {
+  "qid": "Q3062705",
+  "labels": {
+   "ar": "DDO 169"
+  },
+  "aliases": [
+   "PGC 46127",
+   "UGC 8331"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Im/BCD"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ]
+ },
+ "ddo_181": {
+  "qid": "Q83764136",
+  "aliases": [
+   "UGC 8651"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "apparent_v": [
+   14.2,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ddo_183": {
+  "qid": "Q60237632",
+  "aliases": [
+   "PGC 49158",
+   "UGC 8760"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ]
+ },
+ "ddo_226": {
+  "qid": "Q3497461",
+  "labels": {
+   "en": "IC 1574"
+  },
+  "aliases": [
+   "IC 1574",
+   "PGC 2578"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1898,
+  "by": "DeLisle Stewart",
+  "apparent_v": [
+   14.35,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "eso_115-021": {
+  "qid": "Q60223487",
+  "aliases": [
+   "PGC 9962"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Ir"
+  ],
+  "apparent_v": [
+   13.13,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "eso_137-018": {
+  "qid": "Q60239962",
+  "aliases": [
+   "PGC 57888"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "dG..."
+  ]
+ },
+ "eso_154-023": {
+  "qid": "Q60223613",
+  "aliases": [
+   "PGC 11139"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Ir"
+  ]
+ },
+ "eso_269-058": {
+  "qid": "Q15913880",
+  "aliases": [
+   "PGC 45717"
+  ],
+  "morphology": [
+   "I0 pec",
+   "dIrr"
+  ],
+  "constellation": [
+   "Centaurus"
+  ]
+ },
+ "eso_273-014": {
+  "qid": "Q60239208",
+  "aliases": [
+   "PGC 53500"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Sp..."
+  ]
+ },
+ "eso_290-028": {
+  "qid": "Q1167417",
+  "labels": {
+   "ar": "NGC 7412A"
+  },
+  "aliases": [
+   "NGC 7412A",
+   "PGC 70089"
+  ],
+  "morphology": [
+   "SBd",
+   "Ir"
+  ],
+  "constellation": [
+   "Grus"
+  ],
+  "year": 1836,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   13.9
+  ]
+ },
+ "eso_321-014": {
+  "qid": "Q60226657",
+  "aliases": [
+   "PGC 39032"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "apparent_v": [
+   15.35,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "eso_364-029": {
+  "qid": "Q60224427",
+  "aliases": [
+   "PGC 18396"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "10.0"
+  ]
+ },
+ "eso_381-020": {
+  "qid": "Q60226962",
+  "aliases": [
+   "PGC 43048"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "I"
+  ]
+ },
+ "eso_383-087": {
+  "qid": "Q60237614",
+  "labels": {
+   "en": "PGC 49050",
+   "es": "PGC 49050",
+   "fr": "PGC 49050",
+   "pt": "PGC 49050",
+   "de": "PGC 49050"
+  },
+  "aliases": [
+   "PGC 49050"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sm"
+  ]
+ },
+ "eso_540-032": {
+  "qid": "Q60222824",
+  "aliases": [
+   "PGC 2933"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "apparent_v": [
+   16.01,
+   0.029999999999997584,
+   0.030000000000001137
+  ]
+ },
+ "holmberg_1": {
+  "qid": "Q5901054",
+  "labels": {
+   "es": "Holmberg I (Mailyan 44)",
+   "fr": "Holmberg I",
+   "en": "Holmberg I",
+   "pt": "Holmberg I"
+  },
+  "aliases": [
+   "Holmberg I",
+   "PGC 27605",
+   "UGC 5139"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "IABm"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "apparent_v": [
+   13.66,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "holmberg_2": {
+  "qid": "Q1789369",
+  "labels": {
+   "es": "Holmberg II",
+   "en": "Holmberg II",
+   "ar": "هولمبرغ II"
+  },
+  "aliases": [
+   "Holmberg II",
+   "PGC 23324",
+   "UGC 4305"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "dwarf galaxy",
+   "interacting galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1950,
+  "by": "Erik Holmberg",
+  "apparent_v": [
+   11.39,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "holmberg_4": {
+  "qid": "Q60237682",
+  "aliases": [
+   "PGC 49448",
+   "UGC 8837"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Sm/Im"
+  ]
+ },
+ "holmberg_9": {
+  "qid": "Q1498337",
+  "labels": {
+   "en": "Holmberg IX",
+   "pt": "Holmberg IX",
+   "es": "Holmberg IX",
+   "ru": "Holmberg IX",
+   "fr": "Holmberg IX",
+   "ar": "هولمبرغ IX"
+  },
+  "aliases": [
+   "Holmberg IX",
+   "PGC 28757",
+   "UGC 5336"
+  ],
+  "classification": [
+   "dwarf galaxy",
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "apparent_v": [
+   14.1,
+   0.3100000000000005,
+   0.3100000000000005
+  ]
+ },
+ "ic_0239": {
+  "qid": "Q3714209",
+  "labels": {
+   "en": "IC 239"
+  },
+  "aliases": [
+   "IC 239",
+   "PGC 9899",
+   "UGC 2080"
+  ],
+  "classification": [
+   "intermediate spiral galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "Scd"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1893,
+  "by": "Isaac Roberts"
+ },
+ "ic_1959": {
+  "qid": "Q3692920",
+  "aliases": [
+   "IC 1959",
+   "PGC 13163"
+  ],
+  "morphology": [
+   "Sc"
+  ],
+  "constellation": [
+   "Horologium"
+  ],
+  "apparent_v": [
+   12.96,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ic_2574": {
+  "qid": "Q1653311",
+  "labels": {
+   "en": "IC 2574"
+  },
+  "aliases": [
+   "IC 2574",
+   "PGC 30819",
+   "UGC 5666"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SABm"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1898,
+  "by": "Edwin Foster Coddington",
+  "apparent_v": [
+   10.87,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ic_2684": {
+  "qid": "Q3689639",
+  "aliases": [
+   "IC 2684",
+   "PGC 34438"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Leo"
+  ]
+ },
+ "ic_2782": {
+  "qid": "Q3688710",
+  "aliases": [
+   "IC 2782",
+   "PGC 34934",
+   "UGC 6395"
+  ],
+  "morphology": [
+   "dEun"
+  ],
+  "constellation": [
+   "Leo"
+  ]
+ },
+ "ic_2787": {
+  "qid": "Q3688639",
+  "aliases": [
+   "IC 2787",
+   "PGC 34969",
+   "UGC 6401"
+  ],
+  "morphology": [
+   "dS0n"
+  ],
+  "constellation": [
+   "Leo"
+  ]
+ },
+ "ic_2791": {
+  "qid": "Q3688619",
+  "aliases": [
+   "IC 2791"
+  ],
+  "morphology": [
+   "dI"
+  ]
+ },
+ "ic_3571": {
+  "qid": "Q3686527",
+  "aliases": [
+   "IC 3571"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ]
+ },
+ "ic_3687": {
+  "qid": "Q3679351",
+  "labels": {
+   "en": "IC 3687"
+  },
+  "aliases": [
+   "IC 3687",
+   "PGC 42656",
+   "UGC 7866"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1903,
+  "by": "Max Wolf"
+ },
+ "ic_3840": {
+  "qid": "Q3685088",
+  "aliases": [
+   "IC 3840",
+   "PGC 86644"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ]
+ },
+ "ic_4182": {
+  "qid": "Q3679560",
+  "aliases": [
+   "IC 4182",
+   "PGC 45314",
+   "UGC 8188"
+  ],
+  "classification": [
+   "brightest cluster galaxy"
+  ],
+  "morphology": [
+   "SAm"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ]
+ },
+ "ic_4247": {
+  "qid": "Q3683594",
+  "aliases": [
+   "IC 4247",
+   "PGC 47073"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "S",
+   "dIrr"
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "apparent_v": [
+   14.28,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ic_4316": {
+  "qid": "Q2584899",
+  "aliases": [
+   "IC 4316",
+   "PGC 48368"
+  ],
+  "morphology": [
+   "IBm pec",
+   "dIrr"
+  ],
+  "constellation": [
+   "Hydra"
+  ],
+  "apparent_v": [
+   15.93
+  ]
+ },
+ "ic_5052": {
+  "qid": "Q3680776",
+  "labels": {
+   "en": "IC 5052"
+  },
+  "aliases": [
+   "IC 5052",
+   "PGC 65603"
+  ],
+  "morphology": [
+   "Sc/Ir"
+  ],
+  "constellation": [
+   "Pavo"
+  ],
+  "year": 1900,
+  "by": "DeLisle Stewart",
+  "apparent_v": [
+   11.66,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "kdg_002": {
+  "qid": "Q5324201",
+  "labels": {
+   "en": "ESO 540-030",
+   "es": "ESO 540-030",
+   "de": "ESO 540-030",
+   "ar": "ESO 540-030",
+   "fr": "ESO 540-030",
+   "pt": "ESO 540-030"
+  },
+  "aliases": [
+   "ESO 540-030",
+   "PGC 2881"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Cetus"
+  ]
+ },
+ "kdg_052": {
+  "qid": "Q60236639",
+  "labels": {
+   "en": "PGC 23521",
+   "es": "PGC 23521",
+   "fr": "PGC 23521",
+   "pt": "PGC 23521",
+   "de": "PGC 23521"
+  },
+  "aliases": [
+   "PGC 23521"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ]
+ },
+ "kdg_063": {
+  "qid": "Q95672638",
+  "aliases": [
+   "UGC 5428"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "apparent_v": [
+   16.09,
+   0.030000000000001137,
+   0.030000000000001137
+  ]
+ },
+ "kk_176": {
+  "qid": "Q60236973",
+  "aliases": [
+   "PGC 44681"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ]
+ },
+ "kk_177": {
+  "qid": "Q3684008",
+  "aliases": [
+   "IC 4107",
+   "PGC 87149"
+  ],
+  "morphology": [
+   "dE"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ]
+ },
+ "m_081-ugc_05497": {
+  "qid": "Q1953587",
+  "aliases": [
+   "PGC 29735",
+   "UGC 5497"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ]
+ },
+ "ngc_0024": {
+  "qid": "Q34766",
+  "aliases": [
+   "NGC 24",
+   "PGC 701"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.58,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ngc_0045": {
+  "qid": "Q49671",
+  "aliases": [
+   "NGC 45",
+   "PGC 930"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "barred spiral galaxy"
+  ],
+  "morphology": [
+   "Scd",
+   "SA(s)dm"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   10.73,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_0059": {
+  "qid": "Q50653",
+  "aliases": [
+   "NGC 59",
+   "PGC 1034"
+  ],
+  "classification": [
+   "lenticular galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "S0"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1886,
+  "by": "Ormond Stone",
+  "apparent_v": [
+   12.59,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ngc_0247": {
+  "qid": "Q594396",
+  "aliases": [
+   "NGC 247",
+   "PGC 2758"
+  ],
+  "classification": [
+   "dwarf spiral galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "SBcd",
+   "SAB(s)d"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.1,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_0404": {
+  "qid": "Q220959",
+  "aliases": [
+   "NGC 404",
+   "PGC 4126",
+   "UGC 718"
+  ],
+  "classification": [
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "E-S0",
+   "dE/S0"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.73
+  ]
+ },
+ "ngc_0625": {
+  "qid": "Q1037752",
+  "labels": {
+   "ar": "NGC 625"
+  },
+  "aliases": [
+   "NGC 625",
+   "PGC 5896"
+  ],
+  "classification": [
+   "dwarf spiral galaxy",
+   "barred spiral galaxy"
+  ],
+  "morphology": [
+   "SB(s)m? edge-on",
+   "I"
+  ],
+  "constellation": [
+   "Phoenix"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   11.25,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ngc_0672": {
+  "qid": "Q1038153",
+  "aliases": [
+   "NGC 672",
+   "PGC 6595",
+   "UGC 1256"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "flocculent spiral galaxy",
+   "barred spiral galaxy"
+  ],
+  "morphology": [
+   "SBc",
+   "SB(s)cd"
+  ],
+  "constellation": [
+   "Triangulum"
+  ],
+  "year": 1786,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.09,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ngc_0784": {
+  "qid": "Q1039091",
+  "aliases": [
+   "NGC 784",
+   "PGC 7671",
+   "UGC 1501"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sdm"
+  ],
+  "constellation": [
+   "Triangulum"
+  ],
+  "year": 1865,
+  "by": "Heinrich Louis d'Arrest",
+  "apparent_v": [
+   12.07,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_0891": {
+  "qid": "Q490345",
+  "aliases": [
+   "NGC 891",
+   "Outer Limits Galaxy",
+   "PGC 9031",
+   "Silver Sliver Galaxy",
+   "UGC 1831"
+  ],
+  "classification": [
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "Sb",
+   "SA(s)b?"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.93,
+   0.17999999999999972,
+   0.17999999999999972
+  ]
+ },
+ "ngc_0925": {
+  "qid": "Q506432",
+  "aliases": [
+   "NGC 925",
+   "PGC 9332",
+   "UGC 1913"
+  ],
+  "classification": [
+   "barred spiral galaxy"
+  ],
+  "morphology": [
+   "SBcd",
+   "SAB(s)d"
+  ],
+  "constellation": [
+   "Triangulum"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.12,
+   0.120000000000001,
+   0.11999999999999922
+  ]
+ },
+ "ngc_1042": {
+  "qid": "Q695514",
+  "labels": {
+   "es": "NGC 1042",
+   "en": "NGC 1042"
+  },
+  "aliases": [
+   "NGC 1042",
+   "PGC 10122"
+  ],
+  "classification": [
+   "intermediate spiral galaxy"
+  ],
+  "morphology": [
+   "SBc",
+   "SABcd"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1885,
+  "by": "Lewis A. Swift",
+  "apparent_v": [
+   11.02,
+   0.11000000000000121,
+   0.10999999999999943
+  ]
+ },
+ "ngc_1311": {
+  "qid": "Q1042726",
+  "labels": {
+   "en": "NGC 1311"
+  },
+  "aliases": [
+   "NGC 1311",
+   "PGC 12460"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBm",
+   "S/Ir"
+  ],
+  "constellation": [
+   "Horologium"
+  ],
+  "year": 1837,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   12.93,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_1313": {
+  "qid": "Q495791",
+  "aliases": [
+   "NGC 1313",
+   "PGC 12286"
+  ],
+  "classification": [
+   "barred spiral galaxy",
+   "field galaxy",
+   "starburst galaxy"
+  ],
+  "morphology": [
+   "SBcd",
+   "SB(s)d"
+  ],
+  "constellation": [
+   "Reticulum"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   10.0
+  ],
+  "diameter_ly": [
+   50000.0,
+   1.0,
+   1.0
+  ]
+ },
+ "ngc_1560": {
+  "qid": "Q593465",
+  "aliases": [
+   "IC 2062",
+   "NGC 1560",
+   "PGC 15488",
+   "UGC 3060"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sd"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ],
+  "year": 1883,
+  "by": "Wilhelm Tempel",
+  "apparent_v": [
+   11.4
+  ]
+ },
+ "ngc_1569": {
+  "qid": "Q500501",
+  "aliases": [
+   "NGC 1569",
+   "PGC 15345",
+   "UGC 3056"
+  ],
+  "classification": [
+   "interacting galaxy",
+   "irregular galaxy",
+   "dwarf irregular galaxy"
+  ],
+  "morphology": [
+   "IBm",
+   "dIm"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.03,
+   0.08999999999999986,
+   0.08999999999999986
+  ]
+ },
+ "ngc_1592": {
+  "qid": "Q1044178",
+  "labels": {
+   "ar": "NGC 1592"
+  },
+  "aliases": [
+   "NGC 1592",
+   "PGC 15292"
+  ],
+  "classification": [
+   "interacting galaxy"
+  ],
+  "morphology": [
+   "S/P",
+   "Ir"
+  ],
+  "constellation": [
+   "Eridanus"
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   14.09
+  ]
+ },
+ "ngc_1705": {
+  "qid": "Q584728",
+  "aliases": [
+   "NGC 1705",
+   "PGC 16282"
+  ],
+  "classification": [
+   "starburst galaxy"
+  ],
+  "morphology": [
+   "E-S0",
+   "BCD"
+  ],
+  "constellation": [
+   "Pictor"
+  ],
+  "year": 1834,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   12.56,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_1792": {
+  "qid": "Q686204",
+  "aliases": [
+   "NGC 1792",
+   "PGC 16709"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc"
+  ],
+  "constellation": [
+   "Columba"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   10.18
+  ]
+ },
+ "ngc_1800": {
+  "qid": "Q657940",
+  "labels": {
+   "ar": "إن جي سي 1800"
+  },
+  "aliases": [
+   "NGC 1800",
+   "PGC 16744",
+   "PGC 16745"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "IBm",
+   "Sa:"
+  ],
+  "constellation": [
+   "Columba"
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   12.7,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_1827": {
+  "qid": "Q1045543",
+  "aliases": [
+   "NGC 1827",
+   "PGC 16849"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc"
+  ],
+  "constellation": [
+   "Columba"
+  ],
+  "year": 1837,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   12.6
+  ]
+ },
+ "ngc_2188": {
+  "qid": "Q924439",
+  "labels": {
+   "en": "NGC 2188"
+  },
+  "aliases": [
+   "NGC 2188",
+   "PGC 18536"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBm",
+   "Sm"
+  ],
+  "constellation": [
+   "Columba"
+  ],
+  "year": 1836,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   11.82
+  ]
+ },
+ "ngc_2366": {
+  "qid": "Q696615",
+  "aliases": [
+   "NGC 2366",
+   "PGC 21102",
+   "UGC 3851"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "IBm",
+   "Im"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.39,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_2683": {
+  "qid": "Q494007",
+  "aliases": [
+   "NGC 2683",
+   "PGC 24930",
+   "UFO Galaxy",
+   "UGC 4641"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "field galaxy"
+  ],
+  "morphology": [
+   "Sb",
+   "Sc"
+  ],
+  "constellation": [
+   "Lynx"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.79,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_2915": {
+  "qid": "Q917984",
+  "labels": {
+   "en": "NGC 2915"
+  },
+  "aliases": [
+   "NGC 2915",
+   "PGC 26761"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBa",
+   "dG..."
+  ],
+  "constellation": [
+   "Chamaeleon"
+  ],
+  "year": 1837,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   12.68,
+   0.120000000000001,
+   0.11999999999999922
+  ]
+ },
+ "ngc_2976": {
+  "qid": "Q841000",
+  "labels": {
+   "en": "NGC 2976"
+  },
+  "aliases": [
+   "NGC 2976",
+   "PGC 28120",
+   "UGC 5221"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SAc pec",
+   "SAa"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1801,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.16,
+   0.129999999999999,
+   0.13000000000000078
+  ]
+ },
+ "ngc_3077": {
+  "qid": "Q744997",
+  "aliases": [
+   "NGC 3077",
+   "PGC 29146",
+   "UGC 5398"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "I0 peculiar",
+   "S0gas"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1801,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.14
+  ]
+ },
+ "ngc_3115-kksg_18": {
+  "qid": "Q60225394",
+  "labels": {
+   "en": "MCG-01-26-021",
+   "es": "MCG-01-26-021",
+   "fr": "MCG-01-26-021",
+   "pt": "MCG-01-26-021",
+   "de": "MCG-01-26-021"
+  },
+  "aliases": [
+   "MCG-01-26-021",
+   "NGC 3115B",
+   "PGC 29300"
+  ],
+  "classification": [
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "S0p"
+  ],
+  "apparent_v": [
+   13.45
+  ]
+ },
+ "ngc_3351": {
+  "qid": "Q14351",
+  "messier": 95,
+  "labels": {
+   "fr": "M95",
+   "en": "Messier 95",
+   "de": "Messier 95",
+   "es": "Messier 95",
+   "ar": "مسييه 95",
+   "zh": "M95",
+   "pt": "Messier 95",
+   "ja": "M95"
+  },
+  "aliases": [
+   "M 95",
+   "Messier 95",
+   "NGC 3351",
+   "PGC 32007",
+   "UGC 5850"
+  ],
+  "classification": [
+   "barred spiral galaxy"
+  ],
+  "morphology": [
+   "SBb"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.73,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_3377": {
+  "qid": "Q930908",
+  "aliases": [
+   "NGC 3377",
+   "PGC 32249",
+   "UGC 5899"
+  ],
+  "classification": [
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "E5",
+   "E"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.38,
+   0.09999999999999964,
+   0.10000000000000142
+  ]
+ },
+ "ngc_3412": {
+  "qid": "Q1104642",
+  "labels": {
+   "en": "NGC 3412"
+  },
+  "aliases": [
+   "NGC 3412",
+   "PGC 32508",
+   "UGC 5952"
+  ],
+  "classification": [
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "SB0"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.54,
+   0.13000000000000078,
+   0.129999999999999
+  ]
+ },
+ "ngc_3489": {
+  "qid": "Q1105019",
+  "aliases": [
+   "NGC 3489",
+   "PGC 33160",
+   "UGC 6082"
+  ],
+  "classification": [
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "SAB0/a"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.29,
+   0.13000000000000078,
+   0.129999999999999
+  ]
+ },
+ "ngc_3593": {
+  "qid": "Q904220",
+  "aliases": [
+   "NGC 3593",
+   "PGC 34257",
+   "UGC 6272"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "S0/a"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.0
+  ]
+ },
+ "ngc_3623": {
+  "qid": "Q13986",
+  "messier": 65,
+  "labels": {
+   "fr": "M65",
+   "en": "Messier 65",
+   "de": "Messier 65",
+   "es": "Messier 65",
+   "ar": "مسييه 65",
+   "zh": "M65",
+   "pt": "Messier 65",
+   "ja": "M65",
+   "ru": "M 65"
+  },
+  "aliases": [
+   "M 65",
+   "Messier 65",
+   "NGC 3623",
+   "PGC 34612",
+   "UGC 6328"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SABa"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1780,
+  "by": "Charles Messier",
+  "apparent_v": [
+   9.3
+  ]
+ },
+ "ngc_3628": {
+  "qid": "Q490605",
+  "aliases": [
+   "Hamburger Galaxy",
+   "NGC 3628",
+   "PGC 34697",
+   "UGC 6350"
+  ],
+  "classification": [
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "Sb",
+   "Sc"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.48,
+   0.07000000000000028,
+   0.07000000000000028
+  ]
+ },
+ "ngc_3738": {
+  "qid": "Q961484",
+  "aliases": [
+   "NGC 3738",
+   "PGC 35856",
+   "UGC 6565"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Im",
+   "Im/BCD"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1789,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.04
+  ]
+ },
+ "ngc_3741": {
+  "qid": "Q1106223",
+  "aliases": [
+   "NGC 3741",
+   "PGC 35878",
+   "UGC 6572"
+  ],
+  "morphology": [
+   "Im",
+   "dI"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1828,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   14.23,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_4068": {
+  "qid": "Q1108803",
+  "aliases": [
+   "IC 757",
+   "NGC 4068",
+   "PGC 38148",
+   "UGC 7047"
+  ],
+  "morphology": [
+   "Im",
+   "dI"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1789,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.5
+  ]
+ },
+ "ngc_4151": {
+  "qid": "Q942187",
+  "aliases": [
+   "NGC 4151",
+   "PGC 38739",
+   "UGC 7166"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "Seyfert 1 galaxy"
+  ],
+  "morphology": [
+   "SABa"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.48,
+   0.10999999999999943,
+   0.11000000000000121
+  ]
+ },
+ "ngc_4236": {
+  "qid": "Q696627",
+  "labels": {
+   "ru": "NGC 4236-1",
+   "th": "เอ็นจีซี 4236",
+   "zh": "星雲和星團新總表4236",
+   "en": "NGC 4236"
+  },
+  "aliases": [
+   "NGC 4236",
+   "PGC 39346",
+   "UGC 7306"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "year": 1793,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.08,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ngc_4242": {
+  "qid": "Q1110131",
+  "labels": {
+   "ar": "NGC 4242"
+  },
+  "aliases": [
+   "NGC 4242",
+   "PGC 39423",
+   "UGC 7323"
+  ],
+  "classification": [
+   "intermediate spiral galaxy"
+  ],
+  "morphology": [
+   "SBd",
+   "SABdm"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.83,
+   0.16999999999999993,
+   0.16999999999999993
+  ]
+ },
+ "ngc_4244": {
+  "qid": "Q736657",
+  "labels": {
+   "ar": "إن جي سي 4244"
+  },
+  "aliases": [
+   "NGC 4244",
+   "PGC 39422",
+   "UGC 7322"
+  ],
+  "classification": [
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "Sd"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.0
+  ]
+ },
+ "ngc_4248": {
+  "qid": "Q1075832",
+  "labels": {
+   "en": "NGC 4248",
+   "es": "NGC 4248"
+  },
+  "aliases": [
+   "NGC 4248",
+   "PGC 39461",
+   "UGC 7335"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "SBb",
+   "IBm"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.53,
+   0.08999999999999986,
+   0.08999999999999986
+  ]
+ },
+ "ngc_4395": {
+  "qid": "Q942001",
+  "labels": {
+   "es": "NGC 4395",
+   "en": "NGC 4395"
+  },
+  "aliases": [
+   "NGC 4395",
+   "PGC 40596",
+   "UGC 7524"
+  ],
+  "classification": [
+   "Seyfert 2 galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sd",
+   "SABdm"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1786,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.11,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_4424": {
+  "qid": "Q1111346",
+  "aliases": [
+   "NGC 4424",
+   "PGC 40809",
+   "UGC 7561"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBa",
+   "Sa"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1865,
+  "by": "Heinrich Louis d'Arrest",
+  "apparent_v": [
+   11.4
+  ]
+ },
+ "ngc_4449": {
+  "qid": "Q631918",
+  "aliases": [
+   "NGC 4449",
+   "PGC 40973",
+   "UGC 7592"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "emission-line galaxy"
+  ],
+  "morphology": [
+   "IBm",
+   "Im/BCD"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.64,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_4455": {
+  "qid": "Q1111636",
+  "aliases": [
+   "NGC 4455",
+   "PGC 41066",
+   "UGC 7603"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBcd",
+   "SAdm"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.4
+  ]
+ },
+ "ngc_4517": {
+  "qid": "Q3392812",
+  "labels": {
+   "en": "NGC 4517"
+  },
+  "aliases": [
+   "NGC 4437",
+   "NGC 4517",
+   "PGC 41618",
+   "UGC 7694"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc(dSc)"
+  ],
+  "constellation": [
+   "Virgo"
+  ]
+ },
+ "ngc_4517-dw1231p0140": {
+  "qid": "Q60226830",
+  "aliases": [
+   "PGC 41395"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ]
+ },
+ "ngc_4562": {
+  "qid": "Q1112512",
+  "labels": {
+   "en": "NGC 4562"
+  },
+  "aliases": [
+   "NGC 4562",
+   "NGC 4565A",
+   "PGC 41955",
+   "UGC 7758"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "Sdm"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "year": 1882,
+  "by": "Wilhelm Tempel",
+  "apparent_v": [
+   13.7
+  ]
+ },
+ "ngc_4592": {
+  "qid": "Q1112706",
+  "aliases": [
+   "NGC 4592",
+   "PGC 42336",
+   "UGC 7819"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sd"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.6
+  ]
+ },
+ "ngc_4594-dw1240m1118": {
+  "qid": "Q60236912",
+  "aliases": [
+   "PGC 42428"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ]
+ },
+ "ngc_4594-kksg_29": {
+  "qid": "Q60236901",
+  "aliases": [
+   "PGC 42120"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dI..."
+  ]
+ },
+ "ngc_4618": {
+  "qid": "Q582073",
+  "aliases": [
+   "IC 3667",
+   "NGC 4618",
+   "PGC 42575",
+   "UGC 7853"
+  ],
+  "classification": [
+   "interacting galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBm",
+   "SBc"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.78,
+   0.040000000000000924,
+   0.03999999999999915
+  ]
+ },
+ "ngc_4627": {
+  "qid": "Q1112998",
+  "labels": {
+   "en": "NGC 4627"
+  },
+  "aliases": [
+   "NGC 4627",
+   "PGC 42620",
+   "UGC 7860"
+  ],
+  "classification": [
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "Epec"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.43,
+   0.13000000000000078,
+   0.129999999999999
+  ]
+ },
+ "ngc_4707": {
+  "qid": "Q633795",
+  "aliases": [
+   "NGC 4707",
+   "PGC 43255",
+   "UGC 7971"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sm",
+   "Sm/Im"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1789,
+  "by": "William Herschel",
+  "apparent_v": [
+   13.0
+  ]
+ },
+ "ngc_4765": {
+  "qid": "Q1114073",
+  "labels": {
+   "en": "NGC 4765"
+  },
+  "aliases": [
+   "NGC 4765",
+   "PGC 43775",
+   "UGC 8018"
+  ],
+  "classification": [
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "BCD"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1786,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.5
+  ]
+ },
+ "ngc_4861": {
+  "qid": "Q1115039",
+  "aliases": [
+   "NGC 4861",
+   "PGC 44536",
+   "UGC 8098"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBm",
+   "Im/BCD"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.32,
+   0.3100000000000005,
+   0.3100000000000005
+  ]
+ },
+ "ngc_5011_c": {
+  "qid": "Q1116355",
+  "labels": {
+   "ar": "NGC 5011C"
+  },
+  "aliases": [
+   "NGC 5011C",
+   "PGC 45917"
+  ],
+  "morphology": [
+   "S..."
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "apparent_v": [
+   13.2
+  ]
+ },
+ "ngc_5023": {
+  "qid": "Q1116459",
+  "labels": {
+   "ar": "NGC 5023"
+  },
+  "aliases": [
+   "NGC 5023",
+   "PGC 45849",
+   "UGC 8286"
+  ],
+  "classification": [
+   "edge-on galaxy",
+   "emission-line galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "Sd"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.1
+  ]
+ },
+ "ngc_5068": {
+  "qid": "Q1116774",
+  "labels": {
+   "ar": "NGC 5068"
+  },
+  "aliases": [
+   "NGC 5068",
+   "PGC 46400"
+  ],
+  "classification": [
+   "barred spiral galaxy",
+   "face-on galaxy",
+   "field galaxy"
+  ],
+  "morphology": [
+   "Sd"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.01,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ngc_5102": {
+  "qid": "Q1116997",
+  "aliases": [
+   "NGC 5102",
+   "PGC 46674"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "SA0"
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   9.65
+  ]
+ },
+ "ngc_5194": {
+  "qid": "Q13957",
+  "messier": 51,
+  "labels": {
+   "en": "Whirlpool Galaxy",
+   "zh": "渦狀星系",
+   "ar": "مجرة الدوامة",
+   "es": "Galaxia Remolino",
+   "ru": "Галактика Водоворот",
+   "th": "ดาราจักรน้ำวน",
+   "fr": "galaxie du Tourbillon",
+   "de": "Whirlpool-Galaxie",
+   "ja": "子持ち銀河",
+   "pt": "Galáxia do Rodamoinho",
+   "hi": "भंवर गैलेक्सी"
+  },
+  "aliases": [
+   "M 51",
+   "NGC 5194",
+   "UGC 8493",
+   "Whirlpool Galaxy"
+  ],
+  "classification": [
+   "grand design spiral galaxy",
+   "interacting galaxy",
+   "Seyfert 2 galaxy",
+   "radio galaxy"
+  ],
+  "morphology": [
+   "SA"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1773,
+  "by": "Charles Messier",
+  "apparent_v": [
+   8.36,
+   0.0600000000000005,
+   0.05999999999999872
+  ]
+ },
+ "ngc_5195": {
+  "qid": "Q378209",
+  "labels": {
+   "en": "NGC 5195"
+  },
+  "aliases": [
+   "NGC 5195",
+   "PGC 47413",
+   "UGC 8494"
+  ],
+  "classification": [
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "SB0"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1781,
+  "apparent_v": [
+   9.55,
+   0.06999999999999851,
+   0.07000000000000028
+  ]
+ },
+ "ngc_5204": {
+  "qid": "Q1117694",
+  "aliases": [
+   "NGC 5204",
+   "PGC 47368",
+   "UGC 8490"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sm",
+   "SA(s)m"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1789,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.1
+  ]
+ },
+ "ngc_5206": {
+  "qid": "Q1117707",
+  "labels": {
+   "en": "NGC 5206"
+  },
+  "aliases": [
+   "NGC 5206",
+   "PGC 47762"
+  ],
+  "classification": [
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "SB(r)0",
+   "S..."
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "year": 1834,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   10.6
+  ]
+ },
+ "ngc_5237": {
+  "qid": "Q1117962",
+  "aliases": [
+   "NGC 5237",
+   "PGC 48139"
+  ],
+  "classification": [
+   "interacting galaxy",
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "I0",
+   "dIrr/BCD"
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "year": 1834,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   12.67
+  ]
+ },
+ "ngc_5238": {
+  "qid": "Q1117967",
+  "labels": {
+   "en": "NGC 5238"
+  },
+  "aliases": [
+   "NGC 5238",
+   "PGC 47853",
+   "PGC 47857",
+   "UGC 8565"
+  ],
+  "morphology": [
+   "Sd",
+   "Im/BCD"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1789,
+  "by": "William Herschel",
+  "apparent_v": [
+   13.7
+  ]
+ },
+ "ngc_5253": {
+  "qid": "Q618400",
+  "aliases": [
+   "NGC 5253",
+   "PGC 48334"
+  ],
+  "morphology": [
+   "Im pec",
+   "Impec"
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.49,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ngc_5264": {
+  "qid": "Q1118239",
+  "aliases": [
+   "NGC 5264",
+   "PGC 48467"
+  ],
+  "morphology": [
+   "IB(s)m",
+   "dIrr"
+  ],
+  "constellation": [
+   "Hydra"
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   12.39,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_5408": {
+  "qid": "Q1119440",
+  "labels": {
+   "ar": "NGC 5408"
+  },
+  "aliases": [
+   "NGC 5408",
+   "PGC 50073"
+  ],
+  "classification": [
+   "emission-line galaxy"
+  ],
+  "morphology": [
+   "IBm",
+   "dIrr/BCD"
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "year": 1834,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   11.6
+  ]
+ },
+ "ngc_5474": {
+  "qid": "Q950782",
+  "aliases": [
+   "NGC 5474",
+   "PGC 50216",
+   "UGC 9013"
+  ],
+  "classification": [
+   "dwarf spiral galaxy"
+  ],
+  "morphology": [
+   "SA(s)cd pec",
+   "SAcd"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.79,
+   0.16000000000000014,
+   0.15999999999999837
+  ]
+ },
+ "ngc_5477": {
+  "qid": "Q1120151",
+  "aliases": [
+   "NGC 5477",
+   "PGC 50262",
+   "UGC 9018"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sm",
+   "Im/BCD"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1789,
+  "by": "William Herschel",
+  "apparent_v": [
+   14.01,
+   0.15000000000000036,
+   0.15000000000000036
+  ]
+ },
+ "ngc_5585": {
+  "qid": "Q1121230",
+  "labels": {
+   "ar": "NGC 5585"
+  },
+  "aliases": [
+   "NGC 5585",
+   "PGC 51210",
+   "UGC 9179"
+  ],
+  "classification": [
+   "intermediate spiral galaxy"
+  ],
+  "morphology": [
+   "SBcd",
+   "SABdm"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1789,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.216
+  ]
+ },
+ "ngc_6503": {
+  "qid": "Q1139572",
+  "aliases": [
+   "NGC 6503",
+   "PGC 60921",
+   "UGC 11012"
+  ],
+  "classification": [
+   "dwarf spiral galaxy",
+   "field galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "SA(s)cd"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "year": 1854,
+  "by": "Arthur Auwers",
+  "apparent_v": [
+   10.28,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ngc_6789": {
+  "qid": "Q1147693",
+  "aliases": [
+   "NGC 6789",
+   "PGC 63000",
+   "UGC 11425"
+  ],
+  "morphology": [
+   "Im",
+   "dEbc"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "year": 1883,
+  "by": "Lewis A. Swift",
+  "apparent_v": [
+   13.1
+  ]
+ },
+ "ngc_7793": {
+  "qid": "Q176211",
+  "aliases": [
+   "NGC 7793",
+   "PGC 73049"
+  ],
+  "classification": [
+   "flocculent spiral galaxy"
+  ],
+  "morphology": [
+   "Scd",
+   "SA(s)d"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   9.28,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "pgc_0020125": {
+  "qid": "Q60236618",
+  "labels": {
+   "en": "PGC 20125",
+   "es": "PGC 20125",
+   "fr": "PGC 20125",
+   "pt": "PGC 20125",
+   "de": "PGC 20125"
+  },
+  "aliases": [
+   "PGC 20125"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sm"
+  ]
+ },
+ "pgc_0051659": {
+  "qid": "Q60238895",
+  "aliases": [
+   "PGC 51659"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dIrr"
+  ]
+ },
+ "ugc_00064": {
+  "qid": "Q86878484",
+  "aliases": [
+   "UGC 64"
+  ],
+  "constellation": [
+   "Andromeda"
+  ]
+ },
+ "ugc_00288": {
+  "qid": "Q88177841",
+  "aliases": [
+   "UGC 288"
+  ],
+  "morphology": [
+   "3"
+  ],
+  "constellation": [
+   "Andromeda"
+  ]
+ },
+ "ugc_00685": {
+  "qid": "Q77048484",
+  "labels": {
+   "de": "PGC 3974"
+  },
+  "aliases": [
+   "UGC 685"
+  ],
+  "morphology": [
+   "I"
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "apparent_v": [
+   14.07,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ugc_01104": {
+  "qid": "Q90239853",
+  "aliases": [
+   "UGC 1104"
+  ],
+  "morphology": [
+   "I"
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "apparent_v": [
+   14.13,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ugc_01281": {
+  "qid": "Q83785400",
+  "aliases": [
+   "UGC 1281"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "Sd"
+  ],
+  "constellation": [
+   "Triangulum"
+  ]
+ },
+ "ugc_01703": {
+  "qid": "Q90051669",
+  "aliases": [
+   "UGC 1703"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dE"
+  ],
+  "constellation": [
+   "Triangulum"
+  ]
+ },
+ "ugc_01807": {
+  "qid": "Q74088542",
+  "aliases": [
+   "UGC 1807"
+  ],
+  "morphology": [
+   "Im"
+  ]
+ },
+ "ugc_02157": {
+  "qid": "Q74031346",
+  "aliases": [
+   "UGC 2157"
+  ],
+  "morphology": [
+   "Sdm"
+  ]
+ },
+ "ugc_02165": {
+  "qid": "Q74034765",
+  "aliases": [
+   "UGC 2165"
+  ],
+  "morphology": [
+   "dE,N"
+  ]
+ },
+ "ugc_02684": {
+  "qid": "Q90785723",
+  "aliases": [
+   "UGC 2684"
+  ],
+  "morphology": [
+   "dG:"
+  ],
+  "constellation": [
+   "Aries"
+  ]
+ },
+ "ugc_02716": {
+  "qid": "Q83487350",
+  "aliases": [
+   "UGC 2716"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Taurus"
+  ],
+  "apparent_v": [
+   14.11,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ugc_02773": {
+  "qid": "Q89328921",
+  "aliases": [
+   "UGC 2773"
+  ],
+  "morphology": [
+   "Ir"
+  ],
+  "constellation": [
+   "Perseus"
+  ]
+ },
+ "ugc_03600": {
+  "qid": "Q83677416",
+  "aliases": [
+   "UGC 3600"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Auriga"
+  ]
+ },
+ "ugc_03698": {
+  "qid": "Q60224644",
+  "aliases": [
+   "PGC 20264",
+   "UGC 3698"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ]
+ },
+ "ugc_04483": {
+  "qid": "Q80832970",
+  "aliases": [
+   "UGC 4483"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "apparent_v": [
+   14.98,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ugc_04918": {
+  "qid": "Q77470313",
+  "aliases": [
+   "UGC 4918"
+  ],
+  "morphology": [
+   "S"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ]
+ },
+ "ugc_05086": {
+  "qid": "Q60225210",
+  "aliases": [
+   "PGC 27115",
+   "UGC 5086"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dEun"
+  ]
+ },
+ "ugc_05423": {
+  "qid": "Q1377876",
+  "labels": {
+   "de": "UGC 5423",
+   "fr": "UGC 5423",
+   "pt": "UGC 5423",
+   "en": "UGC 5423",
+   "es": "UGC 5423"
+  },
+  "aliases": [
+   "PGC 29284",
+   "UGC 5423"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "apparent_v": [
+   15.09,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ugc_05812": {
+  "qid": "Q77390974",
+  "aliases": [
+   "UGC 5812"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Leo"
+  ]
+ },
+ "ugc_05944": {
+  "qid": "Q88208132",
+  "aliases": [
+   "UGC 5944"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dSphun"
+  ],
+  "constellation": [
+   "Leo"
+  ]
+ },
+ "ugc_05983": {
+  "qid": "Q65246202",
+  "labels": {
+   "de": "PGC 32617"
+  },
+  "aliases": [
+   "PGC 032617",
+   "UGC 5983"
+  ],
+  "morphology": [
+   "dwarf"
+  ]
+ },
+ "ugc_06451": {
+  "qid": "Q80682536",
+  "aliases": [
+   "UGC 6451"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ]
+ },
+ "ugc_06541": {
+  "qid": "Q137220330",
+  "aliases": [
+   "PGC 35684",
+   "UGC 6541"
+  ],
+  "classification": [
+   "blue compact dwarf galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1962,
+  "diameter_kpc": [
+   1.76
+  ]
+ },
+ "ugc_06757": {
+  "qid": "Q92020399",
+  "aliases": [
+   "UGC 6757"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ]
+ },
+ "ugc_07242": {
+  "qid": "Q7119154",
+  "aliases": [
+   "PGC 39058",
+   "UGC 7242"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "constellation": [
+   "Draco"
+  ]
+ },
+ "ugc_07298": {
+  "qid": "Q60226689",
+  "aliases": [
+   "PGC 39316",
+   "UGC 7298"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ]
+ },
+ "ugc_07356": {
+  "qid": "Q90304339",
+  "aliases": [
+   "UGC 7356"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ]
+ },
+ "ugc_07490": {
+  "qid": "Q81103011",
+  "aliases": [
+   "UGC 7490"
+  ],
+  "morphology": [
+   "Sm"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "apparent_v": [
+   12.86,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ugc_07596": {
+  "qid": "Q60226802",
+  "aliases": [
+   "PGC 41036",
+   "UGC 7596"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "Im(Im/S)"
+  ]
+ },
+ "ugc_07605": {
+  "qid": "Q60226804",
+  "aliases": [
+   "PGC 41048",
+   "UGC 7605"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ],
+  "apparent_v": [
+   14.86,
+   0.030000000000001137,
+   0.02999999999999936
+  ]
+ },
+ "ugc_07636": {
+  "qid": "Q60226823",
+  "aliases": [
+   "PGC 41258",
+   "UGC 7636"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "Im(Im/S)"
+  ]
+ },
+ "ugc_07678": {
+  "qid": "Q60226839",
+  "aliases": [
+   "PGC 41522",
+   "UGC 7678"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "Sm/Im"
+  ]
+ },
+ "ugc_07929": {
+  "qid": "Q93921324",
+  "aliases": [
+   "UGC 7929"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "Irr"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ]
+ },
+ "ugc_08215": {
+  "qid": "Q60237042",
+  "aliases": [
+   "PGC 45506",
+   "UGC 8215"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ]
+ },
+ "ugc_08245": {
+  "qid": "Q60237048",
+  "aliases": [
+   "PGC 45546",
+   "UGC 8245"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "I"
+  ],
+  "apparent_v": [
+   14.08,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "ugc_08313": {
+  "qid": "Q3131197",
+  "aliases": [
+   "PGC 45992",
+   "UGC 8313"
+  ],
+  "morphology": [
+   "Scd"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ]
+ },
+ "ugc_08638": {
+  "qid": "Q60237513",
+  "aliases": [
+   "PGC 48280",
+   "UGC 8638"
+  ],
+  "classification": [
+   "irregular galaxy",
+   "emission-line galaxy"
+  ],
+  "morphology": [
+   "Im/BCD"
+  ],
+  "apparent_v": [
+   14.46,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ugc_08833": {
+  "qid": "Q60237683",
+  "aliases": [
+   "PGC 49452",
+   "UGC 8833"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "10"
+  ]
+ },
+ "ugc_08882": {
+  "qid": "Q77703658",
+  "aliases": [
+   "UGC 8882"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "dSphn"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ]
+ },
+ "ugc_09405": {
+  "qid": "Q60238966",
+  "aliases": [
+   "PGC 52142",
+   "UGC 9405"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Sm/Im"
+  ]
+ },
+ "ugc_11411": {
+  "qid": "Q93288938",
+  "labels": {
+   "de": "PGC 62814"
+  },
+  "aliases": [
+   "UGC 11411"
+  ],
+  "constellation": [
+   "Draco"
+  ]
+ },
+ "ugc_12894": {
+  "qid": "Q60222628",
+  "aliases": [
+   "PGC 35",
+   "UGC 12894"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ]
+ },
+ "ugca_092": {
+  "qid": "Q9364001",
+  "aliases": [
+   "PGC 15439"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "IBm"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ],
+  "year": 1974
+ },
+ "ugca_105": {
+  "qid": "Q9364002",
+  "aliases": [
+   "PGC 16957"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dG:"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ]
+ },
+ "ugca_281": {
+  "qid": "Q21032358",
+  "labels": {
+   "es": "I Zw 36",
+   "en": "I Zw 36",
+   "de": "I Zw 36",
+   "fr": "I Zw 36",
+   "pt": "I Zw 36"
+  },
+  "aliases": [
+   "I Zw 36"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "BCD"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ]
+ },
+ "ugca_287": {
+  "qid": "Q88844780",
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Virgo"
+  ]
+ },
+ "ugca_292": {
+  "qid": "Q87731283",
+  "labels": {
+   "en": "NAME CVn I dwA"
+  },
+  "aliases": [
+   "NAME CVn I dwA"
+  ],
+  "morphology": [
+   "10"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "apparent_v": [
+   16.73,
+   0.030000000000001137,
+   0.030000000000001137
+  ]
+ },
+ "ugca_309": {
+  "qid": "Q60227152",
+  "labels": {
+   "en": "UGCA  309",
+   "es": "UGCA 309",
+   "fr": "UGCA 309",
+   "pt": "UGCA 309",
+   "de": "UGCA 309"
+  },
+  "aliases": [
+   "PGC 44121",
+   "UGCA  309"
+  ],
+  "classification": [
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "dI"
+  ]
+ },
+ "ugca_365": {
+  "qid": "Q15916616",
+  "morphology": [
+   "Im",
+   "dIrr"
+  ],
+  "constellation": [
+   "Hydra"
+  ]
+ },
+ "ugca_442": {
+  "qid": "Q86196645",
+  "morphology": [
+   "Sd/Ir"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "apparent_v": [
+   13.73,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ic_5332": {
+  "qid": "Q2283532",
+  "labels": {
+   "th": "ไอซี 5332",
+   "en": "IC 5332"
+  },
+  "aliases": [
+   "IC 5332",
+   "PGC 71775"
+  ],
+  "morphology": [
+   "Sc"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "apparent_v": [
+   10.72,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "m_033": {
+  "qid": "Q13724",
+  "messier": 33,
+  "labels": {
+   "ar": "مجرة المثلث",
+   "zh": "三角座星系",
+   "es": "Galaxia del Triángulo",
+   "ru": "галактика Треугольника",
+   "th": "ดาราจักรไทรแองกูลัม",
+   "fr": "galaxie du Triangle",
+   "de": "Dreiecksnebel",
+   "hi": "ट्राऐन्गुलम गैलेक्सी",
+   "ja": "さんかく座銀河",
+   "pt": "Galáxia do Triângulo",
+   "en": "Triangulum Galaxy"
+  },
+  "aliases": [
+   "M 33",
+   "NGC 598",
+   "PGC 5818",
+   "Triangulum Galaxy",
+   "UGC 1117"
+  ],
+  "classification": [
+   "flocculent spiral galaxy"
+  ],
+  "morphology": [
+   "SA(s)cd"
+  ],
+  "constellation": [
+   "Triangulum"
+  ],
+  "radius_ly": [
+   27500.0,
+   2500.0,
+   2500.0
+  ],
+  "year": 1654,
+  "by": "Giovan Battista Hodierna",
+  "apparent_v": [
+   5.72,
+   0.040000000000000036,
+   0.040000000000000036
+  ]
+ },
+ "m_081": {
+  "qid": "Q81102410",
+  "messier": 81,
+  "labels": {
+   "en": "Messier 81",
+   "ar": "مسيه 81",
+   "zh": "波德星系",
+   "es": "Galaxia de Bode",
+   "ru": "Галактика Боде",
+   "ja": "M81",
+   "pt": "Galáxia de Bode",
+   "hi": "मैसियर 81",
+   "fr": "M81",
+   "de": "Messier 81",
+   "th": "เมซีเย 81"
+  },
+  "aliases": [
+   "Bode's Galaxy",
+   "M 81",
+   "Messier 81",
+   "NGC 3031",
+   "PGC 28630",
+   "UGC 5318"
+  ],
+  "classification": [
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "SA"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "radius_ly": [
+   35000.0
+  ],
+  "year": 1774,
+  "by": "Johann Elert Bode",
+  "apparent_v": [
+   6.94,
+   0.02999999999999936,
+   0.03000000000000025
+  ]
+ },
+ "m_082": {
+  "qid": "Q14026",
+  "messier": 82,
+  "labels": {
+   "en": "Messier 82",
+   "ar": "مسييه 82",
+   "zh": "雪茄星系",
+   "es": "Galaxia del Cigarro",
+   "ru": "галактика Сигара",
+   "th": "เมซีเย 82",
+   "fr": "M82",
+   "de": "Messier 82",
+   "ja": "M82",
+   "pt": "Messier 82"
+  },
+  "aliases": [
+   "Cigar Galaxy",
+   "M 82",
+   "Messier 82",
+   "NGC 3034",
+   "PGC 28655",
+   "UGC 5322"
+  ],
+  "classification": [
+   "interacting galaxy",
+   "luminous infrared galaxy",
+   "edge-on galaxy",
+   "starburst galaxy",
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "I0 edge-on",
+   "I0edge"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1774,
+  "by": "Johann Elert Bode",
+  "apparent_v": [
+   8.41,
+   0.08999999999999986,
+   0.08999999999999986
+  ]
+ },
+ "m_083": {
+  "qid": "Q14030",
+  "messier": 83,
+  "labels": {
+   "en": "Messier 83",
+   "zh": "南風車星系",
+   "ar": "مسييه 83",
+   "es": "Molinillo Austral",
+   "pt": "Galáxia Cata-vento do Sul",
+   "fr": "M83",
+   "de": "Messier 83",
+   "ja": "M83",
+   "ru": "M 83",
+   "th": "เมซีเย 83"
+  },
+  "aliases": [
+   "M 83",
+   "Messier 83",
+   "NGC 5236",
+   "PGC 48082",
+   "Southern Pinwheel Galaxy"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "starburst galaxy"
+  ],
+  "morphology": [
+   "SAB(s)c"
+  ],
+  "constellation": [
+   "Hydra"
+  ],
+  "year": 1752,
+  "by": "Nicolas Louis de Lacaille",
+  "apparent_v": [
+   7.52,
+   0.03000000000000025,
+   0.02999999999999936
+  ]
+ },
+ "maffei_1": {
+  "qid": "Q1194932",
+  "labels": {
+   "pt": "Maffei 1",
+   "fr": "Maffei 1",
+   "ru": "Maffei 1",
+   "es": "Maffei I",
+   "en": "Maffei 1",
+   "de": "Maffei 1",
+   "zh": "马菲1",
+   "ja": "マフェイ1",
+   "ar": "مافاي 1"
+  },
+  "aliases": [
+   "Maffei 1",
+   "PGC 9892"
+  ],
+  "classification": [
+   "elliptical galaxy",
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "E",
+   "S0pec"
+  ],
+  "constellation": [
+   "Cassiopeia"
+  ],
+  "year": 1967,
+  "by": "Paolo Maffei",
+  "apparent_v": [
+   11.4
+  ]
+ },
+ "maffei_2": {
+  "qid": "Q2548238",
+  "labels": {
+   "pt": "Maffei 2",
+   "fr": "Maffei 2",
+   "es": "Maffei II",
+   "en": "Maffei 2",
+   "de": "Maffei 2",
+   "ja": "マフェイ2",
+   "ar": "مجرة مافي 2",
+   "zh": "马菲2",
+   "ru": "Maffei 2"
+  },
+  "aliases": [
+   "Maffei 2",
+   "PGC 10217"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sbc"
+  ],
+  "constellation": [
+   "Cassiopeia"
+  ],
+  "year": 1967,
+  "by": "Paolo Maffei",
+  "apparent_v": [
+   16.0
+  ]
+ },
+ "ngc_0253": {
+  "qid": "Q487221",
+  "labels": {
+   "en": "Sculptor Galaxy",
+   "fr": "galaxie du Sculpteur",
+   "de": "Sculptor-Galaxie",
+   "hi": "स्कल्प्टर गैलेक्सी",
+   "ja": "ちょうこくしつ座銀河",
+   "zh": "玉夫座星系",
+   "ar": "مجرة معمل النحات"
+  },
+  "aliases": [
+   "NGC 253",
+   "PGC 2789",
+   "Sculptor Galaxy"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "starburst galaxy",
+   "Seyfert galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "SAB(s)c"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1783,
+  "by": "Caroline Herschel",
+  "apparent_v": [
+   7.3
+  ]
+ },
+ "ngc_1023": {
+  "qid": "Q639434",
+  "aliases": [
+   "NGC 1023",
+   "PGC 10123",
+   "UGC 2154"
+  ],
+  "classification": [
+   "interacting galaxy",
+   "barred spiral galaxy",
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "E/SB0",
+   "SB(rs)0-"
+  ],
+  "constellation": [
+   "Perseus"
+  ],
+  "year": 1786,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.35,
+   0.0600000000000005,
+   0.0600000000000005
+  ]
+ },
+ "ngc_1291": {
+  "qid": "Q579530",
+  "aliases": [
+   "NGC 1269",
+   "NGC 1291",
+   "PGC 12209"
+  ],
+  "classification": [
+   "ring galaxy",
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "SB0-a",
+   "SBa"
+  ],
+  "constellation": [
+   "Eridanus"
+  ],
+  "year": 1826,
+  "apparent_v": [
+   8.81,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_1637": {
+  "qid": "Q941993",
+  "aliases": [
+   "NGC 1637",
+   "PGC 15821"
+  ],
+  "classification": [
+   "intermediate spiral galaxy"
+  ],
+  "morphology": [
+   "SAB(rs)c"
+  ],
+  "constellation": [
+   "Eridanus"
+  ],
+  "year": 1786,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.8
+  ]
+ },
+ "ngc_1808": {
+  "qid": "Q748385",
+  "aliases": [
+   "NGC 1808",
+   "PGC 16779"
+  ],
+  "classification": [
+   "Seyfert 2 galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sbc",
+   "(R)SAB(s)a"
+  ],
+  "constellation": [
+   "Columba"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   9.94,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_2403": {
+  "qid": "Q493073",
+  "labels": {
+   "en": "NGC 2403"
+  },
+  "aliases": [
+   "NGC 2403",
+   "PGC 21396",
+   "UGC 3918"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBc",
+   "SAcd"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   8.38,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_2787": {
+  "qid": "Q425637",
+  "labels": {
+   "th": "เอ็นจีซี 2787"
+  },
+  "aliases": [
+   "NGC 2787",
+   "PGC 26341",
+   "UGC 4914"
+  ],
+  "classification": [
+   "barred lenticular galaxy"
+  ],
+  "morphology": [
+   "SB(r)0+"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1788,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.79
+  ]
+ },
+ "ngc_2903": {
+  "qid": "Q829429",
+  "aliases": [
+   "NGC 2903",
+   "NGC 2905",
+   "PGC 27077",
+   "UGC 5079"
+  ],
+  "classification": [
+   "barred spiral galaxy",
+   "field galaxy"
+  ],
+  "morphology": [
+   "SBbc"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.07,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_3037": {
+  "qid": "Q1102603",
+  "aliases": [
+   "NGC 3037",
+   "PGC 28381"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sb"
+  ],
+  "constellation": [
+   "Hydra"
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   13.1
+  ]
+ },
+ "ngc_3115": {
+  "qid": "Q671468",
+  "labels": {
+   "ar": "مجرة المغزل"
+  },
+  "aliases": [
+   "NGC 3115",
+   "PGC 29265"
+  ],
+  "classification": [
+   "field galaxy",
+   "lenticular galaxy",
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "S0"
+  ],
+  "constellation": [
+   "Sextans"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   8.6
+  ]
+ },
+ "ngc_3344": {
+  "qid": "Q1104303",
+  "labels": {
+   "en": "NGC 3344"
+  },
+  "aliases": [
+   "NGC 3344",
+   "PGC 31968",
+   "UGC 5840"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sbc",
+   "SABbc"
+  ],
+  "constellation": [
+   "Leo Minor"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.86,
+   0.13000000000000078,
+   0.129999999999999
+  ]
+ },
+ "ngc_3379": {
+  "qid": "Q14377",
+  "messier": 105,
+  "labels": {
+   "en": "Messier 105",
+   "ar": "مسييه 105",
+   "zh": "M105",
+   "es": "Messier 105",
+   "pt": "Messier 105",
+   "fr": "M105",
+   "de": "Messier 105",
+   "ja": "M105",
+   "ru": "M 105",
+   "hi": "मेसियर १०५"
+  },
+  "aliases": [
+   "M 105",
+   "Messier 105",
+   "NGC 3379",
+   "PGC 32256",
+   "UGC 5902"
+  ],
+  "classification": [
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "E1"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.76
+  ]
+ },
+ "ngc_3432": {
+  "qid": "Q1104736",
+  "aliases": [
+   "NGC 3432",
+   "PGC 32643",
+   "UGC 5986"
+  ],
+  "classification": [
+   "interacting galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBm",
+   "Irr"
+  ],
+  "constellation": [
+   "Leo Minor"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   11.67
+  ]
+ },
+ "ngc_3521": {
+  "qid": "Q1105170",
+  "labels": {
+   "ar": "NGC 3521"
+  },
+  "aliases": [
+   "NGC 3521",
+   "PGC 33550",
+   "UGC 6150"
+  ],
+  "classification": [
+   "flocculent spiral galaxy",
+   "low-surface-brightness galaxy"
+  ],
+  "morphology": [
+   "SAB(rs)bc",
+   "SAab"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.02,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_3556": {
+  "qid": "Q4751",
+  "messier": 108,
+  "labels": {
+   "zh": "M108",
+   "fr": "M108",
+   "es": "Galaxia espiral M108",
+   "de": "Messier 108",
+   "ja": "M108",
+   "ar": "مسييه 108",
+   "pt": "Messier 108",
+   "en": "Messier 108",
+   "ru": "M 108"
+  },
+  "aliases": [
+   "M 108",
+   "Messier 108",
+   "NGC 3556",
+   "PGC 34030",
+   "Surfboard Galaxy",
+   "UGC 6225"
+  ],
+  "classification": [
+   "edge-on galaxy",
+   "starburst galaxy"
+  ],
+  "morphology": [
+   "Scd"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.9
+  ]
+ },
+ "ngc_3621": {
+  "qid": "Q1105652",
+  "labels": {
+   "ar": "NGC 3621",
+   "zh": "画框星系",
+   "en": "NGC 3621"
+  },
+  "aliases": [
+   "NGC 3621",
+   "PGC 34554"
+  ],
+  "classification": [
+   "pure-disc galaxy",
+   "field galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "SAd"
+  ],
+  "constellation": [
+   "Hydra"
+  ],
+  "year": 1790,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.56,
+   0.15000000000000036,
+   0.15000000000000036
+  ]
+ },
+ "ngc_3627": {
+  "qid": "Q13992",
+  "messier": 66,
+  "labels": {
+   "en": "Messier 66",
+   "ar": "مسييه 66",
+   "zh": "M66",
+   "es": "Messier 66",
+   "pt": "Messier 66",
+   "fr": "M66",
+   "de": "Messier 66",
+   "ja": "M66",
+   "ru": "M 66"
+  },
+  "aliases": [
+   "M 66",
+   "Messier 66",
+   "NGC 3627",
+   "PGC 34695",
+   "UGC 6346"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SAB(s)b",
+   "SABb"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "year": 1780,
+  "apparent_v": [
+   8.92,
+   0.13000000000000078,
+   0.13000000000000078
+  ]
+ },
+ "ngc_4258": {
+  "qid": "Q4658",
+  "messier": 106,
+  "labels": {
+   "zh": "M106",
+   "fr": "M106",
+   "es": "galaxia espiral M106",
+   "de": "Messier 106",
+   "ja": "M106",
+   "ar": "مسييه 106",
+   "pt": "Messier 106",
+   "en": "Messier 106",
+   "th": "เมซีเย 106",
+   "ru": "M 106"
+  },
+  "aliases": [
+   "M 106",
+   "Messier 106",
+   "NGC 4258",
+   "PGC 39600",
+   "UGC 7353"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "SAB(s)bc"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   8.41,
+   0.08000000000000007,
+   0.08000000000000007
+  ]
+ },
+ "ngc_4565": {
+  "qid": "Q622690",
+  "aliases": [
+   "NGC 4565",
+   "Needle Galaxy",
+   "PGC 42038",
+   "UGC 7772"
+  ],
+  "classification": [
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "Sb",
+   "Sab"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "year": 1785,
+  "by": "William Herschel",
+  "apparent_v": [
+   12.43
+  ]
+ },
+ "ngc_4594": {
+  "qid": "Q91461627",
+  "messier": 104,
+  "labels": {
+   "en": "Sombrero Galaxy",
+   "zh": "闊邊帽星系",
+   "es": "Galaxia del Sombrero",
+   "ja": "ソンブレロ銀河",
+   "pt": "Galáxia do Sombreiro",
+   "ru": "Галактика Сомбреро",
+   "th": "ดาราจักรหมวกปีก",
+   "ar": "مجرة سومبريرو",
+   "fr": "Galaxie du Sombrero"
+  },
+  "aliases": [
+   "M 104",
+   "NGC 4594",
+   "PGC 42407",
+   "Sombrero Galaxy"
+  ],
+  "classification": [
+   "peculiar galaxy",
+   "edge-on galaxy"
+  ],
+  "morphology": [
+   "Sa"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1781,
+  "apparent_v": [
+   8.0,
+   0.0600000000000005,
+   0.05999999999999961
+  ]
+ },
+ "ngc_4605": {
+  "qid": "Q1112845",
+  "labels": {
+   "ar": "NGC 4605"
+  },
+  "aliases": [
+   "NGC 4605",
+   "PGC 42408",
+   "UGC 7831"
+  ],
+  "classification": [
+   "barred spiral galaxy",
+   "dwarf galaxy",
+   "field galaxy"
+  ],
+  "morphology": [
+   "SB(s)c pec",
+   "S0gas"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1790,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.1
+  ]
+ },
+ "ngc_4631": {
+  "qid": "Q506384",
+  "labels": {
+   "de": "Walgalaxie",
+   "es": "NGC 4631",
+   "en": "NGC 4631"
+  },
+  "aliases": [
+   "NGC 4631",
+   "PGC 42637",
+   "UGC 7865",
+   "Whale Galaxy"
+  ],
+  "classification": [
+   "edge-on galaxy",
+   "interacting galaxy"
+  ],
+  "morphology": [
+   "SBcd",
+   "Scd"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.19,
+   0.16000000000000014,
+   0.16000000000000014
+  ]
+ },
+ "ngc_4656": {
+  "qid": "Q3869510",
+  "aliases": [
+   "NGC 4656",
+   "PGC 42863",
+   "UGC 7907"
+  ],
+  "morphology": [
+   "SAm"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1787,
+  "by": "William Herschel",
+  "apparent_v": [
+   10.52,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_4826": {
+  "qid": "Q13983",
+  "messier": 64,
+  "labels": {
+   "en": "Black Eye Galaxy",
+   "ar": "مجرة العين السوداء",
+   "zh": "黑眼星系",
+   "es": "Galaxia del Ojo negro",
+   "ru": "Галактика Чёрный Глаз",
+   "fr": "M64",
+   "de": "Messier 64",
+   "ja": "黒眼銀河",
+   "pt": "Galáxia Olho Negro",
+   "th": "ดาราจักรแบล็คอาย",
+   "hi": "काली आँख गैलेक्सी"
+  },
+  "aliases": [
+   "Black Eye Galaxy",
+   "M 64",
+   "NGC 4826",
+   "PGC 44182",
+   "UGC 8062"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "Seyfert galaxy"
+  ],
+  "morphology": [
+   "SABa"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "radius_ly": [
+   25500.0
+  ],
+  "year": 1779,
+  "by": "Edward Pigott",
+  "apparent_v": [
+   8.52,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_4945": {
+  "qid": "Q530998",
+  "labels": {
+   "en": "NGC 4945"
+  },
+  "aliases": [
+   "NGC 4945",
+   "PGC 45279"
+  ],
+  "classification": [
+   "Seyfert 2 galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SB(s)cd",
+   "SB(s)cd?edge"
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   14.4
+  ]
+ },
+ "ngc_5055": {
+  "qid": "Q13981",
+  "messier": 63,
+  "labels": {
+   "en": "Sunflower Galaxy",
+   "de": "Messier 63",
+   "fr": "M63",
+   "ar": "مجرة زهرة الشمس",
+   "es": "Galaxia del Girasol",
+   "ja": "M63",
+   "pt": "Galáxia do Girassol",
+   "ru": "галактика Подсолнух",
+   "zh": "向日葵星系"
+  },
+  "aliases": [
+   "M 63",
+   "NGC 5055",
+   "PGC 46153",
+   "Sunflower Galaxy",
+   "UGC 8334"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SA(rs)bc",
+   "SAbc"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1779,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   8.59,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_5128": {
+  "qid": "Q487255",
+  "labels": {
+   "en": "Centaurus A",
+   "zh": "半人馬座A",
+   "ar": "قنطورس A",
+   "es": "Centaurus A",
+   "ru": "Центавр A",
+   "pt": "NGC 5128",
+   "fr": "Centaurus A",
+   "de": "Centaurus A",
+   "ja": "ケンタウルス座A",
+   "hi": "सैन्टॉरस ए"
+  },
+  "aliases": [
+   "Centaurus A",
+   "NGC 5128",
+   "PGC 46957"
+  ],
+  "classification": [
+   "radio galaxy",
+   "starburst galaxy",
+   "peculiar galaxy",
+   "lenticular galaxy",
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "E",
+   "S0pec"
+  ],
+  "constellation": [
+   "Centaurus"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   6.84,
+   0.08000000000000007,
+   0.08000000000000007
+  ]
+ },
+ "ngc_6744": {
+  "qid": "Q279134",
+  "labels": {
+   "es": "NGC 6744",
+   "en": "NGC 6744"
+  },
+  "aliases": [
+   "NGC 6744",
+   "PGC 62836",
+   "Pavo Galaxy"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SAB(r)bc"
+  ],
+  "constellation": [
+   "Pavo"
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   8.25
+  ]
+ },
+ "ngc_6946": {
+  "qid": "Q671210",
+  "labels": {
+   "ru": "галактика Фейерверк",
+   "ar": "مجرة الألعاب النارية"
+  },
+  "aliases": [
+   "Fireworks Galaxy",
+   "NGC 6946",
+   "PGC 65001",
+   "UGC 11597"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBc",
+   "SAB(rs)cd"
+  ],
+  "constellation": [
+   "Cepheus"
+  ],
+  "year": 1798,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.0
+  ]
+ },
+ "ngc_7090": {
+  "qid": "Q1149526",
+  "labels": {
+   "en": "NGC 7090"
+  },
+  "aliases": [
+   "NGC 7090",
+   "PGC 67045"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "SBc"
+  ],
+  "constellation": [
+   "Indus"
+  ],
+  "year": 1834,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   11.05,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_7424": {
+  "qid": "Q942174",
+  "aliases": [
+   "NGC 7424",
+   "PGC 70096"
+  ],
+  "classification": [
+   "grand design spiral galaxy"
+  ],
+  "morphology": [
+   "SBc",
+   "SAB(rs)cd"
+  ],
+  "constellation": [
+   "Grus"
+  ],
+  "year": 1834,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   10.38
+  ]
+ },
+ "ngc_7713": {
+  "qid": "Q1168868",
+  "aliases": [
+   "NGC 7713",
+   "PGC 71866"
+  ],
+  "classification": [
+   "emission-line galaxy"
+  ],
+  "morphology": [
+   "SBcd",
+   "SB(r)d?"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1836,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   10.9
+  ]
+ },
+ "mw": {
+  "qid": "Q321",
+  "labels": {
+   "en": "Milky Way",
+   "fr": "Voie lactée",
+   "es": "Vía Láctea",
+   "de": "Milchstraße",
+   "ar": "درب التبانة",
+   "hi": "आकाशगंगा",
+   "ja": "銀河系",
+   "pt": "Via Láctea",
+   "ru": "Млечный Путь",
+   "th": "ทางช้างเผือก",
+   "zh": "银河系"
+  },
+  "aliases": [
+   "Local Galaxy",
+   "Milky Way",
+   "Milky Way Galaxy",
+   "Milky Way galaxy",
+   "The Galaxy",
+   "The Milky Way Galaxy"
+  ],
+  "classification": [
+   "barred spiral galaxy"
+  ],
+  "morphology": [
+   "SBbc"
+  ],
+  "constellation": [
+   "Pisces",
+   "Sagittarius",
+   "Auriga",
+   "Cassiopeia",
+   "Crux",
+   "Corona Borealis",
+   "Hercules",
+   "Scorpius",
+   "Lyra",
+   "Draco",
+   "Serpens",
+   "Aquila",
+   "Sagitta",
+   "Ursa Minor",
+   "Ursa Major",
+   "Libra",
+   "Taurus",
+   "Gemini",
+   "Cancer",
+   "Leo",
+   "Virgo",
+   "Capricornus"
+  ]
+ },
+ "carina_1": {
+  "qid": "Q35821",
+  "labels": {
+   "ru": "карликовая галактика в Киле",
+   "fr": "galaxie naine de la Carène",
+   "en": "Carina Dwarf",
+   "pt": "Galáxia Anã de Carina",
+   "de": "Carina-Zwerggalaxie",
+   "ja": "りゅうこつ座矮小銀河",
+   "es": "Enana de Carina",
+   "zh": "船底座矮星系",
+   "ar": "مجرة الجؤجؤ الكروانية القزمة"
+  },
+  "aliases": [
+   "Carina Dwarf"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "E3",
+   "dSph"
+  ],
+  "constellation": [
+   "Carina"
+  ],
+  "year": 1977,
+  "apparent_v": [
+   11.0,
+   0.5,
+   0.5
+  ]
+ },
+ "fornax_1": {
+  "qid": "Q35818",
+  "labels": {
+   "ru": "карликовая галактика в созвездии Печь",
+   "fr": "galaxie naine du Fourneau",
+   "en": "Fornax Dwarf",
+   "pt": "Galáxia Anã de Fornax",
+   "de": "Fornax-Zwerggalaxie",
+   "ja": "ろ座矮小銀河",
+   "es": "Enana de Fornax",
+   "ar": "قزمة الكور",
+   "zh": "天爐座矮星系"
+  },
+  "aliases": [
+   "Fornax Dwarf"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1938,
+  "by": "Harlow Shapley",
+  "apparent_v": [
+   9.3
+  ]
+ },
+ "hercules_1": {
+  "qid": "Q35750",
+  "labels": {
+   "fr": "galaxie naine d'Hercule",
+   "de": "Hercules-Zwerggalaxie",
+   "en": "Hercules Dwarf",
+   "ja": "ヘルクレス座矮小銀河",
+   "ru": "Карликовая галактика в созвездии Геркулес",
+   "pt": "Galáxia Anã de Hércules",
+   "ar": "الجاثي"
+  },
+  "aliases": [
+   "Hercules Dwarf"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dG"
+  ],
+  "constellation": [
+   "Hercules"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   14.0,
+   0.3000000000000007,
+   0.3000000000000007
+  ]
+ },
+ "sagittarius_1": {
+  "qid": "Q32885",
+  "labels": {
+   "ru": "Карликовая эллиптическая галактика в Стрельце",
+   "fr": "Sagittaire",
+   "en": "Sagittarius Dwarf Elliptical Galaxy",
+   "zh": "人馬座矮橢球星系",
+   "pt": "Galáxia Anã Elíptica de Sagitário",
+   "de": "Sagittarius-Zwerggalaxie",
+   "ja": "いて座矮小楕円銀河",
+   "es": "Enana Elíptica de Sagitario",
+   "ar": "مجرة الرامي الإهليجية القزمة"
+  },
+  "aliases": [
+   "Sagittarius Dwarf Elliptical Galaxy"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Sagittarius"
+  ],
+  "radius_ly": [
+   5000.0
+  ],
+  "year": 1994,
+  "apparent_v": [
+   3.6,
+   0.2999999999999998,
+   0.30000000000000027
+  ]
+ },
+ "sculptor_1": {
+  "qid": "Q32889",
+  "labels": {
+   "ru": "карликовая галактика в созвездии Скульптор",
+   "fr": "galaxie naine du Sculpteur",
+   "en": "Sculptor Dwarf Galaxy",
+   "zh": "玉夫座矮星系",
+   "pt": "Galáxia Anã do Escultor",
+   "de": "Sculptor-Zwerggalaxie",
+   "ja": "ちょうこくしつ座矮小銀河",
+   "es": "Enana de Sculptor",
+   "ar": "مجرة النحات القزمة",
+   "th": "ดาราจักรแคระช่างแกะสลัก",
+   "hi": "स्कल्प्टर बौनी आकाशगंगा"
+  },
+  "aliases": [
+   "PGC 3589",
+   "Sculptor Dwarf Galaxy"
+  ],
+  "classification": [
+   "dwarf galaxy",
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "year": 1937,
+  "by": "Harlow Shapley",
+  "apparent_v": [
+   8.6,
+   0.5,
+   0.5
+  ]
+ },
+ "sextans_1": {
+  "qid": "Q32886",
+  "labels": {
+   "fr": "galaxie naine du Sextant",
+   "en": "Sextans Dwarf Spheroidal",
+   "zh": "六分儀座矮星系",
+   "pt": "Galáxia Anã de Sextans",
+   "de": "Sextans-Zwerggalaxie",
+   "ja": "ろくぶんぎ座矮小楕円体銀河",
+   "es": "Enana de Sextans",
+   "ru": "Карликовая сфероидальная галактика в созвездии Секстант",
+   "ar": "مجرة السدس القزمة"
+  },
+  "aliases": [
+   "Sextans Dwarf Spheroidal"
+  ],
+  "classification": [
+   "dwarf galaxy",
+   "lenticular galaxy",
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Sextans"
+  ],
+  "year": 1990,
+  "by": "Mike Irwin",
+  "apparent_v": [
+   10.4,
+   0.5,
+   0.5
+  ]
+ },
+ "ursa_major_1": {
+  "qid": "Q32888",
+  "labels": {
+   "ru": "Ursa Major I Dwarf",
+   "fr": "Ursa Major I",
+   "en": "Ursa Major I Dwarf",
+   "zh": "大熊座矮星系",
+   "pt": "Galáxia Anã da Ursa Maior I",
+   "de": "Ursa-Major-I-Zwerggalaxie",
+   "ja": "おおぐま座矮小銀河I",
+   "ar": "قزمة الدب الأكبر الأولى",
+   "es": "Galaxia enana de la Osa Mayor I"
+  },
+  "aliases": [
+   "Ursa Major I Dwarf"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 2005,
+  "apparent_v": [
+   14.4,
+   0.29999999999999893,
+   0.3000000000000007
+  ]
+ },
+ "ursa_major_2": {
+  "qid": "Q33110",
+  "labels": {
+   "ru": "Ursa Major II Dwarf",
+   "fr": "Ursa Major II",
+   "en": "Ursa Major II Dwarf",
+   "pt": "Galáxia Anã da Ursa Maior II",
+   "de": "Ursa-Major-II-Zwerggalaxie",
+   "zh": "大熊座II矮星系",
+   "ja": "おおぐま座矮小銀河II",
+   "ar": "مجرة الدب الأكبر الثانية القزمة",
+   "es": "Galaxia enana de la Osa Mayor II"
+  },
+  "aliases": [
+   "Ursa Major II Dwarf"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 2006,
+  "apparent_v": [
+   13.3,
+   0.5,
+   0.5
+  ]
+ },
+ "antlia_2": {
+  "qid": "Q58877909",
+  "labels": {
+   "en": "Antlia 2",
+   "pt": "Galáxia Anã de Antlia II",
+   "ru": "Насос 2",
+   "fr": "Antlia 2",
+   "es": "Antlia 2",
+   "de": "Antlia 2",
+   "zh": "唧筒座2"
+  },
+  "aliases": [
+   "Antlia 2",
+   "Antlia II Dwarf Galaxy"
+  ],
+  "classification": [
+   "dwarf galaxy",
+   "satellite galaxy"
+  ],
+  "constellation": [
+   "Antlia"
+  ],
+  "year": 2018
+ },
+ "crater_2": {
+  "qid": "Q23826436",
+  "labels": {
+   "en": "Crater 2 dwarf galaxy",
+   "de": "Crater-II-Zwerggalaxie",
+   "ru": "Чаша 2",
+   "pt": "Crater 2",
+   "fr": "Crater 2",
+   "es": "Enana de Crater 2",
+   "zh": "巨爵座2矮星系"
+  },
+  "aliases": [
+   "Crater 2 dwarf galaxy",
+   "NAME Crater II Dwarf Galaxy"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Crater"
+  ],
+  "year": 2016
+ },
+ "andromeda_06": {
+  "qid": "Q1656479",
+  "labels": {
+   "de": "Pegasus-Zwerggalaxie",
+   "en": "Pegasus Dwarf Spheroidal Galaxy",
+   "es": "Andrómeda VI",
+   "fr": "Andromeda VI",
+   "pt": "Galáxia Anã Esferoidal de Pegasus",
+   "zh": "仙女座VI",
+   "ja": "ペガスス座矮小楕円体銀河",
+   "ru": "Карликовая сфероидальная галактика в Пегасе",
+   "ar": "قزمة الفرس الأعظم الكروية"
+  },
+  "aliases": [
+   "Pegasus Dwarf Spheroidal Galaxy"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Pegasus"
+  ],
+  "year": 1999,
+  "apparent_v": [
+   13.2,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "andromeda_07": {
+  "qid": "Q1186558",
+  "labels": {
+   "pt": "Galáxia anã de Cassiopeia",
+   "ja": "カシオペヤ座矮小銀河",
+   "fr": "Andromeda VII",
+   "en": "Cassiopeia Dwarf",
+   "zh": "仙女座VII",
+   "de": "Cassiopeia-Zwerggalaxie",
+   "ru": "Карликовая галактика в Кассиопее",
+   "es": "Enana de Casiopea"
+  },
+  "aliases": [
+   "Cassiopeia Dwarf"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dSph"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 1998,
+  "apparent_v": [
+   11.8,
+   0.29999999999999893,
+   0.3000000000000007
+  ]
+ },
+ "pegasus_7": {
+  "qid": "Q140447256",
+  "labels": {
+   "fr": "Pégase VII"
+  },
+  "classification": [
+   "dwarf galaxy"
+  ]
+ },
+ "andromeda_35": {
+  "qid": "Q141455731",
+  "labels": {
+   "fr": "Andromède XXXV"
+  },
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "year": 2025
+ },
+ "andromeda_36": {
+  "qid": "Q141539280",
+  "labels": {
+   "en": "Andromeda XXXVI",
+   "fr": "Andromède XXXVI"
+  },
+  "aliases": [
+   "Andromeda XXXVI"
+  ]
+ },
+ "eridanus_4": {
+  "qid": "Q141864691",
+  "labels": {
+   "fr": "Éridan IV"
+  }
+ },
+ "lgs_3": {
+  "qid": "Q984296",
+  "labels": {
+   "fr": "Poissons",
+   "en": "Pisces Dwarf",
+   "zh": "雙魚座矮星系",
+   "pt": "Galáxia anã Pisces",
+   "de": "Pisces-Zwerggalaxie",
+   "ru": "Карликовая галактика в созвездии Рыбы",
+   "ar": "قزمة الحوت",
+   "es": "Enana de Piscis"
+  },
+  "aliases": [
+   "PGC 3792",
+   "Pisces Dwarf"
+  ],
+  "classification": [
+   "dwarf galaxy",
+   "irregular galaxy"
+  ],
+  "morphology": [
+   "Im"
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "year": 1976,
+  "by": "Valentina Karachentseva",
+  "apparent_v": [
+   14.3,
+   0.09999999999999964,
+   0.10000000000000142
+  ]
+ },
+ "phoenix_1": {
+  "qid": "Q782095",
+  "labels": {
+   "ru": "Карликовая галактика в Фениксе",
+   "fr": "Phénix",
+   "en": "Phoenix Dwarf",
+   "zh": "凤凰座矮星系",
+   "pt": "Galáxia Anã da Fénix",
+   "de": "Phoenix-Zwerggalaxie",
+   "es": "Enana de Fénix",
+   "ja": "ほうおう座矮小銀河",
+   "ar": "قزمة العنقاء"
+  },
+  "aliases": [
+   "Phoenix Dwarf"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "dwarf irregular galaxy",
+   "Seyfert 1 galaxy"
+  ],
+  "morphology": [
+   "dI/dGsp..."
+  ],
+  "constellation": [
+   "Phoenix"
+  ],
+  "year": 1976,
+  "apparent_v": [
+   13.2,
+   0.40000000000000036,
+   0.3999999999999986
+  ]
+ },
+ "antlia_1": {
+  "qid": "Q585022",
+  "labels": {
+   "fr": "Machine pneumatique",
+   "en": "Antlia Dwarf",
+   "pt": "Galáxia Anã de Antlia",
+   "de": "Antlia-Zwerggalaxie",
+   "zh": "唧筒座矮星系",
+   "ja": "ポンプ座矮小銀河",
+   "ar": "مجرة مفرغة الهواء القزمة",
+   "ru": "Карликовая галактика в Насосе",
+   "es": "Galaxia enana de Antlia"
+  },
+  "aliases": [
+   "Antlia Dwarf",
+   "Antlia Dwarf Galaxy",
+   "PGC 29194"
+  ],
+  "classification": [
+   "dwarf galaxy"
+  ],
+  "morphology": [
+   "dI/dGsp..."
+  ],
+  "constellation": [
+   "Antlia"
+  ],
+  "year": 1985,
+  "apparent_v": [
+   15.17,
+   0.02999999999999936,
+   0.02999999999999936
+  ]
+ },
+ "cetus_1": {
+  "qid": "Q1361374",
+  "labels": {
+   "pt": "Galáxia Anã de Cetus",
+   "ja": "くじら座矮小銀河",
+   "fr": "Baleine",
+   "en": "Cetus Dwarf",
+   "ar": "قزمة قيطس",
+   "zh": "鯨魚座矮星系",
+   "de": "Cetus-Zwerggalaxie",
+   "ru": "Кит",
+   "es": "Galaxia enana de Cetus"
+  },
+  "aliases": [
+   "Cetus Dwarf"
+  ],
+  "morphology": [
+   "dGsp..."
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "year": 1999,
+  "apparent_v": [
+   13.2,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "tucana_1": {
+  "qid": "Q1348362",
+  "labels": {
+   "pt": "Galáxia Anã de Tucana",
+   "ja": "きょしちょう座矮小銀河",
+   "fr": "galaxie naine du Toucan",
+   "en": "Tucana Dwarf",
+   "de": "Tucana-Zwerggalaxie",
+   "zh": "杜鵑座矮星系",
+   "ar": "مجرة الطوقان القزمة",
+   "ru": "Карликовая галактика в Тукане",
+   "es": "Galaxia enana de Tucana"
+  },
+  "aliases": [
+   "PGC 69519",
+   "Tucana Dwarf"
+  ],
+  "classification": [
+   "dwarf spheroidal galaxy"
+  ],
+  "morphology": [
+   "dGsp..."
+  ],
+  "constellation": [
+   "Tucana"
+  ],
+  "year": 1990,
+  "apparent_v": [
+   15.2,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "sagittarius_dirr": {
+  "qid": "Q1149676",
+  "labels": {
+   "pt": "Galáxia Anã Irregular de Sagitário",
+   "fr": "Sagittaire",
+   "es": "Enana Irregular de Sagitario",
+   "en": "Sagittarius Dwarf Irregular Galaxy",
+   "de": "Irreguläre Sagittarius-Zwerggalaxie",
+   "ja": "いて座矮小不規則銀河",
+   "ar": "قزمة الرامي غير المنتظمة",
+   "ru": "Карликовая неправильная галактика в Стрельце",
+   "zh": "人馬座矮不規則星系"
+  },
+  "aliases": [
+   "PGC 63287",
+   "Sagittarius Dwarf Irregular Galaxy"
+  ],
+  "classification": [
+   "low-surface-brightness galaxy",
+   "dwarf irregular galaxy"
+  ],
+  "morphology": [
+   "dIrr"
+  ],
+  "constellation": [
+   "Sagittarius"
+  ],
+  "year": 1977,
+  "by": "Diego Cesarsky",
+  "apparent_v": [
+   13.6,
+   0.20000000000000107,
+   0.1999999999999993
+  ]
+ },
+ "circinus": {
+  "qid": "Q541325",
+  "labels": {
+   "en": "Circinus Galaxy",
+   "de": "Circinusgalaxie",
+   "es": "Galaxia Circinus",
+   "zh": "圓規座星系",
+   "ja": "ESO 97-G13",
+   "ru": "Галактика Циркуль",
+   "fr": "galaxie du Compas",
+   "pt": "Galáxia do Compasso",
+   "ar": "مجرة البيكار"
+  },
+  "aliases": [
+   "Circinus Galaxy"
+  ],
+  "classification": [
+   "Seyfert galaxy",
+   "Seyfert 2 galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SA(s)b?"
+  ],
+  "constellation": [
+   "Circinus"
+  ],
+  "year": 1975,
+  "apparent_v": [
+   9.84
+  ]
+ },
+ "ic_0342": {
+  "qid": "Q757396",
+  "labels": {
+   "th": "ไอซี 342",
+   "en": "IC 342"
+  },
+  "aliases": [
+   "IC 342",
+   "PGC 13826",
+   "UGC 2847"
+  ],
+  "classification": [
+   "intermediate spiral galaxy",
+   "starburst galaxy"
+  ],
+  "morphology": [
+   "SAB(rs)cd",
+   "SA(s)cd"
+  ],
+  "constellation": [
+   "Camelopardalis"
+  ],
+  "distance_mpc": [
+   3.39
+  ],
+  "year": 1892,
+  "by": "William Frederick Denning",
+  "apparent_v": [
+   9.1
+  ]
+ },
+ "ngc_1300": {
+  "qid": "Q487211",
+  "aliases": [
+   "NGC 1300",
+   "PGC 12412"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBbc",
+   "SB(rs)bc"
+  ],
+  "constellation": [
+   "Eridanus"
+  ],
+  "distance_mpc": [
+   14.0,
+   2.0,
+   2.0
+  ],
+  "year": 1835,
+  "by": "John Frederick William Herschel",
+  "apparent_v": [
+   10.42
+  ]
+ },
+ "ngc_1365": {
+  "qid": "Q494054",
+  "aliases": [
+   "Fornax Propeller Galaxy",
+   "Great Barred Spiral Galaxy",
+   "NGC 1365",
+   "PGC 13179"
+  ],
+  "classification": [
+   "Seyfert 1 galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBb",
+   "SB(s)b"
+  ],
+  "constellation": [
+   "Fornax"
+  ],
+  "distance_mpc": [
+   16.98
+  ],
+  "radius_ly": [
+   100000.0
+  ],
+  "year": 1826,
+  "by": "James Dunlop",
+  "apparent_v": [
+   9.63,
+   0.06999999999999851,
+   0.07000000000000028
+  ]
+ },
+ "ngc_7331": {
+  "qid": "Q671450",
+  "aliases": [
+   "NGC 7331",
+   "PGC 69327",
+   "UGC 12113"
+  ],
+  "morphology": [
+   "Sbc",
+   "SAb"
+  ],
+  "constellation": [
+   "Pegasus"
+  ],
+  "distance_mpc": [
+   14.06
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.48,
+   0.09999999999999964,
+   0.09999999999999964
+  ]
+ },
+ "ngc_1232": {
+  "qid": "Q248762",
+  "labels": {
+   "es": "NGC 1232",
+   "en": "NGC 1232"
+  },
+  "aliases": [
+   "NGC 1232",
+   "PGC 11819"
+  ],
+  "classification": [
+   "emission-line galaxy",
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "Sc",
+   "SAB(rs)c"
+  ],
+  "constellation": [
+   "Eridanus"
+  ],
+  "distance_mpc": [
+   14.0,
+   2.0,
+   2.0
+  ],
+  "year": 1784,
+  "by": "William Herschel",
+  "apparent_v": [
+   9.87
+  ]
+ },
+ "cartwheel": {
+  "qid": "Q1208155",
+  "labels": {
+   "ja": "車輪銀河",
+   "en": "Cartwheel galaxy",
+   "th": "ดาราจักรกงเกวียน",
+   "zh": "車輪星系",
+   "ar": "مجرة عجلة العربة",
+   "es": "Galaxia Rueda de Carro",
+   "pt": "Galáxia Cartwheel",
+   "fr": "galaxie de la Roue de chariot",
+   "de": "Wagenradgalaxie",
+   "ru": "Колесо телеги",
+   "hi": "शकट चक्र गैलेक्सी"
+  },
+  "aliases": [
+   "Cartwheel galaxy",
+   "PGC 2248"
+  ],
+  "classification": [
+   "lenticular galaxy",
+   "ring galaxy"
+  ],
+  "morphology": [
+   "S:r"
+  ],
+  "constellation": [
+   "Sculptor"
+  ],
+  "distance_mpc": [
+   125.0
+  ],
+  "year": 1941,
+  "by": "Fritz Zwicky",
+  "apparent_v": [
+   15.2
+  ]
+ },
+ "m_109": {
+  "qid": "Q4746",
+  "messier": 109,
+  "labels": {
+   "zh": "M109",
+   "fr": "M109",
+   "es": "Galaxia espiral M109",
+   "de": "Messier 109",
+   "ja": "M109",
+   "ar": "مسييه 109",
+   "pt": "Messier 109",
+   "en": "Messier 109",
+   "ru": "M 109",
+   "hi": "मेसियर 109"
+  },
+  "aliases": [
+   "M 109",
+   "Messier 109",
+   "NGC 3992",
+   "PGC 37617",
+   "UGC 6937"
+  ],
+  "classification": [
+   "barred spiral galaxy"
+  ],
+  "morphology": [
+   "SBbc"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "year": 1781,
+  "apparent_v": [
+   9.8
+  ]
+ },
+ "m_031": {
+  "qid": "Q2469",
+  "messier": 31,
+  "labels": {
+   "de": "Andromedagalaxie",
+   "fr": "galaxie d'Andromède",
+   "en": "Andromeda Galaxy",
+   "es": "galaxia de Andrómeda",
+   "ar": "المرأة المسلسلة",
+   "hi": "एण्ड्रोमेडा गैलेक्सी",
+   "ja": "アンドロメダ銀河",
+   "pt": "Andrómeda",
+   "ru": "Галактика Андромеды",
+   "th": "ดาราจักรแอนดรอมิดา",
+   "zh": "仙女座星系"
+  },
+  "aliases": [
+   "Andromeda Galaxy",
+   "M 31",
+   "NGC 224",
+   "PGC 2557",
+   "UGC 454",
+   "Andromeda",
+   "Andromeda Nebula"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SA(s)b"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "mass_solar": [
+   800000000000.0,
+   100000000000.0,
+   100000000000.0
+  ],
+  "radius_ly": [
+   110000.0
+  ],
+  "apparent_v": [
+   3.44,
+   0.03000000000000025,
+   0.029999999999999805
+  ]
+ },
+ "m_049": {
+  "qid": "Q13952",
+  "messier": 49,
+  "labels": {
+   "en": "Messier 49",
+   "ar": "مسييه 49",
+   "zh": "M49",
+   "es": "Galaxia elíptica M49",
+   "pt": "Messier 49",
+   "fr": "M49",
+   "de": "Messier 49",
+   "ja": "M49",
+   "ru": "M 49"
+  },
+  "aliases": [
+   "M 49",
+   "Messier 49",
+   "NGC 4472",
+   "PGC 41220",
+   "UGC 7629"
+  ],
+  "classification": [
+   "type-cD galaxy",
+   "Seyfert 2 galaxy",
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "E2",
+   "E-E/S0"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "radius_ly": [
+   80000.0
+  ],
+  "year": 1771,
+  "by": "Charles Messier",
+  "apparent_v": [
+   12.17
+  ]
+ },
+ "m_059": {
+  "qid": "Q13971",
+  "messier": 59,
+  "labels": {
+   "en": "Messier 59",
+   "ar": "مسييه 59",
+   "zh": "M59",
+   "es": "Galaxia elíptica M59",
+   "pt": "Messier 59",
+   "fr": "M59",
+   "de": "Messier 59",
+   "ja": "M59"
+  },
+  "aliases": [
+   "M 59",
+   "Messier 59",
+   "NGC 4621",
+   "PGC 42628",
+   "UGC 7858"
+  ],
+  "classification": [
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "E5",
+   "E-E/S0"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "radius_ly": [
+   45000.0
+  ],
+  "year": 1779,
+  "by": "Johann Gottfried Koehler",
+  "apparent_v": [
+   9.6
+  ]
+ },
+ "m_058": {
+  "qid": "Q13970",
+  "messier": 58,
+  "labels": {
+   "en": "Messier 58",
+   "ar": "مسييه 58",
+   "zh": "M58",
+   "es": "Galaxia espiral M58",
+   "pt": "Messier 58",
+   "fr": "M58",
+   "de": "Messier 58",
+   "ja": "M58"
+  },
+  "aliases": [
+   "M 58",
+   "Messier 58",
+   "NGC 4579",
+   "PGC 42168",
+   "UGC 7796"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "Seyfert galaxy"
+  ],
+  "morphology": [
+   "SBb",
+   "Sab"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1779,
+  "by": "Charles Messier",
+  "apparent_v": [
+   9.66,
+   0.08000000000000007,
+   0.08000000000000007
+  ]
+ },
+ "m_087": {
+  "qid": "Q14041",
+  "messier": 87,
+  "labels": {
+   "fr": "M87",
+   "en": "Messier 87",
+   "de": "Messier 87",
+   "es": "Messier 87",
+   "ar": "مسييه 87",
+   "pt": "Messier 87",
+   "zh": "室女A星系",
+   "ja": "M87",
+   "hi": "मॅसिये 87",
+   "th": "เมซีเย 87",
+   "ru": "M 87"
+  },
+  "aliases": [
+   "M 87",
+   "Messier 87",
+   "NGC 4486",
+   "PGC 41361",
+   "UGC 7654",
+   "Virgo A"
+  ],
+  "classification": [
+   "elliptical galaxy",
+   "brightest cluster galaxy"
+  ],
+  "morphology": [
+   "E+0-1 pec",
+   "E-E/S0"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "radius_kpc": [
+   150.0
+  ],
+  "year": 1781,
+  "by": "Charles Messier",
+  "apparent_v": [
+   8.63,
+   0.03999999999999915,
+   0.040000000000000924
+  ]
+ },
+ "m_085": {
+  "qid": "Q14035",
+  "messier": 85,
+  "labels": {
+   "fr": "M85",
+   "en": "Messier 85",
+   "de": "Messier 85",
+   "es": "Messier 85",
+   "ar": "مسييه 85",
+   "zh": "M85",
+   "pt": "Messier 85",
+   "ja": "M85",
+   "ru": "M 85"
+  },
+  "aliases": [
+   "M 85",
+   "Messier 85",
+   "NGC 4382",
+   "PGC 40515",
+   "UGC 7508"
+  ],
+  "classification": [
+   "lenticular galaxy",
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "S0",
+   "SA(s)0+ pec"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "radius_ly": [
+   62500.0
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.1
+  ]
+ },
+ "m_077": {
+  "qid": "Q14017",
+  "messier": 77,
+  "labels": {
+   "en": "Messier 77",
+   "fr": "M77",
+   "de": "Messier 77",
+   "ar": "مسييه 77",
+   "es": "Galaxia espiral M77",
+   "hi": "मॅसिये 77",
+   "ja": "M77",
+   "pt": "Messier 77",
+   "zh": "M77",
+   "ru": "M 77"
+  },
+  "aliases": [
+   "M 77",
+   "Messier 77",
+   "NGC 1068",
+   "PGC 10266",
+   "UGC 2188",
+   "Cetus A"
+  ],
+  "classification": [
+   "barred spiral galaxy",
+   "Seyfert galaxy"
+  ],
+  "morphology": [
+   "(R)SA(rs)b",
+   "SAb"
+  ],
+  "constellation": [
+   "Cetus"
+  ],
+  "radius_ly": [
+   85000.0
+  ],
+  "year": 1780,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   8.87,
+   0.10000000000000142,
+   0.09999999999999964
+  ]
+ },
+ "m_091": {
+  "qid": "Q14344",
+  "messier": 91,
+  "labels": {
+   "fr": "M91",
+   "en": "Messier 91",
+   "de": "Messier 91",
+   "es": "Messier 91",
+   "ar": "مسييه 91",
+   "zh": "M91",
+   "pt": "Messier 91",
+   "ja": "M91",
+   "ru": "M 91"
+  },
+  "aliases": [
+   "M 91",
+   "Messier 91",
+   "NGC 4548",
+   "PGC 41934",
+   "UGC 7753"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBb"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "year": 1781,
+  "by": "Charles Messier",
+  "apparent_v": [
+   13.57
+  ]
+ },
+ "m_094": {
+  "qid": "Q14349",
+  "messier": 94,
+  "labels": {
+   "fr": "M94",
+   "en": "Messier 94",
+   "de": "Messier 94",
+   "es": "Messier 94",
+   "ar": "مسييه 94",
+   "zh": "梅西爾94",
+   "pt": "Messier 94",
+   "ja": "M94",
+   "ru": "M 94"
+  },
+  "aliases": [
+   "M 94",
+   "Messier 94",
+   "NGC 4736",
+   "PGC 43495",
+   "UGC 7996"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "Seyfert galaxy"
+  ],
+  "morphology": [
+   "Sab",
+   "SAB0/a"
+  ],
+  "constellation": [
+   "Canes Venatici"
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   8.24,
+   0.129999999999999,
+   0.13000000000000078
+  ]
+ },
+ "m_096": {
+  "qid": "Q14354",
+  "messier": 96,
+  "labels": {
+   "en": "Messier 96",
+   "ar": "مسييه 96",
+   "zh": "梅西爾96",
+   "es": "Messier 96",
+   "pt": "Messier 96",
+   "fr": "M96",
+   "de": "Messier 96",
+   "ja": "M96",
+   "ru": "M 96"
+  },
+  "aliases": [
+   "M 96",
+   "Messier 96",
+   "NGC 3368",
+   "PGC 32192",
+   "UGC 5882"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SBa"
+  ],
+  "constellation": [
+   "Leo"
+  ],
+  "radius_ly": [
+   50000.0
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.25,
+   0.13000000000000078,
+   0.13000000000000078
+  ]
+ },
+ "m_060": {
+  "qid": "Q13976",
+  "messier": 60,
+  "labels": {
+   "fr": "M60",
+   "en": "Messier 60",
+   "de": "Messier 60",
+   "es": "Messier 60",
+   "zh": "M60",
+   "ar": "مسييه 60",
+   "pt": "Messier 60",
+   "ja": "M60",
+   "ru": "M 60"
+  },
+  "aliases": [
+   "M 60",
+   "Messier 60",
+   "NGC 4649",
+   "PGC 42831",
+   "UGC 7898"
+  ],
+  "classification": [
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "E2",
+   "S0"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "radius_ly": [
+   60000.0
+  ],
+  "year": 1779,
+  "by": "Johann Gottfried Koehler",
+  "apparent_v": [
+   8.8
+  ]
+ },
+ "m_061": {
+  "qid": "Q13978",
+  "messier": 61,
+  "labels": {
+   "en": "Messier 61",
+   "ar": "مسييه 61",
+   "zh": "M61",
+   "es": "Galaxia espiral M61",
+   "pt": "Messier 61",
+   "fr": "M61",
+   "de": "Messier 61",
+   "ja": "M61",
+   "ru": "M 61"
+  },
+  "aliases": [
+   "M 61",
+   "Messier 61",
+   "NGC 4303",
+   "PGC 40001",
+   "UGC 7420"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "SAB(rs)bc",
+   "Sc(dSc)"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "radius_ly": [
+   50000.0
+  ],
+  "year": 1779,
+  "by": "Barnaba Oriani",
+  "apparent_v": [
+   9.65,
+   0.08999999999999986,
+   0.08999999999999986
+  ]
+ },
+ "m_088": {
+  "qid": "Q14048",
+  "messier": 88,
+  "labels": {
+   "fr": "M88",
+   "en": "Messier 88",
+   "de": "Messier 88",
+   "es": "Messier 88",
+   "ar": "مسييه 88",
+   "zh": "M88",
+   "pt": "Messier 88",
+   "ja": "M88",
+   "ru": "M 88"
+  },
+  "aliases": [
+   "M 88",
+   "Messier 88",
+   "NGC 4501",
+   "PGC 41517",
+   "UGC 7675"
+  ],
+  "classification": [
+   "spiral galaxy",
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "SAb",
+   "Sbc"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "radius_ly": [
+   65000.0
+  ],
+  "year": 1781,
+  "by": "Charles Messier",
+  "apparent_v": [
+   13.18
+  ]
+ },
+ "m_089": {
+  "qid": "Q14337",
+  "messier": 89,
+  "labels": {
+   "fr": "M89",
+   "en": "Messier 89",
+   "de": "Messier 89",
+   "es": "Messier 89",
+   "ar": "مسييه 89",
+   "zh": "M89",
+   "pt": "Messier 89",
+   "ja": "M89",
+   "ru": "M 89"
+  },
+  "aliases": [
+   "M 89",
+   "Messier 89",
+   "NGC 4552",
+   "PGC 41968",
+   "UGC 7760"
+  ],
+  "classification": [
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "E",
+   "S0"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1781,
+  "by": "Charles Messier",
+  "apparent_v": [
+   9.75,
+   0.05000000000000071,
+   0.05000000000000071
+  ]
+ },
+ "m_084": {
+  "qid": "Q92258118",
+  "messier": 84,
+  "labels": {
+   "en": "Messier 84",
+   "ar": "مسيه 84",
+   "zh": "M84",
+   "es": "M84",
+   "pt": "Messier 84",
+   "ja": "M84",
+   "fr": "M84",
+   "ru": "M 84"
+  },
+  "aliases": [
+   "M 84",
+   "Messier 84",
+   "NGC 4374",
+   "PGC 40455",
+   "UGC 7494"
+  ],
+  "classification": [
+   "elliptical galaxy",
+   "lenticular galaxy",
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "E1",
+   "E-E/S0"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1781,
+  "by": "Charles Messier",
+  "apparent_v": [
+   20.0
+  ]
+ },
+ "m_098": {
+  "qid": "Q14361",
+  "messier": 98,
+  "labels": {
+   "fr": "M98",
+   "en": "Messier 98",
+   "de": "Messier 98",
+   "es": "Messier 98",
+   "ar": "مسييه 98",
+   "zh": "M98",
+   "pt": "Messier 98",
+   "th": "เมซีเย 98",
+   "ja": "M98"
+  },
+  "aliases": [
+   "M 98",
+   "Messier 98",
+   "NGC 4192",
+   "PGC 39028",
+   "UGC 7231"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SAB(s)ab",
+   "Sb"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "radius_ly": [
+   75000.0
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   10.14,
+   0.08000000000000007,
+   0.08000000000000007
+  ]
+ },
+ "m_101": {
+  "qid": "Q14371",
+  "messier": 101,
+  "labels": {
+   "en": "Pinwheel Galaxy",
+   "ar": "مجرة دولاب الهواء",
+   "zh": "風車星系",
+   "ru": "Галактика Вертушка",
+   "de": "Messier 101",
+   "pt": "Galáxia do Cata-vento",
+   "es": "Galaxia espiral M101",
+   "ja": "M101",
+   "th": "เมซีเย 101",
+   "fr": "M101",
+   "hi": "पिनव्हील मंदाकिनी"
+  },
+  "aliases": [
+   "M 101",
+   "NGC 5457",
+   "PGC 50063",
+   "Pinwheel Galaxy",
+   "UGC 8981"
+  ],
+  "classification": [
+   "interacting galaxy"
+  ],
+  "morphology": [
+   "S_AB"
+  ],
+  "constellation": [
+   "Ursa Major"
+  ],
+  "radius_ly": [
+   85000.0
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   7.86,
+   0.09999999999999964,
+   0.10000000000000053
+  ]
+ },
+ "m_090": {
+  "qid": "Q14343",
+  "messier": 90,
+  "labels": {
+   "fr": "M90",
+   "en": "Messier 90",
+   "de": "Messier 90",
+   "es": "Messier 90",
+   "ar": "مسييه 90",
+   "zh": "M90",
+   "pt": "Messier 90",
+   "ja": "M90",
+   "ru": "M 90"
+  },
+  "aliases": [
+   "M 90",
+   "Messier 90",
+   "NGC 4569",
+   "PGC 42089",
+   "UGC 7786"
+  ],
+  "classification": [
+   "anemic galaxy",
+   "Seyfert 2 galaxy"
+  ],
+  "morphology": [
+   "SAB(rs)ab",
+   "Sab"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1781,
+  "by": "Charles Messier",
+  "apparent_v": [
+   9.54,
+   0.08000000000000007,
+   0.0799999999999983
+  ]
+ },
+ "m_086": {
+  "qid": "Q92258250",
+  "messier": 86,
+  "labels": {
+   "en": "Messier 86",
+   "es": "Galaxia lenticular M86",
+   "ja": "M86",
+   "pt": "Messier 86",
+   "zh": "M86",
+   "ar": "مسييه 86",
+   "ru": "M 86",
+   "fr": "M86"
+  },
+  "aliases": [
+   "M 86",
+   "Messier 86",
+   "NGC 4406",
+   "PGC 40653",
+   "UGC 7532"
+  ],
+  "classification": [
+   "lenticular galaxy",
+   "elliptical galaxy"
+  ],
+  "morphology": [
+   "S0(3)/E3",
+   "E3"
+  ],
+  "constellation": [
+   "Virgo"
+  ],
+  "year": 1781,
+  "by": "Charles Messier",
+  "apparent_v": [
+   20.0
+  ],
+  "diameter_ly": [
+   155000.0,
+   1000.0,
+   1000.0
+  ]
+ },
+ "m_102": {
+  "qid": "Q14374",
+  "messier": 102,
+  "labels": {
+   "fr": "M102",
+   "en": "Messier 102",
+   "de": "Messier 102",
+   "es": "Messier 102",
+   "zh": "M102",
+   "ar": "مسييه 102",
+   "pt": "Messier 102",
+   "ja": "M102"
+  },
+  "aliases": [
+   "M 102",
+   "Messier 102",
+   "PGC 53933",
+   "UGC 9723",
+   "Spindle Galaxy",
+   "NGC 5866"
+  ],
+  "classification": [
+   "edge-on galaxy",
+   "lenticular galaxy"
+  ],
+  "morphology": [
+   "SAB0"
+  ],
+  "constellation": [
+   "Draco"
+  ],
+  "apparent_v": [
+   9.89,
+   0.07000000000000028,
+   0.07000000000000028
+  ],
+  "alternate_id": "Q830937"
+ },
+ "m_099": {
+  "qid": "Q14364",
+  "messier": 99,
+  "labels": {
+   "en": "Messier 99",
+   "ar": "مسييه 99",
+   "es": "Messier 99",
+   "pt": "Messier 99",
+   "de": "Messier 99",
+   "th": "เมซีเย 99",
+   "ru": "M 99"
+  },
+  "aliases": [
+   "Messier 99",
+   "NGC 4254",
+   "PGC 39578",
+   "UGC 7345"
+  ],
+  "classification": [
+   "grand design spiral galaxy"
+  ],
+  "morphology": [
+   "SA(s)c",
+   "Sc(dSc)"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.87,
+   0.08000000000000007,
+   0.08000000000000007
+  ]
+ },
+ "m_100": {
+  "qid": "Q14365",
+  "messier": 100,
+  "labels": {
+   "en": "Messier 100",
+   "de": "Messier 100",
+   "es": "Messier 100",
+   "ar": "مسييه 100",
+   "pt": "Messier 100",
+   "ru": "M 100",
+   "hi": "मेसियर १००"
+  },
+  "aliases": [
+   "Messier 100",
+   "NGC 4321",
+   "PGC 40153",
+   "UGC 7450"
+  ],
+  "classification": [
+   "spiral galaxy"
+  ],
+  "morphology": [
+   "SAB(s)bc",
+   "Sc(dSc)"
+  ],
+  "constellation": [
+   "Coma Berenices"
+  ],
+  "year": 1781,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.35,
+   0.08000000000000007,
+   0.08000000000000007
+  ]
+ },
+ "ngc_0628": {
+  "qid": "Q14013",
+  "messier": 74,
+  "labels": {
+   "fr": "M74",
+   "en": "Messier 74",
+   "de": "Messier 74",
+   "es": "Messier 74",
+   "ar": "مسييه 74",
+   "zh": "M74",
+   "hi": "मॅसिये ७४",
+   "ja": "M74",
+   "pt": "Messier 74",
+   "th": "เมซีเย 74"
+  },
+  "aliases": [
+   "M 74",
+   "Messier 74",
+   "NGC 628",
+   "PGC 5974",
+   "UGC 1149"
+  ],
+  "classification": [
+   "grand design spiral galaxy"
+  ],
+  "morphology": [
+   "SA(s)c"
+  ],
+  "constellation": [
+   "Pisces"
+  ],
+  "radius_ly": [
+   47500.0
+  ],
+  "year": 1780,
+  "by": "Pierre Méchain",
+  "apparent_v": [
+   9.46,
+   0.02999999999999936,
+   0.030000000000001137
+  ]
+ },
+ "ngc_0205": {
+  "qid": "Q4662",
+  "messier": 110,
+  "labels": {
+   "es": "galaxia elíptica M110",
+   "de": "Messier 110",
+   "ar": "مسييه 110",
+   "pt": "Messier 110",
+   "ru": "Мессье 110",
+   "en": "Messier 110",
+   "th": "เมซีเย 110"
+  },
+  "aliases": [
+   "Messier 110",
+   "NGC 205",
+   "PGC 2429",
+   "UGC 426"
+  ],
+  "classification": [
+   "dwarf elliptical galaxy"
+  ],
+  "morphology": [
+   "E5 pec",
+   "E5pec"
+  ],
+  "constellation": [
+   "Andromeda"
+  ],
+  "radius_ly": [
+   7500.0
+  ],
+  "year": 1773,
+  "apparent_v": [
+   8.07,
+   0.07000000000000028,
+   0.07000000000000028
+  ]
+ },
+ "antlia_b": {
+  "qid": "Q93800914",
+  "labels": {
+   "en": "NAME Antlia B"
+  },
+  "aliases": [
+   "NAME Antlia B"
+  ],
+  "constellation": [
+   "Antlia"
+  ]
+ },
+ "carina_3": {
+  "qid": "Q92637427",
+  "labels": {
+   "en": "NAME Car III Dwarf Galaxy"
+  },
+  "aliases": [
+   "NAME Car III Dwarf Galaxy"
+  ],
+  "constellation": [
+   "Carina"
+  ]
+ }
+}
