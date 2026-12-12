@@ -47,7 +47,7 @@ const files = JSON.parse(readFileSync('data/sources.json', 'utf8'));
 export const raw = {};
 export const sources = Object.entries(files).map(([id, { agency, file, ...info }]) => {
   const bytes = readFileSync('data/raw/' + file);
-  raw[id] = file.endsWith('.json') ? JSON.parse(bytes) : bytes.toString();
+  if (!file.endsWith('.gz')) raw[id] = file.endsWith('.json') ? JSON.parse(bytes) : bytes.toString();
   return { id, file, ...info, sha256: digest(bytes), ...providers[agency] };
 });
 export const markdown =

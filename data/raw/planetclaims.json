@@ -1,0 +1,5822 @@
+{
+ "Q308": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.20563593",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$140caa99-4258-e399-dd3d-ae4d565d695e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+330",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$9717f7b1-4584-4148-0c87-7cc15990d954",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+0.38709893",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$482c49c0-4dc9-3e56-2095-d720d8a589f6",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+7.00497902",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$626f5b5f-4598-b658-12b1-04d9314b928f",
+   "qualifiers": [
+    [
+     "relative to",
+     "ecliptic"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+29.124",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$4d3e93b9-443b-ea96-1bc4-cefff2a71e07",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+48.33076593",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$5ecb6772-4473-1a33-4c2d-59f6d55d7d3b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2439.7",
+   "upper": "+2440.7",
+   "lower": "+2438.7",
+   "rank": "normal",
+   "statement": "Q308$d39385bd-47c0-ad2b-0ed5-ad91c1490031",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2439.7",
+   "upper": "+2440.7",
+   "lower": "+2438.7",
+   "rank": "normal",
+   "statement": "Q308$72cba89a-487b-5898-c6cd-1726d1a64841",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2439.7",
+   "upper": "+2440.7",
+   "lower": "+2438.7",
+   "rank": "normal",
+   "statement": "Q308$f4078453-4c2b-88d9-6daf-5262fe727664",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+87.969",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$b0fa7933-4fe5-fdb9-09ff-4914a2965723",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+115.88",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$a7cb19b6-457e-c37e-ba17-d3e4cb2aa94d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.068",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$42c88ba4-451a-1e37-52d9-16008d8d0793",
+   "qualifiers": [
+    [
+     "criterion used",
+     "Bond albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+     "P577": "+2021-08-19T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "astronomical unit",
+   "value": "+0.3074995",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$a4e4f712-4d37-3c09-d62d-af8b1fc4afb9",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+0.4667008",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$b0fe5bf9-425c-543e-3893-046dffba329a",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2069",
+   "name": "magnetic moment",
+   "unit": "joule per tesla",
+   "value": "+40000000000000000000",
+   "upper": "+45000000000000000000",
+   "lower": "+35000000000000000000",
+   "rank": "normal",
+   "statement": "Q308$ec674fa1-4951-032c-1946-942c915e9dae",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://arxiv.org/ftp/arxiv/papers/1007/1007.4497.pdf",
+     "P304": "5"
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+3.7278",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$7456ec90-4489-bfc5-61ac-cb7cd990194a",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+60830000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$c461ac00-4c82-1ac7-c050-58fd522309c5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+5.427",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$238793ad-47cc-0534-398a-15f091b1528c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+74800000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$0c95abcf-4fb5-1301-d17c-decc0cca1ec6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P6257",
+   "name": "right ascension",
+   "unit": "degree",
+   "value": "+281.01",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$3146d00e-4fbb-8fcd-b043-a6e5c7450cce",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q6952408",
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P6258",
+   "name": "declination",
+   "unit": "degree",
+   "value": "+61.414",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$641ca8a7-433a-da68-2720-15e1a843d9aa",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q6952408",
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+700",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$793a32e7-4141-13a3-8ecc-782576ee5d18",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+1.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$1f71c531-4ae2-990b-b008-aaceb3821afd",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+4.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$8cbbe53c-4cc9-c4ef-9e95-2e2567a5a7c4",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "minimum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+13",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$6c7507cf-47bf-f31c-fbf4-095ae2ea56e6",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+4878",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$8e104788-4bf1-de65-59ca-481a8fe19e41",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/education/schoolyard_ss/sss_mercurym.html"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "second",
+   "value": "+5097600",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q308$56fb30b3-4db5-45e1-d44f-a7942d458446",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://science.nasa.gov/mercury/facts/#h-orbit-and-rotation"
+    }
+   ]
+  }
+ ],
+ "Q313": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.00677672",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q313$3f8ce641-47e1-d3a3-c0a2-85b95e54d5b0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.0068",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$3071f0ea-4995-07b0-9103-5abb3f951600",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q124812666"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+2.19",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$0e5391ad-41c4-9595-a87a-e33ee96268b5",
+   "qualifiers": [
+    [
+     "relative to",
+     "invariable plane"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+131.60246718",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$909b8a09-4acf-38a4-7ccc-8b1984bcf03c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+76.67984255",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$74d7fe5d-49ad-47d0-c265-a7fedefb4845",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+6051.8",
+   "upper": "+6052.8",
+   "lower": "+6050.8",
+   "rank": "normal",
+   "statement": "Q313$0beaed1d-4d65-5542-31ab-769878b24b2d",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+6051.8",
+   "upper": "+6052.8",
+   "lower": "+6050.8",
+   "rank": "preferred",
+   "statement": "Q313$bad9d266-430c-8230-bd42-b48d2b17fe5b",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+6051.8",
+   "upper": "+6052.8",
+   "lower": "+6050.8",
+   "rank": "normal",
+   "statement": "Q313$399508d1-487b-8a51-f36d-64114a98048b",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.59",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$a1e0a7c2-4689-9574-c562-3e55a2008928",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q124812666"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+224.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$ff0c95b3-4ce0-9c17-ed06-14e4d08cf5a2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "second",
+   "value": "+19414148",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$0025b921-4742-3bdc-2082-4573dff4da41",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q124812666"
+    }
+   ]
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+583.92",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$ae16692e-4df1-2ff8-a870-cdc3be5c4db8",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "astronomical unit",
+   "value": "+0.7184327",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$074945ba-4778-b877-d1b8-06a86220b897",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+0.7282312",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$e09aaa4d-4068-f0cc-3b06-b376b39a5b86",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "-4.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$ac42407a-4497-005d-2f12-b08ea444afc3",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2583",
+   "name": "distance from Earth",
+   "unit": "kilometre",
+   "value": "+108000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$dd8f26df-445a-f8b9-3a87-82957f1e83d7",
+   "qualifiers": [
+    [
+     "criterion used",
+     "average"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q124812666"
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+8.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$2449AE54-426C-4D80-9E3A-66127D986695",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+5.243",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$9C0FD3CC-B4E0-4FF2-ABA1-94F791B44B38",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+50.115",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$69B36F07-CDA9-4F8B-8BB0-DC0DB8D5B067",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+460230000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$87138AAA-5E27-4F25-BCFF-BD004856B1F3",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+928430000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$837E339E-0E24-4C45-B648-C39008C400F8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "degree Celsius",
+   "value": "+464",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$186595d5-45ee-ba1d-d6a9-35b37565eade",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "degree Celsius",
+   "value": "+474",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$c8c741b3-4cd6-85cf-b7f1-552a3c670f81",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q815543",
+     "P854": "https://www.aeronomie.be/fr/encyclopedie/venus-tres-hautes-temperatures-jour-nuit"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+66",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$1BD5927C-92EB-45D3-88FB-E8D96E493415",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P6257",
+   "name": "right ascension",
+   "unit": "degree",
+   "value": "+272.76",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$6a704fdb-4050-a8a1-06e3-7cac33b2145e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P6258",
+   "name": "declination",
+   "unit": "degree",
+   "value": "+67.16",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$caca3551-4621-a32f-b98a-5e0cd69d77c8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+12103.6",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q313$48eb52da-4fd1-8935-5684-601dad92dafd",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://www.daviddarling.info/encyclopedia/V/Venus.html#left"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "-5832.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$0f6f2645-4647-0efa-1379-d8d3a221ca43",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html"
+    }
+   ]
+  },
+  {
+   "property": "P6879",
+   "name": "effective temperature",
+   "unit": "kelvin",
+   "value": "+226.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q313$3f8cea2b-4ceb-1929-2c3c-2fb944e3f244",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+   ]
+  }
+ ],
+ "Q2": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.016710219",
+   "upper": "+0.016710220",
+   "lower": "+0.016710218",
+   "rank": "normal",
+   "statement": "Q2$e7589cdd-4cad-ffbb-014b-ee86a1c76bba",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+5972.37",
+   "upper": "+5972.38",
+   "lower": "+5972.36",
+   "rank": "normal",
+   "statement": "Q2$9da5f657-47f9-2ba7-4fb5-80f2236dc279",
+   "qualifiers": [
+    [
+     "statement is subject of",
+     "mass of the Earth"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q2792544"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+6371.0",
+   "upper": "+6371.1",
+   "lower": "+6370.9",
+   "rank": "preferred",
+   "statement": "Q2$66aa9cb5-4f00-64d4-8d20-7f7d1c89dbf1",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ],
+    [
+     "statement is subject of",
+     "Earth radius"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+1083210000000",
+   "upper": "+1083220000000",
+   "lower": "+1083200000000",
+   "rank": "normal",
+   "statement": "Q2$684286ec-46d6-6709-5691-acd8ea5fdfee",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+1.00000261",
+   "upper": "+1.00000262",
+   "lower": "+1.00000260",
+   "rank": "normal",
+   "statement": "Q2$049773a5-4d02-c76e-fe88-c54d1b1c8450",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615",
+     "P304": "2"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+114.20783",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$072b8a45-45d8-d7eb-5323-c2420e299c39",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+365.256363004",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$89c840cf-424e-495a-495b-1fdab89121c7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://hpiers.obspm.fr/eop-pc/models/constants.html"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+348.73936",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$26032d08-4636-277c-ce3c-29663e8df65f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+7.155",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$506d4c5e-413f-9637-96cd-f305c69a07be",
+   "qualifiers": [
+    [
+     "relative to",
+     "Solar equator"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://books.google.com/?id=w8PK2XFLLH8C&pg=PA294"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+12742",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$ea1ad758-4ea4-5240-7f46-fd26d5c32e09",
+   "qualifiers": [
+    [
+     "statement is subject of",
+     "Earth diameter"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://www.britannica.com/science/How-Big-Is-Earth"
+    }
+   ]
+  },
+  {
+   "property": "P2069",
+   "name": "magnetic moment",
+   "unit": "joule per tesla",
+   "value": "+78400000000000000000000",
+   "upper": "+78450000000000007864320",
+   "lower": "+78349999999999992135680",
+   "rank": "normal",
+   "statement": "Q2$cb414e7c-40b8-896a-df29-9c7a6d9857c6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://arxiv.org/ftp/arxiv/papers/1007/1007.4497.pdf",
+     "P304": "5"
+    }
+   ]
+  },
+  {
+   "property": "P6591",
+   "name": "maximum temperature record",
+   "unit": "degree Celsius",
+   "value": "+56.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$e91f0851-4856-5c58-5ee6-b96985465ee8",
+   "qualifiers": [
+    [
+     "point in time",
+     "+1913-07-10T00:00:00Z"
+    ],
+    [
+     "location",
+     "Furnace Creek"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+9.798",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$290075b6-44b0-5b50-b42f-7ae9c8f2c320",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q39385179"
+    },
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P7422",
+   "name": "minimum temperature record",
+   "unit": "degree Celsius",
+   "value": "-89.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$8C2BDEE4-8074-44C5-B766-96D38AC11574",
+   "qualifiers": [
+    [
+     "point in time",
+     "+1983-07-21T00:00:00Z"
+    ],
+    [
+     "location",
+     "Vostok Station"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://www.lemonde.fr/planete/article/2020/09/23/69-6-c-un-nouveau-record-de-froid-arctique-vieux-de-vingt-huit-ans-exhume_6053321_3244.html"
+    },
+    {
+     "P854": "https://wmo.asu.edu/content/world-lowest-temperature"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+510064472",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$541c95c3-4171-3531-b9be-e599bd5aee21",
+   "qualifiers": [
+    [
+     "determination method or standard",
+     "surface area"
+    ],
+    [
+     "characteristic of",
+     "Earth's surface"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://solarsystem.nasa.gov/planets/earth/by-the-numbers/"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+510072000",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q2$c83095cc-4b01-88f3-7654-568433907965",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://www.physicalgeography.net/fundamentals/8o.html"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+5.513",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$b6e9e082-4a7f-0a3c-1852-4d22ea0e0db8",
+   "qualifiers": [
+    [
+     "state of matter",
+     "solid"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.434",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$d9766095-4182-4348-029e-79733b1d5796",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.294",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$180f6a51-4aae-3692-56a8-8a05ff1555bd",
+   "qualifiers": [
+    [
+     "criterion used",
+     "Bond albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "second",
+   "value": "+86164.098903691",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$c94eec3b-4046-4907-b59c-d00a68ad1595",
+   "qualifiers": [
+    [
+     "applies to part",
+     "stellar day"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "degree Celsius",
+   "value": "+15",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$467BAAFC-2AD3-4908-BAE2-E05584FC87F2",
+   "qualifiers": [
+    [
+     "applies to part",
+     "atmosphere of Earth"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    {
+     "P854": "http://news.bbc.co.uk/2/hi/science/nature/8406839.stm"
+    }
+   ]
+  },
+  {
+   "property": "P2052",
+   "name": "speed",
+   "unit": "kilometre per hour",
+   "value": "+107200",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2$2d0d37ae-4a8b-4f89-335b-9e2a236d81d1",
+   "qualifiers": [
+    [
+     "statement is subject of",
+     "orbit of Earth"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  }
+ ],
+ "Q111": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.0935",
+   "upper": "+0.0936",
+   "lower": "+0.0934",
+   "rank": "normal",
+   "statement": "Q111$e400158f-482f-7ccb-2851-7f3fc06b5f7f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.09339410",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q111$1653cd25-466a-4e12-d953-2e10434e3981",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615",
+     "P854": "https://www.rschr.de/PRPDF/aprx_pos_planets.pdf"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+686.980",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$36c6e620-4b0d-5f1d-fd1b-3dc467da4caa",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+24.6229633",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$057c49f7-453a-dcd1-1ed0-5a20823ae9b7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q140237977"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "kilometre",
+   "value": "+227936636",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$aad1ad34-4f1e-577b-1efb-966f0f729e76",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q113646421"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+641.691",
+   "upper": "+641.721",
+   "lower": "+641.661",
+   "rank": "normal",
+   "statement": "Q111$73c2da31-40fe-1172-b65c-7804e371defb",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+163180000000",
+   "upper": "+163190000000",
+   "lower": "+163170000000",
+   "rank": "normal",
+   "statement": "Q111$74a3da45-42ee-690d-ba5e-e5dfbccbcb89",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+49.55953892",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$2a0b3c14-44ac-49d5-7f06-c48cff96759d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615",
+     "P854": "https://www.rschr.de/PRPDF/aprx_pos_planets.pdf"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+336.05637041",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$7f4710e5-42bf-6005-8316-a0914c17e13e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615",
+     "P854": "https://www.rschr.de/PRPDF/aprx_pos_planets.pdf"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+1.84969142",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$a88d58e3-428d-5cb0-5258-80bcff700503",
+   "qualifiers": [
+    [
+     "relative to",
+     "ecliptic"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615",
+     "P854": "https://www.rschr.de/PRPDF/aprx_pos_planets.pdf"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+1.67",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$074D9843-38CB-4454-AF24-ABA45E54983A",
+   "qualifiers": [
+    [
+     "relative to",
+     "invariable plane"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3389.50",
+   "upper": "+3389.70",
+   "lower": "+3389.30",
+   "rank": "normal",
+   "statement": "Q111$816b9d69-4403-aac5-b677-675af35406c8",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean radius"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    },
+    {
+     "P854": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3396.19",
+   "upper": "+3396.29",
+   "lower": "+3396.09",
+   "rank": "normal",
+   "statement": "Q111$6234b7d2-44d9-f57b-a5ab-bd428b7e7348",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equatorial radius"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    },
+    {
+     "P854": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3379.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$b2667fd1-4059-32ca-78ef-114f4004a907",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q30704154"
+    }
+   ]
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+779.94",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$f9d17a93-4eb6-4528-7fc1-4aafab2dbb6d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P1102",
+   "name": "flattening",
+   "unit": "1",
+   "value": "+0.00589",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$25fd1a58-41cf-f821-9343-c135ec685dea",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2583",
+   "name": "distance from Earth",
+   "unit": "kilometre",
+   "value": "+54600000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$8eb211cc-4f15-273e-9fa1-2f25a46609f0",
+   "qualifiers": [
+    [
+     "applies to part",
+     "perigee"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2583",
+   "name": "distance from Earth",
+   "unit": "kilometre",
+   "value": "+401400000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$71d6f61d-422b-a774-c57d-7913a2ea9eb0",
+   "qualifiers": [
+    [
+     "applies to part",
+     "apogee"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "degree Celsius",
+   "value": "-63",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$3e77bdaf-41ec-23ba-aefc-1681be9f6713",
+   "qualifiers": [
+    [
+     "criterion used",
+     "average temperature"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "degree Celsius",
+   "value": "-139",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$e5547b5f-4dc3-f63b-6a01-aa1c7976c164",
+   "qualifiers": [
+    [
+     "criterion used",
+     "minimum temperature"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q140237977"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "degree Celsius",
+   "value": "+37",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$261ff3f9-420a-5f52-f04b-72a67f2d7f97",
+   "qualifiers": [
+    [
+     "criterion used",
+     "maximum temperature"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q140237977"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "kilometre",
+   "value": "+249260000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$1b57cfa1-492f-90c7-3c0b-9cb81d12253b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "kilometre",
+   "value": "+206650000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$a940dd6b-4d7d-fe4b-88a6-e8dd81793973",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+3.71",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$16426E5C-7AC6-4573-98BA-1594D6733062",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+3.9335",
+   "upper": "+3.9339",
+   "lower": "+3.9331",
+   "rank": "normal",
+   "statement": "Q111$449D6C9F-1ED2-47E8-9872-4D7E6E3EC823",
+   "qualifiers": [
+    [
+     "state of matter",
+     "solid"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q107297155"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+144798500",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$F99AD01B-70B4-4225-966F-5265C5F70A21",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+25.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$4D9D1EB6-F2E9-4E87-B949-74274BFDAE60",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.17",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$73492371-4087-12c2-b2b4-472ab7dd617e",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q53934405"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.25",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$f3ba0ac7-4741-31ea-2e15-040cf0b4e9be",
+   "qualifiers": [
+    [
+     "criterion used",
+     "Bond albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "-2.94",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q111$A314E67F-62A1-43CE-B7AE-8DC67B547D76",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ],
+    [
+     "sourcing circumstances",
+     "minimum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    },
+    {
+     "P248": "Q57425011"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+1.86",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$c7d05988-4f01-5240-08b9-d2d57b102ef8",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ],
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q57425011"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+19.412",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q111$e452b5c1-4170-15a7-4da1-2725f52552fb",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+   ]
+  }
+ ],
+ "Q319": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.04839266",
+   "upper": "+0.04839267",
+   "lower": "+0.04839265",
+   "rank": "normal",
+   "statement": "Q319$bc3f0658-4d3b-b41f-396f-87eb510c46a2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+1898130",
+   "upper": "+1898131",
+   "lower": "+1898129",
+   "rank": "normal",
+   "statement": "Q319$9438f020-44f7-41df-e796-cef464c87e7a",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+1.304",
+   "upper": "+1.305",
+   "lower": "+1.303",
+   "rank": "normal",
+   "statement": "Q319$371f3390-47c7-b20d-cf00-fe7b5580707f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+1431280000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$20438909-BFA9-4EA1-A343-8CE33A8B36E4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+71492",
+   "upper": "+71493",
+   "lower": "+71491",
+   "rank": "normal",
+   "statement": "Q319$49a8e416-477b-8d14-60be-01bb99421162",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+69911",
+   "upper": "+69917",
+   "lower": "+69905",
+   "rank": "normal",
+   "statement": "Q319$321f4072-4b72-d943-9226-2c7bc46f30ed",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+66854",
+   "upper": "+66864",
+   "lower": "+66844",
+   "rank": "normal",
+   "statement": "Q319$8c8c0fcc-4a51-93c2-7969-4cc1956e6073",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P1102",
+   "name": "flattening",
+   "unit": "1",
+   "value": "+0.06487",
+   "upper": "+0.06488",
+   "lower": "+0.06486",
+   "rank": "normal",
+   "statement": "Q319$5b8c1379-44d1-07fc-f89f-a9ba63ab81b0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "kilogram per cubic metre",
+   "value": "+1326",
+   "upper": "+1327",
+   "lower": "+1325",
+   "rank": "normal",
+   "statement": "Q319$97a51f19-4085-c79b-0c32-40796296e880",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    },
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+14.72847983",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$22663595-4951-3789-a5c0-eae5308e1158",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+273.867",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q319$DD4DA46B-3D4E-4F8D-BD14-11AE59CC5E6C",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+100.47390909",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$fce20aab-4ef5-c5d5-4d12-e0caa44c7679",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+398.88",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$5bf64b6d-427d-79bb-d3e4-9bb52130251b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+4332.589",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$4e91a9e5-4930-720c-87db-a684c4af9706",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+62179600000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$9DFB8DD5-FB40-4453-AB65-370C1524BE72",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+20.020",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$6e1221bf-4613-955c-976b-c904d80c8f95",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2069",
+   "name": "magnetic moment",
+   "unit": "joule per tesla",
+   "value": "+1549999999999999979364024320",
+   "upper": "+1555000000000000099002351616",
+   "lower": "+1545000000000000134603603968",
+   "rank": "normal",
+   "statement": "Q319$fb148f87-4ed8-33a3-8956-a378b81844de",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://arxiv.org/ftp/arxiv/papers/1007/1007.4497.pdf",
+     "P304": "5"
+    }
+   ]
+  },
+  {
+   "property": "P2069",
+   "name": "magnetic moment",
+   "unit": "joule per tesla",
+   "value": "+283000000000000000000",
+   "upper": "+283500000000000000000",
+   "lower": "+282500000000000000000",
+   "rank": "normal",
+   "statement": "Q319$df64982d-4dda-b018-70ea-8f3e34482f65",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://lasp.colorado.edu/mop/files/2015/08/jupiter_ch24-1.pdf",
+     "P212": "978-0-521-81808-7"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+5.20336301",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$e6cc5d87-4d93-a4e1-996c-5ac379a5978c",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "kilometre",
+   "value": "+778112020",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$ebd5e307-4161-f310-9e41-c90678632932",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+23.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$DC3003A4-4B96-4BF1-85D7-F467A7528CCA",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P6257",
+   "name": "right ascension",
+   "unit": "degree",
+   "value": "+268.057",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$0279d39a-4868-b042-7ad4-4b4dae08627e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P6258",
+   "name": "declination",
+   "unit": "degree",
+   "value": "+64.496",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$70580df9-4800-93fe-90f6-57d3d7392879",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "-9.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$9792e83a-41de-8c0e-ceb7-a11f79076f58",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+142984",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$3f08d754-49f5-385e-d85f-d8bfea0d6b36",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q111319036",
+     "P304": "419"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+9.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q319$120EE6EF-295B-4EE6-BE65-C31E50E281AB",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://science.nasa.gov/jupiter/jupiter-facts/#h-orbit-and-rotation"
+    }
+   ]
+  }
+ ],
+ "Q193": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.05386179",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$59f18940-4cca-812b-8ab6-b2f67be72ab4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+568360",
+   "upper": "+568370",
+   "lower": "+568350",
+   "rank": "normal",
+   "statement": "Q193$178b313d-4086-0c2a-5123-375f5df31943",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "kilometre",
+   "value": "+1429394069",
+   "upper": "+1429394070",
+   "lower": "+1429394068",
+   "rank": "normal",
+   "statement": "Q193$6254e3ab-4166-c06f-2a71-35f5b33791b6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://www.imcce.fr/langues/fr/grandpublic/systeme/promenade/pages1/123.html"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+9.53667594",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$c6fafc12-410d-4e02-1f74-eb2ee04ca3a8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+92.59887831",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$c700915d-4339-5161-4304-de4bb838510c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+113.66242448",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$ea242366-4f7e-0d98-7ee5-289673d70ee5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+2.48599187",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$3359679f-42ec-39ea-33ff-0c63323c9bc9",
+   "qualifiers": [
+    [
+     "relative to",
+     "ecliptic"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q2946193"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+0.93",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$017BE060-7818-4900-8CBA-CDDA80CD0066",
+   "qualifiers": [
+    [
+     "relative to",
+     "invariable plane"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+58232",
+   "upper": "+58238",
+   "lower": "+58226",
+   "rank": "normal",
+   "statement": "Q193$5d2a9b1f-4f98-e71d-13d8-c6081e9c1f54",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+60268",
+   "upper": "+60272",
+   "lower": "+60264",
+   "rank": "normal",
+   "statement": "Q193$96fce066-4d20-7cb7-0eff-afeec5c8f1e6",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    },
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+54364",
+   "upper": "+54374",
+   "lower": "+54354",
+   "rank": "normal",
+   "statement": "Q193$534931a2-4ebf-e859-a92e-62d9c60c30ca",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P1102",
+   "name": "flattening",
+   "unit": "1",
+   "value": "+0.09796",
+   "upper": "+0.09814",
+   "lower": "+0.09778",
+   "rank": "normal",
+   "statement": "Q193$6c63ec45-46fc-c1ee-ebfc-53c4b44e31be",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+378.0944",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$5a993348-4de1-d361-fb17-37f5710c06da",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+10757.7365",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$e40576fd-4a68-6eb4-febc-17856886f777",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://www.le-systeme-solaire.net/modules.php?name=syssol&page=saturne"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "kilogram per cubic metre",
+   "value": "+0.19",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$b9537534-4e21-bd13-4aa3-9936c8fea7b6",
+   "qualifiers": [
+    [
+     "under pressure",
+     {
+      "amount": "+100",
+      "unit": "http://www.wikidata.org/entity/Q21064807"
+     }
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.867",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$671902DE-A254-4F99-A043-98FE49C57480",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2052",
+   "name": "speed",
+   "unit": "kilometre per second",
+   "value": "+9.6446",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$cc501a31-4438-913d-fa2e-5d086d447921",
+   "qualifiers": [
+    [
+     "criterion used",
+     "average"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2052",
+   "name": "speed",
+   "unit": "kilometre per second",
+   "value": "+10.183",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$956b7627-4890-15d6-96fe-34e6024af7da",
+   "qualifiers": [
+    [
+     "criterion used",
+     "maximum"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2052",
+   "name": "speed",
+   "unit": "kilometre per hour",
+   "value": "+9.137",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$19ce8d43-4f36-0239-16eb-856c44ce4e26",
+   "qualifiers": [
+    [
+     "criterion used",
+     "minimum"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "kilometre",
+   "value": "+1349823615",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q193$a115a13a-48f0-40b4-ae72-e3b87484454d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://www.le-systeme-solaire.net/modules.php?name=syssol&page=saturne"
+    }
+   ]
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "gigametre",
+   "value": "+1352.55",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$be81927c-415d-77ae-e721-7b6c2a9b2840",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "kilometre",
+   "value": "+1503509229",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q193$9bf26dcd-44bd-8921-b082-97c88bf7070e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://www.le-systeme-solaire.net/modules.php?name=syssol&page=saturne"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.47",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$b1f2cc36-4c6e-bc3f-858c-9dee4173faba",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.342",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$5fec928d-424d-a97a-5b33-7c4301604ad0",
+   "qualifiers": [
+    [
+     "criterion used",
+     "Bond albedo"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2069",
+   "name": "magnetic moment",
+   "unit": "joule per tesla",
+   "value": "+45999999999999996007022592",
+   "upper": "+46500000000000001098907648",
+   "lower": "+45499999999999999505072128",
+   "rank": "normal",
+   "statement": "Q193$cd578c00-4d48-8139-4bc5-28481e4a1251",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://arxiv.org/ftp/arxiv/papers/1007/1007.4497.pdf",
+     "P304": "5"
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+28",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$aa24916d-43d1-0b96-5e2b-924f7dc3acec",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+8.96",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$7061A064-5E10-405F-947D-609C1549CCD2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+317.020",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$E55D9CBA-3B22-4CB9-902E-C5236C2669C3",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+42700000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$BC653527-9782-4D51-AD2E-57F782CEF6F3",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+827130000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$49B7F787-BBBB-400C-800F-83B0C5C522C2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+134",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$5D38CAA8-38FB-4F19-9B17-1FFE65B0E2D4",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+20.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$AF8EFA0C-4D91-456F-97B4-25AA1DD548E7",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "-0.24",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$FEE9ED86-528E-444E-8901-3316A8B837F2",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ],
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+120536",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$bc3f14c1-4cfb-3959-d161-923592f3d084",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+10.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q193$D1627F63-7814-41AF-B820-55B51414FF3D",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://science.nasa.gov/saturn/facts/#h-orbit-and-rotation"
+    }
+   ]
+  }
+ ],
+ "Q324": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.04725744",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$2d36f417-4c7b-42da-2749-a1c183ab89f7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+19.18916464",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$03439cc8-403e-a853-279e-611b9e115d5e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+0.77263783",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$49bdf831-4186-32fc-156f-f134710c382c",
+   "qualifiers": [
+    [
+     "relative to",
+     "ecliptic"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+1.02",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$30E7DFDD-33D1-4142-A331-AA169C3EFC0B",
+   "qualifiers": [
+    [
+     "relative to",
+     "invariable plane"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+170.95427630",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$1ce57af2-45de-b080-20cb-4dbe898fb90d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+74.01692503",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$31444354-46aa-7c38-8ce7-ca803bc52bce",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+25362",
+   "upper": "+25369",
+   "lower": "+25355",
+   "rank": "normal",
+   "statement": "Q324$5cc32403-428b-9a0d-849a-656d78db8b37",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+25559",
+   "upper": "+25563",
+   "lower": "+25555",
+   "rank": "normal",
+   "statement": "Q324$db7e82a1-4c39-c978-2939-c150a61f8d97",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    },
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+24973",
+   "upper": "+24993",
+   "lower": "+24953",
+   "rank": "normal",
+   "statement": "Q324$26177c36-4ba8-3e1b-1fdc-8a74a4f22c30",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+369.66",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$cff630ab-45b4-631f-1dd2-d813014fbd19",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2069",
+   "name": "magnetic moment",
+   "unit": "joule per tesla",
+   "value": "+3899999999999999773507584",
+   "upper": "+3949999999999999853199360",
+   "lower": "+3850000000000000230686720",
+   "rank": "normal",
+   "statement": "Q324$f7ebfe88-412f-0512-01f8-b14940b3abfd",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://arxiv.org/ftp/arxiv/papers/1007/1007.4497.pdf",
+     "P304": "5"
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+8.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$67ED2EDA-2E4A-4EED-B713-7287ACC7A6C2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.271",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$06D02035-1015-4C79-9138-97ABB2AA562B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    },
+    {
+     "P854": "https://planetfacts.org/mass-and-density-of-uranus/"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+142.238",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$52B95DB7-9E12-4307-A5BD-0865029296A4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+8115600000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$BF8358C1-A6CE-4274-8D18-49BA8ECD5B3E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+68330000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$6BBD940A-2845-4736-905D-60BB047F58BE",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P6257",
+   "name": "right ascension",
+   "unit": "degree",
+   "value": "+257.311",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$0e6d3d30-4b34-1610-b4fe-c981b2ee76b4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P6258",
+   "name": "declination",
+   "unit": "degree",
+   "value": "-15.175",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$76ec04e0-4ac8-35bf-33bf-1dbb21ad4dae",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+5.32",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$938E31AC-306A-456D-86ED-A93E87CBB222",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ],
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+4.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$52600A36-1923-4187-A1EB-12AEBCDD545D",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+49",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$0EA5A17E-0973-4210-94D7-585141A26E53",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "minimum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "http://www.astronomycafe.net/FAQs/q2681x.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+53",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$4D1705F7-73A6-4E4A-9C54-6EFD38F24851",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+57",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$01882A46-BEE9-4C35-B4C7-DB274B158553",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.488",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$E158A5D2-40C9-421E-8A17-B3C92B22D72A",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.300",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$637BE5F5-636C-457D-8414-08FCD6085D24",
+   "qualifiers": [
+    [
+     "criterion used",
+     "Bond albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+51118",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$96647f65-4482-bb62-1d96-db2ad1f04c8a",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+17",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q324$23D58CC4-C2C6-44FA-A708-48E04FF48958",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://science.nasa.gov/uranus/facts/#h-orbit-and-rotation"
+    }
+   ]
+  }
+ ],
+ "Q332": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.009456",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$3ab60974-4a1d-481b-8bd8-0fc0808feb73",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+30.06992276",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$566d3ca7-4471-9b9f-3f18-c1766142b72c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+0.72",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$C636CE4E-91A4-49B6-B164-318E31D5A3FC",
+   "qualifiers": [
+    [
+     "relative to",
+     "invariable plane"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+44.96476227",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$c2aa76f2-4f51-6aee-7c8c-d7f924051695",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+131.78422574",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$cdf98e6b-48a7-8923-ffbb-afd6eba1f01f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+24622",
+   "upper": "+24641",
+   "lower": "+24603",
+   "rank": "normal",
+   "statement": "Q332$b0fc23c2-4874-15c9-26b6-f8efbc1904b6",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+24764",
+   "upper": "+24779",
+   "lower": "+24749",
+   "rank": "normal",
+   "statement": "Q332$3c3c1513-4f45-a02c-d9e5-19c8ed290475",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+24341",
+   "upper": "+24371",
+   "lower": "+24311",
+   "rank": "normal",
+   "statement": "Q332$115a8ec0-4380-4fae-231b-2049b31ccc6c",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+367.49",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$3bf1188e-4003-dc4a-c1dd-78b1db906c3c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "property": "P1102",
+   "name": "flattening",
+   "unit": "1",
+   "value": "+0.0171",
+   "upper": "+0.0184",
+   "lower": "+0.0158",
+   "rank": "normal",
+   "statement": "Q332$0aeb27e6-4bd0-6519-a1e8-27ea435d329e",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2069",
+   "name": "magnetic moment",
+   "unit": "joule per tesla",
+   "value": "+2200000000000000016777216",
+   "upper": "+2250000000000000096468992",
+   "lower": "+2149999999999999937085440",
+   "rank": "normal",
+   "statement": "Q332$5e9dc2f1-4f5c-a30e-8d88-f42c4269d226",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://arxiv.org/ftp/arxiv/papers/1007/1007.4497.pdf",
+     "P304": "5"
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+11",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$DE2E33AC-242C-4204-B369-03FD15486C48",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.638",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$8B52CC7A-66AC-48C5-AE73-34119CB7607A",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://planetfacts.org/planet-neptune-facts/"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+256.228",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$F60843D3-46C7-472A-9CF5-7A5988B0C39A",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2046",
+   "name": "area",
+   "unit": "square kilometre",
+   "value": "+7618300000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$358B1EC1-722C-4951-A8F3-BDC624186469",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+62540000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$5A5F1553-CC1A-41B4-BB2B-69D070EE38FE",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$E066D210-86EB-4D2A-8C38-4F3D67FFA76D",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ],
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+2.4",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q332$091AAEA5-1B94-468D-9754-2A8F46DB7D34",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html",
+     "P248": "Q6952408"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+49528",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$6dae0ba0-405a-45a9-7770-a795d1b2d906",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+16",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$CBEAD324-CC70-41AC-856F-5C2E6F85F636",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://science.nasa.gov/neptune/neptune-facts/#h-orbit-and-rotation"
+    }
+   ]
+  },
+  {
+   "property": "P2052",
+   "name": "speed",
+   "unit": "kilometre per second",
+   "value": "+5.43",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$debc9c0c-4338-143e-bfe1-cc512ad2395c",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.29",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$7d04671f-411f-8a93-70d9-224bc4e32d8e",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "-6.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q332$50ff5231-44e6-d0de-7503-043174ed0b78",
+   "qualifiers": [],
+   "references": []
+  }
+ ],
+ "Q596": [
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+939.4",
+   "upper": "+943.0",
+   "lower": "+935.8",
+   "rank": "normal",
+   "statement": "Q596$600c1489-4dc5-5fb9-19f3-e29d8a2ad69f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+939300000000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q596$e779e80c-4cf3-9714-d732-e87be7335589",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://www2.keck.hawaii.edu/inst//conrad/nsfGrantRef/2007-arXiv-Benoit.Carry.pdf"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+6.79",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q596$cda6e008-46b5-f3e8-819b-22fcf97dc91c",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "http://ssd.jpl.nasa.gov/horizons.cgi?find_body=1&body_group=sb&sstr=1"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.090",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q596$23e6511e-436f-fd35-eabf-b921262f67b0",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+2.1616",
+   "upper": "+2.1641",
+   "lower": "+2.1591",
+   "rank": "normal",
+   "statement": "Q596$30998620-4b70-26b2-562a-13fa509e4128",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q59786195"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+9.07417",
+   "upper": "+9.074171",
+   "lower": "+9.074169",
+   "rank": "normal",
+   "statement": "Q596$808bda07-bb90-4b8b-bbab-3a3a1108b3b4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+3.34",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q596$687cb6e9-fa38-4479-a38f-229f30bfbc15",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+0.854",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q596$5fdf9bef-44a6-69e7-7a91-0a58dd0c8bf8",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.07957631994408416",
+   "upper": "+0.07957631994886076",
+   "lower": "+0.07957631993930756",
+   "rank": "normal",
+   "statement": "Q596$df1b1912-4b5a-4375-8747-12b9faca68d8",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+2.765615651508659",
+   "upper": "+2.765615651518872",
+   "lower": "+2.765615651498446",
+   "rank": "normal",
+   "statement": "Q596$d9dfb22c-a47f-4d92-bfba-4139ec7d1bd9",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "astronomical unit",
+   "value": "+2.545538135581839",
+   "upper": "+2.545538135601007",
+   "lower": "+2.545538135562671",
+   "rank": "normal",
+   "statement": "Q596$021675aa-8e8e-4031-a708-c75a96a34f44",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+2.985693167435478",
+   "upper": "+2.985693167446504",
+   "lower": "+2.985693167424452",
+   "rank": "normal",
+   "statement": "Q596$b5578c83-fffe-4628-b02f-f77c1a2fa7c5",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+10.58788658206854",
+   "upper": "+10.58788658668094",
+   "lower": "+10.58788657745614",
+   "rank": "normal",
+   "statement": "Q596$1a6d33fb-5529-4945-9a68-27cdda5e3863",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+80.24963090816965",
+   "upper": "+80.24963096997765",
+   "lower": "+80.24963084636165",
+   "rank": "normal",
+   "statement": "Q596$983ae591-ff06-407d-9244-3cb187aa8c53",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+73.29975464616518",
+   "upper": "+73.29975471225118",
+   "lower": "+73.29975458007918",
+   "rank": "normal",
+   "statement": "Q596$7f0eff5b-4b3f-4983-b7b8-f311b464e330",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+231.5397330043706",
+   "upper": "+231.5397330106007",
+   "lower": "+231.5397329981405",
+   "rank": "normal",
+   "statement": "Q596$f384e942-c9cf-4d88-a8fd-891e05ed779a",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P11796",
+   "name": "time of periapsis",
+   "unit": "Julian day",
+   "value": "+2461599.9493352976",
+   "upper": "+2461599.949335326069",
+   "lower": "+2461599.949335269131",
+   "rank": "normal",
+   "statement": "Q596$698c1ebc-1f58-41de-a55b-09af3ce7a815",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+1679.910572771899",
+   "upper": "+1679.9105727812048",
+   "lower": "+1679.9105727625932",
+   "rank": "normal",
+   "statement": "Q596$d0bc1110-e1d3-46d5-a7dc-70b7a6d91b1a",
+   "qualifiers": [
+    [
+     "epoch",
+     "November 21, 2025"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  }
+ ],
+ "Q339": [
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.24880766",
+   "upper": "+0.24880767",
+   "lower": "+0.24880765",
+   "rank": "normal",
+   "statement": "Q339$f762707f-4b6d-a487-7be3-d68e910cf8b2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+13.05",
+   "upper": "+13.12",
+   "lower": "+12.98",
+   "rank": "normal",
+   "statement": "Q339$520d8b36-4cda-3c76-0669-60c05922acd7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P304": "290",
+     "P248": "Q30040670"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1185",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$E4054F54-E5F0-49C3-9C4B-7F60B7EB0ECA",
+   "qualifiers": [
+    [
+     "applies to part",
+     "mean"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1185",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$47db68ca-4f0b-a53a-80a4-79e7905e3d42",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1185",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$12a457d2-4e2d-7acd-fa97-97a042fb5785",
+   "qualifiers": [
+    [
+     "applies to part",
+     "polar"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q27638684"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+39.48211675",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$0ca23d16-41c5-28cb-9930-bbd7eace4dcb",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+17.14001206",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$a988cbe0-42bd-2617-1745-a433a2b951bf",
+   "qualifiers": [
+    [
+     "relative to",
+     "ecliptic"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+224.06891629",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$9d298e91-4cc9-1dbf-1076-fa1f05daef57",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+110.30393684",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$2b8bdb7a-40fc-f7c0-63e0-fd1836dd19f1",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q21128615"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+15.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$748cfd0f-4d61-d344-b481-b678128b0faf",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.60",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q339$D3ADBA5E-42FC-47F2-8D33-285B07399AD2",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.58",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$59d77b6b-4aef-0e7c-681c-44b131c36f10",
+   "qualifiers": [
+    [
+     "criterion used",
+     "average"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "astronomical unit",
+   "value": "+29.667",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$68351712-41a5-ce94-0fe1-27898cf05319",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://solarsystem.nasa.gov/planets/pluto/facts"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+49.31",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$95ef192f-48fc-c0b5-0e26-d3b848b0f660",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://solarsystem.nasa.gov/planets/pluto/facts"
+    }
+   ]
+  },
+  {
+   "property": "P4341",
+   "name": "synodic period",
+   "unit": "day",
+   "value": "+366.73",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$9f8d0fa5-486e-5730-074d-224e0e3f6be1",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "day",
+   "value": "+90553.02",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$810daff5-4544-d0c9-cdf4-94579340cbd8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://solarsystem.nasa.gov/planets/pluto/facts/",
+     "P577": "+2023-07-10T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "property": "P1102",
+   "name": "flattening",
+   "unit": "1",
+   "value": "+1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$1bf5d391-4760-dae9-0239-f625bd09f157",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://repository.si.edu/bitstream/handle/10088/27503/201527CE.pdf"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+25.2471897",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$A6EAAE09-1045-4087-88E8-FA69F828A5AA",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.85",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$daeca316-422d-396d-5ba1-211a8c2904af",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+55",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$F44D4841-BF92-4B8B-9EDE-C9C3E06CB0C6",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+2376",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$1108e661-4125-1cec-88db-95a748edc527",
+   "qualifiers": [
+    [
+     "applies to part",
+     "equator"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.62",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q339$f729453f-413a-7d2b-8ba4-64ad1314af56",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    }
+   ]
+  }
+ ],
+ "Q611": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1163",
+   "upper": "+1169",
+   "lower": "+1157",
+   "rank": "normal",
+   "statement": "Q611$86A34E36-C7EC-42B7-AB36-0D735F5C5F22",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q111319534"
+    },
+    {
+     "P854": "https://www.newscientist.com/article/dn19697-former-tenth-planet-may-be-smaller-than-pluto.html"
+    }
+   ]
+  },
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.4382385347971672",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$8dc4cea6-4bde-b772-ac94-36d2ad241c7a",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990",
+     "P854": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2136199"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "year",
+   "value": "+559.9361066203236",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$c0a41742-4ac8-1c6f-497b-3a79e8bacb0d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990",
+     "P854": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2136199"
+    }
+   ]
+  },
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+43.9258279471791",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$1de409da-45ce-0f1b-433e-a2dc5958b2f0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990",
+     "P854": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2136199"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+35.9045",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$6a0918ab-477d-ed58-7ef5-8a2e0384afc9",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+150.7949235840312",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$56abc947-4f88-8b90-4c4f-b4d00b9a3ff7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990",
+     "P854": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2136199"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+16.6",
+   "upper": "+16.8",
+   "lower": "+16.4",
+   "rank": "normal",
+   "statement": "Q611$933d253f-4625-07d7-e194-b0adc11845c5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "http://hubblesite.org/pubinfo/pdf/2007/24/pdf.pdf"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.96",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$2FFF63E0-5D02-4B32-AA22-AA2613AEAD10",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+18.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$705A9DBB-F57C-4C2A-A2D0-C213CA5CD81C",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V band"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+205.384",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$4B4F68AD-DF14-4046-B59E-C35BFC0CE8F7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "astronomical unit",
+   "value": "+38.16267353549761",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$b76f98f0-4ec7-31fb-546c-5d6760d057d2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990",
+     "P854": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2136199"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+67.740",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$ee1271dd-496d-21f0-325c-cfdde77b037b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+97.70522022157373",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$f0438f5b-4cca-80aa-b719-6625578b962b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990",
+     "P854": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2136199"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+2.43",
+   "upper": "+2.48",
+   "lower": "+2.38",
+   "rank": "normal",
+   "statement": "Q611$663c383f-4de6-3ccc-eefc-bfe580d64a2c",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "-1.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$22ac2d17-4564-e48e-d64a-37984d15152c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+25.9",
+   "upper": "+33.67",
+   "lower": "+18.13",
+   "rank": "normal",
+   "statement": "Q611$ba70882b-4a39-4f62-9e69-c758790c8476",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q4026990"
+    }
+   ]
+  },
+  {
+   "property": "P5348",
+   "name": "angular diameter",
+   "unit": "arcsecond",
+   "value": "+34.3",
+   "upper": "+35.7",
+   "lower": "+32.9",
+   "rank": "normal",
+   "statement": "Q611$fc74ff7d-403f-97b2-5064-da36b9acda77",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://iopscience.iop.org/article/10.1086/504843/pdf",
+     "P356": "10.1086/504843"
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+55",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q611$6A990FF6-193B-46DD-9C27-0B28B104F0EE",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "maximum"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "http://web.gps.caltech.edu/~mbrown/planetlila/"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+2326",
+   "upper": "+2338",
+   "lower": "+2314",
+   "rank": "normal",
+   "statement": "Q611$648c666f-40f5-9f55-99eb-89c4050796f9",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q111319534"
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.82",
+   "upper": "+0.84",
+   "lower": "+0.80",
+   "rank": "normal",
+   "statement": "Q611$b9aee013-4e9e-9cff-58e3-20d4082d0263",
+   "qualifiers": [],
+   "references": []
+  }
+ ],
+ "Q604": [
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+28.98",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$AA425E70-2711-4D41-BCFE-A8CB2037BBAD",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+717",
+   "upper": "+732",
+   "lower": "+702",
+   "rank": "normal",
+   "statement": "Q604$CC700294-EC30-4755-9B4D-BD1E4D3FABEB",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q55953316"
+    }
+   ]
+  },
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.15802",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$8AC93339-3678-4D9C-A351-26BD543C6576",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.77",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$A45853E6-A92A-4A62-A764-010F4FA643AE",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.74",
+   "upper": "+0.80",
+   "lower": "+0.68",
+   "rank": "normal",
+   "statement": "Q604$85d6142d-4f60-7362-ea17-c807261134c9",
+   "qualifiers": [
+    [
+     "criterion used",
+     "Bond albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q136015541"
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "-0.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$2BEC4D60-0E8B-4F0A-8E20-87C5EC9F2C86",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+0.049",
+   "upper": "+0.069",
+   "lower": "+0.029",
+   "rank": "normal",
+   "statement": "Q604$163bd503-4189-7936-52ee-97b1ccb5d4a4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q63071299"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+163.94",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$7F563AD0-69DE-44D1-A71E-61EBFC93ABC4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+295.09",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$d6469abc-488c-abde-c068-76e0ab7f3884",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+79.64",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$021901E9-538D-4E5B-AD87-C0E298455344",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+45.56",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$1a8544c8-4e38-39f3-9f96-6c4b19df6e3f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "astronomical unit",
+   "value": "+38.36",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$493d76a0-42a6-64b3-efc7-6c15b414fbf6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "year",
+   "value": "+307.54",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$06b59553-4a37-0d98-960a-7b1f429247a3",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+52.76",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$f01eb4b2-4214-3a14-f34c-fc7c9f06c07b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+22.48",
+   "upper": "+29.22",
+   "lower": "+15.74",
+   "rank": "normal",
+   "statement": "Q604$17ea88c9-4e89-7da2-0672-4ba3668d1fe7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=136472"
+    }
+   ]
+  },
+  {
+   "property": "P1102",
+   "name": "flattening",
+   "unit": "1",
+   "value": "+0.05",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$3ca2201a-4e12-cec7-24f2-5d97d427da2c",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+3.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$456b60e5-4a17-8161-753d-77c278344990",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "circa"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q116780044"
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+17.05",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$949275b6-445e-6a35-668c-7f6c65d65a2e",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P1458",
+   "name": "color index",
+   "unit": "1",
+   "value": "+0.83",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$7ca5f68e-40da-6b1c-bb5b-cbe1f7316019",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "B-V colour"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.57",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q604$933bd4f0-4874-db8a-7d03-c9928bd8d5ba",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "less than"
+    ]
+   ],
+   "references": []
+  }
+ ],
+ "Q601": [
+  {
+   "property": "P2045",
+   "name": "orbital inclination",
+   "unit": "degree",
+   "value": "+28.2083462416",
+   "upper": "+28.2083474065",
+   "lower": "+28.2083450767",
+   "rank": "normal",
+   "statement": "Q601$6F97FE39-13DE-4AF2-B27F-13F0EC1E8443",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+780",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q601$BC28F408-4B46-47CD-9036-76D61EE060DE",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "approximately"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q64286951"
+    }
+   ]
+  },
+  {
+   "property": "P2325",
+   "name": "mean anomaly",
+   "unit": "degree",
+   "value": "+221.56788975",
+   "upper": "+221.56893485",
+   "lower": "+221.56684465",
+   "rank": "normal",
+   "statement": "Q601$136B2C82-A991-42DC-B028-3106DFB8DC3A",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2248",
+   "name": "argument of periapsis",
+   "unit": "degree",
+   "value": "+240.97484667",
+   "upper": "+240.97555548",
+   "lower": "+240.97413786",
+   "rank": "normal",
+   "statement": "Q601$86339002-4334-d1f7-8bd2-bdff8783733b",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2213",
+   "name": "longitude of ascending node",
+   "unit": "degree",
+   "value": "+121.825359899",
+   "upper": "+121.825378077",
+   "lower": "+121.825341721",
+   "rank": "normal",
+   "statement": "Q601$34BA7923-588F-4933-B288-835470CA015B",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2233",
+   "name": "semi-major axis of an orbit",
+   "unit": "astronomical unit",
+   "value": "+42.96094562",
+   "upper": "+42.96098617",
+   "lower": "+42.96090507",
+   "rank": "normal",
+   "statement": "Q601$204b00bc-40b4-3fea-1dea-2524e6343513",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2146",
+   "name": "orbital period",
+   "unit": "year",
+   "value": "+281.59111696",
+   "upper": "+281.59151565",
+   "lower": "+281.59071827",
+   "rank": "normal",
+   "statement": "Q601$77e1b8a3-48f1-dda1-53d1-5b2b9b0e37f4",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+3.91531",
+   "upper": "+3.91536",
+   "lower": "+3.91526",
+   "rank": "normal",
+   "statement": "Q601$cc0c2cd2-4fc8-575b-f8ba-0a134b454765",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q29391619"
+    }
+   ]
+  },
+  {
+   "property": "P1096",
+   "name": "orbital eccentricity",
+   "unit": "1",
+   "value": "+0.1970356028",
+   "upper": "+0.1970367682",
+   "lower": "+0.1970344374",
+   "rank": "normal",
+   "statement": "Q601$4278875f-47df-c756-074f-94abdc33ac4a",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2244",
+   "name": "periapsis",
+   "unit": "astronomical unit",
+   "value": "+34.49610980",
+   "upper": "+34.496174002",
+   "lower": "+34.496045598",
+   "rank": "normal",
+   "statement": "Q601$341ad8e6-4bdd-a0c0-d9c5-6dc07f778f14",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+0.15",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q601$d8cca68c-4508-ad58-6858-4b13b0acfc3d",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.51",
+   "upper": "+0.53",
+   "lower": "+0.49",
+   "rank": "normal",
+   "statement": "Q601$1ec03fb8-4cad-951a-94fb-c0b2cbb61d3e",
+   "qualifiers": [
+    [
+     "criterion used",
+     "geometric albedo"
+    ],
+    [
+     "nature of statement",
+     "less than or equal to"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q47182798"
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.33",
+   "upper": "+0.36",
+   "lower": "+0.30",
+   "rank": "normal",
+   "statement": "Q601$d8d13e60-4a5f-5990-6f52-63c62b16354b",
+   "qualifiers": [
+    [
+     "criterion used",
+     "Bond albedo"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q136015541"
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+2.018",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q601$dd888b00-46d7-5059-9c32-46ae19450867",
+   "qualifiers": [
+    [
+     "sourcing circumstances",
+     "approximately"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q64286951"
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+4.006",
+   "upper": "+4.046",
+   "lower": "+3.966",
+   "rank": "normal",
+   "statement": "Q601$F44F7B3B-8D7D-47A9-8734-FE2102574076",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q53951911"
+    }
+   ]
+  },
+  {
+   "property": "P2243",
+   "name": "apoapsis",
+   "unit": "astronomical unit",
+   "value": "+51.42578144",
+   "upper": "+51.42582998",
+   "lower": "+51.42573290",
+   "rank": "normal",
+   "statement": "Q601$2d841499-492a-e475-e354-b29f6eea88b1",
+   "qualifiers": [],
+   "references": []
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+50",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q601$16a856a5-499c-5fac-d44c-c7660b662d28",
+   "qualifiers": [
+    [
+     "nature of statement",
+     "less than"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q53951913"
+    }
+   ]
+  },
+  {
+   "property": "P1458",
+   "name": "color index",
+   "unit": "1",
+   "value": "+0.64",
+   "upper": "+0.65",
+   "lower": "+0.63",
+   "rank": "normal",
+   "statement": "Q601$55a058bb-48ea-c7fb-613f-bb501d5bd3fe",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "B-V colour"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q20895403"
+    }
+   ]
+  },
+  {
+   "property": "P1458",
+   "name": "color index",
+   "unit": "1",
+   "value": "+0.33",
+   "upper": "+0.34",
+   "lower": "+0.32",
+   "rank": "normal",
+   "statement": "Q601$826b49b1-4101-698c-be0e-5bf9e8fb2a23",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "V-R colour"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q20895403"
+    }
+   ]
+  },
+  {
+   "property": "P1458",
+   "name": "color index",
+   "unit": "1",
+   "value": "+0.34",
+   "upper": "+0.35",
+   "lower": "+0.33",
+   "rank": "normal",
+   "statement": "Q601$120904ca-4b00-919e-5004-3a5264989de8",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "R-I colour"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q20895403"
+    }
+   ]
+  },
+  {
+   "property": "P1458",
+   "name": "color index",
+   "unit": "1",
+   "value": "+0.88",
+   "upper": "+0.89",
+   "lower": "+0.87",
+   "rank": "normal",
+   "statement": "Q601$a5a40afb-4a67-607e-d51f-bb1d973e9eef",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "R-J colour"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q20895403"
+    }
+   ]
+  },
+  {
+   "property": "P1458",
+   "name": "color index",
+   "unit": "1",
+   "value": "-0.6",
+   "upper": "-0.49",
+   "lower": "-0.71",
+   "rank": "normal",
+   "statement": "Q601$0c67cd2c-429c-7710-284c-bf67e6f680b5",
+   "qualifiers": [
+    [
+     "astronomical filter",
+     "J-Hs colour"
+    ]
+   ],
+   "references": [
+    {
+     "P248": "Q20895403"
+    }
+   ]
+  },
+  {
+   "property": "P2234",
+   "name": "volume as quantity",
+   "unit": "cubic kilometre",
+   "value": "+1980000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q601$e0bccb6a-49a9-94e5-61ba-caa0ef33784b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q64286951"
+    },
+    {
+     "P854": "https://www.wolframalpha.com/input/?i=ellipsoid+volume+semi-axis+lengths+1050+840+537"
+    }
+   ]
+  },
+  {
+   "property": "P11796",
+   "name": "time of periapsis",
+   "unit": "Julian day",
+   "value": "+2500350.22915",
+   "upper": "+2500350.50611",
+   "lower": "+2500349.95219",
+   "rank": "normal",
+   "statement": "Q601$5ed72d0e-438d-4e21-d7fc-366d8048a6c6",
+   "qualifiers": [
+    [
+     "epoch",
+     "May 5, 2025"
+    ]
+   ],
+   "references": []
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+1595",
+   "upper": "+1606",
+   "lower": "+1584",
+   "rank": "normal",
+   "statement": "Q601$b80caa6f-43eb-1c1c-2cdb-82582510d6dc",
+   "qualifiers": [
+    [
+     "point in time",
+     "+2017-00-00T00:00:00Z"
+    ]
+   ],
+   "references": [
+    {
+     "P854": "https://www.nature.com/articles/nature24051"
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+798",
+   "upper": "+804",
+   "lower": "+792",
+   "rank": "normal",
+   "statement": "Q601$7e2cd05c-4ed5-9d65-a8e5-9f5f965ab557",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q47182798"
+    }
+   ]
+  },
+  {
+   "property": "P6257",
+   "name": "right ascension",
+   "unit": "degree",
+   "value": "+282.6",
+   "upper": "+283.8",
+   "lower": "+281.4",
+   "rank": "normal",
+   "statement": "Q601$71219c0c-4e3f-f62c-4ca6-48ac795c2f11",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q69058258"
+    }
+   ]
+  },
+  {
+   "property": "P6258",
+   "name": "declination",
+   "unit": "degree",
+   "value": "-11.8",
+   "upper": "-10.6",
+   "lower": "-13.0",
+   "rank": "normal",
+   "statement": "Q601$b718b824-4cfa-e96a-8a86-79bba9c08c50",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": "Q69058258"
+    }
+   ]
+  }
+ ]
+}

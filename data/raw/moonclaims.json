@@ -1,0 +1,10153 @@
+{
+ "Q405": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "-12.74",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$202d7046-4064-7f9f-6f5e-37807895aa74",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+73.4767",
+   "upper": "+73.4800",
+   "lower": "+73.4734",
+   "rank": "normal",
+   "statement": "Q405$13a99111-4718-a11c-1644-a5e0bc11483b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 28315434,
+       "id": "Q28315434"
+      }
+     ]
+    },
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1737.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$e97956a1-4f71-0951-f036-48f4db1c4022",
+   "qualifiers": [
+    [
+     "P518",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2796622,
+       "id": "Q2796622"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1738.14",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$b9e73f2a-4b12-e158-6a38-4a1e9ca452f7",
+   "qualifiers": [
+    [
+     "P518",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 23538,
+       "id": "Q23538"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.136",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$8426DDCA-8940-4C49-B4F6-D6DE3983DDFB",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 1411145,
+       "id": "Q1411145"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P356": [
+      "10.1364/AO.47.004981"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+1.62",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$1169a613-4b5c-0dac-be5a-169eacf38ec1",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+390",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$e0b1953e-46a7-cbf5-1d2e-2986ddc1eea8",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10578722,
+       "id": "Q10578722"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+     ],
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+3.344",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$e24b8852-416d-b3be-2617-dc0e84952a7b",
+   "qualifiers": [
+    [
+     "P515",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 11438,
+       "id": "Q11438"
+      }
+     ]
+    ],
+    [
+     "P2076",
+     [
+      null
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+3476.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q405$46525552-4598-5333-1cd4-496dddaa0fc2",
+   "qualifiers": [
+    [
+     "P518",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 23538,
+       "id": "Q23538"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q7547": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+11.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q7547$EE92B2CE-33C2-4D6B-9F1C-30384E435E91",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.071",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q7547$954B38D1-8D66-48F2-9495-2C536D4B18BC",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+11.08",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q7547$805B9975-81F3-4BD5-BA4B-7386517620E0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q7548": [
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.465",
+   "upper": "+1.516",
+   "lower": "+1.414",
+   "rank": "normal",
+   "statement": "Q7548$14a379cc-4085-2bfb-5916-a6fcc583c1be",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 131744681,
+       "id": "Q131744681"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+12.89",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q7548$A26B2F41-465F-4D2D-852B-FEB510D1AC99",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.068",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q7548$2A352B31-9509-4B79-BAD0-762917904D22",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.003",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q7548$7776798A-CF14-4B99-82A4-5499B297AD35",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://solarsystem.nasa.gov/planets/profile.cfm?Object=Mar_Deimos&Display=Facts"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+6.27",
+   "upper": "+6.34",
+   "lower": "+6.20",
+   "rank": "normal",
+   "statement": "Q7548$1855a9e7-49c0-3c3e-5b76-bfdb1a9708e6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 131744681,
+       "id": "Q131744681"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3123": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1821.6",
+   "upper": "+1822.1",
+   "lower": "+1821.1",
+   "rank": "normal",
+   "statement": "Q3123$693a6c1f-402c-c40b-2d61-beed62c49006",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+89.296",
+   "upper": "+89.298",
+   "lower": "+89.294",
+   "rank": "normal",
+   "statement": "Q3123$499f027d-43cb-00f9-f5c2-4b35ae582823",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+90",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3123$9B7DAAAB-A554-40D6-BDA0-E793A4BA0953",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10585806,
+       "id": "Q10585806"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0019103504000235?via%3Dihub"
+     ],
+     "P356": [
+      "10.1016/J.ICARUS.2003.12.021."
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+110",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3123$48A30FE4-EE4C-4620-B044-48C4D5CD7802",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2796622,
+       "id": "Q2796622"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0019103504000235?via%3Dihub"
+     ],
+     "P356": [
+      "10.1016/J.ICARUS.2003.12.021."
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+130",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3123$25420A0E-352D-4C8B-8F7E-C39FB369812A",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10578722,
+       "id": "Q10578722"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0019103504000235?via%3Dihub"
+     ],
+     "P356": [
+      "10.1016/J.ICARUS.2003.12.021."
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3143": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.64",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3143$FEA577AE-5932-4331-8BD0-D2E28998099C",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+5.29",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3143$7DC40BE0-3538-41E5-B7EC-1A2E82AE7BF2",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+47.986",
+   "upper": "+47.987",
+   "lower": "+47.985",
+   "rank": "normal",
+   "statement": "Q3143$779756ee-4729-af5d-fa0c-a6e4337c5bfc",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+3.013",
+   "upper": "+3.018",
+   "lower": "+3.008",
+   "rank": "normal",
+   "statement": "Q3143$3E1A866D-708C-4E6A-B4DB-6ED8928D9377",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+125",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3143$02C68428-1A72-41AD-AD83-43072C0102B1",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10578722,
+       "id": "Q10578722"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://archive.org/details/encyclopediaofso0000unse_m0r6/page/432"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3169": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2631",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q3169$f90cfbb1-4674-c70d-a7fb-9b5dce5c3e9d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 746368,
+       "id": "Q746368"
+      }
+     ]
+    },
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/#refs"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.43",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3169$72CEEF77-8966-4EA6-A13D-D251B690BDC5",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+4.61",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3169$83921290-9E31-460D-B43D-6EE6F7359410",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+148.148",
+   "upper": "+148.152",
+   "lower": "+148.144",
+   "rank": "normal",
+   "statement": "Q3169$87a05d9b-4736-0396-4031-e53ebdc868df",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+70",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3169$8EA28744-B8C0-41B0-83A7-D15062F3FC55",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10585806,
+       "id": "Q10585806"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://web.archive.org/web/20061003013845/http://trs-new.jpl.nasa.gov/dspace/bitstream/2014/20675/1/98-1725.pdf"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3134": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.22",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3134$9A55F8E8-80DA-401B-8FE5-C20C63365D6C",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+5.65",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3134$F3DADD9A-2B37-4F39-8FF6-3EB6CAA539FB",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+107.566",
+   "upper": "+107.569",
+   "lower": "+107.563",
+   "rank": "normal",
+   "statement": "Q3134$f33a3ec5-42e5-9f6c-d2be-77a5eb1f0317",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+80",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3134$5793D728-E210-49FC-BCC6-2D164DFA466D",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10585806,
+       "id": "Q10585806"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "http://lasp.colorado.edu/~espoclass/homework/5830_2008_homework/Ch17.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+134",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3134$7C284EFB-FE6B-42F0-903B-9AF729C736CD",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2796622,
+       "id": "Q2796622"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "http://lasp.colorado.edu/~espoclass/homework/5830_2008_homework/Ch17.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+165",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3134$CDE01D3E-630C-42C8-94F2-27CB36C3D722",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10578722,
+       "id": "Q10578722"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "http://lasp.colorado.edu/~espoclass/homework/5830_2008_homework/Ch17.pdf"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3257": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+2.1",
+   "upper": "+2.5",
+   "lower": "+1.7000000000000002",
+   "rank": "normal",
+   "statement": "Q3257$AF78E8A8-6CC1-4EB5-AFD8-E97AE99059E8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+14.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3257$90FFC3B9-1E3A-4286-BA5F-799D5D98F47F",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.09",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3257$A8BBA7DE-36D8-4B9D-B4A5-212EEAB3151C",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+83.45",
+   "upper": "+85.850000000000009",
+   "lower": "+81.049999999999997",
+   "rank": "normal",
+   "statement": "Q3257$249E4F57-2E45-4A51-A384-ADF53975D2C6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+7.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3257$222812ac-4b48-086a-991e-293bbe19c904",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 138884032,
+       "id": "Q138884032"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.857",
+   "upper": "+0.956",
+   "lower": "+0.758",
+   "rank": "normal",
+   "statement": "Q3257$af1e5ea7-489c-5ee0-f6d0-5aa523f22c69",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 34421902,
+       "id": "Q34421902"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16765": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.047",
+   "upper": "+0.050",
+   "lower": "+0.044",
+   "rank": "normal",
+   "statement": "Q16765$8FF7D0E1-8718-47CF-ADCF-E90D1A1004B3",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54232394,
+       "id": "Q54232394"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+1.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16765$47259091-44d9-40b9-9c76-b4a55760dcbf",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+49.3",
+   "upper": "+51.299999999999997",
+   "lower": "+47.299999999999997",
+   "rank": "normal",
+   "statement": "Q16765$A1D64A54-4F52-459E-B625-313A1865A3DE",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16757": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.10",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16757$93460C37-FAAF-41B1-99F4-E4D6E2A87BF1",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+8.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16757$FBBEF125-EE81-4574-A543-2EE46E722D45",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16755": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.06",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16755$B961C3B8-F8F0-4B38-8EB4-FE4D68DB59E3",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+21.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16755$24D8E520-2D04-41F5-A4C0-8464CC9C2C93",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16841": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.057",
+   "upper": "+0.065",
+   "lower": "+0.049",
+   "rank": "normal",
+   "statement": "Q16841$dc47385b-45ba-56ed-54dc-02bab4b0f250",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.05",
+   "upper": "+0.06",
+   "lower": "+0.04",
+   "rank": "normal",
+   "statement": "Q16841$431e79c3-43e6-a18d-8863-78ae7b29659d",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 28315732,
+       "id": "Q28315732"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+14.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16841$EBA4B712-1AB5-438E-B3A7-BC9EC6406383",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+85",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16841$77B3B83C-E221-471F-8E7D-46A0F6D6603C",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+7.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16841$e1719843-4a00-2115-046f-cf6162130b26",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+139.6",
+   "upper": "+141.3",
+   "lower": "+137.9",
+   "rank": "normal",
+   "statement": "Q16841$f92047e7-4941-9acd-6453-327c0bbe5b82",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+170",
+   "upper": "+190",
+   "lower": "+150",
+   "rank": "normal",
+   "statement": "Q16841$04d85a4a-4547-f412-dba6-5a160b4c8af1",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 55880411,
+       "id": "Q55880411"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+3.33",
+   "upper": "+3.80",
+   "lower": "+2.86",
+   "rank": "normal",
+   "statement": "Q16841$bbdb3a5d-4d80-1277-8299-792e0a0f0e19",
+   "qualifiers": [],
+   "references": [
+    {},
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54249981,
+       "id": "Q54249981"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.63",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16841$fc987401-4f63-ea94-459b-0c0dbe51aa00",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+7.7819",
+   "upper": "+7.7824",
+   "lower": "+7.7814",
+   "rank": "normal",
+   "statement": "Q16841$8e8c86ab-4662-d192-7079-b9d2ddf4b31b",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54003469,
+       "id": "Q54003469"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16865": [
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+2.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16865$c7ecc4bc-4ddc-dc95-bb98-6ad69256daf3",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+16.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16865$AABEF185-13AA-4979-A277-F290AF8351BD",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+43",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16865$A271DAA1-1608-4A2C-9687-6BC6E5CE33D2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16865$AD8DBAF5-61B1-4C17-8DFA-B93695D5425E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17425": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17425$FD4D65C9-F431-47F7-882A-0616C0FB21FE",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+17",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17425$D9A2B86B-A6D0-4217-83C9-009EC624F11F",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+30",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17425$AD9A9B5D-8793-41E0-B0EF-DD655DC0EF8B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17433": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17433$8E72259C-31BA-4105-B94B-1093326EBE70",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+18.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17433$EA731705-BAD9-472F-BED1-DC979B346725",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+19",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17433$00F1F2A5-5845-413F-8D72-2A05FF87A865",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16863": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16863$A4F54F33-9B21-49BF-B4D8-68E446A0E535",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+18.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16863$DFC2A7BB-4FA7-432E-9B9B-B23201D55355",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+18",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16863$65B28FA9-F751-4F9E-BE08-EF73E43EB9FE",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17111": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+23",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17111$777CCB5F-C5FA-4FEB-A492-C977F05ED776",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17111$3D4D5C00-BC89-4DBF-BBB9-50173C7AB399",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16960": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+18.75",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16960$5C3E6C5F-8B4A-4341-B460-78B02721CABC",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+29.1",
+   "upper": "+29.7",
+   "lower": "+28.5",
+   "rank": "normal",
+   "statement": "Q16960$0e1bd035-499c-3e5b-6d6e-91246b211201",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+8.31",
+   "upper": "+8.46",
+   "lower": "+8.16",
+   "rank": "normal",
+   "statement": "Q16960$b397dc00-4421-b877-4c82-aa7840c1c5e2",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 30230067,
+       "id": "Q30230067"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 56430976,
+       "id": "Q56430976"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.038",
+   "upper": "+0.044",
+   "lower": "+0.032",
+   "rank": "normal",
+   "statement": "Q16960$a8c5c795-4a49-32fd-9ba8-96f5da9e3c83",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16837": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+20.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16837$60ACDAAB-0EEF-4256-BC7E-3078431F2C15",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+10",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16837$164CA263-E5DB-4D6B-995B-8907EA1C5807",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16837$FC4CE454-CF39-4C39-9F19-5474ED492075",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17396": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+20.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17396$C398EFDB-BE0D-451A-8155-D87ADEC16DCF",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17396$713468EC-5233-4A9E-931A-9031F9D5B4E3",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+4.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17396$2E7988FF-6E43-49D7-9C4A-A62DC69D14F2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16829": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16829$DBC9EC3A-F096-4F67-846A-65E402094495",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16829$7C14FF87-27E7-4052-A296-9084A138F4A7",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16829$D3555DB2-8F78-4B63-BD8A-B0FFFCC8EFA9",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16829$04b0fa90-4ec4-8640-1bc6-e4111fecac57",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://sites.google.com/carnegiescience.edu/sheppard/moons/jupitermoons"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+16.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16829$f17afca5-4257-ae8a-b318-d61b663d67c2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 133190205,
+       "id": "Q133190205"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17448": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17448$8E9A424B-469E-48CB-80D8-8FE2B623BBCC",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17448$957E35C1-C367-44E4-8320-CC1A24335961",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17448$B4E05F8E-4B6D-4CF8-8776-662258E50CF9",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17011": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17011$EBE2A3C2-1DB4-4857-9BB7-A0FC70CF2906",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17011$6B70C510-4AF1-40D4-8DB9-75D9CF248012",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17035": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17035$36B03D34-6F92-4DAF-8D0E-9A8DFDDF81A2",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17035$63D992B1-55EF-48A5-B5BE-CD3A340EAEF7",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.0014",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17035$C155DF05-C9B4-49EF-81AC-50199B879853",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16942": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16942$7FE900EE-5749-4F67-BA8B-84FC680F2356",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16942$9E279C5E-BF65-4DE0-88CC-AD0464CEF244",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17109": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.029",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17109$71293EAA-44E7-45E3-A91B-DFCB6F884970",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17109$E8D9CA62-16A4-4284-AEEF-76B669F0D65B",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16913": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16913$CA93788E-A4A3-4B13-BF5B-2E06A3A8A707",
+   "qualifiers": [],
+   "references": [
+    {},
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16913$9EA19DDF-3378-45AB-8045-5E80A509547E",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {},
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.00081",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16913$2747caeb-4b69-c2da-d4ff-1031a96e6f57",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+5.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16913$97D168DB-7E73-4187-ABD4-F954A7E17983",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17068": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17068$4267C037-D0EF-4B9F-A4A8-38AB3FD093C5",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17068$5C76F5BC-3349-4C1F-9EA4-ABE977C0DC47",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17432": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17432$0F0183F0-1FEB-49E4-8148-722B7E56C58E",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17432$201058D0-0F5A-4372-B6B1-3522DB17E329",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16936": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.029",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16936$23578E93-911C-406C-BE9B-98259093682F",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16936$469AD026-4F9F-4206-B362-DD89B31D3541",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17439": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17439$3CDAF93E-E225-440C-8032-3FA3DC17D633",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17439$E84DC6AB-2CB2-4327-80A4-D950F76D3523",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16956": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16956$5927690D-0837-4559-8EB8-BBFC20B9CFD6",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16956$CC9B6163-2D06-48F7-AC76-A91B90FF6FE7",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.0015",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16956$0CB0952C-8281-4B69-86F6-2EA7393836E4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16949": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16949$524BA3DF-67AE-4E29-8CDD-EEE2A19D8FB2",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16949$B8830A83-7220-4D27-A5A4-B6EBF045322B",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.0015",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16949$58754C9A-0C5B-4904-80C8-2CBC76F591AB",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16949$48AC92D4-996F-48A6-8C43-E976A442C716",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16974": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16974$393FBB83-7ADA-4598-9BBD-AB21B019B760",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.0012",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16974$49BD4021-85DB-4678-A959-E97433A9702B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17406": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17406$6ADF3C88-5DFC-47B6-B859-61CD106DD8D3",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17406$51F46D34-42FB-421D-AA14-063CF5416A16",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16886": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16886$F6BAC05E-9DF7-441C-9C5F-D40DAAF16225",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16886$92099AEB-F60F-4750-8E9E-D47598209D31",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.0012",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16886$DEF776A1-B279-4705-BD0C-E887FFECC18F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16886$F5E7EE8E-F369-44E0-8C39-E3BEB166F684",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16884": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16884$C7532DD7-C296-4F8B-B286-FA6AFF7DA35A",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16884$BDBCE799-6F1F-459E-A9FA-449295F4B6EF",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16904": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16904$627729DA-A7C2-4436-98D1-3CDC676A83A1",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16904$B1E77F89-1EBA-4B63-9B06-EE215F4351A8",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.00081",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16904$7E5E817B-326C-4856-8F77-77CD6ACB777F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17436": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17436$3A8025C6-67E8-4A99-830A-58648AA154ED",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17436$17B898FA-7490-4118-9068-FF7064526E76",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17002": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17002$CDCC4792-EFCB-4462-8EAA-4FA8816C5309",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.0",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17002$C4AAFC6F-5AAF-4E73-86EF-E73DCF8737FF",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17414": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17414$95D41E6C-6DEE-47D5-BB1A-ADE998EA8D2C",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17414$EBB0D408-EC84-4A45-9C68-9FFCC138CAB7",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.00081",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17414$D2797906-FCE5-4D96-9096-2B1D0AC8DD70",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17426": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17426$B0C6CF4A-50C6-43A3-9E07-83EDDFFF616A",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17426$3AFA3FD7-AC10-4D22-9B2F-1DBAD8CC30C9",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16946": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16946$B8C56BD5-FAE0-4095-A9A7-A6EBB352D39F",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16946$00B2245C-25B5-464C-AAF3-56487158C9C7",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17077": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17077$0FA1D5ED-E9C8-45DE-9B5B-7FA846A16C67",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17077$74B359BF-A11D-4347-B4D4-145EFFA81B23",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16885": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16885$AEDDAA1F-752A-4860-9007-69D37F9F6864",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16885$DEF118FA-9F32-4F6E-BA00-CB1759C0B8FE",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16885$ABB1F844-F817-4512-9F0F-991735B7DE70",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17429": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17429$33C0EF7F-1494-4A7D-B0B8-B8AFAFA99CB6",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17429$22271CA6-77B5-4599-912B-C0853E9BAAFF",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17091": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17091$E2F1A06B-B264-4A81-B367-FE4561063B4C",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 15977411,
+       "id": "Q15977411"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://sites.google.com/carnegiescience.edu/sheppard/moons/jupitermoons"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+3.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17091$F8345A7E-0D51-4E0B-AD27-9295F09CF20B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://www.researchsquare.com/article/rs-8869986/v1"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+16.192",
+   "upper": "+16.205",
+   "lower": "+16.179",
+   "rank": "normal",
+   "statement": "Q17091$a89f29ab-4762-ca1b-5358-d3c0dce12196",
+   "qualifiers": [],
+   "references": [
+    {},
+    {}
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+16.15",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17091$f6667235-4c90-65ee-ce6f-080694dd4071",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16898": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16898$E83982BF-6827-4750-BA25-0B2095FD4EF7",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16898$AA254FA5-9FDA-46A2-BF95-61F0B227F2E1",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.0015",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16898$0539469b-4337-455a-f818-d8a72fb09bb2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16870": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16870$88519139-4530-4A39-B416-9264CBEB1C5A",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.0",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16870$448FF637-F224-420D-A0AB-F8BB0F86C055",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16870$6438E495-D17E-4EFB-9665-187E07937C3E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17421": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17421$FC3DD817-4D8E-4E28-91CD-4065F932ECBE",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17421$D740A130-B796-41DF-851C-5CB8D0C25AC2",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q17420": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17420$4C1EBD73-CF9C-44E4-9CFD-EB20FD0559BC",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17420$6E62A1F5-5C68-404D-B6CE-D2DCA549C6A1",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.00081",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17420$548493F1-A7B5-4225-BD41-699DEA1434DC",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17446": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17446$B4603CFA-8B3E-477B-83C3-8A4AE17AA9A1",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17446$1DCF45A3-F501-445C-A376-5DB3D868480D",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16968": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16968$6AA01420-3963-4D21-9B5E-9F4E4B2337B1",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16968$3971EEEC-DFD8-4E28-968A-F43C40CB9EB6",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.00081",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16968$5CB4D6E9-301A-42FB-ABD7-3E3EC164D51A",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q190536": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q190536$66B24B9D-9D81-4FD3-88CC-A3042E92EA11",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q190536$8674DEFA-6885-4BA3-BDC8-3E506FAB8A5A",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q214002": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q214002$FAA552C5-1A1E-4579-BF3E-4EC4DC5B35AB",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+22.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q214002$C869CAA8-05CE-481A-A6F3-D39723EDAC43",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q216770": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q216770$1067DCB1-07BF-430A-A3B5-6A5C48F23D4F",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q216770$1A287087-F230-4D4F-A95E-F065615F66D5",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q216770$A512DDEB-EA92-41F0-BBE9-E371041586D1",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q204283": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q204283$7D36E5CD-1C27-49A9-921D-777108BA9759",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q204283$9ED2641D-14A9-492B-8137-5F63DE203782",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q55594346": [
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q55594346$28a6da96-4326-dc91-7b81-48388325da97",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://www.vox.com/science-and-health/2018/7/17/17576408/jupiter-new-moons-valetudo-astronomy-iau"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+24.0",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q55594346$5323891D-9597-43D2-A9B3-67E65FE8D6BB",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+16.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q55594346$9255B4AE-78FF-49F7-97A6-1C28B383EC53",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q55594494": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q55594494$093FB1D1-31FA-4241-A1DB-E170793B7765",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q55594492": [
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q55594492$7fd8bc31-4b32-3ed9-c168-376361f23183",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q15034": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+12.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15034$C6782207-D0AB-4714-84D7-52230F9EDB66",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+37.496",
+   "upper": "+37.506",
+   "lower": "+37.486",
+   "rank": "normal",
+   "statement": "Q15034$4561df44-4685-5d9d-3310-86cf179960b0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+415.6",
+   "upper": "+416.6393",
+   "lower": "+414.5607",
+   "rank": "normal",
+   "statement": "Q15034$0432982d-4d4d-601d-12a8-fbd410a1321f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "http://www.ciclops.org/media/sp/2011/6794_16344_0.pdf"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.149",
+   "upper": "+1.156",
+   "lower": "+1.142",
+   "rank": "normal",
+   "statement": "Q15034$93e2dbff-4307-c742-2f75-91d1c7260995",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "http://www.ciclops.org/media/sp/2011/6794_16344_0.pdf"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.962",
+   "upper": "+0.966",
+   "lower": "+0.958",
+   "rank": "normal",
+   "statement": "Q15034$51afb55d-4450-89c2-9e8a-68e4825afadb",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 30442892,
+       "id": "Q30442892"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.51",
+   "upper": "+0.53",
+   "lower": "+0.49",
+   "rank": "normal",
+   "statement": "Q15034$20caaf96-4031-6e4c-2e4b-e62ba06b95d4",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2731139,
+       "id": "Q2731139"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 113693064,
+       "id": "Q113693064"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+198.2",
+   "upper": "+198.6",
+   "lower": "+197.8",
+   "rank": "normal",
+   "statement": "Q15034$9e4f6cde-415a-4b12-1549-82029d4edfed",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54214726,
+       "id": "Q54214726"
+      }
+     ]
+    },
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 126389785,
+       "id": "Q126389785"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3303": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+11.8",
+   "upper": null,
+   "lower": null,
+   "rank": "preferred",
+   "statement": "Q3303$5fcdf425-4194-d1c5-4d6d-99e8f1cb2d47",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 98917673,
+       "id": "Q98917673"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+108043390000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3303$d31c3419-4789-8da6-84fd-d190f0ec534c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    },
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+1.375",
+   "upper": "+1.383",
+   "lower": "+1.367",
+   "rank": "normal",
+   "statement": "Q3303$226C4A6E-D214-43AB-8114-B7E6374D7137",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 30442892,
+       "id": "Q30442892"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.76",
+   "upper": "+0.79",
+   "lower": "+0.73",
+   "rank": "normal",
+   "statement": "Q3303$3d486812-4681-caea-c73a-d2d9de410524",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2731139,
+       "id": "Q2731139"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q15047": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+10.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15047$85561135-9769-4C04-B69C-01114D0F008E",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+617.39",
+   "upper": "+617.46",
+   "lower": "+617.32",
+   "rank": "normal",
+   "statement": "Q15047$26348881-472d-38f1-97d9-de4867cc2eb0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+531.1",
+   "upper": "+531.7",
+   "lower": "+530.5",
+   "rank": "normal",
+   "statement": "Q15047$8EF53512-FB0A-49A3-A0F7-ACFC807819C7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.20",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15047$B83690D7-CBCC-486A-B7ED-D29E047A2F5D",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15040": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+10.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15040$8B7FEC67-1DE1-459B-ADE2-9D94032AD67A",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.55",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15040$7B6ADCA0-0363-49B4-BDA2-FC98386D958E",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+1.09546",
+   "upper": "+1.09551",
+   "lower": "+1.09541",
+   "rank": "normal",
+   "statement": "Q15040$014a5089-4860-a4f5-6bc9-67c66c848ebe",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+561.70",
+   "upper": "+562.15000000000009",
+   "lower": "+561.25",
+   "rank": "normal",
+   "statement": "Q15040$DB3B9EE3-E04D-44B9-B0C0-08E09F509970",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.4781",
+   "upper": "+1.4813",
+   "lower": "+1.4749",
+   "rank": "normal",
+   "statement": "Q15040$c507ae4e-483b-4e21-65df-2df25cf561f5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://doi.org/10.3847%2F1538-3881%2Fac90c9"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15050": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+10",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15050$99BEBD76-9724-4497-AD49-9E849E9891EE",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.65",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15050$EFD648CC-8689-4917-97E0-A8A67B665ACB",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+2.3065",
+   "upper": "+2.3066",
+   "lower": "+2.3064",
+   "rank": "normal",
+   "statement": "Q15050$8c9a3b7d-4675-fa89-3d22-b0d8ac955357",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+1527",
+   "upper": "+1528.2",
+   "lower": "+1525.8",
+   "rank": "normal",
+   "statement": "Q15050$ff9f75d8-45d7-b1ac-7cfb-1ce58824fc22",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://web.archive.org/web/20110927185355/http://www.ciclops.org/media/sp/2011/6794_16344_0.pdf"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.237",
+   "upper": "+1.240",
+   "lower": "+1.234",
+   "rank": "normal",
+   "statement": "Q15050$0ddcdadf-4d3a-14b9-63e9-70c87e909d9f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://web.archive.org/web/20110927185355/http://www.ciclops.org/media/sp/2011/6794_16344_0.pdf"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+764.30",
+   "upper": "+765.39999999999998",
+   "lower": "+763.19999999999993",
+   "rank": "normal",
+   "statement": "Q15050$AA00F2DF-2FF1-4B91-AEA9-4150206470D8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.26",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15050$ddfabcb4-4580-a632-9026-5956b52fdc76",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q2565": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+134.518",
+   "upper": "+134.521",
+   "lower": "+134.515",
+   "rank": "normal",
+   "statement": "Q2565$46f876bf-4cb0-b89a-0e7e-2ccdb0f8883c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P356": [
+      "10.1086/508812"
+     ]
+    },
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.8798",
+   "upper": "+1.8842",
+   "lower": "+1.8754",
+   "rank": "normal",
+   "statement": "Q2565$2729b8ad-4d77-492e-43d0-3925c6e5b064",
+   "qualifiers": [],
+   "references": [
+    {
+     "P356": [
+      "10.1086/508812"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.22",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2565$4B8F878E-BAEA-46CB-BA1D-78F7BE3D8522",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+1.354",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2565$f826be27-4085-f819-3f6b-22f520cab424",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://www.universeguide.com/planetmoon/184/titan#google_vignette"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+93.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q2565$bf68fdfc-4639-8135-b9fe-821d0690848c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://www.lpl.arizona.edu/~showman/publications/mitri-etal-2007-lakes.pdf"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15037": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.33",
+   "upper": "+0.38",
+   "lower": "+0.28",
+   "rank": "normal",
+   "statement": "Q15037$970d11eb-428f-4b72-a4a7-5ea1ba94b160",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2731139,
+       "id": "Q2731139"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54999714,
+       "id": "Q54999714"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+14.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15037$A95A1800-BDC2-4137-9F37-C78325063659",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+135.00",
+   "upper": "+139",
+   "lower": "+131",
+   "rank": "normal",
+   "statement": "Q15037$BBBE1C9C-6120-46FC-9E0A-26A53A556D0C",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17958": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+1.8055",
+   "upper": "+1.8057",
+   "lower": "+1.8053",
+   "rank": "normal",
+   "statement": "Q17958$360CCE71-3374-46DE-8EF1-AC256358C261",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.088",
+   "upper": "+1.1013",
+   "lower": "+1.0747",
+   "rank": "normal",
+   "statement": "Q17958$3467ba13-4c02-3a9c-afda-b173196e08af",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17958$D08B72A0-01AC-4FF0-859E-E61ED7393F69",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+734.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17958$3930736e-4b6b-761f-eeea-4423dfaec5cb",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54214726,
+       "id": "Q54214726"
+      }
+     ]
+    },
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 126389785,
+       "id": "Q126389785"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17975": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+8.289",
+   "upper": "+8.298",
+   "lower": "+8.280",
+   "rank": "normal",
+   "statement": "Q17975$ae52d733-429d-e34a-dece-0f2f34b1a6de",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    },
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.081",
+   "upper": "+0.083",
+   "lower": "+0.079",
+   "rank": "normal",
+   "statement": "Q17975$AF667F3A-C796-49F0-8EDE-960A9F253BB6",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+106.5",
+   "upper": "+107.2",
+   "lower": "+105.8",
+   "rank": "normal",
+   "statement": "Q17975$d239e9fa-44a3-5800-a026-5c116ca6125a",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 29545070,
+       "id": "Q29545070"
+      },
+      {
+       "entity-type": "item",
+       "numeric-id": 126389785,
+       "id": "Q126389785"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+6.59",
+   "upper": "+6.61",
+   "lower": "+6.57",
+   "rank": "normal",
+   "statement": "Q17975$23f64f47-4702-90f6-29d3-5a0976520cc9",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.6428",
+   "upper": "+1.6754",
+   "lower": "+1.6102",
+   "rank": "normal",
+   "statement": "Q17975$ebaaf020-4b89-e296-2fd0-934adf937926",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 126389785,
+       "id": "Q126389785"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17875": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+18",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17875$B97CCF4C-B509-4831-8F9D-FDD3657BCC3F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17857": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+18.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17857$50FE2808-C65C-4063-88B3-FF220307DF65",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17857$e6361032-4866-dea6-0f1b-7592a922d5e2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://redirecter.toolforge.org/?url=https%3A%2F%2Fssd.jpl.nasa.gov%2F%3Fsat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17869": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+1.34",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17869$9CCA53FA-3237-4113-84B5-80111CE1EE8B",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://solarsystem.nasa.gov/moons/saturn-moons/calypso/in-depth/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17782": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1.6",
+   "upper": "+2.2000000000000002",
+   "lower": "+1",
+   "rank": "normal",
+   "statement": "Q17782$52555BFB-8217-46A0-898E-F95214FE0FE0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17882": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17882$AD620EA9-70D5-427E-A7E6-C14C0203B139",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+3.06",
+   "upper": "+3.46",
+   "lower": "+2.66",
+   "rank": "normal",
+   "statement": "Q17882$55a78b5f-4cb8-7ab6-a3ca-e9459bdde905",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 127744779,
+       "id": "Q127744779"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17754": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.71",
+   "upper": "+0.73",
+   "lower": "+0.69",
+   "rank": "normal",
+   "statement": "Q17754$A6933D78-F7AB-4CB6-AA83-B78D490F65FE",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 30442892,
+       "id": "Q30442892"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+1.9",
+   "upper": "+2.0",
+   "lower": "+1.8",
+   "rank": "normal",
+   "statement": "Q17754$1c7f967c-4382-70df-7760-e38faa16d0be",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+178.0",
+   "upper": "+179.0",
+   "lower": "+177.0",
+   "rank": "normal",
+   "statement": "Q17754$AE488C79-BD60-4D1D-AC89-F1595F069701",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.6413",
+   "upper": "+0.6415",
+   "lower": "+0.6411",
+   "rank": "normal",
+   "statement": "Q17754$D3159C0B-9908-4D69-BE27-F7A84C3C9422",
+   "qualifiers": [
+    [
+     "P2076",
+     [
+      {
+       "amount": "+76",
+       "unit": "http://www.wikidata.org/entity/Q11579"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+89.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17754$1BC698FA-80A5-42FE-A3A3-9DE01CE4906D",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17751": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.73",
+   "upper": "+0.76",
+   "lower": "+0.70",
+   "rank": "normal",
+   "statement": "Q17751$8BEFDC84-E3BA-4FE2-95B2-6DA7941E5400",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 30442892,
+       "id": "Q30442892"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.6233",
+   "upper": "+0.6248",
+   "lower": "+0.6218",
+   "rank": "normal",
+   "statement": "Q17751$66bd7b9b-427f-cc6b-15cd-4e1eca4794e6",
+   "qualifiers": [
+    [
+     "P2076",
+     [
+      {
+       "amount": "+90",
+       "unit": "http://www.wikidata.org/entity/Q11579",
+       "upperBound": "+93",
+       "lowerBound": "+87"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 92687153,
+       "id": "Q92687153"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+58.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17751$3D368320-85FB-46CE-BECB-1A264B29717A",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17707": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17707$8138BC16-1146-42E5-A3BE-398D8E24F884",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+15.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17707$6F353669-F6D8-4699-9C1C-1664B692F882",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17739": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17739$458AAD38-8AE0-4FFA-9765-B8E3B36C9161",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+43.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17739$648D7B61-EDC1-4148-A38C-CB7BBA8114D5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17746": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17746$559096E1-148A-4F51-BBC3-A25D9A5A8E9B",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+40.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17746$03364C20-041B-4502-846F-1D2FC8FA8A4A",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17705": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17705$52C15CCA-E230-414F-B9D3-7B14D9EFB2F9",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+19.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17705$F0953301-FFCC-4EE8-A506-283094EC3F1F",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+14",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17705$E2F68727-5663-4C30-BE7B-9358D0CEEB7F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17850": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17850$4D653352-1D08-4258-95C1-C40F74245660",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17706": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17706$BAF43103-1C82-43C8-B7A6-9D53EEB986C6",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+24",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17706$98C22AD6-1E34-4E59-AD77-39D702866F30",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3.8",
+   "upper": "+4.5999999999999996",
+   "lower": "+3",
+   "rank": "normal",
+   "statement": "Q17706$9775EADA-475C-44C9-8F78-557E44FBF148",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17788": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+0.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17788$96B47812-EE30-439E-A26C-A5DC5DD424AE",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+26.0",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17788$434cfb65-4b98-22af-85dd-c63c7f60cacc",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q18238": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.06",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18238$CDEDC293-5688-4CB4-A871-BE3C506D15CD",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18238$8919CDDA-2CE1-4E61-95CE-AFDB7FD561DE",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q18214": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18214$89A27795-65AD-4CFA-9A33-F8A709B0979F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://science.nasa.gov/saturn/moons/suttungr/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17965": [
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+12.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17965$5312b851-4f4d-5b9d-0fc9-f6a8eec43d50",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 136151637,
+       "id": "Q136151637"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q17995": [
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+28.6",
+   "upper": "+34.0",
+   "lower": "+23.2",
+   "rank": "normal",
+   "statement": "Q17995$DE88239F-F917-49FB-920A-D808F72C9F9B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.062",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17995$3314F544-ADB9-4AA1-80C3-19516FA69DD1",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+13.33",
+   "upper": "+13.36",
+   "lower": "+13.30",
+   "rank": "normal",
+   "statement": "Q17995$993a6c06-4dad-ccc1-ef2a-9b6524779b85",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 62029011,
+       "id": "Q62029011"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+20.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q17995$722b8aef-48ee-a411-1651-b9bfaa3b8661",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 62029011,
+       "id": "Q62029011"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+11.35",
+   "upper": "+11.40",
+   "lower": "+11.30",
+   "rank": "normal",
+   "statement": "Q17995$d5e4fcb3-49eb-c8aa-6c25-7ae987122c75",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18004": [
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+13.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18004$974a2fa5-48ac-12c7-406e-e7aba3dadfdb",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 62029011,
+       "id": "Q62029011"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18024": [
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+39.3",
+   "upper": "+45.2",
+   "lower": "+33.4",
+   "rank": "normal",
+   "statement": "Q18024$88BD724B-3DB3-4F04-8BFC-BB30388B495B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.050",
+   "upper": "+0.067",
+   "lower": "+0.033",
+   "rank": "normal",
+   "statement": "Q18024$A6591A09-1B66-4B79-A3B1-E743FE87D2E4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+19.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18024$91EAE37E-D8C0-481D-B950-69A8EB2A389D",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://sites.google.com/carnegiescience.edu/sheppard/moons/saturnmoons"
+     ]
+    },
+    {
+     "P854": [
+      "https://tilmanndenk.de/outersaturnianmoons/siarnaq/"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+10.9",
+   "upper": "+10.95",
+   "lower": "+10.85",
+   "rank": "normal",
+   "statement": "Q18024$3bd6a06d-41be-8c40-3e49-47b22e36d04e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 59725901,
+       "id": "Q59725901"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18229": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+25.0",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18229$02DE55A9-27C1-4E71-B599-2C4CE7C1025D",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18229$A2E17BEB-2519-4BD3-A0E7-1A92E4F4251A",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18229$D6013171-8B42-41D3-B386-9EC9AC743486",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70012792": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70012792$37A4BFC9-567F-479A-8F05-7BDE33821720",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70072703": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70072703$2DDEA527-0F5B-48C1-AC80-9C59A8F32C0E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70072804": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70072804$E2B27FCD-DBF1-4641-936C-7F1CAF00DF8E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70072808": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70072808$CF195D5B-3531-4E3E-9ECC-DB11F223B81D",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70072812": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70072812$B4B2E307-F1C1-485F-A9E0-919B1E678B72",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70072817": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70072817$40D60D88-0399-40A9-BFF8-7EA5FA3A7F76",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70141886": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70141886$05E37926-74A9-4DF8-952B-44D102529ACE",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70141904": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70141904$F891B065-94C3-46AD-8419-040DDF0F421F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q70141937": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.038",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70141937$25e4f387-4bb1-7828-b7a4-e84172e9adbf",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q70142016": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.04",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q70142016$f622e29c-46e3-a66a-0b5b-3063c63fdb56",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q3343": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+1.353",
+   "upper": "+1.4731021",
+   "lower": "+1.2328979",
+   "rank": "normal",
+   "statement": "Q3343$42a9158a-49c4-a26c-71c1-a63113f54203",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://dx.doi.org/10.1086%2F116211"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+14.4",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3343$ec838900-40dc-8310-b320-42e3376cabd1",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+578.9",
+   "upper": "+579.5",
+   "lower": "+578.29999999999995",
+   "rank": "normal",
+   "statement": "Q3343$FA8119A4-10AF-4A88-8D72-D44BD852C137",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.39",
+   "upper": "+0.42999999999999999",
+   "lower": "+0.35000000000000003",
+   "rank": "normal",
+   "statement": "Q3343$5F767EDE-7FCD-4E61-89F2-05649A0E0230",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.592",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3343$49888e98-4a16-bd0b-aafa-e04f5689d88c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://web.archive.org/web/20141129011658/http://solarsystem.nasa.gov/planets/profile.cfm?Object=Ura_Ariel&Display=Facts"
+     ],
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3338": [
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.39",
+   "upper": "+1.55",
+   "lower": "+1.23",
+   "rank": "normal",
+   "statement": "Q3338$2ea1149f-4cd8-a251-274e-4af3f66f03da",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+1.1717",
+   "upper": "+1.3066",
+   "lower": "+1.0368",
+   "rank": "normal",
+   "statement": "Q3338$aee4ba39-4540-b2a1-f867-887801082961",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ui.adsabs.harvard.edu/abs/1992AJ....103.2068J"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.26",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3338$435EE1B4-8CBF-4D87-80A5-1A93A38EFDB3",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+584.7",
+   "upper": "+587.5",
+   "lower": "+581.90000000000009",
+   "rank": "normal",
+   "statement": "Q3338$44EFFE03-52B8-4ADF-8CBC-4BAF9E1F7B57",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+1169.4",
+   "upper": "+1175.0",
+   "lower": "+1163.8",
+   "rank": "normal",
+   "statement": "Q3338$6b316a1d-4e6b-d724-1d95-518478f75600",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 55868981,
+       "id": "Q55868981"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3322": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+3527000000000000000000",
+   "upper": "+3620000000000000000000",
+   "lower": "+3440000000000000000000",
+   "rank": "normal",
+   "statement": "Q3322$ec523b68-4473-3f05-9958-e747dce67018",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://dx.doi.org/10.1086%2F116211"
+     ]
+    },
+    {},
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 69068405,
+       "id": "Q69068405"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.711",
+   "upper": "+1.716",
+   "lower": "+1.706",
+   "rank": "normal",
+   "statement": "Q3322$9568fc82-46fe-6658-46a7-cf1d4cead0e5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "http://www.lesia.obspm.fr/perso/thomas-widemann/eprint/Widemann_etal2009.pdf"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+13.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3322$601B7DBE-14CA-4D0A-B1C8-F6E00F2882D3",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.28",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3322$A0A0C003-BA05-4E2E-B63D-851EB6DA6759",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q3332": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+14.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3332$69F97DC7-27D3-4A50-9FDC-D278E2FB0B89",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+3.013",
+   "upper": "+3.088",
+   "lower": "+2.938",
+   "rank": "normal",
+   "statement": "Q3332$510986fb-4495-efad-5dd0-5e2ced72e44c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://dx.doi.org/10.1086%2F116211"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.63",
+   "upper": "+1.68",
+   "lower": "+1.58",
+   "rank": "normal",
+   "statement": "Q3332$e86c0573-4d7d-0838-a3e6-a240d9a4cb9a",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://dx.doi.org/10.1086%2F116211"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.24",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3332$F96B6D94-3406-483C-B15B-146DCD15D1FB",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q3352": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.32",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3352$30D55D3C-1B72-4D1F-920A-539BA0763BA5",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+15.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3352$DB22EF30-58FE-4CBF-8B6C-7725E7C23FA8",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+66",
+   "upper": "+72",
+   "lower": "+60",
+   "rank": "normal",
+   "statement": "Q3352$EB367731-CB09-4CFB-BB68-C51E0ADD51DB",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+60",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3352$EC4823C1-9413-47FD-AF8A-20D781E8707E",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2796622,
+       "id": "Q2796622"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://ui.adsabs.harvard.edu/abs/1986Sci...233...70H/abstract"
+     ],
+     "P356": [
+      "10.1126/SCIENCE.233.4759.70"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+84",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3352$ACCADC73-66DA-4748-A945-4B32ECCC5DC1",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 10578722,
+       "id": "Q10578722"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://ui.adsabs.harvard.edu/abs/1986Sci...233...70H/abstract"
+     ],
+     "P356": [
+      "10.1126/SCIENCE.233.4759.70"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+235.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3352$443F05C7-E653-413D-90B9-D6DD34D78040",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/sats/phys_par/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15613": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+50000000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15613$ea256606-4905-630f-3000-27b6c79e362a",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.33",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15613$a78cff82-4eb2-e117-f8f1-980edecdbe67",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 18122778,
+       "id": "Q18122778"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.07",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15613$33BEF4A6-E5F1-4125-89B7-2FB713C36472",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+26",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15613$EE8CF1F5-4E07-4B7A-B889-C82A718186E4",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://science.nasa.gov/mission/voyager/fact-sheet/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15616": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+51000000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15616$9d6c099a-4a96-c1ca-f906-b964c577e4c6",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.33",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15616$45d4807c-4777-dea2-e90a-080c7482acd2",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.07",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15616$E2F928DD-0B44-41F0-B1F7-62AFF82F543A",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+30",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15616$0B3A5D00-6AB1-41AC-80DD-F198FDCFAC92",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://science.nasa.gov/mission/voyager/fact-sheet/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15629": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+92000000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15629$e6f3ed14-4bdc-2032-7fdf-7aad7044fbfa",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.33",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15629$11e846fb-400a-85ad-c0f8-e06d1e409f6e",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+42",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15629$3EACAAD5-7895-466B-AAD5-068A1301F075",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://science.nasa.gov/mission/voyager/fact-sheet/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15633": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+340000000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15633$2a48e839-486d-82ba-fdf4-c008ee12ac2f",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {},
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.0013",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15633$F1322E0F-2500-423F-BE72-629A32FB271C",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+54",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15633$6C5E9D98-0760-45DB-B908-733288A6A68F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://science.nasa.gov/mission/voyager/fact-sheet/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15637": [
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.33",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15637$7cab5a19-46b4-d50f-1a3c-409fb1493fd9",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+35",
+   "upper": "+39",
+   "lower": "+31",
+   "rank": "normal",
+   "statement": "Q15637$5CE45517-7041-464A-B13D-DF209092C06B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.084",
+   "upper": "+0.10300000000000001",
+   "lower": "+0.065000000000000002",
+   "rank": "normal",
+   "statement": "Q15637$9D619EDB-77EE-4498-8F61-19A0118343D9",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15643": [
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.33",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15643$50cf5d1c-4373-447e-31c9-3ec87398d68f",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+53",
+   "upper": "+57",
+   "lower": "+49",
+   "rank": "normal",
+   "statement": "Q15643$B70EECA4-F8B3-435E-BB17-4604F5DE9C4D",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.08",
+   "upper": "+0.09",
+   "lower": "+0.07",
+   "rank": "normal",
+   "statement": "Q15643$67772BE9-A4B4-4767-BFBE-E4DCC3F0E509",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 21558677,
+       "id": "Q21558677"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15644": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+1700000000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15644$5a987e23-4b7d-a3d4-7c49-d268279e352b",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {},
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15644$51a2094e-4785-28f3-067b-359be041decd",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      },
+      {
+       "entity-type": "item",
+       "numeric-id": 54835811,
+       "id": "Q54835811"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.08",
+   "upper": "+0.09",
+   "lower": "+0.07",
+   "rank": "normal",
+   "statement": "Q15644$c23ac495-4be2-7a4f-b28d-cbb5576558d9",
+   "qualifiers": [],
+   "references": [
+    {},
+    {
+     "P854": [
+      "http://adsabs.harvard.edu/abs/2001Icar..151...51K"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+70",
+   "upper": "+74",
+   "lower": "+66",
+   "rank": "normal",
+   "statement": "Q15644$27CFC7DA-FBBA-4253-86B4-63CC94E3C428",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15646": [
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.33",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15646$131e96c9-4e48-dbe9-c48e-82f57e544bbb",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.08",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15646$456AFEFE-CEE1-4A0B-8AA0-DE311494F74E",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+36",
+   "upper": "+42",
+   "lower": "+30",
+   "rank": "normal",
+   "statement": "Q15646$3EFEA43D-00FF-45C5-84D7-678D2EE13EDC",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15658": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+45",
+   "upper": "+53",
+   "lower": "+37",
+   "rank": "normal",
+   "statement": "Q15658$23D16B5F-0AAC-4ACD-9533-3F4ED5FFD09B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "1",
+   "value": "+0.067",
+   "upper": "+0.090999999999999998",
+   "lower": "+0.043000000000000003",
+   "rank": "normal",
+   "statement": "Q15658$4AFDA830-5753-482A-9FA2-D64FD086BF7E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.067",
+   "upper": "+0.090999999999999998",
+   "lower": "+0.043000000000000003",
+   "rank": "normal",
+   "statement": "Q15658$B7A06555-934A-4258-B912-12C758D55C98",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15662": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+20.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15662$7DEE2EF1-3ABA-49DE-A399-6F107ED0D22B",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+2.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15662$FFB3E1BA-52D9-4021-AAFA-0255996EF5CA",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+81",
+   "upper": "+83",
+   "lower": "+79",
+   "rank": "normal",
+   "statement": "Q15662$E036E756-234D-45F0-B7AE-A640EF0144EB",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15660": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+13",
+   "upper": "+14",
+   "lower": "+12",
+   "rank": "normal",
+   "statement": "Q15660$FB2BC932-F42E-4FCB-8139-AD953EE7E722",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.070",
+   "upper": "+0.076000000000000012",
+   "lower": "+0.064000000000000001",
+   "rank": "normal",
+   "statement": "Q15660$FB555341-DEBB-4468-82F6-7675EE35A4DA",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15667": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+26",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15667$957CA609-A487-475C-BF03-BA382FBEAA1B",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+12",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15667$1531B2B5-B0B7-436D-9130-9AEFAB0A360E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.103",
+   "upper": "+0.109",
+   "lower": "+0.096999999999999989",
+   "rank": "normal",
+   "statement": "Q15667$4A85FE44-7848-4B5A-8184-F0712FEB7995",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q15655": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+18",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15655$C9C6B865-7704-445F-8730-B6244F3DB2A8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.070",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q15655$D6D75558-5CE9-41FC-AE4B-6CD49318B4BC",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18481": [
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18481$43be2742-4991-e78e-a247-beedf75225ea",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {},
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+36",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18481$B4E7ED0B-AD9A-40F5-9B42-172733C76B60",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18481$A1CD5833-24F0-40FC-A8C7-B28F9A1FAF58",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18495": [
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+2.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18495$FE15B6B7-69E3-4002-B574-71185F6A38E3",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+157",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18495$782CEBC5-7904-45A0-9059-77EDAC883AC2",
+   "qualifiers": [
+    [
+     "P5448",
+     [
+      {
+       "amount": "+23",
+       "unit": "1"
+      }
+     ]
+    ],
+    [
+     "P5447",
+     [
+      {
+       "amount": "-15",
+       "unit": "1"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 68452044,
+       "id": "Q68452044"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+165",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18495$7d2348ce-41ff-9b80-2603-97849a07666e",
+   "qualifiers": [
+    [
+     "P5448",
+     [
+      {
+       "amount": "+36",
+       "unit": "1"
+      }
+     ]
+    ],
+    [
+     "P5447",
+     [
+      {
+       "amount": "-42",
+       "unit": "1"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 55868073,
+       "id": "Q55868073"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.065",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18495$FF0EC2BB-BD8F-4475-98C5-972D98D27F1D",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 68452044,
+       "id": "Q68452044"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.049",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18495$3639a49f-4914-9703-2e05-f3fa8ef6b507",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 55868073,
+       "id": "Q55868073"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+7.5",
+   "upper": "+7.54",
+   "lower": "+7.46",
+   "rank": "normal",
+   "statement": "Q18495$02a82208-4658-4235-be3c-d04cd0b114d2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 68452044,
+       "id": "Q68452044"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+7.83",
+   "upper": "+7.89",
+   "lower": "+7.77",
+   "rank": "normal",
+   "statement": "Q18495$47c50916-4bf8-1df0-4434-f3eb3d239456",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 55868073,
+       "id": "Q55868073"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+6.9162",
+   "upper": "+6.9175",
+   "lower": "+6.9149",
+   "rank": "normal",
+   "statement": "Q18495$b1084a70-4b0e-1e60-e27a-e800d0ff26a7",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 1242936,
+       "id": "Q1242936"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 68452044,
+       "id": "Q68452044"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18497": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+25",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18497$80C47835-8029-4C8B-82E6-061444405BBD",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    },
+    {
+     "P854": [
+      "https://science.nasa.gov/uranus/moons/prospero/"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18497$E79BCC3E-CDD8-4A0B-B5B4-76ACBC27A936",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18500": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+24",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18500$C9587F80-2457-4B61-8E8C-B9FBE8B418C9",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18500$F11373FB-BDFE-4912-AEBF-2F47D143981E",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18488": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+16",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18488$393ABCFF-C657-4E49-A6EE-F84123012873",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18488$4A5DA7E8-6793-4981-8351-A8B64DE1531F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18494": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18494$66E96A4B-8891-4D04-BC8B-CB273CF712C7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18494$FEE7D6E9-AEBA-4B8F-925A-C6C7797FF7A8",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18465": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+11",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18465$0F55313E-D298-4610-86EF-4F1BB5AE0283",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18465$99C40020-ECF1-4CBC-B676-4F664E260240",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18496": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+10",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18496$D8F7F279-091E-48D4-A8C6-4087322F6DE6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18496$A431BB00-0D42-4EBD-A1C4-B1096CB549DE",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q18501": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+10",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18501$8773B0EF-9069-4E04-837A-57EBC484DE03",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.040",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q18501$6F837485-BB32-456F-A877-25454E8F79E6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q3359": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+1353.4",
+   "upper": "+1354.3",
+   "lower": "+1352.5",
+   "rank": "normal",
+   "statement": "Q3359$a52a8a79-4d88-1dc4-bd1a-9ee5aecd6a8f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+38",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3359$f92598ae-4d1b-612b-a561-cc33e2744e7d",
+   "qualifiers": [
+    [
+     "P518",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 30318034,
+       "id": "Q30318034"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "yottagram",
+   "value": "+21.39",
+   "upper": "+21.42",
+   "lower": "+21.36",
+   "rank": "normal",
+   "statement": "Q3359$DA9658B0-8803-41E7-82F1-464658D4D1AB",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+2.061",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3359$b434d8d5-4e5b-c8c2-0ffb-d0573d36bd0c",
+   "qualifiers": [
+    [
+     "P2076",
+     [
+      {
+       "amount": "-235.2",
+       "unit": "http://www.wikidata.org/entity/Q25267"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.76",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3359$818c1cc4-4dff-89ac-c312-b0fd584ed0e2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "-1.2",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q3359$169e877b-4fb3-c02b-392c-87bd2692115b",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q16062": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.07",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16062$37B85CDB-2D8F-4DB6-B26B-5491AA134AE1",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16062$873C4076-660B-4C36-86E9-55C26A619333",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+33",
+   "upper": "+36",
+   "lower": "+30",
+   "rank": "normal",
+   "statement": "Q16062$7451EC5D-EED8-401A-A5FC-789084149D2B",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q19447": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.09",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19447$82D07589-9640-4C79-8EDB-02B177DE75A5",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19447$B702DF3D-D5DF-4CC2-8AFC-74DC04BCEAA2",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+41",
+   "upper": "+44",
+   "lower": "+38",
+   "rank": "normal",
+   "statement": "Q19447$D5B787B5-7506-429B-A05D-031C98EA21A6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.23",
+   "upper": "+1.66",
+   "lower": "+0.80",
+   "rank": "normal",
+   "statement": "Q19447$9d4bc8ae-4aa7-3b42-0d44-2b320540c916",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 127026091,
+       "id": "Q127026091"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q19454": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.090",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19454$DFE05EF7-A737-4B74-9D01-32C75567144F",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+1.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19454$93AD9468-CE3C-4452-ADAD-8B0A6D9AB416",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+2.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19454$99C918DD-27BF-492B-808C-13D8FA49A095",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+75",
+   "upper": "+78",
+   "lower": "+72",
+   "rank": "normal",
+   "statement": "Q19454$93C0BC52-1017-4BCC-99A1-E22FBAD4258F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    },
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+7.29",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19454$3a2001b6-4ad9-9e7d-7ad6-7d2743ab3dc2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q19464": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.079",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19464$8CC11CC0-67E5-4492-9417-F7BA92E60B37",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.85",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19464$91710BB8-98CF-4C13-B005-2DF1B5D6D2E7",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+2.12",
+   "upper": "+2.20",
+   "lower": "+2.04",
+   "rank": "normal",
+   "statement": "Q19464$7BB205C4-C727-4542-8526-20987749672F",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 34006309,
+       "id": "Q34006309"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+88",
+   "upper": "+92",
+   "lower": "+84",
+   "rank": "normal",
+   "statement": "Q19464$5266B384-E61F-4840-8818-2B8892A33F7D",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    },
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+7.14",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19464$c5187bf9-4bf9-01c9-bf09-20004a3926bb",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.74",
+   "upper": "+0.85",
+   "lower": "+0.63",
+   "rank": "normal",
+   "statement": "Q19464$0c587e17-4696-5290-c3f1-1ce5101d8e3e",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q19471": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.09",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19471$7758767A-09C9-4DCB-A79E-768B70D15890",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+21.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19471$822BFDA7-08CE-4666-B9B9-2C48C260133D",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+4.9",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19471$805C6FCD-8A4F-4561-BBFF-73830BC4D9E6",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+97",
+   "upper": "+100",
+   "lower": "+94",
+   "rank": "normal",
+   "statement": "Q19471$BA97D8C5-BB11-49E1-8F92-17121F0FBCD2",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16081": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.096",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16081$7D9EB3EC-DCC9-43B4-BD6D-818862489636",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+19.7",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16081$77FE0D8B-BA87-4851-A646-93357A5642D5",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+50",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16081$9EEF0091-42ED-42E1-B08B-766C14A94B21",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+209",
+   "upper": "+217",
+   "lower": "+201",
+   "rank": "normal",
+   "statement": "Q16081$AA5DF072-ECAD-42AF-A1DF-17C965009F52",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 55967788,
+       "id": "Q55967788"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+210",
+   "upper": "+217",
+   "lower": "+203",
+   "rank": "normal",
+   "statement": "Q16081$6baefae4-4f8a-04af-75ae-b404cbfbf628",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 54248957,
+       "id": "Q54248957"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q13938622": [
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+26.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q13938622$A7E7DA1C-DE30-427C-9F3F-08FA0AFA808E",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+34",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q13938622$6B9E5141-3455-4FE7-9CD8-CD675ACE6FF5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://science.nasa.gov/neptune/moons/hippocamp/"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q16076": [
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.155",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16076$C047F94C-8BC1-4923-ADCF-4A85DCD09C14",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "zettagram",
+   "value": "+31",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16076$7F418B20-B37C-4812-9A00-16BFC2ABDF3A",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+170",
+   "upper": "+195",
+   "lower": "+145",
+   "rank": "normal",
+   "statement": "Q16076$73D61E57-F3A1-4CCD-AF44-CCC4161C4CD7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+357",
+   "upper": "+370",
+   "lower": "+344",
+   "rank": "normal",
+   "statement": "Q16076$d44fe999-46ab-332c-ded3-d0faf79fb23f",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://academic.oup.com/mnras/article-pdf/457/3/2908/8000447/stw081.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.5",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16076$01ed3edd-4ab8-9d43-acd6-e90f1e4b7e4e",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+11.594",
+   "upper": "+11.611",
+   "lower": "+11.577",
+   "rank": "normal",
+   "statement": "Q16076$31e95a76-4c36-5480-1cd0-b167d35bad44",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://academic.oup.com/mnras/article-pdf/457/3/2908/8000447/stw081.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P7015",
+   "name": "surface gravity",
+   "unit": "metre per square second",
+   "value": "+0.075",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16076$5773e57c-4a3e-013b-2d55-ebb4b0078b73",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 5727902,
+       "id": "Q5727902"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+19.18",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q16076$7d145f27-40f6-07ee-fff4-7dd6b157079c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 55897794,
+       "id": "Q55897794"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q19527": [
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+10.77",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q19527$0a500e1d-429c-fa59-9e28-e0453ca2b5ab",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://minorplanetcenter.net/iau/NatSats/NaturalSatellites.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q6604": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+603.6",
+   "upper": "+605.0",
+   "lower": "+602.2",
+   "rank": "normal",
+   "statement": "Q6604$7C554BD8-B9F7-4A7E-8EDF-9E44429AAC30",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.702",
+   "upper": "+1.723",
+   "lower": "+1.681",
+   "rank": "normal",
+   "statement": "Q6604$a831a576-40ef-0dda-3cdc-9a51bc60e71d",
+   "qualifiers": [
+    [
+     "P515",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 11438,
+       "id": "Q11438"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "http://www.sciencemag.org/content/350/6258/aad1815/T1.expansion.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+16.8",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q6604$EE74C60F-87BF-4F3D-925D-C98BF4FB3AF0",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q6604$24769A87-9ECD-4C33-A97E-74399B0DB7B6",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+1212",
+   "upper": "+1218",
+   "lower": "+1206",
+   "rank": "normal",
+   "statement": "Q6604$e1904ad8-4151-5197-7f00-92516f2538f5",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://www.sciencemag.org/content/350/6258/aad1815/T1.expansion.html"
+     ]
+    },
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.372",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q6604$24fac70b-49b1-31d0-171a-8861071a8246",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q105713": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+9",
+   "upper": "+14",
+   "lower": "+4",
+   "rank": "normal",
+   "statement": "Q105713$A4E09130-42A3-4D42-9F55-8ADFAEBAA99E",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+27",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q105713$77EA5F5C-3ABD-4359-A156-BDBCE3642573",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q102694": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+46.5",
+   "upper": "+70.0",
+   "lower": "+23.0",
+   "rank": "normal",
+   "statement": "Q102694$57964468-524D-42F5-87EA-13658E7BABD0",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.350",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q102694$4B36858F-04C3-48BE-8303-6F3D82FA0BB8",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+1.37",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q102694$bd9ee3a8-4270-8ab0-1d43-9816ef875ce0",
+   "qualifiers": [
+    [
+     "P515",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 11438,
+       "id": "Q11438"
+      }
+     ]
+    ],
+    [
+     "P2076",
+     [
+      null
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.38",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q102694$ca0a234a-4d21-3dcc-0251-7d43a5a0abff",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+8.28",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q102694$92bab8e9-4029-bc4b-16bf-3afffc5e2247",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 30277134,
+       "id": "Q30277134"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q105636": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+14.5",
+   "upper": "+22.0",
+   "lower": "+7.0",
+   "rank": "normal",
+   "statement": "Q105636$0AB1AC34-A6C8-46D0-8F48-AB6241697F7B",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+26.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q105636$1E595843-B61B-4326-9D66-53B8E9EAE8A6",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+16500000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q105636$16BD98D2-90D8-4308-9BA1-700009EBC8C0",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.56",
+   "upper": "+0.61",
+   "lower": "+0.51",
+   "rank": "normal",
+   "statement": "Q105636$d2aa7f74-4ab4-5631-4561-041827bebb77",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://www.youtube.com/watch?v=ZtoLw0KWzsU?t=7470"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q102701": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+57.5",
+   "upper": "+86.0",
+   "lower": "+29.0",
+   "rank": "normal",
+   "statement": "Q102701$B14CB5D5-EB5C-4EC2-9E6F-F47213B5B2FE",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.35",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q102701$6738597a-479f-8325-1205-2ea591dd6e95",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.38",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q102701$55B81607-71FD-4B1B-A199-899A21953178",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q102656": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+257",
+   "upper": "+367.5",
+   "lower": "+146.5",
+   "rank": "normal",
+   "statement": "Q102656$F4A84AFE-92FE-4E94-992A-688DFCBC6F9B",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+23.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q102656$c41b8442-4b43-7ba0-f3e5-0d206943dd67",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.7",
+   "upper": "+1.2",
+   "lower": "+0.2",
+   "rank": "normal",
+   "statement": "Q102656$c05fc537-4e4d-bb66-1429-63a9a66c187a",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 136001131,
+       "id": "Q136001131"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+316",
+   "upper": "+339",
+   "lower": "+293",
+   "rank": "normal",
+   "statement": "Q102656$d9c56146-4dd4-2e08-e793-fd0696d5d8ef",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ],
+ "Q141799": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+160",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q141799$EF6A1988-73FB-4929-8991-D8AD75E8CEEC",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "http://www.johnstonsarchive.net/astro/astmoons/am-136108.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2076",
+   "name": "temperature",
+   "unit": "kelvin",
+   "value": "+33",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q141799$DD852EA9-A841-4778-9558-FBE21C8A2CF7",
+   "qualifiers": [
+    [
+     "P1480",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2796622,
+       "id": "Q2796622"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 64286951,
+       "id": "Q64286951"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+3.3",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q141799$75B85EF9-1BBE-41F3-B541-12C89B03531D",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.8",
+   "upper": "+0.87",
+   "lower": "+0.73",
+   "rank": "normal",
+   "statement": "Q141799$c9306bd0-4555-76ed-cf45-e94a40b36136",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P854": [
+      "http://www.johnstonsarchive.net/astro/astmoons/am-136108.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+369",
+   "upper": "+392",
+   "lower": "+346",
+   "rank": "normal",
+   "statement": "Q141799$7f7bc683-4e8b-9cf8-8327-6601124af7df",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://digibug.ugr.es/handle/10481/89038"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+3.24",
+   "upper": "+3.32",
+   "lower": "+3.16",
+   "rank": "normal",
+   "statement": "Q141799$b8e5014a-4786-0c30-9d87-b21fb49ca235",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://digibug.ugr.es/handle/10481/89038"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2054",
+   "name": "density",
+   "unit": "gram per cubic centimetre",
+   "value": "+0.461",
+   "upper": "+0.610",
+   "lower": "+0.312",
+   "rank": "normal",
+   "statement": "Q141799$676df2f5-4cfd-58d2-cc64-267a971036ba",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2147",
+   "name": "rotation period",
+   "unit": "hour",
+   "value": "+9.68",
+   "upper": "+9.71",
+   "lower": "+9.65",
+   "rank": "normal",
+   "statement": "Q141799$ebc8149d-4cd3-12ab-6291-634c870d59ff",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "https://digibug.ugr.es/handle/10481/89038"
+     ]
+    }
+   ]
+  }
+ ],
+ "Q153893": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+80",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q153893$22B87498-9D8B-46E6-A9EC-456DC98ED6B7",
+   "qualifiers": [],
+   "references": [
+    {
+     "P854": [
+      "http://www.johnstonsarchive.net/astro/astmoons/am-136108.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P2067",
+   "name": "mass",
+   "unit": "kilogram",
+   "value": "+1790000000000000000",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q153893$5DAE9CBE-FA81-484C-90BC-F6266F16E7CF",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P4501",
+   "name": "albedo",
+   "unit": "1",
+   "value": "+0.80",
+   "upper": "+1.00",
+   "lower": "+0.60",
+   "rank": "normal",
+   "statement": "Q153893$5829C02D-6862-4787-86EC-F3A0027D7272",
+   "qualifiers": [
+    [
+     "P1013",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 2832068,
+       "id": "Q2832068"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 6952408,
+       "id": "Q6952408"
+      }
+     ],
+     "P854": [
+      "https://ssd.jpl.nasa.gov/?sat_phys_par"
+     ]
+    },
+    {
+     "P854": [
+      "http://www.johnstonsarchive.net/astro/astmoons/am-136108.html"
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+4.6",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q153893$40230136-697D-43F2-98DE-6EB2EB411294",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+150",
+   "upper": "+200",
+   "lower": "+100",
+   "rank": "normal",
+   "statement": "Q153893$aa2faf9e-47ca-07ba-fcdd-e0e0915d0e84",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 107277462,
+       "id": "Q107277462"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "property": "P1457",
+   "name": "absolute magnitude",
+   "unit": "1",
+   "value": "+5.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q153893$32d92361-44be-070d-053c-49c1a390c39c",
+   "qualifiers": [],
+   "references": [
+    {
+     "P248": [
+      {
+       "entity-type": "item",
+       "numeric-id": 107277462,
+       "id": "Q107277462"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Q23926758": [
+  {
+   "property": "P2120",
+   "name": "radius",
+   "unit": "kilometre",
+   "value": "+87.5",
+   "upper": "+125.0",
+   "lower": "+50.0",
+   "rank": "normal",
+   "statement": "Q23926758$6C869B5B-8A17-4E6C-B07C-41850AB33F98",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P1215",
+   "name": "apparent magnitude",
+   "unit": "1",
+   "value": "+25.1",
+   "upper": null,
+   "lower": null,
+   "rank": "normal",
+   "statement": "Q23926758$ECBC4B70-B1BD-420D-90E3-52265E360862",
+   "qualifiers": [
+    [
+     "P1227",
+     [
+      {
+       "entity-type": "item",
+       "numeric-id": 4892529,
+       "id": "Q4892529"
+      }
+     ]
+    ]
+   ],
+   "references": [
+    {}
+   ]
+  },
+  {
+   "property": "P2386",
+   "name": "diameter",
+   "unit": "kilometre",
+   "value": "+175",
+   "upper": "+250",
+   "lower": "+100",
+   "rank": "normal",
+   "statement": "Q23926758$9cf4c7bf-4eaa-8f27-70de-ad4e9d0860a4",
+   "qualifiers": [],
+   "references": [
+    {}
+   ]
+  }
+ ]
+}

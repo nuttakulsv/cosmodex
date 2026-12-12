@@ -119,6 +119,13 @@ function satelliteValue(text, scale = 1) {
   const [value, sigma] = text.split(' ').map(Number);
   if (Number.isFinite(value) && value > 0) return [value * scale, sigma * scale, -sigma * scale];
 }
+// Some NASA rows pad the satellite number, e.g. S/2004 S07 for S/2004 S7.
+export const satelliteKey = (name) =>
+  name
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '')
+    .replace(/^(s[0-9]{4}[jsun])0+(?=[0-9])/, '$1');
+
 export function solar({ raw, add, slug, ly, au }) {
   add('system', 'Solar System', 'milky-way', ['ssun'], { id: 'solar-system', distance: [0] });
   const sun = add('star', 'Sun', 'solar-system', ['sheets', 'ssun'], {
@@ -158,7 +165,7 @@ export function solar({ raw, add, slug, ly, au }) {
     }
     climate(node, raw);
   }
-  const key = (name) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const key = satelliteKey;
   const discoveries = new Map();
   for (const [, name, alias, year, by] of raw.discovery.slice(1)) {
     for (const id of [name, ...alias.split(' = ')].filter(Boolean)) discoveries.set(key(id), { alias, year, by });
@@ -220,6 +227,19 @@ export function solar({ raw, add, slug, ly, au }) {
     }
     climate(moon, raw);
   }
+  // The ring moonlet has a JPL discovery row but no mean-element solution.
+  const ringMoon = 'S/2009 S 1';
+  const ringKey = key(ringMoon);
+  const ringDiscovery = discoveries.get(ringKey);
+  const orbit = raw.moonsheets.saturnian.find((row) => key(row[0]) === ringKey && row.length === 7);
+  add('moon', ringMoon, 'saturn', ['moonsheets', 'discovery'], {
+    aliases: [ringDiscovery.alias],
+    discovery: [Number(ringDiscovery.year), ringDiscovery.by],
+    radius: [Number(properties.get(ringKey)[2])],
+    sheetRadius: true,
+    axis: [Number(orbit[1]) * 1000],
+    year: [Number(orbit[3])],
+  });
   for (const [name, parent, year] of [
     ['Dysnomia', 'eris', 2005],
     ['Hiʻiaka', 'haumea', 2005],

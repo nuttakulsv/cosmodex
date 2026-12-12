@@ -112,7 +112,7 @@ NASA Exoplanet Archive, Christiansen et al. (2025). This research has made use o
 
 ## sheets — D. R. Williams, NASA GSFC Planetary Fact Sheets
 
-sheets.json · 2026-12-12 · SHA-256 `fbf9918e8e93267a60a8c24bcd775ae991df6733e149f26ac215f8461224ba8e`
+sheets.json · 2026-12-12 · SHA-256 `d29c1359a9f8632c855da4de16173d6870a97f8684eae3eec47c66e44f0126f8`
 
 US public domain for NASA government works. Factual extracts only. [Terms and credit](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 
@@ -893,3 +893,123 @@ Local Volume Database v1.1.3 (Pace 2025), Astropy Collaboration (2022, ApJ 935, 
 - <https://docs.astropy.org/en/v8.0.3/api/astropy.coordinates.get_constellation.html>
 - <https://ui.adsabs.harvard.edu/abs/1987PASP...99..695R/abstract>
 - <https://github.com/apace7/local_volume_database/releases/download/v1.1.3/comb_all.csv>
+
+## pscomppars — Planetary Systems Composite Parameters, all columns
+
+pscomppars.csv.gz · 2026-12-12 · SHA-256 `fe12a02cf570b13c608f1ebc404a5ad1f63d34653d947d84270080d146a73c42`
+
+Open NASA science data, factual fields only. No separate CC licence asserted. [Terms and credit](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)
+
+NASA Exoplanet Archive, Christiansen et al. (2025). This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. Cite the individual references with their values.
+
+- <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+pscomppars&format=csv>
+
+## stellarhosts — Stellar Hosts, all solutions
+
+stellarhosts.csv.gz · 2026-12-12 · SHA-256 `d969b52eec139aa6c469f77b20612d8e3bc5d783d3625bc9cb96bac0b29c6058`
+
+Open NASA science data, factual fields only. No separate CC licence asserted. [Terms and credit](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)
+
+NASA Exoplanet Archive, Christiansen et al. (2025). This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. Cite the individual references with their values.
+
+- <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+stellarhosts&format=csv>
+
+## spectra — Atmospheric Spectroscopy, observation index
+
+spectra.csv.gz · 2026-12-12 · SHA-256 `5b411e5fae81281ae1bd04392987be208c421e2845010c359405762916156f5f`
+
+Open NASA science data, factual fields only. No separate CC licence asserted. [Terms and credit](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)
+
+NASA Exoplanet Archive, Christiansen et al. (2025). This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. Cite the individual references with their values.
+
+- <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+spectra&format=csv>
+
+## tapcolumns — Archive TAP column definitions
+
+tapcolumns.json · 2026-12-12 · SHA-256 `1d4a5bffd070e59e05360bdfb4bd96d9a8c38b4a63e558c45d3c4c32ef293e27`
+
+Open NASA science data, factual fields only. No separate CC licence asserted. [Terms and credit](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)
+
+NASA Exoplanet Archive, Christiansen et al. (2025). This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. Cite the individual references with their values.
+
+- <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+TAP_SCHEMA.columns&format=csv>
+- <https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html>
+
+## rings — NASA GSFC ring fact sheets
+
+rings.json · 2026-12-12 · SHA-256 `617f7c437d306bd8294de5b363caa6366112e29a5ed9d7a2497d1f0bdf56e9e1`
+
+US public domain for NASA government works. Factual extracts only. [Terms and credit](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+NASA Science / Goddard Space Flight Center. See the named fact sheet or mission page.
+
+- <https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupringfact.html>
+- <https://nssdc.gsfc.nasa.gov/planetary/factsheet/satringfact.html>
+- <https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranringfact.html>
+- <https://nssdc.gsfc.nasa.gov/planetary/factsheet/nepringfact.html>
+
+## planetclaims — Wikidata referenced planetary measurements, qualifiers and citations
+
+planetclaims.json · 2026-12-12 · SHA-256 `d5dd1e700ee5c5368559bf824342b5b930e3097c4410e4b8ef3bb6dbff90e041`
+
+CC0 1.0 [Terms and credit](https://www.wikidata.org/wiki/Wikidata:Licensing)
+
+Wikidata contributors, structured data. Entity IDs accompany labels.
+
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q308%7CQ313%7CQ2%7CQ111%7CQ319%7CQ193%7CQ324%7CQ332%7CQ596%7CQ339%7CQ611%7CQ604%7CQ601&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=P1013%7CP1227%7CP13044%7CP1480%7CP2077%7CP2210%7CP276%7CP459%7CP5102%7CP515%7CP518%7CP585%7CP6259%7CP805%7CQ10578722%7CQ10585806%7CQ11438%7CQ115252651%7CQ1155470%7CQ11668618%7CQ1179441%7CQ11827753%7CQ12047459%7CQ12716876%7CQ130284021%7CQ1348808%7CQ1349417%7CQ1349468%7CQ136014111%7CQ136014170%7CQ1379273%7CQ17773292%7CQ17774023%7CQ1949963%7CQ202785%7CQ211014%7CQ23538%7CQ2556676%7CQ25935139%7CQ2668836%7CQ2731139%7CQ2796622%7CQ2832068%7CQ28809093%7CQ3186787&props=labels&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3230%7CQ3814663%7CQ408386%7CQ47005776%7CQ4892529%7CQ52834024%7CQ5727902%7CQ60070514%7CQ69307527%7CQ69307730%7CQ79852%7CQ9356633%7CQ9356634%7CQ967966&props=labels&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=P1082%7CP1096%7CP1102%7CP11796%7CP1215%7CP1457%7CP1458%7CP2045%7CP2046%7CP2052%7CP2054%7CP2067%7CP2069%7CP2076%7CP2120%7CP2146%7CP2147%7CP2213%7CP2233%7CP2234%7CP2243%7CP2244%7CP2248%7CP2325%7CP2386%7CP2573%7CP2583%7CP4341%7CP4501%7CP5348%7CP6257%7CP6258%7CP6591%7CP6879%7CP7015%7CP7422%7CQ1051665%7CQ11570%7CQ11574%7CQ11579%7CQ13147228%7CQ14267%7CQ14754979%7CQ180154%7CQ1811&props=labels&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q21088638%7CQ25235%7CQ25267%7CQ28390%7CQ3674704%7CQ4243638%7CQ573%7CQ577%7CQ613726%7CQ712226%7CQ828224%7CQ829073%7CQ844211%7CQ854546&props=labels&languages=en&format=json>
+
+## ps — Planetary Systems, all solutions (part 1 of 2)
+
+ps.csv.gz · 2026-12-12 · SHA-256 `408d4d1999ead84c81b1a7fcf2b5356ab4efb90d9ae8913bd52f5397abb7bf03`
+
+Open NASA science data, factual fields only. No separate CC licence asserted. [Terms and credit](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)
+
+NASA Exoplanet Archive, Christiansen et al. (2025). This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. Cite the individual references with their values.
+
+- <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+ps&format=csv>
+
+## ps2 — Planetary Systems, all solutions (part 2 of 2)
+
+ps2.csv.gz · 2026-12-12 · SHA-256 `5702033e7180dd0febf0822fd6eb8aa7144568b2c4a21841451228831e4d2545`
+
+Open NASA science data, factual fields only. No separate CC licence asserted. [Terms and credit](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)
+
+NASA Exoplanet Archive, Christiansen et al. (2025). This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. Cite the individual references with their values.
+
+- <https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+ps&format=csv>
+
+## moonclaims — Wikidata referenced satellite photometry and physical properties
+
+moonclaims.json · 2026-12-12 · SHA-256 `91405a3e9b455e489319b67a282098b56459d4345ba97de2183d699647047c9b`
+
+CC0 1.0 [Terms and credit](https://www.wikidata.org/wiki/Wikidata:Licensing)
+
+Wikidata contributors, structured data. Entity IDs accompany labels.
+
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q405%7CQ7547%7CQ7548%7CQ3123%7CQ3143%7CQ3169%7CQ3134%7CQ3257%7CQ16765%7CQ16757%7CQ16755%7CQ16841%7CQ16865%7CQ17425%7CQ17433%7CQ16863%7CQ17111%7CQ16960%7CQ16837%7CQ17396&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q16829%7CQ17448%7CQ17011%7CQ17035%7CQ16942%7CQ17109%7CQ16913%7CQ17068%7CQ17432%7CQ16936%7CQ17439%7CQ16956%7CQ16949%7CQ16974%7CQ17406%7CQ16886%7CQ16884%7CQ16904%7CQ17436%7CQ17002&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q17414%7CQ17426%7CQ16946%7CQ17077%7CQ16885%7CQ17429%7CQ17091%7CQ16898%7CQ16870%7CQ17421%7CQ17420%7CQ17446%7CQ16968%7CQ190536%7CQ214002%7CQ216770%7CQ204283%7CQ55594346%7CQ55594494%7CQ55594492&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q15034%7CQ3303%7CQ15047%7CQ15040%7CQ15050%7CQ2565%7CQ15037%7CQ17958%7CQ17975%7CQ17875%7CQ17857%7CQ17869%7CQ17782%7CQ17882%7CQ17754%7CQ17751%7CQ17707%7CQ17739%7CQ17746%7CQ17705&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q17850%7CQ17706%7CQ17788%7CQ17762%7CQ18238%7CQ17979%7CQ18039%7CQ17971%7CQ18214%7CQ17965%7CQ18183%7CQ17995%7CQ17982%7CQ18004%7CQ18024%7CQ18223%7CQ18207%7CQ18201%7CQ17999%7CQ18195&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q18213%7CQ18217%7CQ18229%7CQ18234%7CQ18220%7CQ18032%7CQ18236%7CQ18239%7CQ18001%7CQ18235%7CQ18178%7CQ18016%7CQ18010%7CQ70012792%7CQ70072703%7CQ70072804%7CQ70072808%7CQ70072812%7CQ70072817%7CQ70141886&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q70141904%7CQ70141937%7CQ70142016%7CQ3343%7CQ3338%7CQ3322%7CQ3332%7CQ3352%7CQ15613%7CQ15616%7CQ15629%7CQ15633%7CQ15637%7CQ15643%7CQ15644%7CQ15646%7CQ15658%7CQ15662%7CQ15660%7CQ15667&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q15655%7CQ18481%7CQ18495%7CQ18497%7CQ18500%7CQ18488%7CQ18494%7CQ18465%7CQ18496%7CQ18501%7CQ3359%7CQ16062%7CQ19447%7CQ19454%7CQ19464%7CQ19471%7CQ16081%7CQ13938622%7CQ16076%7CQ19507&props=claims&languages=en&format=json>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q19535%7CQ19517%7CQ19527%7CQ19574%7CQ6604%7CQ105713%7CQ102694%7CQ105636%7CQ102701%7CQ102656%7CQ141799%7CQ153893%7CQ23926758&props=claims&languages=en&format=json>
+
+## sbdb — JPL Small-Body Database, dwarf planet physical parameters and elements
+
+sbdb.json · 2026-12-12 · SHA-256 `8aa66f56d1530e33fbd52b432d3202921a7116c2bea7a4a9f954b53e544af5c3`
+
+Public scientific facts only. No licence to JPL page content, artwork or articles is implied. [Terms and credit](https://ssd-api.jpl.nasa.gov/doc/)
+
+NASA/JPL-Caltech, Solar System Dynamics. Cite the listed ephemeris or table and its original references.
+
+- <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=1&phys-par=1&full-prec=1>
+- <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=134340&phys-par=1&full-prec=1>
+- <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136108&phys-par=1&full-prec=1>
+- <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472&phys-par=1&full-prec=1>
+- <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136199&phys-par=1&full-prec=1>

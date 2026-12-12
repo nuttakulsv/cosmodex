@@ -1,5 +1,6 @@
 import { galaxies } from './galaxies.mjs';
-import { writeFileSync } from 'node:fs';
+import { assets } from './assets.mjs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { raw, sources, markdown, digest } from './sources.mjs';
 import { solar } from './solar.mjs';
 import { stars } from './stars.mjs';
@@ -76,11 +77,17 @@ export function build() {
       if (typeof value === 'number' && !Number.isFinite(value)) throw Error('Nonfinite measurement');
       return value;
     }) + '\n';
+  const catalog = { rows: [...nodes.values()], labels, refs };
+  const detail = assets(catalog, version);
   return {
+    ...detail.files,
     'data/SOURCES.md': markdown,
-    'src/data/dataset.json': serialize({ version, counts, sources }),
+    'src/data/dataset.json': serialize({ version, counts, sources, archive_rows: detail.counts, assets: detail.stats }),
     'src/data/elements.json': serialize(elements),
-    'src/data/catalog.json': serialize({ rows: [...nodes.values()], labels, refs }),
+    'src/data/catalog.json': serialize(catalog),
   };
 }
-if (import.meta.main) for (const [file, bytes] of Object.entries(build())) writeFileSync(file, bytes);
+if (import.meta.main) {
+  mkdirSync('assets/records', { recursive: true });
+  for (const [file, bytes] of Object.entries(build())) writeFileSync(file, bytes);
+}

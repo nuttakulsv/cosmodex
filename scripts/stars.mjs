@@ -1,3 +1,4 @@
+import { rows } from './tables.mjs';
 // TAP CSV uses one record per line, with doubled quotes inside quoted cells.
 export function parseCSV(text) {
   const [first, ...lines] = text.trimEnd().split(/\r?\n/);
@@ -88,7 +89,7 @@ export function stars({ raw, add, slug, ly, au, refs }) {
     add('planet', planet, star.id, ['archive', 'references'], {
       type: 'exoplanet',
       distance,
-      aliases: alpha ? [pl_name] : [],
+      aliases: alpha ? [pl_name] : pl_name === 'TOI-836.01' ? ['TOI-836 c'] : [],
       circumbinary: row.cb_flag === '1' || undefined,
       mass: measure(row, 'pl_bmasse', 5.97217e24),
       massKind: row.pl_bmassprov,
@@ -98,6 +99,16 @@ export function stars({ raw, add, slug, ly, au, refs }) {
       year: measure(row, 'pl_orbper'),
       discovery: [+row.disc_year, null, row.discoverymethod, paper],
     });
+  }
+  // Stellar Hosts also gives solutions for components without a confirmed planet.
+  // Keep the WGSN records of Alpha Centauri A and B below.
+  for (const { hostname, sy_name } of rows('stellarhosts')) {
+    if (hosts.has(hostname) || hostname === 'alf Cen A' || hostname === 'alf Cen B') continue;
+    const parent = systems.get(sy_name);
+    if (!parent) throw Error('Unknown stellar system ' + sy_name);
+    const companion = add('star', hostname, parent.id, ['stellarhosts'], { id: slug(hostname) + '-star' });
+    hosts.set(hostname, companion);
+    identifiers.set(hostname, companion);
   }
   // Use fixed-width columns. A single HIP identifier must not attach both binary components.
   for (const line of raw.wgsn.split('\n')) {

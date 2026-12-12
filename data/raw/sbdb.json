@@ -1,0 +1,671 @@
+{
+ "ceres": {
+  "elements": [
+   {
+    "sigma": "4.7755E-12",
+    "title": "eccentricity",
+    "label": "e",
+    "value": ".07969229514816586",
+    "units": null,
+    "name": "e"
+   },
+   {
+    "title": "semi-major axis",
+    "sigma": "1.0134E-11",
+    "label": "a",
+    "name": "a",
+    "units": "au",
+    "value": "2.765552595034094"
+   },
+   {
+    "name": "q",
+    "value": "2.545159361382861",
+    "units": "au",
+    "label": "q",
+    "sigma": "1.9113E-11",
+    "title": "perihelion distance"
+   },
+   {
+    "name": "i",
+    "value": "10.58802780183462",
+    "units": "deg",
+    "label": "i",
+    "sigma": "4.6124E-9",
+    "title": "inclination; angle with respect to x-y ecliptic plane"
+   },
+   {
+    "name": "om",
+    "value": "80.24862682043221",
+    "units": "deg",
+    "sigma": "6.1807E-8",
+    "title": "longitude of the ascending node",
+    "label": "node"
+   },
+   {
+    "title": "argument of perihelion",
+    "sigma": "6.6076E-8",
+    "label": "peri",
+    "units": "deg",
+    "value": "73.29421453021587",
+    "name": "w"
+   },
+   {
+    "units": "deg",
+    "value": "274.4193463761342",
+    "name": "ma",
+    "sigma": "6.1728E-9",
+    "title": "mean anomaly",
+    "label": "M"
+   },
+   {
+    "label": "tp",
+    "title": "time of perihelion passage",
+    "sigma": "2.8446E-8",
+    "name": "tp",
+    "value": "2461599.841466614066",
+    "units": "TDB"
+   },
+   {
+    "label": "period",
+    "title": "sidereal orbital period",
+    "sigma": "9.2333E-9",
+    "name": "per",
+    "value": "1679.853119758983",
+    "units": "d"
+   },
+   {
+    "title": "mean motion",
+    "sigma": "1.1779E-12",
+    "label": "n",
+    "name": "n",
+    "units": "deg/d",
+    "value": ".21430445064843"
+   },
+   {
+    "units": "au",
+    "value": "2.985945828685327",
+    "name": "ad",
+    "label": "Q",
+    "title": "aphelion distance",
+    "sigma": "1.0942E-11"
+   }
+  ],
+  "epoch": "2461200.5",
+  "orbit_id": "48",
+  "physical": [
+   {
+    "sigma": null,
+    "title": "absolute magnitude",
+    "value": "3.34",
+    "units": null,
+    "name": "H",
+    "ref": "MPO980521",
+    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)"
+   },
+   {
+    "value": "0.12",
+    "units": null,
+    "name": "G",
+    "ref": "PDS3 (MPC 17257)",
+    "desc": "magnitude slope parameter used in the standard asteroid H/G magnitude law",
+    "title": "magnitude slope",
+    "sigma": null
+   },
+   {
+    "title": "diameter",
+    "sigma": "0.2",
+    "value": "939.4",
+    "units": "km",
+    "name": "diameter",
+    "desc": "effective body diameter",
+    "ref": "Nature vol. 537, pp515-517 (22 September 2016)"
+   },
+   {
+    "sigma": "0.2 x 0.2 x 0.2",
+    "title": "extent",
+    "value": "964.4 x 964.2 x 891.8",
+    "units": "km",
+    "name": "extent",
+    "desc": "tri(or bi)-axial body dimensions",
+    "ref": "Nature vol. 537, pp515-517 (22 September 2016)"
+   },
+   {
+    "units": "km^3/s^2",
+    "value": "62.6284",
+    "desc": "standard gravitational parameter: product of the mass (M) and gravitational constant (G)",
+    "ref": "Nature vol. 537, pp515-517 (22 September 2016)",
+    "name": "GM",
+    "sigma": "0.0009",
+    "title": "GM"
+   },
+   {
+    "desc": "bulk density",
+    "ref": "Nature vol. 537, pp515-517 (22 September 2016)",
+    "name": "density",
+    "value": "2.162",
+    "units": "g/cm^3",
+    "title": "bulk density",
+    "sigma": "0.008"
+   },
+   {
+    "title": "rotation period",
+    "sigma": "0.000001",
+    "units": "h",
+    "value": "9.074170",
+    "name": "rot_per",
+    "ref": "Nature vol. 537, pp515-517 (22 September 2016)",
+    "desc": "body rotation period (synodic)"
+   },
+   {
+    "units": null,
+    "value": "291.421/66.758",
+    "name": "pole",
+    "ref": "Nature vol. 537, pp515-517 (22 September 2016)",
+    "desc": "spin-pole direction in R.A./Dec.",
+    "title": "pole direction",
+    "sigma": "0.007/0.002"
+   },
+   {
+    "title": "geometric albedo",
+    "sigma": "0.003",
+    "units": null,
+    "value": "0.090",
+    "ref": "Li et al. (2006) Icarus v182:pp143-160",
+    "desc": "geometric albedo",
+    "name": "albedo"
+   },
+   {
+    "sigma": "0.014",
+    "title": "B-V",
+    "name": "BV",
+    "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+    "desc": "color index B-V magnitude difference",
+    "value": "0.713",
+    "units": null
+   },
+   {
+    "title": "U-B",
+    "sigma": "0.026",
+    "name": "UB",
+    "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+    "desc": "color index U-B magnitude difference",
+    "value": "0.426",
+    "units": null
+   },
+   {
+    "title": "Tholen spectral type",
+    "sigma": null,
+    "value": "G",
+    "units": null,
+    "name": "spec_T",
+    "desc": "Tholen spectral taxonomic classification",
+    "ref": "EAR-A-5-DDR-TAXONOMY-V4.0"
+   },
+   {
+    "value": "C",
+    "units": null,
+    "ref": "EAR-A-5-DDR-TAXONOMY-V4.0",
+    "desc": "SMASSII spectral taxonomic classification",
+    "name": "spec_B",
+    "title": "SMASSII spectral type",
+    "sigma": null
+   }
+  ]
+ },
+ "pluto": {
+  "elements": [
+   {
+    "sigma": null,
+    "units": null,
+    "title": "eccentricity",
+    "name": "e",
+    "value": ".2518378778576892",
+    "label": "e"
+   },
+   {
+    "value": "39.58862938517124",
+    "name": "a",
+    "label": "a",
+    "sigma": null,
+    "units": "au",
+    "title": "semi-major axis"
+   },
+   {
+    "title": "perihelion distance",
+    "sigma": null,
+    "units": "au",
+    "label": "q",
+    "name": "q",
+    "value": "29.61871297351516"
+   },
+   {
+    "label": "i",
+    "name": "i",
+    "value": "17.14771140999114",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "sigma": null,
+    "units": "deg"
+   },
+   {
+    "title": "longitude of the ascending node",
+    "sigma": null,
+    "units": "deg",
+    "label": "node",
+    "value": "110.2923840543057",
+    "name": "om"
+   },
+   {
+    "title": "argument of perihelion",
+    "sigma": null,
+    "units": "deg",
+    "label": "peri",
+    "name": "w",
+    "value": "113.7090015158565"
+   },
+   {
+    "title": "mean anomaly",
+    "units": "deg",
+    "sigma": null,
+    "label": "M",
+    "name": "ma",
+    "value": "38.68366347318184"
+   },
+   {
+    "name": "tp",
+    "value": "2447812.094159956090",
+    "label": "tp",
+    "sigma": null,
+    "units": "TDB",
+    "title": "time of perihelion passage"
+   },
+   {
+    "name": "per",
+    "value": "90981.71647718345",
+    "label": "period",
+    "units": "d",
+    "sigma": null,
+    "title": "sidereal orbital period"
+   },
+   {
+    "value": ".003956838955553025",
+    "name": "n",
+    "label": "n",
+    "sigma": null,
+    "units": "deg/d",
+    "title": "mean motion"
+   },
+   {
+    "value": "49.55854579682732",
+    "name": "ad",
+    "label": "Q",
+    "units": "au",
+    "sigma": null,
+    "title": "aphelion distance"
+   }
+  ],
+  "epoch": "2457588.5",
+  "orbit_id": "1",
+  "physical": [
+   {
+    "value": "-0.55",
+    "name": "H",
+    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+    "ref": "MPO966248",
+    "sigma": null,
+    "units": null,
+    "title": "absolute magnitude"
+   },
+   {
+    "value": "153.2935",
+    "name": "rot_per",
+    "desc": "body rotation period (synodic)",
+    "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+    "sigma": null,
+    "units": "h",
+    "title": "rotation period"
+   }
+  ]
+ },
+ "haumea": {
+  "elements": [
+   {
+    "sigma": "1.1561E-6",
+    "value": ".1944430148898797",
+    "units": null,
+    "name": "e",
+    "label": "e",
+    "title": "eccentricity"
+   },
+   {
+    "units": "au",
+    "value": "43.06029023650952",
+    "name": "a",
+    "label": "a",
+    "title": "semi-major axis",
+    "sigma": "4.0486E-5"
+   },
+   {
+    "value": "34.68751758088936",
+    "units": "au",
+    "name": "q",
+    "label": "q",
+    "title": "perihelion distance",
+    "sigma": "6.4457E-5"
+   },
+   {
+    "units": "deg",
+    "value": "28.20847393040364",
+    "label": "i",
+    "name": "i",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "sigma": "1.1546E-6"
+   },
+   {
+    "sigma": "1.8066E-5",
+    "name": "om",
+    "label": "node",
+    "title": "longitude of the ascending node",
+    "value": "121.7860561329425",
+    "units": "deg"
+   },
+   {
+    "units": "deg",
+    "value": "240.6905472508661",
+    "label": "peri",
+    "name": "w",
+    "title": "argument of perihelion",
+    "sigma": ".0006965"
+   },
+   {
+    "label": "M",
+    "name": "ma",
+    "title": "mean anomaly",
+    "units": "deg",
+    "value": "223.2104118812299",
+    "sigma": ".0010214"
+   },
+   {
+    "sigma": ".27214",
+    "name": "tp",
+    "label": "tp",
+    "title": "time of perihelion passage",
+    "units": "TDB",
+    "value": "2500416.599615282750"
+   },
+   {
+    "sigma": ".14556",
+    "value": "103208.1173403618",
+    "units": "d",
+    "name": "per",
+    "label": "period",
+    "title": "sidereal orbital period"
+   },
+   {
+    "name": "n",
+    "label": "n",
+    "title": "mean motion",
+    "units": "deg/d",
+    "value": ".003488097731816818",
+    "sigma": "4.9193E-9"
+   },
+   {
+    "sigma": "4.8358E-5",
+    "value": "51.43306289212968",
+    "units": "au",
+    "name": "ad",
+    "label": "Q",
+    "title": "aphelion distance"
+   }
+  ],
+  "epoch": "2461200.5",
+  "orbit_id": "132",
+  "physical": [
+   {
+    "units": null,
+    "value": "0.14",
+    "sigma": null,
+    "ref": "E2025R45",
+    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+    "title": "absolute magnitude",
+    "name": "H"
+   },
+   {
+    "units": "h",
+    "value": "3.9154",
+    "sigma": null,
+    "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+    "title": "rotation period",
+    "desc": "body rotation period (synodic)",
+    "name": "rot_per"
+   }
+  ]
+ },
+ "makemake": {
+  "elements": [
+   {
+    "value": ".1588889953992523",
+    "name": "e",
+    "sigma": "1.185E-6",
+    "units": null,
+    "label": "e",
+    "title": "eccentricity"
+   },
+   {
+    "units": "au",
+    "label": "a",
+    "title": "semi-major axis",
+    "name": "a",
+    "value": "45.57093317300052",
+    "sigma": "5.3653E-5"
+   },
+   {
+    "label": "q",
+    "title": "perihelion distance",
+    "units": "au",
+    "sigma": "9.0359E-5",
+    "name": "q",
+    "value": "38.33021338173601"
+   },
+   {
+    "sigma": "1.4175E-6",
+    "value": "29.02785603743067",
+    "name": "i",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "label": "i",
+    "units": "deg"
+   },
+   {
+    "sigma": "1.4106E-5",
+    "value": "79.2948338209406",
+    "name": "om",
+    "title": "longitude of the ascending node",
+    "label": "node",
+    "units": "deg"
+   },
+   {
+    "label": "peri",
+    "title": "argument of perihelion",
+    "units": "deg",
+    "sigma": ".00097128",
+    "value": "297.0922733397207",
+    "name": "w"
+   },
+   {
+    "sigma": ".001332",
+    "name": "ma",
+    "value": "169.9379962048232",
+    "title": "mean anomaly",
+    "label": "M",
+    "units": "deg"
+   },
+   {
+    "units": "TDB",
+    "title": "time of perihelion passage",
+    "label": "tp",
+    "name": "tp",
+    "value": "2408158.694098616288",
+    "sigma": ".4032"
+   },
+   {
+    "value": "112364.8068762869",
+    "name": "per",
+    "sigma": ".19844",
+    "units": "d",
+    "label": "period",
+    "title": "sidereal orbital period"
+   },
+   {
+    "title": "mean motion",
+    "label": "n",
+    "units": "deg/d",
+    "sigma": "5.6581E-9",
+    "value": ".003203850120050116",
+    "name": "n"
+   },
+   {
+    "title": "aphelion distance",
+    "label": "Q",
+    "units": "au",
+    "sigma": "6.2178E-5",
+    "name": "ad",
+    "value": "52.81165296426503"
+   }
+  ],
+  "epoch": "2461200.5",
+  "orbit_id": "130",
+  "physical": [
+   {
+    "sigma": null,
+    "name": "H",
+    "title": "absolute magnitude",
+    "units": null,
+    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+    "value": "-0.25",
+    "ref": "MPO938351"
+   },
+   {
+    "value": "22.8266",
+    "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+    "sigma": null,
+    "name": "rot_per",
+    "title": "rotation period",
+    "units": "h",
+    "desc": "body rotation period (synodic)"
+   }
+  ]
+ },
+ "eris": {
+  "elements": [
+   {
+    "sigma": "3.4663E-6",
+    "units": null,
+    "value": ".4382385347971672",
+    "label": "e",
+    "name": "e",
+    "title": "eccentricity"
+   },
+   {
+    "title": "semi-major axis",
+    "name": "a",
+    "label": "a",
+    "units": "au",
+    "value": "67.93394687853566",
+    "sigma": ".0002545"
+   },
+   {
+    "value": "38.16267353549761",
+    "units": "au",
+    "title": "perihelion distance",
+    "label": "q",
+    "name": "q",
+    "sigma": ".00015516"
+   },
+   {
+    "sigma": "3.1852E-5",
+    "units": "deg",
+    "value": "43.9258279471791",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "label": "i",
+    "name": "i"
+   },
+   {
+    "title": "longitude of the ascending node",
+    "label": "node",
+    "name": "om",
+    "units": "deg",
+    "value": "36.00477044417249",
+    "sigma": "1.4831E-5"
+   },
+   {
+    "value": "150.7949235840312",
+    "units": "deg",
+    "title": "argument of perihelion",
+    "name": "w",
+    "label": "peri",
+    "sigma": ".0021022"
+   },
+   {
+    "sigma": ".0048207",
+    "units": "deg",
+    "value": "211.774434275007",
+    "title": "mean anomaly",
+    "label": "M",
+    "name": "ma"
+   },
+   {
+    "title": "time of perihelion passage",
+    "label": "tp",
+    "name": "tp",
+    "value": "2545407.716847013144",
+    "units": "TDB",
+    "sigma": "2.3016"
+   },
+   {
+    "sigma": "1.1493",
+    "units": "d",
+    "value": "204516.6629430732",
+    "title": "sidereal orbital period",
+    "label": "period",
+    "name": "per"
+   },
+   {
+    "sigma": "9.8915E-9",
+    "units": "deg/d",
+    "value": ".001760247770619088",
+    "title": "mean motion",
+    "label": "n",
+    "name": "n"
+   },
+   {
+    "title": "aphelion distance",
+    "name": "ad",
+    "label": "Q",
+    "value": "97.70522022157373",
+    "units": "au",
+    "sigma": ".00036603"
+   }
+  ],
+  "epoch": "2461200.5",
+  "orbit_id": "103",
+  "physical": [
+   {
+    "value": "-1.26",
+    "units": null,
+    "sigma": null,
+    "ref": "MPO966273",
+    "title": "absolute magnitude",
+    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+    "name": "H"
+   },
+   {
+    "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+    "desc": "body rotation period (synodic)",
+    "title": "rotation period",
+    "name": "rot_per",
+    "sigma": null,
+    "units": "h",
+    "value": "25.9"
+   }
+  ]
+ }
+}

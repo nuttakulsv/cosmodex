@@ -29,7 +29,7 @@
   "Sodium 12,000-200,000; Magnesium 100,000; Oxygen <40,000; Hydrogen 5000, Potassium 800-1300,",
   "Calcium 300-1000; Iron <300; Aluminum 15; and",
   "possible trace amounts of Argon (Ar), Carbon Dioxide (CO2),",
-  "Water (H2O), Nitrogen (N2), Xenon (Xe), Krypton (Kr),",
+  "Water (H2O), Nitrogen (N2), Xenon (Xe), Krypton (Kr), Neon (Ne), Helium (He)",
   [
    [
     "",
@@ -1949,7 +1949,7 @@
   ]
  ],
  "neptune": [
-  "Discoverer:      Johann Gottfried Galle  (based on predictions by",
+  "Discoverer: Johann Gottfried Galle (based on predictions by John Couch Adams and Urbain Leverrier)",
   "Discovery Date:  23 September 1846",
   "Minimum (10^6 km)         4319.0",
   "Maximum (10^6 km)         4711.0",
