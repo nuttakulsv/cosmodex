@@ -154,3 +154,31 @@ npx wrangler@4 deploy --dry-run --outdir /tmp/cd-dry
 The compact catalog and field dictionary are bundled with the Worker. Wrangler mounts `assets/records` through `ASSETS` and runs the Worker first. Only the documented endpoints can read these records. Each detail or solution request reads one compressed file. Release checks compare the rebuilt files byte for byte and enforce both raw and asset size limits.
 
 The [per-route benchmark](docs/benchmarks.md) measures warm main-thread CPU time with Hono's in-process request interface, including reading the response body. It reports first request, p50, p95, p99 and payload bytes per route. It uses a local file binding for details and solutions and excludes network latency and Cloudflare services. The compressed Worker budget is 2.5 MB. See [contributing](CONTRIBUTING.md).
+
+## References
+
+Every value in the API names one of these sources. File hashes, retrieval dates and exact query URLs are in the [source ledger](data/SOURCES.md).
+
+**Exoplanets and their host stars**
+
+- NASA Exoplanet Archive, operated by Caltech/IPAC for NASA. [Data tables](https://exoplanetarchive.ipac.caltech.edu/docs/data.html): [Planetary Systems Composite Parameters](https://exoplanetarchive.ipac.caltech.edu/docs/pscp_about.html), [Planetary Systems](https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html), Stellar Hosts and Atmospheric Spectroscopy.
+- Christiansen, J. L., et al. 2025, *The NASA Exoplanet Archive and Exoplanet Follow-up Observing Program: Data, Tools, and Usage*, Planetary Science Journal. [doi:10.3847/PSJ/ade3c2](https://doi.org/10.3847/PSJ/ade3c2)
+- Each archive value also links to its own discovery or measurement paper.
+
+**Solar System**
+
+- NASA/JPL Solar System Dynamics: [planetary physical parameters](https://ssd.jpl.nasa.gov/planets/phys_par.html), [satellite physical parameters](https://ssd.jpl.nasa.gov/sats/phys_par/), [satellite mean elements](https://ssd.jpl.nasa.gov/sats/elem/), [satellite discovery circumstances](https://ssd.jpl.nasa.gov/sats/discovery.html), [astrodynamic parameters](https://ssd.jpl.nasa.gov/astro_par.html), the [Small-Body Database](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html) and the [Horizons system](https://ssd.jpl.nasa.gov/horizons/).
+- Standish, E. M. and Williams, J. G., *Orbital Ephemerides of the Sun, Moon, and Planets*, in Explanatory Supplement to the Astronomical Almanac. Used for [approximate planet positions](https://ssd.jpl.nasa.gov/planets/approx_pos.html).
+- Williams, D. R., [NASA GSFC Planetary Fact Sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) and [satellite fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html), NASA Space Science Data Coordinated Archive.
+- NASA Science fact pages for the [Sun](https://science.nasa.gov/sun/facts/), planets, dwarf planets and [Titan](https://science.nasa.gov/saturn/moons/titan/facts/).
+
+**Galaxies**
+
+- Pace, A. B. 2025, *The Local Volume Database*, The Open Journal of Astrophysics 8, 142. [doi:10.33232/001c.144859](https://doi.org/10.33232/001c.144859), data [release v1.1.3](https://github.com/apace7/local_volume_database/releases/tag/v1.1.3).
+- NASA Science, [Hubble Messier Catalog](https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/).
+- Constellations computed with Astropy (Astropy Collaboration 2022, ApJ 935, 167, [doi:10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)) using the boundaries of Roman 1987, PASP 99, 695 ([doi:10.1086/132034](https://doi.org/10.1086/132034)).
+
+**Names and translations**
+
+- IAU Division C Working Group on Star Names, [IAU Catalog of Star Names](https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt), edition of 2022-04-04.
+- [Wikidata](https://www.wikidata.org/), CC0. Labels in other languages, catalog designations and referenced measurements, each with its Wikidata ID.
