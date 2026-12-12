@@ -114,7 +114,7 @@ export function record(b: Body, o: Options, params?: URLSearchParams) {
             semimajor_axis: {
               value: o.imperial ? b.axis[0] / 1.609344 : b.axis[0],
               unit: o.imperial ? 'mi' : 'km',
-              source: 'orbits',
+              source: primary,
             },
           },
         }

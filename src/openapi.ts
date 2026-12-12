@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.0.0';
+export const version = '1.1.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const nullable = { type: ['string', 'null'] };
@@ -85,7 +85,76 @@ const galaxyRequired = [
 const physical = { ...detail, ...metrics, discovery: object, atmosphere: object, weather: object };
 const bodyRequired = Object.keys(physical).filter((k) => k !== 'solar_day');
 const page = { next_cursor: nullable, total: number };
+const fieldDefinition = {
+  key: string,
+  name: string,
+  section: string,
+  unit: nullable,
+  description: string,
+  source: string,
+  column: string,
+};
 const schemas = {
+  FieldDefinition: fields(
+    { ...fieldDefinition, columns: { type: 'object', additionalProperties: string } },
+    Object.keys(fieldDefinition),
+  ),
+  Measurement: fields(
+    {
+      ...fieldDefinition,
+      value: { type: ['number', 'string', 'array', 'null'] },
+      uncertainty: fields({ plus: { type: ['number', 'null'] }, minus: { type: ['number', 'null'] } }),
+      limit: { enum: ['upper', 'lower', null] },
+      limit_flag: {
+        type: ['number', 'null'],
+        description: 'Original archive code. Only 1 and -1 give an upper or lower bound.',
+      },
+      reference: { type: ['object', 'null'] },
+      reason: string,
+      archive: { type: 'object', additionalProperties: nullable },
+      display: object,
+    },
+    [...Object.keys(fieldDefinition), 'value', 'uncertainty', 'limit', 'reference'],
+  ),
+  Sections: { type: 'object', additionalProperties: { type: 'object', additionalProperties: ref('Measurement') } },
+  Dictionary: fields({ total: number, fields: array(ref('FieldDefinition')) }),
+  Spectrum: fields({
+    type: string,
+    instrument: nullable,
+    facility: nullable,
+    reference: object,
+    fields: { type: 'object', additionalProperties: ref('Measurement') },
+  }),
+  Details: fields(
+    {
+      ...summary,
+      field_count: number,
+      sections: ref('Sections'),
+      solution_count: number,
+      solutions_url: string,
+      spectra: array(ref('Spectrum')),
+      spectra_note: string,
+      basis: string,
+    },
+    [...Object.keys(summary), 'field_count', 'sections'],
+  ),
+  Solutions: fields({
+    ...summary,
+    ...page,
+    solutions: array(
+      fields(
+        {
+          reference: { type: ['object', 'null'] },
+          reference_reason: string,
+          default: { type: 'boolean', description: 'Present only for ps rows.' },
+          sections: ref('Sections'),
+          field_count: number,
+          sources: array(string),
+        },
+        ['reference', 'sections', 'field_count', 'sources'],
+      ),
+    ),
+  }),
   Error: fields({ error: fields({ code: string, message: string, field: nullable, pointer: nullable, docs: string }) }),
   Quantity: fields(
     {
@@ -170,6 +239,8 @@ const schemas = {
   Dataset: fields({
     version: string,
     api_version: string,
+    archive_rows: object,
+    assets: object,
     counts: object,
     sources: array(
       fields({
@@ -235,7 +306,50 @@ function endpoint(
 ): Endpoint {
   return { path: '/v1/' + path, sample: '/v1/' + (sample || path), summary, schema, params: [...params, ...common] };
 }
+const solutionParameters = [
+  id,
+  limit(10, 2),
+  param('cursor', 'Pass next_cursor to read the next published sets.', { type: 'string', pattern: '^[0-9]+$' }),
+];
 export const endpoints = [
+  endpoint(
+    'fields',
+    'fields?source=spectra',
+    'Look up field names, units, sections and original columns',
+    'Dictionary',
+    [param('source', 'Optional source ID, such as pscomppars, ps, stellarhosts or sheets.')],
+  ),
+  endpoint(
+    'planets/{id}/details',
+    'planets/kepler-452-b/details',
+    'Read the full planet record and any published spectra',
+    'Details',
+    [id],
+  ),
+  endpoint('stars/{id}/details', 'stars/trappist-1/details', 'Read host measurements and their sources', 'Details', [
+    id,
+  ]),
+  endpoint(
+    'moons/{id}/details',
+    'moons/phobos/details',
+    'Read moon properties, mean elements and discovery data',
+    'Details',
+    [id],
+  ),
+  endpoint(
+    'planets/{id}/solutions',
+    'planets/trappist-1-e/solutions?limit=1',
+    'Page through all planetary parameter sets and default flags',
+    'Solutions',
+    solutionParameters,
+  ),
+  endpoint(
+    'stars/{id}/solutions',
+    'stars/trappist-1/solutions?limit=1',
+    'Page through the published stellar parameter sets',
+    'Solutions',
+    solutionParameters,
+  ),
   endpoint('galaxies', 'galaxies?limit=3', 'Browse nearby and notable galaxies', 'Galaxies', [
     param('parent', 'Only direct satellites of this galaxy.'),
     ...pagination,
@@ -360,7 +474,7 @@ export const openapi = {
         {
           options: preflight(e.path),
           get: {
-            operationId: e.path.slice(4).replace('/{id}', 'ById'),
+            operationId: e.path.slice(4).replace('/{id}', 'ById').replace('/', '_'),
             summary: e.summary,
             parameters: e.params,
             'x-example-path': e.sample,
@@ -383,6 +497,9 @@ export const openapi = {
                       content: { 'application/json': { schema: ref('Error') } },
                     },
                   }),
+              ...(['Details', 'Solutions'].includes(e.schema)
+                ? { 503: { ...errorResponse, description: 'Detail asset unavailable or out of date.' } }
+                : {}),
               default: errorResponse,
             },
           },
@@ -405,6 +522,10 @@ The Alpha Centauri system ID is alpha-centauri. proxima-centauri remains a syste
 Fields vary by kind. Galaxy diameters use ly, masses use solar masses. light_travel_time.value uses seconds and human provides a scaled quantity.
 Follow parent and children IDs. System stars use catalog host assignments, including circumbinary hosts.
 Use name_locale for individual labels. locale_requested preserves a different request. Prose remains English.
+Use /details on planets, stars and moons for sectioned measurements. /v1/fields maps each source column including errors, limits and references. Read archive cells as text only. An unrecognized limit_flag is retained without inferring a bound.
+Details keep publication units. Imperial display values supplement supported quantities. Signed uncertainties share the measurement unit. Null values carry reasons.
+Use /solutions on planets and stars for independent parameter sets. Default 2, maximum 10. Only planetary solutions include a default flag. Some stellar rows lack a paper and have a null reference. Empty lists mean no matching archive rows.
+Spectra published by the archive are observation records. Their presence alone establishes no molecular detection.
 Read units, limits, sources and reasons with the values. Exoplanet equilibrium temperature is not surface temperature.
 Dates are UTC. Positions are approximate. Missing children mean no entries in this snapshot.
 ${rateLimitPrivacy}

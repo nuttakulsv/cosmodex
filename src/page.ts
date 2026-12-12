@@ -56,6 +56,8 @@ ${[
 <div class="result"><span class="eyebrow">Response</span><h2 role="status" id="status" dir="auto">Mars</h2><div id="answer"><p>Mars has two moons, Phobos and Deimos. Open its record to see the measurements and sources.</p></div>
 <a dir="ltr" id="request" href="/v1/planets/mars">/v1/planets/mars</a></div></div>
 <div id="examples"><strong>Explore</strong>${[
+  ['Earth measurements', 'planets/earth/details'],
+  ['Kepler-452 b measurements', 'planets/kepler-452-b/details'],
   ['Galaxies', 'galaxies'],
   ['Milky Way', 'galaxies/milky-way'],
   ['Solar System', 'systems/solar-system'],
@@ -67,6 +69,7 @@ ${[
   .map(([title, path]) => `<button class="chip" data-path="${path}">${title}</button>`)
   .join('')}</div>
 <details id="raw"><summary>JSON response</summary><pre tabindex="0" dir="ltr" id="json">Run a request to view its JSON.</pre></details></section>
+<section><h2>Read a published measurement</h2><p>Open a planet, moon or star and choose <strong>All measurements</strong>. The <a href="/v1/fields">field dictionary</a> connects each section to its source columns. Details retain published units. The imperial option adds a display value for supported quantities.</p><p>For separate papers, browse solutions in pages of two, up to ten per request. Only planetary solutions identify the archive default. Published spectra describe observations. A spectrum alone cannot establish a molecular detection.</p></section>
 <section id="endpoints"><h2>API reference</h2><p>Base URL <code>${origin}</code>. Open any endpoint for its parameters and a working example. Use <code>pretty=1</code> for indented responses.</p>
 ${endpoints
   .map(

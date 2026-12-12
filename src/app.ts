@@ -3,6 +3,7 @@ import dataset from './data/dataset.json' with { type: 'json' };
 import { find, galaxies, planetCount, satellites, sorted, summary } from './lib/catalog.ts';
 import { model, planets, separation } from './lib/distance.ts';
 import { distance, metrics } from './lib/measure.ts';
+import { extended, fields, type Assets } from './lib/details.ts';
 import { paginate } from './lib/pagination.ts';
 import { docsCache, entityTag, matchesTag, referenceCache } from './lib/policy.ts';
 import { galaxyCard, metricSources, record, systemCard, tree } from './lib/records.ts';
@@ -13,12 +14,12 @@ import { openapi, version, origin, guide } from './openapi.ts';
 import { page, contentSecurityPolicy } from './page.ts';
 
 type Environment = {
-  Bindings: { RATE_LIMITER?: RateLimit };
+  Bindings: { RATE_LIMITER?: RateLimit; ASSETS?: Assets };
   Variables: { params: URLSearchParams; options: Options };
 };
 type Ctx = Context<Environment>;
 const route =
-  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|compare|distance|search|galaxies|systems|(?:galaxies|systems|stars|planets|moons)\/[^/]+))?$/u;
+  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|search|galaxies|systems|(?:galaxies|systems|stars|planets|moons)\/[^/]+))?$/u;
 function params(c: Ctx, ...allowed: string[]) {
   const p = c.get('params');
   for (const key of p.keys()) {
@@ -149,6 +150,18 @@ export function createApp(now: () => Date = () => new Date()) {
     params(c);
     return json(c, { ...dataset, api_version: version });
   });
+  app.get('/v1/fields', (c) => json(c, fields(params(c, 'source'))));
+  for (const kind of ['planet', 'star', 'moon'] as const) {
+    for (const action of ['details', 'solutions']) {
+      if (kind === 'moon' && action === 'solutions') continue;
+      app.get('/v1/' + kind + 's/:id/' + action, async (c) => {
+        const solutions = action === 'solutions';
+        const p = params(c, ...(solutions ? ['limit', 'cursor'] : []));
+        const b = lookup(c.req.param('id')!, kind);
+        return json(c, await extended(c.env?.ASSETS, b, c.get('options'), p, solutions));
+      });
+    }
+  }
   app.get('/v1/galaxies', (c) => {
     const p = params(c, 'limit', 'cursor', 'parent');
     const rows = p.has('parent') ? satellites.get(lookup(p.get('parent')!, 'galaxy', 'parent').id)! : galaxies;

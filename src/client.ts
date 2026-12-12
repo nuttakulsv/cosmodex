@@ -65,6 +65,31 @@ async function run(path, params = new URLSearchParams()) {
     if (list) {
       el('status').textContent=list.length?'Select a result':'No matches';
       list.forEach(link);
+    } else if (body.sections) {
+      el('status').textContent=body.name+' · '+body.field_count+' fields';
+      if (body.basis) line(body.basis);
+      if (body.spectra?.length) line(body.spectra.length+' spectra published. '+body.spectra_note);
+      if (body.solution_count) action('Browse '+body.solution_count+' solutions',()=>run(body.solutions_url.slice(4)));
+      for (const [section,fields] of Object.entries(body.sections)) {
+        const group=document.createElement('details');
+        const heading=document.createElement('summary');
+        heading.textContent=section.replaceAll('_',' ')+' · '+Object.keys(fields).length;
+        group.append(heading);
+        for(const field of Object.values(fields)){
+          const row=document.createElement('p');
+          row.dir='auto';
+          const display=field.display??field;
+          const text=display.value;
+          const bound=field.limit==='upper'?'≤ ':field.limit==='lower'?'≥ ':'';
+          row.textContent=field.name+' · '+(text==null?field.reason:bound+String(text)+(display.unit?' '+display.unit:''))+' · '+field.source;
+          group.append(row);
+        }
+        el('answer').append(group);
+      }
+    } else if (body.solutions) {
+      el('status').textContent=body.name+' · '+body.total+' solutions';
+      for (const s of body.solutions) line((s.reference?.title??s.reference_reason)+(s.default?' · Archive default':'')+' · '+s.field_count+' fields');
+      line('Open the JSON response for measurements and uncertainties.');
     } else if (body.objects) {
       el('status').textContent='Diameter';
       for (const obj of body.objects) line(obj.name+' · '+value(obj.diameter));
@@ -95,6 +120,7 @@ async function run(path, params = new URLSearchParams()) {
         for (const id of body.satellites) link({kind:'galaxy',name:id,id});
       } else for (const id of body.children) link({kind:body.kind==='star'?'planet':'moon',name:id,id});
     }
+    if (body.children && ['planet','star','moon'].includes(body.kind)) action('All measurements',()=>run(kinds[body.kind]+'/'+body.id+'/details'));
     if (body.next_cursor) action('Next page',()=>{
       params.set('cursor',body.next_cursor);
       run(path,params);
