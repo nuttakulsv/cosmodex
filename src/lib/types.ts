@@ -1,0 +1,74 @@
+export type Kind = 'galaxy' | 'system' | 'star' | 'planet' | 'moon';
+export type Measure = [number, (number | null)?, (number | null)?, number?, (number | null)?];
+export interface Body {
+  id: string;
+  name: string;
+  type: string;
+  kind: Kind;
+  parent: string | null;
+  sources: string[];
+  aliases?: string[];
+  official?: string;
+  qid?: string;
+  radius?: Measure;
+  sheetRadius?: boolean;
+  mass?: Measure;
+  massKind?: string;
+  day?: Measure;
+  solarDay?: Measure;
+  year?: Measure;
+  retrograde?: boolean;
+  distance?: Measure;
+  archiveDistance?: Measure;
+  gravity?: Measure;
+  axis?: Measure;
+  code?: string;
+  ephemeris?: string;
+  estimate?: Measure;
+  galaxy?: {
+    key: string;
+    typeSource: string;
+    hostSource?: string;
+    morphology?: string;
+    morphologySource: string;
+    constellation?: string;
+    messier?: string;
+    adopted?: boolean;
+    distanceSource: string;
+    diameter?: Measure;
+    diameterSource: string;
+    diameterBasis?: string;
+    starText?: string;
+    mass?: Measure;
+    massSource: string;
+    age?: Measure;
+    stellar?: Measure;
+    enclosed?: Measure;
+    constellationSource: string;
+    halfLight?: Measure;
+    magnitude?: Measure;
+    magnitudeSource: string;
+    starsMax?: number;
+  };
+  temp?: Measure;
+  tempKind?: string;
+  range?: [number, number];
+  circumbinary?: boolean;
+  ancient?: boolean;
+  discoverySource?: string;
+  discovery?: [number, (string | null)?, string?, string?];
+  air?: {
+    gases: Record<string, number | null>;
+    pressure: number | null;
+    wind?: number;
+    weather?: string;
+    page: string;
+    source: string;
+  };
+}
+export interface Catalog {
+  rows: Body[];
+  labels: Record<string, Record<string, string>>;
+  refs: { title: string; url: string }[];
+}
+export type Options = { locale: string; imperial: boolean; date: string };
