@@ -1,8 +1,8 @@
 # CosmoDex
 
-A free JSON API for exploring observed galaxies, stars, planets and moons. No account or key is required. All lookups run against a versioned snapshot inside a Cloudflare Worker. A request never calls an upstream catalog.
+A free JSON API for exploring observed galaxies, stars, planets and moons. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.0.0** · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.1.0** · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -23,6 +23,9 @@ curl "$base/v1/galaxies/milky-way"
 curl "$base/v1/galaxies?parent=andromeda&limit=5"
 curl "$base/v1/systems/solar-system?depth=moons"
 curl "$base/v1/planets/mars?locale=th-TH&pretty=1"
+curl "$base/v1/planets/kepler-452-b/details"
+curl "$base/v1/planets/trappist-1-e/solutions?limit=1"
+curl "$base/v1/fields?source=pscomppars"
 curl "$base/v1/search?q=proxmia"
 curl "$base/v1/compare?ids=earth,mars,kepler-452-b"
 curl "$base/v1/distance?from=earth&to=mars&at=2026-12-12"
@@ -47,6 +50,12 @@ To jump to an object, try `GET /v1/search?q=earth`. Each match includes an ID an
 | `/v1/stars/trappist-1-star` | Host measurements, discovery information and planet IDs |
 | `/v1/planets/pluto` | Planet or dwarf planet with moon IDs |
 | `/v1/moons/titan` | Moon, atmosphere, weather and orbital parameters |
+| `/v1/planets/hd-189733-b/details` | Full measurements by section and an index of published spectra |
+| `/v1/stars/trappist-1-star/details` | Stellar and system parameters with the basis for the selected row |
+| `/v1/moons/titan/details` | Satellite measurements, mean elements and discovery records |
+| `/v1/planets/trappist-1-e/solutions` | Published planetary parameter sets and the archive default flag |
+| `/v1/stars/trappist-1-star/solutions` | Published stellar parameter sets |
+| `/v1/fields?source=pscomppars` | Field dictionary. Omit `source` for all sources |
 | `/v1/search?q=M31&limit=5` | Matches across IDs, aliases and available labels, including one-edit spelling corrections |
 | `/v1/compare?ids=earth,mars,kepler-452-b` | Physical quantities in request order for 2–8 different IDs |
 | `/v1/distance?from=earth&to=mars&at=2026-12-12` | Geometric separation for any pair of the eight planets and Pluto |
@@ -86,9 +95,30 @@ A quantity has a numeric `value`, a `unit` and a `source` that resolves in `/v1/
 
 ![Approximate Earth to Mars distance on December 12, 2026 at midnight UTC, about 161.8 million km or 8.99 light minutes, with the calculation steps](docs/images/how-it-works.svg)
 
+## From a measurement to its paper
+
+Fetch `/v1/planets/kepler-452-b/details` and read `sections.physical.pl_rade`. [Jenkins et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015AJ....150...56J/abstract) report a radius of 1.63 Earth radii with offsets of +0.23 and −0.20. This excerpt shows the values to plot.
+
+```json
+{
+  "value": 1.63,
+  "unit": "Rearth",
+  "uncertainty": { "plus": 0.23, "minus": -0.2 },
+  "limit": null,
+  "source": "pscomppars",
+  "column": "pl_rade"
+}
+```
+
+Use `reference` to find the publication, `description` for the meaning and `archive` for the original cell text. Treat source strings as plain text, including any formatting markup. The field dictionary maps each key to its section and all related source columns. Archive details and solutions keep the archive's units. Solar System fields use one canonical unit per field (for example `kg` rather than `10^24 kg`), with the exact published cell in `reported`. When a body has a second figure for the same field, such as another ephemeris or table, it appears under `alternatives`. With `units=imperial`, supported scalar quantities also have a converted `display` with its own uncertainty.
+
+Each exoplanet has 134 fields covering all 704 composite columns. A composite can combine papers. To work with a single parameter set, follow `solutions_url` and page with `limit` (default 2, maximum 10) and `cursor`. Read `default` on planetary rows. Stellar rows have no default flag and can lack a publication, explained by `reference_reason`. An empty page means no matching sets at that offset. The snapshot contains 40,428 planetary sets and 48,170 stellar rows. The 1,898 entries in `spectra` across 293 planets identify published observations and their instruments, facilities and references. They do not establish molecular detections.
+
+Solar System planets and dwarf planets have 47–267 fields each. Moons have 4–119. These totals count published table fields, including empty cells, alternate measurements and source identifiers. Read `reported` for scales, ranges, formulas and qualifications. A missing value has a `reason`. For the interpretation of limits, photometry and discovery dates, see the [data notes](data/README.md).
+
 ## Coverage and rights
 
-The December 12, 2026 snapshot has 824 galaxies, 5,168 Milky Way systems, 5,179 stars and catalog hosts, 6,490 planets including 6,477 exoplanets and five dwarf planets, and 464 moons. Other galaxies have no resolved system trees in this release. A zero child count indicates catalog coverage only.
+The December 12, 2026 snapshot has 824 galaxies, 5,168 Milky Way systems, 5,648 stars and catalog hosts, 6,490 planets including 6,477 exoplanets and five dwarf planets, and 465 moons. Other galaxies have no resolved system trees in this release. A zero child count indicates catalog coverage only.
 
 Galaxy coverage is limited to nearby and notable objects. It includes all 40 Messier galaxies and the confirmed galaxies with distances in the Local Volume Database dwarf and miscellaneous tables. This includes the Milky Way and Andromeda satellite samples and Local Group field galaxies. A host link follows a published association. Some orbits remain uncertain. Candidates and disputed identifications are excluded. Some sources adopt a host distance, flagged in the distance note.
 
@@ -106,7 +136,7 @@ CORS allows all origins. Send GET requests with a URL of at most 4,096 character
 {"error":{"code":"NOT_FOUND","message":"No matching catalog object.","field":"id","pointer":"id","docs":"https://cosmodex.nuttakul-sv.workers.dev/openapi.json"}}
 ```
 
-The field and pointer identify the offending parameter when applicable. Other responses include 404 for unknown IDs, 405 for unsupported methods, 413 for long URLs and 429 for rate limiting. Cloudflare counts up to 120 requests per minute per IP at each location on `/v1/*`. OPTIONS and GET health checks are exempt. Wait 60 seconds after a 429. Missing or unavailable bindings fail open.
+The field and pointer identify the offending parameter when applicable. Other responses include 404 for unknown IDs, 405 for unsupported methods, 413 for long URLs and 429 for rate limiting. Cloudflare counts up to 120 requests per minute per IP at each location on `/v1/*`. OPTIONS and GET health checks are exempt. Wait 60 seconds after a 429. The rate limiter fails open. Details and solutions return an uncached 503 if their measurement data are unavailable.
 
 Public representations have strong SHA-256 ETags. Send `If-None-Match` to revalidate and receive 304 when unchanged. Catalog responses normally cache for one hour, documentation for five minutes and comparisons and date-sensitive object details for one minute. Errors, searches, health checks and undated distance requests use `no-store`. See [security and privacy](SECURITY.md).
 
@@ -121,4 +151,6 @@ npm run bench -- 200
 npx wrangler@4 deploy --dry-run --outdir /tmp/cd-dry
 ```
 
-The [per-route benchmark](docs/benchmarks.md) measures warm main-thread CPU time with Hono's in-process request interface, including reading the response body. It reports first request, p50, p95, p99 and payload bytes per route. It excludes network latency and Cloudflare bindings. The compressed Worker budget is 2.5 MB. See [contributing](CONTRIBUTING.md).
+The compact catalog and field dictionary are bundled with the Worker. Wrangler mounts `assets/records` through `ASSETS` and runs the Worker first. Only the documented endpoints can read these records. Each detail or solution request reads one compressed file. Release checks compare the rebuilt files byte for byte and enforce both raw and asset size limits.
+
+The [per-route benchmark](docs/benchmarks.md) measures warm main-thread CPU time with Hono's in-process request interface, including reading the response body. It reports first request, p50, p95, p99 and payload bytes per route. It uses a local file binding for details and solutions and excludes network latency and Cloudflare services. The compressed Worker budget is 2.5 MB. See [contributing](CONTRIBUTING.md).
