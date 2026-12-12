@@ -29,10 +29,10 @@ curl "$base/v1/fields?source=pscomppars"
 curl "$base/v1/search?q=proxmia"
 curl "$base/v1/compare?ids=earth,mars,kepler-452-b"
 curl "$base/v1/distance?from=earth&to=mars&at=2026-12-12"
-COSMODEX_BASE_URL="$base" node examples/node.mjs Titan
+node examples/node.mjs Titan
 ```
 
-The public base URL is `https://cosmodex.nuttakul-sv.workers.dev`. The [Node example](examples/node.mjs) uses this origin by default.
+The public base URL is `https://cosmodex.nuttakul-sv.workers.dev`. The [Node example](examples/node.mjs) calls this origin.
 
 ## Explore the tree
 

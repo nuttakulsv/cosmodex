@@ -171,7 +171,7 @@ function jpl(b, put) {
       }),
     );
   }
-  const names = [b.name, ...(b.aliases ?? [])].map(normalize);
+  const names = [b.name, ...(b.aliases ?? [])].map((n) => normalize(n));
   const d = names.map((n) => discovery.get(n)).find(Boolean);
   if (d)
     d.forEach((v, i) =>

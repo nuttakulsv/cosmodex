@@ -91,7 +91,8 @@ export function assets(catalog, version) {
   }
   if (stats.files >= 20000) throw Error('Too many static assets');
   const hashes = Object.keys(files)
-    .sort()
+    // Code-unit order keeps the digest identical on every platform.
+    .sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))
     .map((key) => key + ' ' + digest(files[key]))
     .join('\n');
   files['src/data/fields.json'] = JSON.stringify({ headers, fields }) + '\n';

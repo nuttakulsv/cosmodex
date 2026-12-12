@@ -9,17 +9,17 @@ export function verifyData(files) {
   const entries = (dir) =>
     readdirSync(dir, { recursive: true })
       .filter((path) => statSync(dir + '/' + path).isFile())
-      .sort();
+      .sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
   const paths = entries('assets');
   const expected = Object.keys(files)
     .filter((k) => k.startsWith('assets/'))
     .map((k) => k.slice(7))
-    .sort();
+    .sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
   if (paths.length >= 20000 || JSON.stringify(paths) !== JSON.stringify(expected))
     throw Error('Unexpected static asset inventory.');
   if (paths.some((p) => statSync('assets/' + p).size >= 25 * 1024 * 1024)) throw Error('Oversized static asset.');
   const originals = entries('data/raw');
-  if (JSON.stringify(originals) !== JSON.stringify(sources.map((s) => s.file).sort()))
+  if (JSON.stringify(originals) !== JSON.stringify(sources.map((s) => s.file).sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))))
     throw Error('Raw file inventory differs from the source ledger.');
   let size = 0;
   for (const s of sources) {

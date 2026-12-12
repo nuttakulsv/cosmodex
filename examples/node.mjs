@@ -1,9 +1,9 @@
 // Run with node examples/node.mjs Mars
 const clean = (value) => String(value).replace(/[\p{Cc}\p{Cf}\u2028\u2029]+/gu, ' ');
+const base = 'https://cosmodex.nuttakul-sv.workers.dev';
 const query = process.argv[2] ?? 'Earth';
 
 async function request(path, parameters = {}) {
-  const base = new URL(process.env.COSMODEX_BASE_URL ?? 'https://cosmodex.nuttakul-sv.workers.dev').origin;
   const response = await fetch(base + path + '?' + new URLSearchParams(parameters), {
     signal: AbortSignal.timeout(10000),
   });
