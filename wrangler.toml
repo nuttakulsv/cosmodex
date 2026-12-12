@@ -1,0 +1,8 @@
+name = "cosmodex"
+main = "src/index.ts"
+compatibility_date = "2026-12-12"
+
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1105"
+simple = { limit = 120, period = 60 }
