@@ -29,14 +29,18 @@ const classifications = {
 };
 const release = 'https://github.com/apace7/local_volume_database/releases/tag/v1.1.3';
 
+// LVDB logs carry two or three decimals, and 10 ** x can differ in the last bit between CPU
+// architectures. Six significant figures keep the precision and make the build reproducible.
+const sig6 = (x) => Number(x.toPrecision(6));
+
 // LVDB reports the Wolf et al. mass and its error offsets in log10 solar masses.
 function enclosedMass(row, reference) {
   if (!row) return;
   const field = 'mass_dynamical_wolf';
   const log = row[field] || row[field + '_ul'];
   if (!log) return;
-  const central = 10 ** Number(log);
-  const offset = (value, sign) => (value ? central * (10 ** (sign * Number(value)) - 1) : null);
+  const central = sig6(10 ** Number(log));
+  const offset = (value, sign) => (value ? sig6(central * (10 ** (sign * Number(value)) - 1)) : null);
   return [
     central,
     offset(row[field + '_ep'], 1),
@@ -206,7 +210,7 @@ export function galaxies({ add, raw, refs, labels, slug, au, ly, sources }) {
       massSource: mw ? 'milkyway' : m?.mass_solar ? messier : 'galaxydata',
       age: mw ? [raw.milkyway.age_years, null, null, 0, nasa('milkyway')] : undefined,
       stellar: r?.mass_stellar
-        ? [10 ** Number(r.mass_stellar), null, null, 0, r.ref_m_v ? reference(r.ref_m_v) : null]
+        ? [sig6(10 ** Number(r.mass_stellar)), null, null, 0, r.ref_m_v ? reference(r.ref_m_v) : null]
         : undefined,
       enclosed: enclosedMass(r, reference),
       halfLight: measured('rhalf_physical', 'ref_structure', pc),

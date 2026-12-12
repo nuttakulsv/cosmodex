@@ -161,9 +161,10 @@ it('classifies sky positions from ICRS coordinates when needed', async () => {
 });
 it('converts enclosed dynamical mass and asymmetric log errors independently', async () => {
   const m = (await get('galaxies/aquarius-ii')).mass_within_half_light_radius;
-  expect(m.value).toBeCloseTo(10 ** 6.39, 2);
-  expect(m.value + m.uncertainty.plus).toBeCloseTo(10 ** 6.65, 2);
-  expect(m.value + m.uncertainty.minus).toBeCloseTo(10 ** 6.05, 2);
+  // Values keep six significant figures, so compare ratios.
+  expect(m.value / 10 ** 6.39).toBeCloseTo(1, 5);
+  expect((m.value + m.uncertainty.plus) / 10 ** 6.65).toBeCloseTo(1, 5);
+  expect((m.value + m.uncertainty.minus) / 10 ** 6.05).toBeCloseTo(1, 5);
   expect((await get('galaxies/aquarius-iii')).mass_within_half_light_radius.limit).toBe('upper');
 });
 
