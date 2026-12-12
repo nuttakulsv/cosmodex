@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 610" role="img" aria-labelledby="title desc">
+  <title id="title">How far is Mars from Earth?</title>
+  <desc id="desc">At midnight UTC on December 12, 2026, the approximate geometric distance is 161,784,079 km. Light crosses that distance in about nine minutes. The diagram is schematic.</desc>
+  <defs>
+    <clipPath id="earth"><circle r="84"/></clipPath>
+    <clipPath id="mars"><circle r="58"/></clipPath>
+    <radialGradient id="shadow" cx=".28" cy=".23" r=".8">
+      <stop stop-color="#fff" stop-opacity=".34"/><stop offset=".56" stop-color="#232340" stop-opacity="0"/><stop offset="1" stop-color="#15152b" stop-opacity=".58"/>
+    </radialGradient>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="312" x2="995"><stop stop-color="#9fcbff"/><stop offset=".56" stop-color="#fff"/><stop offset="1" stop-color="#ffd98a"/></linearGradient>
+    <g id="spark" fill="#ddd7ff"><path d="M0-8Q1-1 8 0Q1 1 0 8Q-1 1-8 0Q-1-1 0-8"/></g>
+  </defs>
+  <rect width="1280" height="610" rx="28" fill="#1f2036"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="white">
+    <text x="640" y="72" font-size="44" font-weight="700" letter-spacing="-1">How far is Mars from Earth?</text>
+    <g id="request-url" font-family="Menlo, Consolas, monospace" font-size="23" fill="#cec8ff">
+      <text x="640" y="119">GET /v1/distance?from=earth&amp;to=mars&amp;at=2026-12-12</text>
+    </g>
+    <g fill="#8b8ba7">
+      <circle cx="91" cy="96" r="2"/><circle cx="306" cy="177" r="3"/><circle cx="1163" cy="70" r="2"/><circle cx="976" cy="190" r="2"/>
+      <circle cx="125" cy="202" r="3"/><circle cx="1192" cy="327" r="2"/><circle cx="913" cy="400" r="2"/><circle cx="78" cy="387" r="2"/>
+      <circle cx="322" cy="336" r="2"/><circle cx="768" cy="166" r="2"/><circle cx="420" cy="387" r="2"/><circle cx="1004" cy="315" r="2"/>
+    </g>
+    <use href="#spark" x="242" y="118"/><use href="#spark" x="1208" y="182"/><use href="#spark" x="951" y="355"/><use href="#spark" x="340" y="235"/>
+    <path d="M94 160Q330 296 102 429M1164 160Q1011 288 1164 429" fill="none" stroke="#555677" stroke-width="2" stroke-dasharray="6 9"/>
+    <g transform="translate(208 281)" clip-path="url(#earth)">
+      <circle r="84" fill="#438def"/>
+      <path fill="#6ad3ac" d="M-88-35-54-81-21-74 1-54-7-37-26-31-20-20-38-9-28 7-17 5-10 14 5 12 29 28 16 46 3 52-4 75-15 58-15 44-26 30-25 18-45 6-65-2-69-24ZM19-84 76-58 88-29 66-21 51-28 39-18 29-38 10-40ZM62-9 87 1 81 38 68 42 56 23 47 13Z"/>
+      <path d="M-56-54Q-41-61-26-58M-35-26Q-8-33 23-22M-88 11Q-52 9-42 22M25 39Q47 31 65 38M18-8Q28-11 33-8" fill="none" stroke="#ebfaff" stroke-width="7" stroke-linecap="round"/>
+      <circle r="84" fill="url(#shadow)"/>
+    </g>
+    <g transform="translate(1080 281)" clip-path="url(#mars)">
+      <circle r="58" fill="#ef865d"/>
+      <path fill="#c75336" d="M-60-41-18-30-4-20 25-26 51-35 65-9 19-5 8-13-43-8ZM-69 7-18-3 2 19 40 14 57 29 25 53-34 61-19 36-56 26Z"/>
+      <path fill="#ffc28d" d="M-43-22-15-17-5-8-25-15ZM-39 17-10 13 11 18 35 9 17 23-11 18Z"/>
+      <path fill="#ffe4ce" d="M-39-49Q-23-39 12-44L37-55-6-69Z"/>
+      <g fill="#9f3e31"><circle cx="-33" cy="31" r="8"/><circle cx="25" cy="-28" r="6"/><circle cx="38" cy="-15" r="4"/></g>
+      <circle r="58" fill="url(#shadow)"/>
+    </g>
+    <path d="M312 281H995" stroke="url(#beam)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M978 267 998 281 978 295" fill="none" stroke="#ffd98a" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="654" cy="281" r="17" fill="#fff" opacity=".15"/><circle cx="654" cy="281" r="7" fill="#fff"/>
+    <g id="distance">
+      <text x="654" y="218" font-size="46" font-weight="700">161,784,079 km</text>
+      <text x="654" y="253" font-size="23" fill="#cec8ff">1.08146 AU</text>
+    </g>
+    <g id="travel">
+      <text x="654" y="347" font-size="30" font-weight="700" fill="#ffe1a2">8.99 minutes</text>
+      <text x="654" y="381" font-size="22" fill="#d8d7eb">539.65 seconds of light travel</text>
+    </g>
+    <g font-size="26" font-weight="700"><text x="208" y="408">Earth</text><text x="1065" y="385">Mars</text></g>
+    <rect x="42" y="454" width="1196" height="117" rx="18" fill="#f0eefb"/>
+    <g text-anchor="start" fill="#1f2036" font-size="22">
+      <text x="78" y="500" font-weight="700">01   Find the positions</text><text x="78" y="537">JPL elements at 00:00 UTC</text>
+      <text x="485" y="500" font-weight="700">02   Measure the gap</text><text x="485" y="537">Straight-line distance</text>
+      <text x="855" y="500" font-weight="700">03   Calculate light time</text><text x="855" y="537">Divide by 299,792.458 km/s</text>
+    </g>
+    <path d="M445 481v62m366-62v62" stroke="#c6c1df" stroke-width="2"/>
+    <text x="640" y="598" fill="#d8d7eb" font-size="17">Approximate positions · Earth–Moon barycenter · Diagram not to scale</text>
+  </g>
+</svg>
