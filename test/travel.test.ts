@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { byId } from '../src/lib/catalog.ts';
 import { explore, gap, load, minJump, place, route } from '../src/lib/travel.ts';
+import { sinCos } from '../scripts/travel.mjs';
 import { app, env, get } from './helpers.ts';
 
 const status = async (path: string) => (await app.request('/v1/' + path, {}, env)).status;
@@ -47,6 +48,13 @@ describe('travel network', () => {
     expect(await status('explore?from=sun&limit=101')).toBe(400);
     expect(await status('explore?from=sun&has_planets=yes')).toBe(400);
     expect(await status('explore?from=sun&to=sirius')).toBe(400);
+  });
+  it('builds positions with portable trigonometry', () => {
+    for (let degrees = -720; degrees <= 720; degrees += 7.3) {
+      const [sin, cos] = sinCos(degrees);
+      expect(Math.abs(sin - Math.sin((degrees * Math.PI) / 180))).toBeLessThan(1e-14);
+      expect(Math.abs(cos - Math.cos((degrees * Math.PI) / 180))).toBeLessThan(1e-14);
+    }
   });
   it('matches Dijkstra on every route it plans', async () => {
     const net = await load(env.ASSETS);

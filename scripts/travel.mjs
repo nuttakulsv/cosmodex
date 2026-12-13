@@ -4,6 +4,20 @@ import { Heap } from '../src/lib/heap.ts';
 // so every system is reachable and the tree gives the smallest possible longest jump between any two systems.
 export const neighbors = 12,
   landmarks = 16;
+// Math.sin and Math.cos can differ in the last bit between CPU architectures. A Taylor series uses only basic arithmetic,
+// which IEEE 754 rounds the same way everywhere, so the file rebuilds byte for byte. Thirty terms are exact to 1e-16 for |x| ≤ π.
+export function sinCos(degrees) {
+  const x = ((((degrees % 360) + 540) % 360) - 180) * (Math.PI / 180);
+  let sin = 0,
+    cos = 0,
+    term = 1;
+  for (let k = 0; k < 30; k++) {
+    if (k % 2) sin += k % 4 === 1 ? term : -term;
+    else cos += k % 4 === 0 ? term : -term;
+    term = (term * x) / (k + 1);
+  }
+  return [sin, cos];
+}
 export function network(rows, version) {
   const placed = [rows.find((b) => b.id === 'solar-system'), ...rows.filter((b) => b.kind === 'system' && b.coords && b.distance)];
   const n = placed.length;
@@ -11,9 +25,9 @@ export function network(rows, version) {
   const xyz = new Float64Array(3 * n);
   placed.forEach((b, i) => {
     if (!i) return;
-    const [ra, dec] = b.coords.map((v) => (v * Math.PI) / 180);
+    const [[sinRa, cosRa], [sinDec, cosDec]] = b.coords.map(sinCos);
     const d = b.distance[0];
-    xyz.set([d * Math.cos(dec) * Math.cos(ra), d * Math.cos(dec) * Math.sin(ra), d * Math.sin(dec)], 3 * i);
+    xyz.set([d * cosDec * cosRa, d * cosDec * sinRa, d * sinDec], 3 * i);
   });
   const far = (i, j) => {
     const x = xyz[3 * i] - xyz[3 * j],
