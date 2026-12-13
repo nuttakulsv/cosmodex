@@ -1,6 +1,8 @@
 import { gunzipSync } from 'node:zlib';
 import { readFileSync } from 'node:fs';
 import { catalogFields } from './catalog-fields.mjs';
+// IAU 2015 parsec in km, written to the precision of a double.
+const PARSEC_KM = 30856775814913.67;
 
 // Catalogs added in 1.2.0. Bright stars join the bundled tree. Small bodies,
 // deep-sky objects, pulsars and black holes are served from static assets.
@@ -73,7 +75,7 @@ function stellarNames(packed) {
 }
 
 export function brightStars({ add, nodes, slug, ly }) {
-  const pc = ly && 3.0856775814913673e13 / ly;
+  const pc = ly && PARSEC_KM / ly;
   const hip = new Map(),
     hipnew = new Map(),
     byHd = new Map();
@@ -418,7 +420,7 @@ export function bulkObjects({ raw, nodes, slug, ly }) {
     });
   }
   const galaxyByQid = new Map([...nodes.values()].filter((n) => n.kind === 'galaxy' && n.qid).map((n) => [n.qid, n.id]));
-  const units = { Q531: 1, Q11929860: (1000 * 3.0856775814913673e13) / ly, Q12129: 3.0856775814913673e13 / ly };
+  const units = { Q531: 1, Q11929860: (1000 * PARSEC_KM) / ly, Q12129: PARSEC_KM / ly };
   const kinds = { Q40392: 'supermassive black hole', Q56283577: 'ultramassive black hole', Q1047034: 'stellar black hole' };
   const exclude = new Set(['Q113624987', 'Q123459685']); // a hypothetical class and a host galaxy
   const taken = new Set(objects.filter((o) => o.kind === 'black_hole').map((o) => slug(o.name)));
