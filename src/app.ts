@@ -22,9 +22,12 @@ import { galaxyCard, metricSources, record, systemCard, tree } from './lib/recor
 import { fold, search } from './lib/search.ts';
 import { explore, gap, load, minJump, network, place, route as plan, type Net, type Stop } from './lib/travel.ts';
 import type { Body, Kind, Options } from './lib/types.ts';
-import { ApiError, choice, date, integer, invalid, locale } from './lib/validation.ts';
+import { ApiError, choice, date, decimal, instant, integer, invalid, locale } from './lib/validation.ts';
+import { chart, sky } from './lib/sky.ts';
 import { openapi, version, origin, guide } from './openapi.ts';
 import { page, contentSecurityPolicy } from './page.ts';
+import { playPage, playStyles } from './play.ts';
+import { playScript } from './play-script.ts';
 
 type Environment = {
   Bindings: { RATE_LIMITER?: RateLimit; ASSETS?: Assets };
@@ -32,7 +35,7 @@ type Environment = {
 };
 type Ctx = Context<Environment>;
 const route =
-  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
+  /^\/(?:play|openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|sky(?:\/catalog)?|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
 function params(c: Ctx, ...allowed: string[]) {
   const p = c.get('params');
   for (const key of p.keys()) {
@@ -41,9 +44,9 @@ function params(c: Ctx, ...allowed: string[]) {
   }
   return p;
 }
-async function content(c: Ctx, body: string, type: string, policy = docsCache) {
+async function content(c: Ctx, body: string, type: string, policy = docsCache, security = contentSecurityPolicy) {
   const headers = new Headers({ 'Cache-Control': policy });
-  if (type === 'text/html') headers.set('Content-Security-Policy', await contentSecurityPolicy());
+  if (type === 'text/html') headers.set('Content-Security-Policy', await security());
   const bytes = new TextEncoder().encode(body);
   if (policy !== 'no-store') {
     const tag = await entityTag(bytes);
@@ -91,6 +94,7 @@ const stop = (net: Net, s: Stop, locale: string) => ({
   jump_ly: s.via < 0 ? 0 : ly(gap(net, s.via, s.node)),
   travel_ly: ly(s.travel),
   jumps: s.jumps,
+  position_ly: [0, 1, 2].map((k) => ly(net.xyz[3 * s.node + k])),
 });
 export function createApp(now: () => Date = () => new Date()) {
   const app = new Hono<Environment>();
@@ -101,7 +105,8 @@ export function createApp(now: () => Date = () => new Date()) {
     h.set('Access-Control-Expose-Headers', 'Retry-After, ETag');
     h.set('X-Content-Type-Options', 'nosniff');
     h.set('Referrer-Policy', 'no-referrer');
-    h.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=()');
+    // Only the sky playground may ask for a location, and only for itself.
+    h.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(' + (c.req.path === '/play' ? 'self' : '') + '), payment=(), usb=()');
     if (!h.has('Content-Security-Policy'))
       h.set('Content-Security-Policy', "default-src 'none'; base-uri 'none'; frame-ancestors 'none'");
   });
@@ -169,6 +174,10 @@ export function createApp(now: () => Date = () => new Date()) {
   app.get('/', (c) => {
     params(c);
     return content(c, page, 'text/html');
+  });
+  app.get('/play', (c) => {
+    params(c);
+    return content(c, playPage, 'text/html', docsCache, () => contentSecurityPolicy(playScript, playStyles));
   });
   app.get('/llms.txt', (c) => {
     params(c);
@@ -347,6 +356,25 @@ export function createApp(now: () => Date = () => new Date()) {
       network,
       sources: travelSources,
     });
+  });
+  app.get('/v1/sky', async (c) => {
+    const p = params(c, 'lat', 'lon', 'at', 'max_magnitude', 'min_altitude', 'limit');
+    if (!p.has('lat') || !p.has('lon')) invalid(p.has('lat') ? 'lon' : 'lat', 'Give both lat and lon in degrees.');
+    const o = c.get('options');
+    const body = await sky(c.env?.ASSETS, {
+      lat: decimal(p.get('lat')!, 'lat', -90, 90),
+      lon: decimal(p.get('lon')!, 'lon', -180, 180),
+      at: p.has('at') ? instant(p.get('at')!) : now(),
+      maxMagnitude: decimal(p.get('max_magnitude') ?? '6.5', 'max_magnitude', -2, 7),
+      minAltitude: decimal(p.get('min_altitude') ?? '0', 'min_altitude', -90, 90),
+      limit: integer(p.get('limit') ?? '50', 'limit', 0, 500),
+      locale: o.locale,
+    });
+    return json(c, body, p.has('at') ? referenceCache : 'no-store');
+  });
+  app.get('/v1/sky/catalog', async (c) => {
+    params(c);
+    return json(c, await chart(c.env?.ASSETS));
   });
   app.get('/v1/distance', (c) => {
     const p = params(c, 'from', 'to', 'at');

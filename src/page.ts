@@ -5,19 +5,22 @@ import { planets } from './lib/distance.ts';
 import { locales } from './lib/validation.ts';
 import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import dataset from './data/dataset.json' with { type: 'json' };
-let policy: string | undefined;
-export async function contentSecurityPolicy() {
-  if (policy) return policy;
+const policies = new Map<string, string>();
+// Each page allows only its own inline script and stylesheet.
+export async function contentSecurityPolicy(code = client, css = styles) {
+  const known = policies.get(code);
+  if (known) return known;
   const hash = async (text: string) => {
     const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
     return "'sha256-" + btoa(String.fromCharCode(...new Uint8Array(bytes))) + "'";
   };
-  const [script, style] = await Promise.all([hash(client), hash(styles)]);
-  policy =
+  const [script, style] = await Promise.all([hash(code), hash(css)]);
+  const policy =
     "default-src 'none'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; script-src " +
     script +
     '; style-src ' +
     style;
+  policies.set(code, policy);
   return policy;
 }
 
@@ -33,8 +36,9 @@ export const page = `<!doctype html>
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(mark)}"><style>${styles}</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="/"><span class="mark" aria-hidden="true">${mark}</span>CosmoDex <span class="version">v${version}</span></a>
-<nav aria-label="Main"><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav></div></header>
-<main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, look up a comet or a nebula, plan a route between stars, compare worlds and copy an image prompt for any object. Free, no key required.</p></div>
+<nav aria-label="Main"><a href="/play">Sky playground</a><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav></div></header>
+<main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, look up a comet or a nebula, plan a route between stars, compare worlds and copy an image prompt for any object. Free, no key required.</p>
+<p class="play"><a href="/play">Open the sky playground</a> to see tonight's sky from anywhere and fly routes between stars, all drawn from this API.</p></div>
 <section class="tool" aria-label="Try the API"><div class="tabs" role="group" aria-label="Request type">
 ${[
   ['search', 'Search'],

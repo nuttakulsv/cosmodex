@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.3.0';
+export const version = '1.4.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const integer = { type: 'integer' };
@@ -24,6 +24,13 @@ const summary = {
   type: string,
   parent: nullable,
   sources: array(string),
+};
+const sky = {
+  right_ascension: { ...number, description: 'J2000 degrees.' },
+  declination: { ...number, description: 'J2000 degrees.' },
+  altitude: { ...number, description: 'Degrees above the horizon for the equinox of date, without refraction.' },
+  azimuth: { ...number, description: 'Degrees from north through east.' },
+  direction: { ...string, enum: ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'] },
 };
 const metrics = {
   radius: quantity,
@@ -266,6 +273,12 @@ const schemas = {
     jump_ly: { ...number, description: 'Length of the jump that reached this system. 0 at the start.' },
     travel_ly: { ...number, description: 'Total travel along the route so far.' },
     jumps: integer,
+    position_ly: {
+      ...array(number),
+      minItems: 3,
+      maxItems: 3,
+      description: 'x, y and z in light-years on J2000 equatorial axes with the Sun at the origin. x points to RA 0h, z to the north celestial pole.',
+    },
   }),
   Route: fields(
     {
@@ -294,6 +307,64 @@ const schemas = {
       allOf: [ref('Stop'), fields({ planets: integer, via: { ...string, description: 'The system before this one.' } })],
     }),
     network: string,
+    sources: array(string),
+  }),
+  Sky: fields({
+    at: { ...string, format: 'date-time' },
+    location: fields({ latitude: number, longitude: number }),
+    local_sidereal_time_hours: number,
+    daylight: { ...string, enum: ['day', 'civil twilight', 'nautical twilight', 'astronomical twilight', 'night'] },
+    highlights: { ...array(string), description: 'Short English sentences about what is up.' },
+    sun: fields({ id: string, name: string, name_locale: string, ...sky, record_url: string }),
+    moon: fields({
+      id: string,
+      name: string,
+      name_locale: string,
+      ...sky,
+      illumination: { ...number, minimum: 0, maximum: 1 },
+      phase: string,
+      distance_km: integer,
+      record_url: string,
+    }),
+    planets: array(fields({ id: string, name: string, name_locale: string, ...sky, distance_au: number, record_url: string })),
+    stars: {
+      ...array(
+        fields({
+          id: { ...string, description: 'System ID.' },
+          name: string,
+          name_locale: string,
+          magnitude: number,
+          color_index: { type: ['number', 'null'], description: 'B−V color index.' },
+          ...sky,
+          record_url: string,
+        }),
+      ),
+      description: 'Stars above min_altitude and no fainter than max_magnitude, brightest first, up to limit.',
+    },
+    star_count: { ...integer, description: 'Stars that pass the filters before limit.' },
+    deep_sky: array(
+      fields({
+        id: string,
+        name: string,
+        messier: integer,
+        type: string,
+        magnitude: { type: ['number', 'null'] },
+        ...sky,
+        record_url: string,
+      }),
+    ),
+    constellations: { ...array(fields({ name: string, ...sky })), description: 'Label positions at the mean direction of bright member stars.' },
+    model: string,
+    sources: array(string),
+  }),
+  SkyCatalog: fields({
+    star_fields: array(string),
+    stars: array(array({ type: ['number', 'string', 'null'] })),
+    constellation_fields: array(string),
+    constellations: array(array({ type: ['number', 'string'] })),
+    deep_sky_fields: array(string),
+    deep_sky: array(array({ type: ['number', 'string', 'null'] })),
+    note: string,
     sources: array(string),
   }),
   Dataset: fields({
@@ -523,6 +594,18 @@ export const endpoints = [
       limit(100, 20),
     ],
   ),
+  endpoint('sky', 'sky?lat=13.7563&lon=100.5018&at=2026-12-12T14:00Z&limit=5', 'See the Sun, Moon, planets, stars and Messier objects from any place and time', 'Sky', [
+    param('lat', 'Latitude in degrees, north positive.', { ...number, minimum: -90, maximum: 90 }, true),
+    param('lon', 'Longitude in degrees, east positive.', { ...number, minimum: -180, maximum: 180 }, true),
+    param('at', 'UTC time such as 2026-12-13T14:00Z, 1800 through 2050. Defaults to now, which is not cached.', {
+      ...string,
+      format: 'date-time',
+    }),
+    param('max_magnitude', 'Faintest star to list. 6.5 is the naked-eye limit.', { ...number, minimum: -2, maximum: 7, default: 6.5 }),
+    param('min_altitude', 'Lowest altitude in degrees for stars, Messier objects and labels.', { ...number, minimum: -90, maximum: 90, default: 0 }),
+    param('limit', 'Maximum stars. 0 returns only the count and the other bodies. For every star, use /v1/sky/catalog.', { ...integer, minimum: 0, maximum: 500, default: 50 }),
+  ]),
+  endpoint('sky/catalog', '', 'Download compact J2000 positions of bright stars, Messier objects and constellation labels for drawing charts', 'SkyCatalog'),
   endpoint('dataset', '', 'Check counts, sources, licences and citations', 'Dataset'),
   endpoint('health', '', 'Check service version', 'Health'),
 ];
@@ -616,7 +699,7 @@ export const openapi = {
                       content: { 'application/json': { schema: ref('Error') } },
                     },
                   }),
-              ...(['Details', 'Solutions', 'CatalogObject', 'Prompt', 'Asteroids', 'Comets', 'DeepSky', 'Pulsars', 'BlackHoles', 'Search', 'Route', 'Explore'].includes(e.schema)
+              ...(['Details', 'Solutions', 'CatalogObject', 'Prompt', 'Asteroids', 'Comets', 'DeepSky', 'Pulsars', 'BlackHoles', 'Search', 'Route', 'Explore', 'Sky', 'SkyCatalog'].includes(e.schema)
                 ? { 503: { ...errorResponse, description: 'Detail asset unavailable or out of date.' } }
                 : {}),
               default: errorResponse,
@@ -646,6 +729,7 @@ Details keep publication units. Imperial display values supplement supported qua
 Use /solutions on planets and stars for independent parameter sets. Default 2, maximum 10. Only planetary solutions include a default flag. Some stellar rows lack a paper and have a null reference. Empty lists mean no matching archive rows.
 Asteroids, comets, deep-sky objects, pulsars and black holes have list and record routes. Lists page by 100 at most. A record ID also accepts a name or alias that belongs to one object.
 Routes and exploration use star systems with a catalog position and distance. Each links to its 12 nearest neighbors and to a minimum spanning tree, so every one is reachable. /v1/route finds the shortest chain of jumps with A*. max_jump_ly limits each jump. min_jump_ly is the smallest limit that allows a route. When the limit is lower, path is null. /v1/explore lists systems in order of travel with Dijkstra. Stellar motion and distance uncertainty are ignored.
+/v1/sky turns J2000 positions into altitude and azimuth for a latitude, longitude and UTC time. It covers the Sun, the Moon with its phase, the planets, 9,096 stars from the Bright Star Catalogue, the 110 Messier objects and the 88 constellations. Altitudes include precession from J2000 to the date but leave out nutation, aberration and refraction, which lifts objects by about 0.5° at the horizon. /v1/sky/catalog returns the same star, Messier and label positions compactly for drawing a chart in the browser. GET /play shows both on a live sky map.
 Search covers every collection. Asset matches need at least two characters. Numbers match exactly or by their first four digits.
 Every record has prompt_url. GET /v1/{collection}/{id}/prompt returns an English text-to-image prompt, the facts it uses and its basis. The image is an artist's impression, not an observation.
 Spectra published by the archive are observation records. Their presence alone establishes no molecular detection.

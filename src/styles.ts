@@ -23,7 +23,7 @@ p{color:var(--muted);margin-top:8px}
 .intro p{font-size:18px}
 .tool,.notes section,#sources,.endpoint{background:var(--paper);border:1px solid var(--line);border-radius:16px}
 .tool{box-shadow:0 4px 16px #12232c06}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);padding:0 16px}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));border-bottom:1px solid var(--line);padding:0 16px}
 button,input,select{font:inherit;color:inherit;border:1px solid var(--edge);border-radius:8px;background:var(--paper);min-width:0;padding:8px 12px;min-height:44px}
 button,summary,select{cursor:pointer}
 button{font-size:14px;font-weight:600;transition:background-color .15s}

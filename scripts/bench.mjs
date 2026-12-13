@@ -61,6 +61,9 @@ for (const path of [
   '/v1/route?from=sun&to=trappist-1&max_jump_ly=10',
   '/v1/explore?from=earth&limit=100',
   '/v1/explore?from=trappist-1&has_planets=true&limit=100',
+  '/v1/sky?lat=13.7563&lon=100.5018&at=2026-12-13T14:00Z',
+  '/v1/sky?lat=13.7563&lon=100.5018&at=2026-12-13T14:00Z&min_altitude=-90&limit=500',
+  '/v1/sky/catalog',
 ])
   add(path);
 add('/v1/search?q=' + 'z'.repeat(80));

@@ -7,7 +7,7 @@ export const planets = Object.keys(elements);
 const radians = Math.PI / 180;
 
 // JPL table 1. Earth is the Earth-Moon barycenter. Approximate TDB with UTC.
-function position(id: string, date: string) {
+export function position(id: string, date: string) {
   if (id === 'sun') return [0, 0, 0];
   const t = (Date.parse(date) - Date.UTC(2000, 0, 1, 12)) / 86400000 / 36525;
   const row = elements[id as keyof typeof elements];

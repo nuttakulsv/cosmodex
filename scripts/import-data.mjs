@@ -5,7 +5,7 @@ import { dirname } from 'node:path';
 import { raw, sources, markdown, digest } from './sources.mjs';
 import { solar } from './solar.mjs';
 import { stars } from './stars.mjs';
-import { brightStars, bulkObjects } from './catalogs.mjs';
+import { brightStars, bulkObjects, messier } from './catalogs.mjs';
 import { network } from './travel.mjs';
 
 const au = 149597870.7,
@@ -84,7 +84,10 @@ export function build() {
       return value;
     }) + '\n';
   const catalog = { rows: [...nodes.values()], labels, refs };
-  const detail = assets(catalog, version, bright.details, bulk, { 'assets/travel.bin': network(catalog.rows, version) });
+  const detail = assets(catalog, version, bright.details, bulk, {
+    'assets/travel.bin': network(catalog.rows, version),
+    'assets/sky.bin': { version, ...bright.sky, deep_sky: messier(nodes) },
+  });
   return {
     ...detail.files,
     'data/SOURCES.md': markdown,

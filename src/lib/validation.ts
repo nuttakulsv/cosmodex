@@ -42,3 +42,19 @@ export function date(value: string) {
     invalid('at', 'Use a real YYYY-MM-DD date from 1800 through 2050.');
   return value;
 }
+export function decimal(value: string, field: string, min: number, max: number) {
+  if (!/^-?\d+(?:\.\d+)?$/.test(value) || +value < min || +value > max)
+    invalid(field, 'Use a number from ' + min + ' to ' + max + '.');
+  return +value;
+}
+// An instant in UTC, to the minute or second, from 1800 through 2050.
+export function instant(value: string) {
+  const ok =
+    /^\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z$/.test(value) &&
+    !isNaN(Date.parse(value)) &&
+    new Date(value).toISOString().slice(0, value.length - 1) === value.slice(0, -1) &&
+    value >= '1800-01-01' &&
+    value < '2051-01-01';
+  if (!ok) invalid('at', 'Use a real UTC time such as 2026-12-13T14:00Z, from 1800 through 2050.');
+  return new Date(value);
+}

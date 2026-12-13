@@ -63,10 +63,25 @@ const genitive = {
   Tri: 'Trianguli', Tuc: 'Tucanae', UMa: 'Ursae Majoris', UMi: 'Ursae Minoris', Vel: 'Velorum', Vir: 'Virginis',
   Vol: 'Volantis', Vul: 'Vulpeculae',
 };
+const constellations = {
+  And: 'Andromeda', Ant: 'Antlia', Aps: 'Apus', Aqr: 'Aquarius', Aql: 'Aquila', Ara: 'Ara', Ari: 'Aries', Aur: 'Auriga',
+  Boo: 'Boötes', Cae: 'Caelum', Cam: 'Camelopardalis', Cnc: 'Cancer', CVn: 'Canes Venatici', CMa: 'Canis Major',
+  CMi: 'Canis Minor', Cap: 'Capricornus', Car: 'Carina', Cas: 'Cassiopeia', Cen: 'Centaurus', Cep: 'Cepheus', Cet: 'Cetus',
+  Cha: 'Chamaeleon', Cir: 'Circinus', Col: 'Columba', Com: 'Coma Berenices', CrA: 'Corona Australis', CrB: 'Corona Borealis',
+  Crv: 'Corvus', Crt: 'Crater', Cru: 'Crux', Cyg: 'Cygnus', Del: 'Delphinus', Dor: 'Dorado', Dra: 'Draco', Equ: 'Equuleus',
+  Eri: 'Eridanus', For: 'Fornax', Gem: 'Gemini', Gru: 'Grus', Her: 'Hercules', Hor: 'Horologium', Hya: 'Hydra', Hyi: 'Hydrus',
+  Ind: 'Indus', Lac: 'Lacerta', Leo: 'Leo', LMi: 'Leo Minor', Lep: 'Lepus', Lib: 'Libra', Lup: 'Lupus', Lyn: 'Lynx', Lyr: 'Lyra',
+  Men: 'Mensa', Mic: 'Microscopium', Mon: 'Monoceros', Mus: 'Musca', Nor: 'Norma', Oct: 'Octans', Oph: 'Ophiuchus', Ori: 'Orion',
+  Pav: 'Pavo', Peg: 'Pegasus', Per: 'Perseus', Phe: 'Phoenix', Pic: 'Pictor', Psc: 'Pisces', PsA: 'Piscis Austrinus',
+  Pup: 'Puppis', Pyx: 'Pyxis', Ret: 'Reticulum', Sge: 'Sagitta', Sgr: 'Sagittarius', Sco: 'Scorpius', Scl: 'Sculptor',
+  Sct: 'Scutum', Ser: 'Serpens', Sex: 'Sextans', Tau: 'Taurus', Tel: 'Telescopium', Tri: 'Triangulum', TrA: 'Triangulum Australe',
+  Tuc: 'Tucana', UMa: 'Ursa Major', UMi: 'Ursa Minor', Vel: 'Vela', Vir: 'Virgo', Vol: 'Volans', Vul: 'Vulpecula',
+};
 const superscript = { 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
 // BSC names pack a Flamsteed number, a Bayer letter with an optional index and a constellation.
+const packedName = (packed) => packed && /^(\d+)?\s*([A-Z][a-z]{1,2})?\s*(\d)?\s*([A-Z][A-Za-z]{2})$/.exec(packed);
 function stellarNames(packed) {
-  const m = packed && /^(\d+)?\s*([A-Z][a-z]{1,2})?\s*(\d)?\s*([A-Z][A-Za-z]{2})$/.exec(packed);
+  const m = packedName(packed);
   if (!m || !genitive[m[4]] || (m[2] && !greek[m[2]])) return [];
   const [, flamsteed, bayer, index, constellation] = m;
   const names = [];
@@ -100,6 +115,20 @@ export function brightStars({ add, nodes, slug, ly }) {
     .sort((a, b) => +a.hr - +b.hr);
   let added = 0,
     merged = 0;
+  // Sky positions for every bright star: right ascension, declination, V magnitude, B−V, system ID, name.
+  const sky = [],
+    groups = new Map();
+  const plot = (r, system, name) => {
+    const [ra, dec] = sexagesimal(r.ra, r.dec);
+    const bv = r.bv_color === '' || r.bv_color == null ? null : Number(r.bv_color);
+    sky.push([ra, dec, Number(r.vmag), bv, system, name]);
+    // Constellation labels sit at the mean direction of their stars down to magnitude 5.5.
+    const con = packedName(r.alt_name)?.[4];
+    if (!constellations[con] || +r.vmag > 5.5) return;
+    const [a, d] = [ra, dec].map((v) => (v * Math.PI) / 180);
+    const g = groups.get(con) ?? [0, 0, 0];
+    groups.set(con, [g[0] + Math.cos(d) * Math.cos(a), g[1] + Math.cos(d) * Math.sin(a), g[2] + Math.sin(d)]);
+  };
   for (const r of rows) {
     const hipId = byHd.get(r.hd);
     const h = hip.get(hipId),
@@ -126,6 +155,7 @@ export function brightStars({ add, nodes, slug, ly }) {
       // Named stars without an archive type take the catalog spectral type.
       if (existing.type === 'star' && r.spect_type) existing.type = r.spect_type;
       details.set(existing.id, entry);
+      plot(r, existing.parent, existing.official ?? existing.name);
       merged++;
       continue;
     }
@@ -149,9 +179,16 @@ export function brightStars({ add, nodes, slug, ly }) {
       distance,
     });
     details.set(star.id, entry);
+    plot(r, system.id, name);
     added++;
   }
-  return { details, added, merged };
+  const labels = [...groups]
+    .map(([con, [x, y, z]]) => {
+      const ra = (Math.atan2(y, x) * 180) / Math.PI;
+      return [constellations[con], ...coords((ra + 360) % 360, (Math.atan2(z, Math.hypot(x, y)) * 180) / Math.PI)];
+    })
+    .sort((a, b) => code(a[0], b[0]));
+  return { details, added, merged, sky: { stars: sky, constellations: labels } };
 }
 
 const smallTypes = {
@@ -199,6 +236,29 @@ const deepTypes = {
   Nova: 'nova',
   Other: 'other object',
 };
+// Compare designations without spaces, punctuation or leading zeros.
+const plain = (s) => s.toLowerCase().replace(/^messier/, 'm').replace(/[^a-z0-9]+/g, '').replace(/(^|[a-z])0+(?=\d)/g, '$1');
+// Messier objects for the sky: right ascension, declination, magnitude, type, name, Messier number and record path.
+export function messier(nodes) {
+  const galaxies = new Map();
+  for (const n of nodes.values())
+    if (n.kind === 'galaxy') for (const a of [n.name, ...(n.aliases ?? [])]) galaxies.set(plain(a), n.id);
+  const out = new Map();
+  for (const r of [...semicolons('ngc.csv'), ...semicolons('ngc-addendum.csv')]) {
+    // OpenNGC lists M102 as a duplicate of M101. Like the NASA Messier list, use the Spindle Galaxy, NGC 5866.
+    const m = r.Name === 'NGC5866' ? 102 : r.Type === 'Dup' || r.Type === 'NonEx' ? null : Number(r.M) || null;
+    if (!m || out.has(m)) continue;
+    const [h, min, sec] = r.RA.split(':').map(Number);
+    const [d, dm, ds] = r.Dec.replace(/^[-+]/, '').split(':').map(Number);
+    const position = coords(15 * (h + min / 60 + sec / 3600), (r.Dec[0] === '-' ? -1 : 1) * (d + dm / 60 + ds / 3600));
+    const magnitude = clean(r['V-Mag']) ?? clean(r['B-Mag']);
+    const name = r['Common names']?.split(',')[0] || 'M' + m;
+    const galaxy = galaxies.get('m' + m);
+    out.set(m, [...position, magnitude === null ? null : Number(magnitude), deepTypes[r.Type], name, m, galaxy ? 'galaxies/' + galaxy : 'deep-sky/m' + m]);
+  }
+  if (out.size !== 110) throw Error('Expected 110 Messier objects, found ' + out.size);
+  return [...out.values()].sort((a, b) => a[5] - b[5]);
+}
 const catalogNames = { B: 'Barnard', C: 'Caldwell', Mel: 'Melotte', H: 'Harvard', Cl: 'Cl' };
 function designation(name) {
   const m = /^(NGC|IC|ESO|PGC|UGC|MWSC|HCG|Mel|B|C|H|M|Cl)\s*0*(\S+)$/.exec(name);
@@ -246,8 +306,6 @@ export function bulkObjects({ raw, nodes, slug, ly }) {
   }
 
   // OpenNGC. Curated galaxies keep their records. Duplicate entries add aliases.
-  // Compare designations without spaces, punctuation or leading zeros.
-  const plain = (s) => s.toLowerCase().replace(/^messier/, 'm').replace(/[^a-z0-9]+/g, '').replace(/(^|[a-z])0+(?=\d)/g, '$1');
   const curated = new Set();
   for (const n of nodes.values())
     if (n.kind === 'galaxy') for (const a of [n.name, ...(n.aliases ?? [])]) curated.add(plain(a));

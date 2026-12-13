@@ -26,9 +26,9 @@ it('resolves every schema reference and documents every route', async () => {
   }
   for (const e of endpoints) {
     expect(guide).toContain(e.path);
-    expect(spec.paths[e.path].get.responses['200'].content['application/json'].example).toEqual(
-      await (await app.request(e.sample, {}, env)).json(),
-    );
+    const live: Record<string, unknown[]> = await (await app.request(e.sample, {}, env)).json();
+    if (e.path === '/v1/sky/catalog') for (const key of ['stars', 'constellations', 'deep_sky']) live[key] = live[key].slice(0, 3);
+    expect(spec.paths[e.path].get.responses['200'].content['application/json'].example).toEqual(live);
   }
 });
 
@@ -45,4 +45,25 @@ it('documents separate response shapes and the paging contract', async () => {
     const names = spec.paths['/v1/' + route].get.parameters.map((p: { name: string }) => p.name);
     expect(names).toEqual(expect.arrayContaining(['limit', 'cursor']));
   }
+});
+
+it('serves the sky playground with its own hashes and location access', async () => {
+  const response = await app.request('/play');
+  const html = await response.text();
+  const policy = response.headers.get('content-security-policy')!;
+  for (const tag of ['script', 'style']) {
+    const text = html.split('<' + tag + '>')[1].split('</' + tag + '>')[0];
+    const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    expect(policy).toContain(tag + "-src 'sha256-" + btoa(String.fromCharCode(...new Uint8Array(bytes))) + "'");
+  }
+  expect(policy).not.toContain('unsafe-inline');
+  expect(response.headers.get('permissions-policy')).toContain('geolocation=(self)');
+  expect((await app.request('/')).headers.get('permissions-policy')).toContain('geolocation=()');
+  expect((await app.request('/v1/health')).headers.get('permissions-policy')).toContain('geolocation=()');
+  // The script only talks to this API.
+  const script = html.split('<script>')[1].split('</script>')[0];
+  for (const [, path] of script.matchAll(/'(\/v1\/[a-z/]+)/g)) expect(path).toMatch(/^\/v1\/(sky|sky\/catalog|route|explore|systems)\b/);
+  expect(script).not.toMatch(/https?:\/\//);
+  expect(html).toContain('href="/play"');
+  expect(await (await app.request('/')).text()).toContain('href="/play"');
 });

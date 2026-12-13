@@ -2,7 +2,7 @@
 
 A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.2.0** · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.4.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -48,6 +48,7 @@ curl "$base/v1/compare?ids=earth,mars,kepler-452-b"
 curl "$base/v1/distance?from=earth&to=mars&at=2026-12-12"
 curl "$base/v1/route?from=earth&to=trappist-1"
 curl "$base/v1/explore?from=trappist-1&has_planets=true&limit=5"
+curl "$base/v1/sky?lat=13.7563&lon=100.5018&at=2026-12-13T14:00Z&limit=5"
 curl "$base/v1/comets/halley"
 curl "$base/v1/deep-sky/m42"
 curl "$base/v1/pulsars?limit=5"
@@ -81,6 +82,16 @@ Prompts use size, mass, temperature, spectral type, albedo, morphology, spin and
 
 A* estimates the travel left with the straight line and with travel distances from 16 landmark systems. The estimate never exceeds the true travel, so the route is still the shortest along the links. A* settled 6 systems to reach TRAPPIST-1 where Dijkstra settled 148. Each response reports `visited`. Positions use J2000 coordinates and catalog distances. They ignore stellar motion and distance uncertainty, and the links are a model, not a spacecraft trajectory.
 
+## See tonight's sky
+
+[![The sky playground over Bangkok at 9 pm: a round sky map with the Milky Way, Saturn, Uranus, Neptune, the crescent Moon low in the west and labelled stars and constellations, a Tonight list of highlights, and a time track from day through twilight to night](docs/images/play.jpg)](https://cosmodex.nuttakul-sv.workers.dev/play)
+
+`GET /v1/sky?lat=13.7563&lon=100.5018&at=2026-12-13T14:00Z` returns what is up from that place at that time: the Sun and whether it is day or twilight, the Moon with its phase, illumination and distance, the seven planets, the brightest stars, the Messier objects and the constellations, each with altitude, azimuth and a compass direction. `highlights` sums it up in a few sentences. Leave out `at` for now. `max_magnitude`, `min_altitude` and `limit` filter the star list. Every object links to its record.
+
+The [sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) draws the same data. Pick a city or use your location, then drag the time track or run the night to watch the sky turn. Click any star, planet or Messier object for its record and an image prompt, or fly a route to it from Earth in a turning 3D view. The map loads `GET /v1/sky/catalog` once and updates positions in the browser with the API's formulas.
+
+Positions precess from J2000 to the date. Refraction, which lifts objects by about 0.5° at the horizon, is left out, and the Moon is good to about 0.3°.
+
 ## Explore the tree
 
 Start with `GET /v1/galaxies/milky-way`. Its `counts` describe the systems, stars, planets and moons in this snapshot. Follow `systems_url` for systems or `satellites_url` for satellite galaxies. The Milky Way's estimated 100–400 billion stars are a separate quantity.
@@ -108,6 +119,8 @@ To jump to an object, try `GET /v1/search?q=earth`. Each match includes an ID an
 | `/v1/distance?from=earth&to=mars&at=2026-12-12` | Geometric separation for any pair of the eight planets and Pluto |
 | `/v1/route?from=earth&to=trappist-1&max_jump_ly=15` | Shortest chain of jumps between two systems, with the smallest workable jump limit |
 | `/v1/explore?from=earth&limit=10` | Systems in order of travel along the links |
+| `/v1/sky?lat=13.7563&lon=100.5018` | The Sun, Moon, planets, stars, Messier objects and constellations above a place now or at `at` |
+| `/v1/sky/catalog` | Compact J2000 positions of bright stars, Messier objects and constellation labels for charts |
 | `/v1/dataset` | Snapshot version, counts, URLs, retrieval dates, hashes, rights and credits |
 | `/v1/health` | Status and API version |
 
@@ -204,7 +217,7 @@ npm run bench -- 200
 npx wrangler@4 deploy --dry-run --outdir /tmp/cd-dry
 ```
 
-The compact catalog and field dictionary are bundled with the Worker. Wrangler mounts `assets/records` through `ASSETS` and runs the Worker first. Only the documented endpoints can read these records. Each detail or solution request reads one compressed file. Route and explore requests read the travel network, an uncompressed binary file of positions, links and landmark distances, once per isolate. Release checks compare the rebuilt files byte for byte and enforce both raw and asset size limits.
+The compact catalog and field dictionary are bundled with the Worker. Wrangler mounts `assets/records` through `ASSETS` and runs the Worker first. Only the documented endpoints can read these records. Each detail or solution request reads one compressed file. Route and explore requests read the travel network, an uncompressed binary file of positions, links and landmark distances, once per isolate. Sky requests read one compressed list of star, Messier and label positions, also once per isolate. Release checks compare the rebuilt files byte for byte and enforce both raw and asset size limits.
 
 The [per-route benchmark](docs/benchmarks.md) measures warm main-thread CPU time with Hono's in-process request interface, including reading the response body. It reports first request, p50, p95, p99 and payload bytes per route. It uses a local file binding for details and solutions and excludes network latency and Cloudflare services. The compressed Worker budget is 2.5 MB. See [contributing](CONTRIBUTING.md).
 

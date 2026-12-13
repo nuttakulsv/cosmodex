@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 · 2026-12-13
+
+- Added `GET /v1/sky`, the sky from any latitude, longitude and UTC time from 1800 through 2050: the Sun and daylight state, the Moon with phase, illumination and parallax, the seven planets, stars from the Bright Star Catalogue, the 110 Messier objects, constellation labels and short highlights.
+- Added `GET /v1/sky/catalog`, compact J2000 positions of 9,096 stars, 110 Messier objects and 88 constellation labels for drawing charts.
+- Added the sky playground at `/play`: a live sky map with twilight colors, the Moon's phase, the Milky Way and the ecliptic, a time track that runs the night, and a turning 3D view of A* routes between stars.
+- Route and explore stops now include `position_ly`, the system's position in light-years with the Sun at the origin.
+
 ## 1.3.0 · 2026-12-13
 
 - Added `GET /v1/route`, the shortest chain of jumps between two star systems found with A*, and `GET /v1/explore`, systems in order of travel found with Dijkstra. A star, planet or moon stands for its system.

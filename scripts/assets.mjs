@@ -9,7 +9,7 @@ import { raw, digest } from './sources.mjs';
 
 // The core catalog is built first. Keep the bulky rows in their original CSV
 // representation until a request selects a single object and solution page.
-export function assets(catalog, version, bright, bulk, binary = {}) {
+export function assets(catalog, version, bright, bulk, more = {}) {
   const buckets = new Map(),
     hosts = new Map(),
     planets = new Map(),
@@ -128,7 +128,7 @@ export function assets(catalog, version, bright, bulk, binary = {}) {
       files['assets' + listPath(kind, i / listSize)] = { version, total: items.length, items: items.slice(i, i + listSize) };
   const stats = { files: 0, bytes: 0, largest: 0 };
   for (const [path, bucket] of buckets) files[path] = { version, bucket };
-  Object.assign(files, binary);
+  Object.assign(files, more);
   for (const [path, data] of Object.entries(files)) {
     // Binary files are served as they are. JSON shards use a fixed header time and a pinned JavaScript compressor.
     const records = Buffer.isBuffer(data) ? null : Buffer.from(JSON.stringify(data));

@@ -9,7 +9,10 @@ export async function capture() {
   for (const e of endpoints) {
     const response = await app.request(e.sample, {}, { ASSETS: localAssets });
     if (!response.ok) throw Error(e.sample);
-    examples[e.path] = await response.json();
+    const body = await response.json();
+    // The full chart catalog is about half a megabyte, so its example keeps three rows of each list.
+    if (e.path === '/v1/sky/catalog') for (const key of ['stars', 'constellations', 'deep_sky']) body[key] = body[key].slice(0, 3);
+    examples[e.path] = body;
   }
   return JSON.stringify(examples) + '\n';
 }
