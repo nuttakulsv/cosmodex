@@ -1,7 +1,8 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
-import { app, get } from './helpers.ts';
+import dataset from '../src/data/dataset.json' with { type: 'json' };
+import { app, env, get } from './helpers.ts';
 
 const readme = readFileSync('README.md', 'utf8');
 const paths = [...readme.matchAll(/!\[([^\]]+)\]\((docs\/images\/[^)]+\.svg)\)/g)].map((match) => match[2]);
@@ -37,16 +38,50 @@ print(json.dumps({g.get('id'): [''.join(t.itertext()) for t in g.iter(svg + 'tex
   );
 }
 
-it('embeds two accessible illustrations with informative alt text', () => {
-  expect(paths).toEqual(['docs/images/hero.svg', 'docs/images/how-it-works.svg']);
+const svg = (name) => parseSvg('docs/images/' + name + '.svg');
+it('embeds four accessible illustrations with informative alt text', () => {
+  expect(paths).toEqual(['hero', 'collections', 'image-prompt', 'how-it-works'].map((n) => 'docs/images/' + n + '.svg'));
   for (const path of paths) {
     const line = readme.split('\n').find((line) => line.endsWith('(' + path + ')'));
     expect(line).toMatch(/^!\[.{60,}\]/);
-    expect(parseSvg(path)['request-url']).toHaveLength(1);
+    if (!path.includes('collections')) expect(parseSvg(path)['request-url']).toHaveLength(1);
   }
 });
+it('counts every collection and resolves each illustrated example', async () => {
+  const cards = svg('collections');
+  const keys = {
+    galaxies: 'galaxies',
+    systems: 'systems',
+    stars: 'stars',
+    planets: 'planets',
+    moons: 'moons',
+    asteroids: 'asteroids',
+    comets: 'comets',
+    'deep-sky': 'deep_sky',
+    pulsars: 'pulsars',
+    'black-holes': 'black_holes',
+  };
+  const ids = Object.keys(cards).filter((id) => id.startsWith('card-'));
+  expect(ids).toEqual(Object.keys(keys).map((path) => 'card-' + path));
+  for (const [path, key] of Object.entries(keys)) {
+    const [, count, example, route] = cards['card-' + path];
+    expect(count).toBe(dataset.counts[key].toLocaleString('en-US'));
+    expect(route.startsWith(path + '/')).toBe(true);
+    const o = await get(route);
+    expect([o.name, ...(o.aliases ?? [])]).toContain(example);
+  }
+});
+it('shows the facts and the start of the prompt for the illustrated request', async () => {
+  const steps = svg('image-prompt');
+  expect(steps['request-url']).toEqual(['/v1/comets/halley/prompt']);
+  const p = await (await app.request(steps['request-url'][0], {}, env)).json();
+  expect(steps.facts).toEqual(p.facts);
+  const shown = steps.prompt.join(' ').replace(/ …$/, '');
+  expect(shown.length).toBeGreaterThan(150);
+  expect(p.prompt.startsWith(shown)).toBe(true);
+});
 it('follows every illustrated parent and checks the selected JSON fields', async () => {
-  const hero = parseSvg(paths[0]);
+  const hero = svg('hero');
   const path = hero['request-url'][0];
   expect(path).toBe('/v1/planets/earth');
   const earth = await (await app.request(path)).json();
@@ -60,7 +95,7 @@ it('follows every illustrated parent and checks the selected JSON fields', async
   expect(hero.tree).toEqual([galaxy, system, sun, earth, moon].map((b) => b.name));
 });
 it('rounds the illustrated distance and light time from the dated response', async () => {
-  const steps = parseSvg(paths[1]);
+  const steps = svg('how-it-works');
   const [method, path] = steps['request-url'][0].split(' ');
   expect(method).toBe('GET');
   expect(path).toBe('/v1/distance?from=earth&to=mars&at=2026-12-12');

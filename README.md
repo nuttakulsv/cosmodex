@@ -6,6 +6,23 @@ A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, 
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
+## What's inside
+
+![Ten collection cards with illustrations and counts: 824 galaxies, 13,779 star systems, 14,259 stars, 6,490 planets, 465 moons, 160,459 asteroids, 4,095 comets, 13,189 deep-sky objects, 4,498 pulsars and 373 black holes, each with an example route](docs/images/collections.svg)
+
+| Collection | Objects | Example | Image prompt |
+| --- | ---: | --- | --- |
+| Galaxies | 824 | [Andromeda Galaxy](https://cosmodex.nuttakul-sv.workers.dev/v1/galaxies/andromeda) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/galaxies/andromeda/prompt) |
+| Star systems | 13,779 | [TRAPPIST-1](https://cosmodex.nuttakul-sv.workers.dev/v1/systems/trappist-1) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/systems/trappist-1/prompt) |
+| Stars | 14,259 | [Betelgeuse](https://cosmodex.nuttakul-sv.workers.dev/v1/stars/betelgeuse) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/stars/betelgeuse/prompt) |
+| Planets | 6,490 | [Kepler-452 b](https://cosmodex.nuttakul-sv.workers.dev/v1/planets/kepler-452-b) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/planets/kepler-452-b/prompt) |
+| Moons | 465 | [Titan](https://cosmodex.nuttakul-sv.workers.dev/v1/moons/titan) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/moons/titan/prompt) |
+| Asteroids | 160,459 | [433 Eros](https://cosmodex.nuttakul-sv.workers.dev/v1/asteroids/433) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/asteroids/433/prompt) |
+| Comets | 4,095 | [1P/Halley](https://cosmodex.nuttakul-sv.workers.dev/v1/comets/halley) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/comets/halley/prompt) |
+| Nebulae, clusters and NGC/IC galaxies | 13,189 | [Orion Nebula](https://cosmodex.nuttakul-sv.workers.dev/v1/deep-sky/m42) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/deep-sky/m42/prompt) |
+| Pulsars | 4,498 | [Crab Pulsar](https://cosmodex.nuttakul-sv.workers.dev/v1/pulsars/psr-b0531-21) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/pulsars/psr-b0531-21/prompt) |
+| Black holes | 373 | [Sagittarius A*](https://cosmodex.nuttakul-sv.workers.dev/v1/black-holes/sagittarius-a) | [prompt](https://cosmodex.nuttakul-sv.workers.dev/v1/black-holes/sagittarius-a/prompt) |
+
 ## Quick start
 
 Use Node 24 and npm. The snapshot is checked in.
@@ -45,17 +62,9 @@ Five more collections sit beside the galaxy tree: `asteroids`, `comets`, `deep-s
 
 ## Copy an image prompt
 
-`GET /v1/{collection}/{id}/prompt` works for every object, from `planets/mars` to `asteroids/433`. It returns an English prompt for a text-to-image generator, the measured facts behind it and its basis. The interactive documentation has a **Copy prompt** button.
+![Three steps for comet 1P/Halley: the prompt request and its measured facts, the English prompt with a Copy prompt button, and an artist's impression of the comet](docs/images/image-prompt.svg)
 
-```json
-{
-  "id": "1p",
-  "name": "1P/Halley",
-  "prompt": "1P/Halley, a Halley-type comet, an icy nucleus about 11 km wide releasing gas and dust near the Sun, with a glowing coma, a straight blue ion tail and a curved white dust tail. …",
-  "facts": ["Diameter about 11 km.", "Dimensions 14.9x8.2 km.", "Geometric albedo 0.04.", "Orbital period 75.9 years.", "Closest to the Sun at 0.575 au."],
-  "basis": "Shows the comet active near perihelion. The nucleus shape is illustrative unless imaged."
-}
-```
+`GET /v1/{collection}/{id}/prompt` works for every object, from `planets/mars` to `asteroids/433`. The response has the English `prompt` for a text-to-image generator, the measured `facts` behind it, its `basis` and a `note`. In the [interactive documentation](https://cosmodex.nuttakul-sv.workers.dev/), open any object, choose **Image prompt**, then **Copy prompt**.
 
 Prompts use size, mass, temperature, spectral type, albedo, morphology, spin and companions where the catalogs list them. Solar System bodies use their appearance in spacecraft images. A generated picture is an artist's impression, not an observation.
 

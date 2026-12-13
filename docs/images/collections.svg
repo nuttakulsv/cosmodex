@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">CosmoDex · Ten collections in one API</title>
+  <desc id="desc">Galaxies, star systems, stars, planets and moons form a tree. Asteroids, comets, deep-sky objects, pulsars and black holes were added in version 1.2. Each card shows the object count, an example and its route.</desc>
+  <defs>
+    <radialGradient id="giant" cx=".38" cy=".34" r=".7">
+      <stop stop-color="#ffd59a"/><stop offset=".55" stop-color="#f27a3c"/><stop offset="1" stop-color="#a63c25"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff9a5c" stop-opacity=".55"/><stop offset="1" stop-color="#ff9a5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haze" cx=".38" cy=".32" r=".72">
+      <stop stop-color="#ffd98a"/><stop offset=".7" stop-color="#e59a3c"/><stop offset="1" stop-color="#b8692a"/>
+    </radialGradient>
+    <radialGradient id="shade" cx=".33" cy=".28" r=".71">
+      <stop stop-color="#fff" stop-opacity=".22"/><stop offset=".6" stop-color="#1f2036" stop-opacity="0"/><stop offset="1" stop-color="#0d0d1c" stop-opacity=".5"/>
+    </radialGradient>
+    <radialGradient id="nebula">
+      <stop stop-color="#ffd1dc" stop-opacity=".95"/><stop offset=".45" stop-color="#f0588a" stop-opacity=".6"/><stop offset="1" stop-color="#f0588a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="teal">
+      <stop stop-color="#bff3ff" stop-opacity=".8"/><stop offset=".5" stop-color="#4fb6d8" stop-opacity=".4"/><stop offset="1" stop-color="#4fb6d8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coma">
+      <stop stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#d9f1ff" stop-opacity=".55"/><stop offset="1" stop-color="#d9f1ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ion" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#9fd3ff" stop-opacity=".95"/><stop offset="1" stop-color="#5a8dff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dust" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff6dc"/><stop offset="1" stop-color="#ffe3a8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#e6f3ff"/><stop offset="1" stop-color="#7fb0ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="disk" x1="0" x2="1">
+      <stop stop-color="#ff7a2f"/><stop offset=".5" stop-color="#ffe6a6"/><stop offset="1" stop-color="#ff7a2f"/>
+    </linearGradient>
+    <clipPath id="ball"><circle r="38"/></clipPath>
+    <g id="sky">
+      <path d="M0 20Q0 0 20 0H204Q224 0 224 20V130H0Z" fill="#1f2036"/>
+      <g fill="#8f8fb0"><circle cx="22" cy="24" r="1.6"/><circle cx="196" cy="18" r="1.4"/><circle cx="34" cy="104" r="1.4"/><circle cx="204" cy="96" r="1.8"/><circle cx="168" cy="116" r="1.2"/><circle cx="58" cy="14" r="1.2"/></g>
+    </g>
+    <path id="spark" d="M0-7Q1-1 7 0Q1 1 0 7Q-1 1-7 0Q-1-1 0-7" fill="#ddd7ff"/>
+  </defs>
+  <rect width="1280" height="800" rx="28" fill="#f6f6fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1f2036">
+    <g transform="translate(46 46) scale(1.3)">
+      <rect width="36" height="36" rx="10" fill="#5341b3"/>
+      <g fill="none" stroke="white" stroke-width="1.8" transform="rotate(-32 18 18)"><circle cx="18" cy="18" r="8"/><ellipse cx="18" cy="18" rx="15" ry="3.6"/></g>
+      <circle cx="10" cy="7" r="1.6" fill="white"/>
+    </g>
+    <text x="108" y="82" font-size="40" font-weight="700" letter-spacing="-1">Ten collections, one API</text>
+    <text x="46" y="128" font-size="21" fill="#545773">Every object has a record with sources and a copyable image prompt. Routes are under /v1/.</text>
+
+    <g font-size="15" font-weight="700" letter-spacing="2" fill="#4938a1">
+      <text x="44" y="176">THE TREE  ·  GALAXY → SYSTEM → STAR → PLANET → MOON</text>
+      <text x="44" y="496">NEW IN 1.2  ·  SMALL BODIES, DEEP SKY, PULSARS AND BLACK HOLES</text>
+    </g>
+
+    <g text-anchor="middle">
+      <!-- Row 1 -->
+      <g id="card-galaxies" transform="translate(44 192)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#e3e0f5" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66) rotate(-24) scale(1 .62)">
+          <ellipse rx="56" ry="44" fill="#4a3f8f" opacity=".6"/>
+          <path d="M-59 16C-49-47 49-63 47-9S-22 26-12 0Q-9-8 0 0M59-16C49 47-49 63-47 9S22-26 12 0Q9 8 0 0" fill="none" stroke="#a99cff" stroke-width="8" stroke-linecap="round"/>
+          <ellipse rx="20" ry="16" fill="#d6cfff"/><ellipse rx="11" ry="10" fill="#fff2bb"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">GALAXIES</text>
+        <text x="112" y="202" font-size="34" font-weight="700">824</text>
+        <text x="112" y="229" font-size="17">Andromeda Galaxy</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">galaxies/andromeda</text>
+      </g>
+      <g id="card-systems" transform="translate(286 192)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#e3e0f5" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66) rotate(-20)" fill="none" stroke="#7d76b8" stroke-width="1.6">
+          <ellipse rx="64" ry="30"/><ellipse rx="47" ry="22"/><ellipse rx="30" ry="14"/>
+          <circle r="12" fill="#ff7b4f" stroke="none"/><circle r="17" fill="#ff7b4f" opacity=".25" stroke="none"/>
+          <circle cx="30" cy="-1" r="4" fill="#6fd0b0" stroke="none"/><circle cx="-38" cy="13" r="5" fill="#5aa6e8" stroke="none"/><circle cx="54" cy="-15" r="5" fill="#c9b6ff" stroke="none"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">STAR SYSTEMS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">13,779</text>
+        <text x="112" y="229" font-size="17">TRAPPIST-1</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">systems/trappist-1</text>
+      </g>
+      <g id="card-stars" transform="translate(528 192)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#e3e0f5" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66)">
+          <circle r="58" fill="url(#glow)"/><circle r="40" fill="url(#giant)"/>
+          <g fill="#b9462a" opacity=".35"><circle cx="-14" cy="-8" r="9"/><circle cx="12" cy="12" r="11"/><circle cx="18" cy="-16" r="6"/><circle cx="-16" cy="20" r="6"/></g>
+          <g fill="#ffe0a8" opacity=".35"><circle cx="-2" cy="-22" r="6"/><circle cx="-24" cy="6" r="5"/></g>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">STARS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">14,259</text>
+        <text x="112" y="229" font-size="17">Betelgeuse</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">stars/betelgeuse</text>
+      </g>
+      <g id="card-planets" transform="translate(770 192)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#e3e0f5" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66)">
+          <circle r="46" fill="#ffd67a" opacity=".12"/>
+          <g clip-path="url(#ball)">
+            <circle r="38" fill="#3f7fc4"/>
+            <path fill="#79c79a" d="M-40-18-22-30-8-24-12-10-26-4-22 8-36 12ZM4-36 26-30 38-12 22-8 14-18 2-20ZM-6 10 14 6 30 14 22 30 4 34-4 22Z"/>
+            <path d="M-30-22Q-10-30 10-26M-38 0Q-14-6 6 0M-20 24Q4 18 30 24" fill="none" stroke="#eef8ff" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+            <circle r="38" fill="url(#shade)"/>
+          </g>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">PLANETS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">6,490</text>
+        <text x="112" y="229" font-size="17">Kepler-452 b</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">planets/kepler-452-b</text>
+      </g>
+      <g id="card-moons" transform="translate(1012 192)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#e3e0f5" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(176 34) rotate(-14)">
+          <circle r="12" fill="#d9c08f"/><ellipse rx="26" ry="6" fill="none" stroke="#c9b28a" stroke-width="3" opacity=".8"/>
+        </g>
+        <g transform="translate(100 72)">
+          <circle r="40" fill="#f3d58f" opacity=".3"/><circle r="34" fill="url(#haze)"/>
+          <path d="M-30-8Q0-14 30-8M-32 10Q0 4 32 10" fill="none" stroke="#f8e2ad" stroke-width="3" opacity=".6"/>
+          <circle r="34" fill="url(#shade)"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">MOONS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">465</text>
+        <text x="112" y="229" font-size="17">Titan</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">moons/titan</text>
+      </g>
+
+      <!-- Row 2 -->
+      <g id="card-asteroids" transform="translate(44 512)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#c5bcf0" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66) rotate(-18)">
+          <path d="M-56-6C-58-22-36-30-18-26C-2-34 22-32 36-22C54-16 60 2 48 14C36 28 12 24-4 26C-24 32-50 20-56-6Z" fill="#a79c8b"/>
+          <g fill="#7f7567"><circle cx="-26" cy="-8" r="8"/><circle cx="10" cy="-14" r="6"/><circle cx="30" cy="6" r="9"/><circle cx="-6" cy="12" r="5"/></g>
+          <path d="M-46-14C-30-26 10-30 30-20" fill="none" stroke="#d6ccbb" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">ASTEROIDS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">160,459</text>
+        <text x="112" y="229" font-size="17">433 Eros</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">asteroids/433</text>
+      </g>
+      <g id="card-comets" transform="translate(286 512)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#c5bcf0" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66)">
+          <path d="M38-34-62 30-52 42Z" fill="url(#ion)"/>
+          <path d="M40-30Q-6-8-70 22L-60 40Q-8 10 44-24Z" fill="url(#dust)" opacity=".85"/>
+          <circle cx="40" cy="-30" r="22" fill="url(#coma)"/>
+          <circle cx="40" cy="-30" r="5" fill="#fff"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">COMETS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">4,095</text>
+        <text x="112" y="229" font-size="17">1P/Halley</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">comets/halley</text>
+      </g>
+      <g id="card-deep-sky" transform="translate(528 512)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#c5bcf0" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66)">
+          <ellipse cx="-18" cy="6" rx="50" ry="40" fill="url(#nebula)"/>
+          <ellipse cx="24" cy="-10" rx="42" ry="34" fill="url(#nebula)" opacity=".8"/>
+          <ellipse cx="4" cy="-2" rx="30" ry="24" fill="url(#teal)"/>
+          <path d="M-52 20Q-24 6-8 18T34 26" fill="none" stroke="#1f2036" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+          <g fill="#fff"><circle cx="0" cy="-6" r="2.6"/><circle cx="7" cy="-2" r="2.2"/><circle cx="2" cy="3" r="2"/><circle cx="-5" cy="-1" r="1.8"/></g>
+          <use href="#spark" x="-40" y="-30"/><use href="#spark" x="46" y="24"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">DEEP-SKY OBJECTS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">13,189</text>
+        <text x="112" y="229" font-size="17">Orion Nebula</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">deep-sky/m42</text>
+      </g>
+      <g id="card-pulsars" transform="translate(770 512)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#c5bcf0" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 66) rotate(28)">
+          <path d="M0 0-15-62H15Z" fill="url(#beam)"/>
+          <path d="M0 0-15-62H15Z" fill="url(#beam)" transform="rotate(180)"/>
+          <g fill="none" stroke="#8fb5ff" stroke-width="1.8" opacity=".75">
+            <path d="M0-6C34-40 34 40 0 6M0-6C-34-40-34 40 0 6"/>
+            <path d="M0-6C22-26 22 26 0 6M0-6C-22-26-22 26 0 6"/>
+          </g>
+          <circle r="16" fill="#9fc4ff" opacity=".3"/><circle r="9" fill="#eef6ff"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">PULSARS</text>
+        <text x="112" y="202" font-size="34" font-weight="700">4,498</text>
+        <text x="112" y="229" font-size="17">PSR B0531+21</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">pulsars/psr-b0531-21</text>
+      </g>
+      <g id="card-black-holes" transform="translate(1012 512)">
+        <rect width="224" height="262" rx="20" fill="#fff" stroke="#c5bcf0" stroke-width="2"/><use href="#sky"/>
+        <g transform="translate(112 68)">
+          <path d="M-62 0A62 17 0 0 1 62 0" fill="none" stroke="url(#disk)" stroke-width="9" opacity=".85"/>
+          <circle r="31" fill="none" stroke="#ffcf7a" stroke-width="5" opacity=".9"/>
+          <circle r="34" fill="none" stroke="#ff9a4a" stroke-width="2" opacity=".45"/>
+          <circle r="26" fill="#000"/>
+          <path d="M-62 0A62 17 0 0 0 62 0" fill="none" stroke="url(#disk)" stroke-width="11"/>
+        </g>
+        <text x="112" y="164" font-size="14" font-weight="700" letter-spacing="1.5" fill="#4938a1">BLACK HOLES</text>
+        <text x="112" y="202" font-size="34" font-weight="700">373</text>
+        <text x="112" y="229" font-size="17">Sagittarius A*</text>
+        <text x="112" y="250" font-size="13" font-family="Menlo, Consolas, monospace" fill="#6b6e8c">black-holes/sagittarius-a</text>
+      </g>
+    </g>
+  </g>
+</svg>
