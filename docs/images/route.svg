@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" role="img" aria-labelledby="title desc">
+  <title id="title">Plan a route between the stars</title>
+  <desc id="desc">A route request from Earth to TRAPPIST-1 returns three jumps, via GJ 887 and GJ 4274, for 43.91 light-years of travel against a straight line of 40.54. A chart shows A* settling 6, 610 and 1,554 systems to reach TRAPPIST-1, Betelgeuse and Kepler-452, where Dijkstra settles 148, 7,284 and 10,973.</desc>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#fff6c8"/><stop offset=".35" stop-color="#ffd36b" stop-opacity=".55"/><stop offset="1" stop-color="#ffb35c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="red"><stop stop-color="#ffd2c2"/><stop offset=".35" stop-color="#ff7a59" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blue"><stop stop-color="#e8f1ff"/><stop offset=".4" stop-color="#9cc2ff" stop-opacity=".45"/><stop offset="1" stop-color="#7aa6ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="700" rx="28" fill="#f6f6fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1f2036">
+    <text x="40" y="82" font-size="40" font-weight="700" letter-spacing="-1">Plan a route between the stars</text>
+    <text x="40" y="124" font-size="21" fill="#545773">A* finds the shortest chain of jumps. Dijkstra lists what is near. Both walk the same links.</text>
+
+    <rect x="40" y="160" width="730" height="500" rx="20" fill="#1f2036"/>
+    <rect x="64" y="184" width="60" height="34" rx="9" fill="#b0f0d9"/>
+    <text x="94" y="208" text-anchor="middle" font-size="18" font-weight="700" fill="#174334">GET</text>
+    <g id="request-url" font-family="Menlo, Consolas, monospace" font-size="17" fill="#fff">
+      <text x="138" y="208">/v1/route?from=earth&amp;to=trappist-1</text>
+    </g>
+    <path d="M40 242h730" stroke="#555572" stroke-width="2"/>
+    <path d="M153.6 416.6L124.1 367.1M153.6 416.6L93.3 380.3M341.2 402.3L271.5 381.4M341.2 402.3L256.8 383.6M189.8 322.0L124.1 367.1M189.8 322.0L259.6 349.6M562.3 328.6L508.7 411.1M562.3 328.6L441.7 294.5M562.3 328.6L433.7 287.9M562.3 328.6L719.1 501.3M562.3 328.6L439.4 353.0M232.7 506.8L129.5 561.8M232.7 506.8L382.8 504.6M232.7 506.8L156.3 521.1M232.7 506.8L230.0 495.8M232.7 506.8L231.3 495.8M129.5 561.8L230.0 495.8M280.9 285.7L271.5 381.4M280.9 285.7L231.3 307.7M280.9 285.7L259.6 349.6M508.7 411.1L441.7 294.5M508.7 411.1L719.1 501.3M337.2 383.6L382.8 504.6M337.2 383.6L271.5 381.4M337.2 383.6L256.8 383.6M156.3 521.1L230.0 495.8M156.3 521.1L231.3 495.8M124.1 367.1L136.2 410.0M271.5 381.4L259.6 349.6M231.3 307.7L256.8 383.6M231.3 307.7L259.6 349.6M256.8 383.6L259.6 349.6M441.7 294.5L439.4 353.0M93.3 380.3L136.2 410.0M433.7 287.9L439.4 353.0" stroke="#3b3c5c" stroke-width="1.5" fill="none"/>
+    <g fill="#8b8aa8"><circle cx="153.6" cy="416.6" r="3"/><circle cx="341.2" cy="402.3" r="3"/><circle cx="189.8" cy="322.0" r="3"/><circle cx="562.3" cy="328.6" r="3"/><circle cx="232.7" cy="506.8" r="3"/><circle cx="129.5" cy="561.8" r="3"/><circle cx="280.9" cy="285.7" r="3"/><circle cx="508.7" cy="411.1" r="3"/><circle cx="337.2" cy="383.6" r="3"/><circle cx="382.8" cy="504.6" r="3"/><circle cx="156.3" cy="521.1" r="3"/><circle cx="124.1" cy="367.1" r="3"/><circle cx="271.5" cy="381.4" r="3"/><circle cx="231.3" cy="307.7" r="3"/><circle cx="256.8" cy="383.6" r="3"/><circle cx="441.7" cy="294.5" r="3"/><circle cx="93.3" cy="380.3" r="3"/><circle cx="230.0" cy="495.8" r="3"/><circle cx="231.3" cy="495.8" r="3"/><circle cx="433.7" cy="287.9" r="3"/><circle cx="719.1" cy="501.3" r="3"/></g>
+    <path d="M136.2 410.0H679.4" stroke="#a9a8c4" stroke-width="2" stroke-dasharray="6 8"/>
+    <g id="straight" font-size="15" fill="#a9a8c4"><text x="407.8" y="440.0" text-anchor="middle">Straight line 40.54 ly</text></g>
+    <path d="M136.2 410.0L259.6 349.6L439.4 353.0L679.4 410.0" stroke="#ffd36b" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="136.2" cy="410.0" r="30" fill="url(#glow)"/><circle cx="136.2" cy="410.0" r="8" fill="#fff3c4"/>
+    <circle cx="259.6" cy="349.6" r="20" fill="url(#red)"/><circle cx="259.6" cy="349.6" r="6" fill="#ffc7b5"/>
+    <circle cx="439.4" cy="353.0" r="20" fill="url(#red)"/><circle cx="439.4" cy="353.0" r="6" fill="#ffc7b5"/>
+    <circle cx="679.4" cy="410.0" r="26" fill="url(#red)"/><circle cx="679.4" cy="410.0" r="8" fill="#ffb9a3"/>
+    <g id="path" font-size="18" font-weight="700" fill="#fff">
+      <text x="136.2" y="458.0" text-anchor="middle">Solar System</text>
+      <text x="259.6" y="327.6" text-anchor="middle">GJ 887</text>
+      <text x="439.4" y="331.0" text-anchor="middle">GJ 4274</text>
+      <text x="679.4" y="458.0" text-anchor="middle">TRAPPIST-1</text>
+    </g>
+    <g id="jumps" font-size="16" fill="#ffd36b" font-weight="700">
+      <text x="183.9" y="383.8" text-anchor="end">10.72 ly</text>
+      <text x="349.5" y="379.3" text-anchor="middle">14.08 ly</text>
+      <text x="571.4" y="371.5">19.11 ly</text>
+    </g>
+    <path d="M40 576h730" stroke="#555572" stroke-width="2"/>
+    <g id="totals" fill="#fff">
+      <text x="64" y="614" font-size="22" font-weight="700">3 jumps · 43.91 ly of travel</text>
+      <text x="64" y="642" font-size="16" fill="#c8bfff">Longest jump can shrink to 13.57 ly</text>
+    </g>
+    <text x="746" y="642" font-size="13" fill="#7f7e9c" text-anchor="end">Projected onto the route plane. Not to scale.</text>
+
+    <rect x="800" y="160" width="440" height="500" rx="20" fill="#fff" stroke="#c5bcf0" stroke-width="2"/>
+    <text x="830" y="204" font-size="15" font-weight="700" letter-spacing="2" fill="#4938a1">SYSTEMS SETTLED FROM THE SUN</text>
+    <text x="830" y="232" font-size="16" fill="#6b6e8c">Same shortest route, far fewer systems.</text>
+    <g id="row-trappist-1">
+      <text x="830" y="282" font-size="20" font-weight="700" fill="#1f2036">TRAPPIST-1</text>
+      <rect x="830" y="298" width="360" height="22" rx="6" fill="#e3e1f0"/>
+      <rect x="830" y="298" width="14.6" height="22" rx="6" fill="#5341b3"/>
+      <text x="830" y="344" font-size="16" fill="#4938a1" font-weight="700">A* 6</text>
+      <text x="1190" y="344" font-size="16" fill="#6b6e8c" text-anchor="end">Dijkstra 148</text>
+    </g>
+    <g id="row-betelgeuse">
+      <text x="830" y="398" font-size="20" font-weight="700" fill="#1f2036">Betelgeuse</text>
+      <rect x="830" y="414" width="360" height="22" rx="6" fill="#e3e1f0"/>
+      <rect x="830" y="414" width="30.1" height="22" rx="6" fill="#5341b3"/>
+      <text x="830" y="460" font-size="16" fill="#4938a1" font-weight="700">A* 610</text>
+      <text x="1190" y="460" font-size="16" fill="#6b6e8c" text-anchor="end">Dijkstra 7,284</text>
+    </g>
+    <g id="row-kepler-452">
+      <text x="830" y="514" font-size="20" font-weight="700" fill="#1f2036">Kepler-452</text>
+      <rect x="830" y="530" width="360" height="22" rx="6" fill="#e3e1f0"/>
+      <rect x="830" y="530" width="51.0" height="22" rx="6" fill="#5341b3"/>
+      <text x="830" y="576" font-size="16" fill="#4938a1" font-weight="700">A* 1,554</text>
+      <text x="1190" y="576" font-size="16" fill="#6b6e8c" text-anchor="end">Dijkstra 10,973</text>
+    </g>
+    <text x="830" y="636" font-size="14" fill="#6b6e8c">A* aims at the goal. Dijkstra spreads out evenly.</text>
+  </g>
+</svg>

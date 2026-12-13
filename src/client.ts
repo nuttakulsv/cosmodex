@@ -21,13 +21,13 @@ function line(text) {
   item.textContent=text;
   el('answer').append(item);
 }
-function link(body) {
+function link(body,note) {
   const button=document.createElement('button');
   button.type='button';
   const label=document.createElement('bdi');
   label.textContent=body.name;
   const detail=document.createElement('small');
-  detail.textContent=body.kind+' →';
+  detail.textContent=(note??body.kind)+' →';
   button.append(label,detail);
   button.onclick=()=>run(kinds[body.kind]+'/'+encodeURIComponent(body.id));
   el('answer').append(button);
@@ -61,6 +61,14 @@ async function run(path, params = new URLSearchParams()) {
     if (signal.aborted) return;
     el('json').textContent=JSON.stringify(body,null,2);
     if (!res.ok) throw Error(body.error.message);
+    if (body.algorithm) {
+      const stops=body.path??body.systems??[];
+      el('status').textContent=body.systems?stops.length+' systems by travel distance':body.path?body.jumps+' jumps · '+body.travel_ly.toLocaleString('en')+' ly':'No route';
+      if (body.note) line(body.note);
+      if (body.min_jump_ly!=null) line('Straight line · '+body.straight_line_ly.toLocaleString('en')+' ly. Shortest possible longest jump · '+body.min_jump_ly+' ly');
+      line(body.algorithm+' settled '+body.visited.toLocaleString('en')+' systems');
+      for (const s of stops) link(s,(s.jumps?'+'+s.jump_ly+' ly · ':'')+s.travel_ly.toLocaleString('en')+' ly');
+    } else {
     const list=body.results??body.systems??body.galaxies??body.asteroids??body.comets??body.deep_sky??body.pulsars??body.black_holes;
     if (list) {
       el('status').textContent=list.length?'Select a result':'No matches';
@@ -140,6 +148,7 @@ async function run(path, params = new URLSearchParams()) {
         for (const id of body.satellites) link({kind:'galaxy',name:id,id});
       } else for (const id of body.children) link({kind:body.kind==='star'?'planet':'moon',name:id,id});
     }
+    }
     if (body.children && ['planet','star','moon'].includes(body.kind)) action('All measurements',()=>run(kinds[body.kind]+'/'+body.id+'/details'));
     if (body.prompt_url) action('Image prompt',()=>run(body.prompt_url.slice(4)));
     if (body.next_cursor) action('Next page',()=>{
@@ -153,8 +162,11 @@ async function run(path, params = new URLSearchParams()) {
 form.onsubmit=event=>{
   event.preventDefault();
   const params=new URLSearchParams(new FormData(form));
-  if (!params.get('at')) params.delete('at');
+  for (const [key,value] of [...params]) if (!value) params.delete(key);
   run(mode,params);
 };
-for (const button of document.querySelectorAll('button.chip')) button.onclick=()=>run(button.dataset.path);
+for (const button of document.querySelectorAll('button.chip')) button.onclick=()=>{
+  const [path,query]=button.dataset.path.split('?');
+  run(path,new URLSearchParams(query));
+};
 `;

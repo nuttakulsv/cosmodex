@@ -24,6 +24,7 @@ function author(link) {
       return match;
     });
 }
+export const coords = (ra, dec) => [ra, dec].map((v) => Number((+v).toFixed(4)));
 export function stars({ raw, add, slug, ly, au, refs }) {
   const pc = ((au / ly) * 648000) / Math.PI;
   const byRef = new Map();
@@ -46,6 +47,9 @@ export function stars({ raw, add, slug, ly, au, refs }) {
       reference(raw.references[row.pl_name][key]),
     ];
   }
+  // J2000 right ascension and declination in degrees, for travel routes and sky positions.
+  const sky = new Map();
+  for (const r of rows('pscomppars')) if (r.ra && r.dec) sky.set(r.sy_name, coords(r.ra, r.dec));
   const systems = new Map();
   const hosts = new Map();
   const identifiers = new Map();
@@ -60,6 +64,7 @@ export function stars({ raw, add, slug, ly, au, refs }) {
         add('system', name, 'milky-way', ['archive', 'references'], {
           id: slug(name),
           distance,
+          coords: sky.get(sy_name),
           aliases: alpha ? ['alf Cen', 'Proxima Centauri'] : [],
         }),
       );
@@ -117,7 +122,8 @@ export function stars({ raw, add, slug, ly, au, refs }) {
       name = line.slice(18, 36).trim(),
       designation = line.slice(36, 49).trim();
     const hip = line.slice(90, 96).trim(),
-      hd = line.slice(96, 104).trim();
+      hd = line.slice(96, 104).trim(),
+      [ra, dec] = line.slice(104).trim().split(/\s+/);
     const aliases = [
       ascii,
       designation,
@@ -158,7 +164,12 @@ export function stars({ raw, add, slug, ly, au, refs }) {
     }
     const system = alpha
       ? systems.get('alf Cen')
-      : add('system', name, 'milky-way', [...sources], { id: slug(ascii), aliases: [...aliases], distance });
+      : add('system', name, 'milky-way', [...sources], {
+          id: slug(ascii),
+          aliases: [...aliases],
+          distance,
+          coords: coords(ra, dec),
+        });
     add('star', name, system.id, sources, { id: slug(ascii) + '-star', aliases, distance, official: name });
   }
   add('star', 'Sirius B', 'sirius', ['near'], { id: 'sirius-b-star', distance: [8.6] });

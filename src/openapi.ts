@@ -4,9 +4,10 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.2.0';
+export const version = '1.3.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
+const integer = { type: 'integer' };
 const nullable = { type: ['string', 'null'] };
 const object = { type: 'object' };
 const ref = (key: string) => ({ $ref: '#/components/schemas/' + key });
@@ -259,6 +260,42 @@ const schemas = {
     note: string,
   }),
   Separation: fields({ from: string, to: string, distance: ref('Distance'), sources: array(string) }),
+  Stop: fields({
+    ...summary,
+    distance_from_sun_ly: number,
+    jump_ly: { ...number, description: 'Length of the jump that reached this system. 0 at the start.' },
+    travel_ly: { ...number, description: 'Total travel along the route so far.' },
+    jumps: integer,
+  }),
+  Route: fields(
+    {
+      from: ref('Summary'),
+      to: ref('Summary'),
+      algorithm: { ...string, enum: ['A*'] },
+      max_jump_ly: { type: ['number', 'null'] },
+      min_jump_ly: { ...number, description: 'Smallest longest-jump limit that still allows a route, rounded up.' },
+      straight_line_ly: number,
+      travel_ly: { type: ['number', 'null'] },
+      jumps: { type: ['integer', 'null'] },
+      visited: { ...integer, description: 'Systems the search settled before it reached the destination.' },
+      path: { type: ['array', 'null'], items: ref('Stop') },
+      note: string,
+      network: string,
+      sources: array(string),
+    },
+    ['from', 'to', 'algorithm', 'max_jump_ly', 'min_jump_ly', 'straight_line_ly', 'travel_ly', 'jumps', 'visited', 'path', 'network', 'sources'],
+  ),
+  Explore: fields({
+    from: ref('Summary'),
+    algorithm: { ...string, enum: ['Dijkstra'] },
+    max_jump_ly: { type: ['number', 'null'] },
+    visited: integer,
+    systems: array({
+      allOf: [ref('Stop'), fields({ planets: integer, via: { ...string, description: 'The system before this one.' } })],
+    }),
+    network: string,
+    sources: array(string),
+  }),
   Dataset: fields({
     version: string,
     api_version: string,
@@ -341,6 +378,11 @@ function endpoint(
 ): Endpoint {
   return { path: '/v1/' + path, sample: '/v1/' + (sample || path), summary, schema, params: [...params, ...common] };
 }
+const jump = param('max_jump_ly', 'Longest allowed jump in light-years. Omit for no limit.', {
+  ...number,
+  exclusiveMinimum: 0,
+  maximum: 100000,
+});
 const solutionParameters = [
   id,
   limit(10, 2),
@@ -458,6 +500,29 @@ export const endpoints = [
       param('at', 'YYYY-MM-DD, 1800 through 2050. Defaults to today in UTC.', { ...string, format: 'date' }),
     ],
   ),
+  endpoint(
+    'route',
+    'route?from=earth&to=trappist-1',
+    'Plan the shortest chain of jumps between two star systems with A*',
+    'Route',
+    [
+      param('from', 'Starting system. A star, planet or moon stands for its system.', string, true),
+      param('to', 'Destination system. A star, planet or moon stands for its system.', string, true),
+      jump,
+    ],
+  ),
+  endpoint(
+    'explore',
+    'explore?from=trappist-1&has_planets=true&limit=3',
+    'List the systems nearest by travel along the links with Dijkstra',
+    'Explore',
+    [
+      param('from', 'Starting system. A star, planet or moon stands for its system.', string, true),
+      jump,
+      param('has_planets', 'Only systems with or without planets in this snapshot.', options(['true', 'false'])),
+      limit(100, 20),
+    ],
+  ),
   endpoint('dataset', '', 'Check counts, sources, licences and citations', 'Dataset'),
   endpoint('health', '', 'Check service version', 'Health'),
 ];
@@ -551,7 +616,7 @@ export const openapi = {
                       content: { 'application/json': { schema: ref('Error') } },
                     },
                   }),
-              ...(['Details', 'Solutions', 'CatalogObject', 'Prompt', 'Asteroids', 'Comets', 'DeepSky', 'Pulsars', 'BlackHoles', 'Search'].includes(e.schema)
+              ...(['Details', 'Solutions', 'CatalogObject', 'Prompt', 'Asteroids', 'Comets', 'DeepSky', 'Pulsars', 'BlackHoles', 'Search', 'Route', 'Explore'].includes(e.schema)
                 ? { 503: { ...errorResponse, description: 'Detail asset unavailable or out of date.' } }
                 : {}),
               default: errorResponse,
@@ -580,6 +645,7 @@ Use /details on planets, stars and moons for sectioned measurements. /v1/fields 
 Details keep publication units. Imperial display values supplement supported quantities. Signed uncertainties share the measurement unit. Null values carry reasons.
 Use /solutions on planets and stars for independent parameter sets. Default 2, maximum 10. Only planetary solutions include a default flag. Some stellar rows lack a paper and have a null reference. Empty lists mean no matching archive rows.
 Asteroids, comets, deep-sky objects, pulsars and black holes have list and record routes. Lists page by 100 at most. A record ID also accepts a name or alias that belongs to one object.
+Routes and exploration use star systems with a catalog position and distance. Each links to its 12 nearest neighbors and to a minimum spanning tree, so every one is reachable. /v1/route finds the shortest chain of jumps with A*. max_jump_ly limits each jump. min_jump_ly is the smallest limit that allows a route. When the limit is lower, path is null. /v1/explore lists systems in order of travel with Dijkstra. Stellar motion and distance uncertainty are ignored.
 Search covers every collection. Asset matches need at least two characters. Numbers match exactly or by their first four digits.
 Every record has prompt_url. GET /v1/{collection}/{id}/prompt returns an English text-to-image prompt, the facts it uses and its basis. The image is an artist's impression, not an observation.
 Spectra published by the archive are observation records. Their presence alone establishes no molecular detection.

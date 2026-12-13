@@ -2,6 +2,8 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import dataset from '../src/data/dataset.json' with { type: 'json' };
+import { byId } from '../src/lib/catalog.ts';
+import { explore, load, place } from '../src/lib/travel.ts';
 import { app, env, get } from './helpers.ts';
 
 const readme = readFileSync('README.md', 'utf8');
@@ -39,8 +41,8 @@ print(json.dumps({g.get('id'): [''.join(t.itertext()) for t in g.iter(svg + 'tex
 }
 
 const svg = (name) => parseSvg('docs/images/' + name + '.svg');
-it('embeds four accessible illustrations with informative alt text', () => {
-  expect(paths).toEqual(['hero', 'collections', 'image-prompt', 'how-it-works'].map((n) => 'docs/images/' + n + '.svg'));
+it('embeds five accessible illustrations with informative alt text', () => {
+  expect(paths).toEqual(['hero', 'collections', 'image-prompt', 'route', 'how-it-works'].map((n) => 'docs/images/' + n + '.svg'));
   for (const path of paths) {
     const line = readme.split('\n').find((line) => line.endsWith('(' + path + ')'));
     expect(line).toMatch(/^!\[.{60,}\]/);
@@ -69,6 +71,24 @@ it('counts every collection and resolves each illustrated example', async () => 
     expect(route.startsWith(path + '/')).toBe(true);
     const o = await get(route);
     expect([o.name, ...(o.aliases ?? [])]).toContain(example);
+  }
+});
+it('draws the route and search counts the API returns', async () => {
+  const fig = svg('route');
+  expect(fig['request-url']).toEqual(['/v1/route?from=earth&to=trappist-1']);
+  const r = await get(fig['request-url'][0].slice(4));
+  expect(fig.path).toEqual(r.path.map((s) => s.name));
+  expect(fig.jumps).toEqual(r.path.slice(1).map((s) => s.jump_ly + ' ly'));
+  expect(fig.straight).toEqual(['Straight line ' + r.straight_line_ly + ' ly']);
+  expect(fig.totals).toEqual([r.jumps + ' jumps · ' + r.travel_ly + ' ly of travel', 'Longest jump can shrink to ' + r.min_jump_ly + ' ly']);
+  const net = await load(env.ASSETS);
+  for (const [id, name] of [['trappist-1', 'TRAPPIST-1'], ['betelgeuse', 'Betelgeuse'], ['kepler-452', 'Kepler-452']]) {
+    const goal = place(net, byId.get(id), 'to');
+    // Dijkstra settles systems until the goal, the same count a goal-only exploration reports.
+    const dijkstra = explore(net, 0, Infinity, 1, (b) => b.id === id).visited;
+    const astar = (await get('route?from=sun&to=' + id)).visited;
+    expect(goal).toBeGreaterThan(0);
+    expect(fig['row-' + id]).toEqual([name, 'A* ' + astar.toLocaleString('en-US'), 'Dijkstra ' + dijkstra.toLocaleString('en-US')]);
   }
 });
 it('shows the facts and the start of the prompt for the illustrated request', async () => {

@@ -9,7 +9,7 @@ import { raw, digest } from './sources.mjs';
 
 // The core catalog is built first. Keep the bulky rows in their original CSV
 // representation until a request selects a single object and solution page.
-export function assets(catalog, version, bright, bulk) {
+export function assets(catalog, version, bright, bulk, binary = {}) {
   const buckets = new Map(),
     hosts = new Map(),
     planets = new Map(),
@@ -128,11 +128,12 @@ export function assets(catalog, version, bright, bulk) {
       files['assets' + listPath(kind, i / listSize)] = { version, total: items.length, items: items.slice(i, i + listSize) };
   const stats = { files: 0, bytes: 0, largest: 0 };
   for (const [path, bucket] of buckets) files[path] = { version, bucket };
+  Object.assign(files, binary);
   for (const [path, data] of Object.entries(files)) {
-    const records = Buffer.from(JSON.stringify(data));
-    // Fixed header time and a pinned JavaScript compressor avoid platform zlib differences.
-    const compressed = Buffer.from(gzipSync(records, { level: 4, mtime: 0 }));
-    if (compressed.length >= 25 * 1024 * 1024 || records.length > 4_000_000) throw Error('Oversized shard ' + path);
+    // Binary files are served as they are. JSON shards use a fixed header time and a pinned JavaScript compressor.
+    const records = Buffer.isBuffer(data) ? null : Buffer.from(JSON.stringify(data));
+    const compressed = records ? Buffer.from(gzipSync(records, { level: 4, mtime: 0 })) : data;
+    if (compressed.length >= 25 * 1024 * 1024 || records?.length > 4_000_000) throw Error('Oversized shard ' + path);
     files[path] = compressed;
     stats.files++;
     stats.bytes += compressed.length;

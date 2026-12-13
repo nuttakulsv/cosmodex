@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 · 2026-12-13
+
+- Added `GET /v1/route`, the shortest chain of jumps between two star systems found with A*, and `GET /v1/explore`, systems in order of travel found with Dijkstra. A star, planet or moon stands for its system.
+- Added J2000 coordinates for 13,777 systems from PSCompPars, the IAU Catalog of Star Names and the Bright Star Catalogue.
+- Built a travel network of 12,911 systems with a catalog position and distance. Each links to its 12 nearest neighbors and to a minimum spanning tree. Routes report `min_jump_ly`, the smallest jump limit that allows a route, without searching.
+- A* uses landmark distances as well as the straight line, so it settles fewer systems and still returns the shortest route along the links.
+- Added a route planner and examples to the interactive documentation and a route illustration to the README.
+
 ## 1.2.0 · 2026-12-13
 
 - Added five collections with list and record routes: 160,459 asteroids and 4,095 comets from the JPL Small-Body Database, 13,189 nebulae, star clusters and galaxies from OpenNGC, 4,498 pulsars from the ATNF Pulsar Catalogue and 373 black holes from GWOSC, BlackCAT and Wikidata.

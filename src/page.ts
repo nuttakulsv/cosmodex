@@ -34,11 +34,12 @@ export const page = `<!doctype html>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="/"><span class="mark" aria-hidden="true">${mark}</span>CosmoDex <span class="version">v${version}</span></a>
 <nav aria-label="Main"><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav></div></header>
-<main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, look up a comet or a nebula, compare worlds and copy an image prompt for any object. Free, no key required.</p></div>
+<main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, look up a comet or a nebula, plan a route between stars, compare worlds and copy an image prompt for any object. Free, no key required.</p></div>
 <section class="tool" aria-label="Try the API"><div class="tabs" role="group" aria-label="Request type">
 ${[
   ['search', 'Search'],
   ['systems', 'Browse systems'],
+  ['route', 'Plan a route'],
   ['compare', 'Compare'],
   ['distance', 'Find distance'],
 ]
@@ -47,6 +48,8 @@ ${[
 <div class="workspace"><form id="explore" action="/v1/search">
 <div data-panel="search"><label>Name or alias<input name="q" dir="auto" value="Mars" maxlength="80" required></label><p class="hint">Try a catalog number or a name in another language.</p></div>
 <div hidden data-panel="systems"><label>Within this many light-years<input name="within_ly" type="number" min="0" step="any" value="20" disabled required></label></div>
+<div hidden data-panel="route"><div class="pair"><label>From<input name="from" value="earth" disabled required></label><label>To<input name="to" value="trappist-1" disabled required></label></div>
+<label>Longest jump in light-years (optional)<input name="max_jump_ly" type="number" min="0.01" max="100000" step="any" disabled></label><p class="hint">A star, planet or moon stands for its system.</p></div>
 <div hidden data-panel="compare"><label>Object IDs, separated by commas<input name="ids" value="earth,mars,kepler-452-b" disabled required></label></div>
 <div hidden data-panel="distance"><div class="pair"><label>From<select name="from" disabled>${options(planets, 'earth')}</select></label><label>To<select name="to" disabled>${options(planets, 'mars')}</select></label></div>
 <label>Date in UTC (optional)<input name="at" type="date" min="1800-01-01" max="2050-12-31" disabled></label></div>
@@ -69,12 +72,15 @@ ${[
   ['Halley’s Comet', 'comets/1p'],
   ['Crab Pulsar', 'pulsars/psr-b0531-21'],
   ['Sagittarius A*', 'black-holes/sagittarius-a'],
+  ['Route to TRAPPIST-1', 'route?from=earth&to=trappist-1'],
+  ['Systems near TRAPPIST-1', 'explore?from=trappist-1&has_planets=true&limit=8'],
   ['Image prompt for Mars', 'planets/mars/prompt'],
 ]
   .map(([title, path]) => `<button class="chip" data-path="${path}">${title}</button>`)
   .join('')}</div>
 <details id="raw"><summary>JSON response</summary><pre tabindex="0" dir="ltr" id="json">Run a request to view its JSON.</pre></details></section>
 <section><h2>Copy an image prompt</h2><p>Every object has an English prompt for a text-to-image generator. Open a record and choose <strong>Image prompt</strong>, then <strong>Copy prompt</strong>. The prompt draws on measured size, temperature, spectral type, shape and type. The response lists those facts and says what is illustrative. The picture is an artist’s impression, not an observation.</p></section>
+<section><h2>Plan a route between stars</h2><p>CosmoDex links every star system with a known position and distance to its 12 nearest neighbors. <strong>Plan a route</strong> uses A* to find the shortest chain of jumps, optionally with a longest-jump limit, and reports the smallest limit that still works. <a href="/v1/explore?from=earth&amp;limit=10">Explore</a> uses Dijkstra to list the systems nearest by travel along the links. Positions ignore stellar motion and distance uncertainty.</p></section>
 <section><h2>Read a published measurement</h2><p>Open a planet, moon or star and choose <strong>All measurements</strong>. The <a href="/v1/fields">field dictionary</a> connects each section to its source columns. Details retain published units. The imperial option adds a display value for supported quantities.</p><p>For separate papers, browse solutions in pages of two, up to ten per request. Only planetary solutions identify the archive default. Published spectra describe observations. A spectrum alone cannot establish a molecular detection.</p></section>
 <section id="endpoints"><h2>API reference</h2><p>Base URL <code>${origin}</code>. Open any endpoint for its parameters and a working example. Use <code>pretty=1</code> for indented responses.</p>
 ${endpoints

@@ -6,6 +6,7 @@ import { raw, sources, markdown, digest } from './sources.mjs';
 import { solar } from './solar.mjs';
 import { stars } from './stars.mjs';
 import { brightStars, bulkObjects } from './catalogs.mjs';
+import { network } from './travel.mjs';
 
 const au = 149597870.7,
   ly = 299792.458 * 86400 * 365.25;
@@ -83,7 +84,7 @@ export function build() {
       return value;
     }) + '\n';
   const catalog = { rows: [...nodes.values()], labels, refs };
-  const detail = assets(catalog, version, bright.details, bulk);
+  const detail = assets(catalog, version, bright.details, bulk, { 'assets/travel.bin': network(catalog.rows, version) });
   return {
     ...detail.files,
     'data/SOURCES.md': markdown,

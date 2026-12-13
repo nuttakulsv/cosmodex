@@ -46,6 +46,8 @@ curl "$base/v1/fields?source=pscomppars"
 curl "$base/v1/search?q=proxmia"
 curl "$base/v1/compare?ids=earth,mars,kepler-452-b"
 curl "$base/v1/distance?from=earth&to=mars&at=2026-12-12"
+curl "$base/v1/route?from=earth&to=trappist-1"
+curl "$base/v1/explore?from=trappist-1&has_planets=true&limit=5"
 curl "$base/v1/comets/halley"
 curl "$base/v1/deep-sky/m42"
 curl "$base/v1/pulsars?limit=5"
@@ -67,6 +69,17 @@ Five more collections sit beside the galaxy tree: `asteroids`, `comets`, `deep-s
 `GET /v1/{collection}/{id}/prompt` works for every object, from `planets/mars` to `asteroids/433`. The response has the English `prompt` for a text-to-image generator, the measured `facts` behind it, its `basis` and a `note`. In the [interactive documentation](https://cosmodex.nuttakul-sv.workers.dev/), open any object, choose **Image prompt**, then **Copy prompt**.
 
 Prompts use size, mass, temperature, spectral type, albedo, morphology, spin and companions where the catalogs list them. Solar System bodies use their appearance in spacecraft images. A generated picture is an artist's impression, not an observation.
+
+## Plan a route between stars
+
+![Route from Earth to TRAPPIST-1 in three jumps via GJ 887 and GJ 4274, 43.91 light-years of travel against a 40.54 light-year straight line, and a chart of systems A* and Dijkstra settle to reach TRAPPIST-1, Betelgeuse and Kepler-452](docs/images/route.svg)
+
+12,911 star systems have a catalog position and distance. Each links to its 12 nearest neighbors and to a minimum spanning tree that keeps every system reachable. The network is built with the data, so a request only follows links.
+
+- `GET /v1/route?from=earth&to=trappist-1` finds the shortest chain of jumps with A*. A star, planet or moon stands for its system. `max_jump_ly` limits every jump. `min_jump_ly` gives the smallest limit that still allows a route. When the limit is lower, `path` is null and no search runs.
+- `GET /v1/explore?from=trappist-1&has_planets=true&limit=10` lists systems in order of travel along the links with Dijkstra, each with its distance, the system before it and its planet count.
+
+A* estimates the travel left with the straight line and with travel distances from 16 landmark systems. The estimate never exceeds the true travel, so the route is still the shortest along the links. A* settled 6 systems to reach TRAPPIST-1 where Dijkstra settled 148. Each response reports `visited`. Positions use J2000 coordinates and catalog distances. They ignore stellar motion and distance uncertainty, and the links are a model, not a spacecraft trajectory.
 
 ## Explore the tree
 
@@ -93,6 +106,8 @@ To jump to an object, try `GET /v1/search?q=earth`. Each match includes an ID an
 | `/v1/search?q=M31&limit=5` | Matches across IDs, aliases and available labels, including one-edit spelling corrections |
 | `/v1/compare?ids=earth,mars,kepler-452-b` | Physical quantities in request order for 2–8 different IDs |
 | `/v1/distance?from=earth&to=mars&at=2026-12-12` | Geometric separation for any pair of the eight planets and Pluto |
+| `/v1/route?from=earth&to=trappist-1&max_jump_ly=15` | Shortest chain of jumps between two systems, with the smallest workable jump limit |
+| `/v1/explore?from=earth&limit=10` | Systems in order of travel along the links |
 | `/v1/dataset` | Snapshot version, counts, URLs, retrieval dates, hashes, rights and credits |
 | `/v1/health` | Status and API version |
 
@@ -189,7 +204,7 @@ npm run bench -- 200
 npx wrangler@4 deploy --dry-run --outdir /tmp/cd-dry
 ```
 
-The compact catalog and field dictionary are bundled with the Worker. Wrangler mounts `assets/records` through `ASSETS` and runs the Worker first. Only the documented endpoints can read these records. Each detail or solution request reads one compressed file. Release checks compare the rebuilt files byte for byte and enforce both raw and asset size limits.
+The compact catalog and field dictionary are bundled with the Worker. Wrangler mounts `assets/records` through `ASSETS` and runs the Worker first. Only the documented endpoints can read these records. Each detail or solution request reads one compressed file. Route and explore requests read the travel network, an uncompressed binary file of positions, links and landmark distances, once per isolate. Release checks compare the rebuilt files byte for byte and enforce both raw and asset size limits.
 
 The [per-route benchmark](docs/benchmarks.md) measures warm main-thread CPU time with Hono's in-process request interface, including reading the response body. It reports first request, p50, p95, p99 and payload bytes per route. It uses a local file binding for details and solutions and excludes network latency and Cloudflare services. The compressed Worker budget is 2.5 MB. See [contributing](CONTRIBUTING.md).
 

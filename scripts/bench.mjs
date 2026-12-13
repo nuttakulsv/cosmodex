@@ -55,6 +55,12 @@ for (const path of [
   '/v1/asteroids/433/prompt',
   '/v1/compare?ids=earth,mars,kepler-452-b',
   '/v1/distance?from=earth&to=mars',
+  '/v1/route?from=earth&to=trappist-1',
+  '/v1/route?from=sun&to=kepler-452',
+  '/v1/route?from=sun&to=kepler-814',
+  '/v1/route?from=sun&to=trappist-1&max_jump_ly=10',
+  '/v1/explore?from=earth&limit=100',
+  '/v1/explore?from=trappist-1&has_planets=true&limit=100',
 ])
   add(path);
 add('/v1/search?q=' + 'z'.repeat(80));

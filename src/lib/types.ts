@@ -19,6 +19,7 @@ export interface Body {
   year?: Measure;
   retrograde?: boolean;
   distance?: Measure;
+  coords?: [number, number];
   archiveDistance?: Measure;
   gravity?: Measure;
   axis?: Measure;

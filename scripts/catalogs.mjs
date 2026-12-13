@@ -1,6 +1,7 @@
 import { gunzipSync } from 'node:zlib';
 import { readFileSync } from 'node:fs';
 import { catalogFields } from './catalog-fields.mjs';
+import { coords } from './stars.mjs';
 // IAU 2015 parsec in km, written to the precision of a double.
 const PARSEC_KM = 30856775814913.67;
 
@@ -74,6 +75,12 @@ function stellarNames(packed) {
   return names;
 }
 
+// "hh mm ss.s" and "[±]dd mm ss" to degrees.
+function sexagesimal(ra, dec) {
+  const [h, m, s] = ra.trim().split(/\s+/).map(Number);
+  const [d, dm, ds] = dec.trim().replace(/^[-+]/, '').split(/\s+/).map(Number);
+  return coords(15 * (h + m / 60 + s / 3600), (dec[0] === '-' ? -1 : 1) * (d + dm / 60 + ds / 3600));
+}
 export function brightStars({ add, nodes, slug, ly }) {
   const pc = ly && PARSEC_KM / ly;
   const hip = new Map(),
@@ -134,7 +141,7 @@ export function brightStars({ add, nodes, slug, ly }) {
     if (nodes.has(slug(name)) || nodes.has(slug(name) + '-star')) name = r.name;
     const key = slug(name);
     const sources = ['bsc', ...(h ? ['hipparcos'] : []), ...(distance ? ['hipnew'] : [])];
-    const system = add('system', name, 'milky-way', [...sources], { id: key, distance });
+    const system = add('system', name, 'milky-way', [...sources], { id: key, distance, coords: sexagesimal(r.ra, r.dec) });
     const star = add('star', name, system.id, sources, {
       id: key + '-star',
       aliases,

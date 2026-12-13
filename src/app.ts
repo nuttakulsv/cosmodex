@@ -1,6 +1,6 @@
 import { Hono, type Context } from 'hono';
 import dataset from './data/dataset.json' with { type: 'json' };
-import { find, galaxies, planetCount, satellites, sorted, summary } from './lib/catalog.ts';
+import { byId, find, galaxies, planetCount, satellites, sorted, summary } from './lib/catalog.ts';
 import { model, planets, separation } from './lib/distance.ts';
 import { distance, metrics } from './lib/measure.ts';
 import {
@@ -20,7 +20,8 @@ import { paginate } from './lib/pagination.ts';
 import { docsCache, entityTag, matchesTag, referenceCache } from './lib/policy.ts';
 import { galaxyCard, metricSources, record, systemCard, tree } from './lib/records.ts';
 import { fold, search } from './lib/search.ts';
-import type { Kind, Options } from './lib/types.ts';
+import { explore, gap, load, minJump, network, place, route as plan, type Net, type Stop } from './lib/travel.ts';
+import type { Body, Kind, Options } from './lib/types.ts';
 import { ApiError, choice, date, integer, invalid, locale } from './lib/validation.ts';
 import { openapi, version, origin, guide } from './openapi.ts';
 import { page, contentSecurityPolicy } from './page.ts';
@@ -31,7 +32,7 @@ type Environment = {
 };
 type Ctx = Context<Environment>;
 const route =
-  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
+  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
 function params(c: Ctx, ...allowed: string[]) {
   const p = c.get('params');
   for (const key of p.keys()) {
@@ -69,6 +70,28 @@ function lookup(id: string, kind?: Kind, field = 'id') {
   if (!b) throw new ApiError(404, 'NOT_FOUND', 'No matching catalog object.', field);
   return b;
 }
+// A star, planet or moon stands for the system that contains it.
+function systemOf(id: string | null, field: string) {
+  const fail = () => invalid(field, 'Use the ID of a star system, star, planet or moon.');
+  let b = id ? lookup(id, undefined, field) : fail();
+  while (b.kind !== 'system') b = (b.kind !== 'galaxy' && b.parent && byId.get(b.parent)) || fail();
+  return b;
+}
+function jumpLimit(value: string | null) {
+  if (value === null) return Infinity;
+  if (!/^\d+(?:\.\d+)?$/.test(value) || !(+value > 0) || +value > 100000)
+    invalid('max_jump_ly', 'Use a positive distance in light-years up to 100000.');
+  return +value;
+}
+const travelSources = ['pscomppars', 'archive', 'wgsn', 'starlabels', 'bsc', 'hipnew', 'ssun', 'near'];
+const ly = (v: number) => Math.round(v * 100) / 100;
+const stop = (net: Net, s: Stop, locale: string) => ({
+  ...summary(net.nodes[s.node], locale),
+  distance_from_sun_ly: ly(gap(net, 0, s.node)),
+  jump_ly: s.via < 0 ? 0 : ly(gap(net, s.via, s.node)),
+  travel_ly: ly(s.travel),
+  jumps: s.jumps,
+});
 export function createApp(now: () => Date = () => new Date()) {
   const app = new Hono<Environment>();
   app.use('*', async (c, next) => {
@@ -272,6 +295,58 @@ export function createApp(now: () => Date = () => new Date()) {
       },
       'public, max-age=60',
     );
+  });
+  app.get('/v1/route', async (c) => {
+    const p = params(c, 'from', 'to', 'max_jump_ly');
+    const from = systemOf(p.get('from'), 'from'),
+      to = systemOf(p.get('to'), 'to'),
+      jump = jumpLimit(p.get('max_jump_ly'));
+    const net = await load(c.env?.ASSETS);
+    const a = place(net, from, 'from'),
+      b = place(net, to, 'to'),
+      least = minJump(net, a, b);
+    // The tree settles feasibility, so A* only runs when a route exists.
+    const { path, visited } = jump >= least ? plan(net, a, b, jump) : { path: null, visited: 0 };
+    const locale = c.get('options').locale;
+    return json(c, {
+      from: summary(from, locale),
+      to: summary(to, locale),
+      algorithm: 'A*',
+      max_jump_ly: Number.isFinite(jump) ? jump : null,
+      min_jump_ly: Math.ceil(least * 100) / 100,
+      straight_line_ly: ly(gap(net, a, b)),
+      travel_ly: path ? ly(path.at(-1)!.travel) : null,
+      jumps: path ? path.length - 1 : null,
+      visited,
+      path: path?.map((s) => stop(net, s, locale)) ?? null,
+      note: path ? undefined : 'No route keeps every jump within max_jump_ly. Use at least min_jump_ly.',
+      network,
+      sources: travelSources,
+    });
+  });
+  app.get('/v1/explore', async (c) => {
+    const p = params(c, 'from', 'max_jump_ly', 'has_planets', 'limit');
+    const from = systemOf(p.get('from'), 'from'),
+      jump = jumpLimit(p.get('max_jump_ly'));
+    const has = p.has('has_planets') ? choice(p.get('has_planets'), ['true', 'false'], 'has_planets') : null;
+    const limit = integer(p.get('limit') ?? '20', 'limit', 1, 100);
+    const net = await load(c.env?.ASSETS);
+    const keep = (b: Body) => has === null || Boolean(planetCount.get(b.id)) === (has === 'true');
+    const { found, visited } = explore(net, place(net, from, 'from'), jump, limit, keep);
+    const locale = c.get('options').locale;
+    return json(c, {
+      from: summary(from, locale),
+      algorithm: 'Dijkstra',
+      max_jump_ly: Number.isFinite(jump) ? jump : null,
+      visited,
+      systems: found.map((s) => ({
+        ...stop(net, s, locale),
+        planets: planetCount.get(net.nodes[s.node].id) ?? 0,
+        via: net.nodes[s.via].id,
+      })),
+      network,
+      sources: travelSources,
+    });
   });
   app.get('/v1/distance', (c) => {
     const p = params(c, 'from', 'to', 'at');
