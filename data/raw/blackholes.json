@@ -1,0 +1,1334 @@
+{
+"Q237284": {
+"label": "Sagittarius A*",
+"description": "the supermassive black hole at the center of the Milky Way Galaxy",
+"aliases": [
+"Sgr A*"
+],
+"claims": {
+"P31": [
+"Q1931185",
+"Q40392"
+],
+"P2067": [
+{
+"amount": "+4020000",
+"unit": "Q180892",
+"lower": "+3860000",
+"upper": "+4180000"
+}
+],
+"P2583": [
+{
+"amount": "+26000",
+"unit": "Q531",
+"lower": "+24600",
+"upper": "+27400"
+}
+],
+"P361": [
+"Q649112",
+"Q237291"
+],
+"P59": [
+"Q8866"
+],
+"P6257": [
+{
+"amount": "+266.416816625",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-29.007824972",
+"unit": "Q28390"
+}
+],
+"P528": [
+"CXOGC J174540.0-290027",
+"[SKM2002] 28"
+]
+}
+},
+"Q279292": {
+"label": "A0620-00",
+"description": "binary star in the constellation Monoceros",
+"aliases": [
+"V616 Monocerotis"
+],
+"claims": {
+"P31": [
+"Q50053",
+"Q2154519",
+"Q1993624",
+"Q6458",
+"Q1931185",
+"Q845169",
+"Q125501085"
+],
+"P2583": [
+{
+"amount": "+3000",
+"unit": "Q531"
+}
+],
+"P59": [
+"Q10428"
+],
+"P6257": [
+{
+"amount": "+95.68559179810570",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-0.34563595248620",
+"unit": "Q28390"
+}
+],
+"P528": [
+"AAVSO 0617-00",
+"V616 Mon",
+"SBC9 396",
+"1XRS 06201-003",
+"3A 0620-003",
+"INTREF 297",
+"WEB 6033",
+"Gaia DR2 3118721026600835328"
+],
+"P1215": [
+{
+"amount": "+10.60",
+"unit": "1"
+},
+{
+"amount": "+11.40",
+"unit": "1"
+},
+{
+"amount": "+11.2",
+"unit": "1"
+},
+{
+"amount": "+17.5189",
+"unit": "1",
+"lower": "+17.5078",
+"upper": "+17.5300"
+}
+]
+}
+},
+"Q332674": {
+"label": "Cygnus X-1",
+"description": "Galactic X-ray source in the constellation Cygnus that is very likely a black hole",
+"aliases": [],
+"claims": {
+"P31": [
+"Q50053",
+"Q845169",
+"Q67206785",
+"Q6243"
+],
+"P2067": [
+{
+"amount": "+14.8",
+"unit": "Q180892"
+}
+],
+"P2583": [
+{
+"amount": "+2252.76",
+"unit": "Q12129",
+"lower": "+2177.1436",
+"upper": "+2328.3764"
+}
+],
+"P59": [
+"Q8921"
+],
+"P6257": [
+{
+"amount": "+299.59031556498",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "+35.20160680908",
+"unit": "Q28390"
+}
+],
+"P528": [
+"HD 226868",
+"SAO 69181",
+"HIP 98298",
+"GSC 02678-00791",
+"2MASS J19582166+3512057",
+"1RXS J195821.9+351156",
+"BD+34 3815",
+"GCRV 12319",
+"HIC 98298",
+"PPM 83929",
+"TYC 2678-791-1",
+"UBV 17047",
+"V1357 Cyg",
+"uvby98 100226868",
+"SBC9 1193",
+"1XRS 19564+350",
+"2U 1956+35",
+"3A 1956+350",
+"3U 1956+35",
+"4U 1956+35",
+"CGO 548",
+"GOS G071.34+03.07 01",
+"INTREF 1001",
+"SBC7 776",
+"PBC J1958.3+3512",
+"WEB 17338",
+"Gaia DR2 2059383668236814720",
+"Gaia DR3 2059383668236814720",
+"TIC 102604645",
+"AAVSO 1954+34",
+"AG+35 1910",
+"ALS 10678",
+"UBV M 27507"
+],
+"P1215": [
+{
+"amount": "+8.91",
+"unit": "1"
+},
+{
+"amount": "+9.72",
+"unit": "1"
+},
+{
+"amount": "+9.38",
+"unit": "1"
+},
+{
+"amount": "+8.42",
+"unit": "1",
+"lower": "+8.36",
+"upper": "+8.48"
+},
+{
+"amount": "+6.872",
+"unit": "1",
+"lower": "+6.849",
+"upper": "+6.895"
+},
+{
+"amount": "+6.652",
+"unit": "1",
+"lower": "+6.634",
+"upper": "+6.670"
+},
+{
+"amount": "+6.501",
+"unit": "1",
+"lower": "+6.481",
+"upper": "+6.521"
+},
+{
+"amount": "+8.536617",
+"unit": "1",
+"lower": "+8.533706",
+"upper": "+8.539528"
+}
+]
+}
+},
+"Q1073791": {
+"label": "GRS 1915+105",
+"description": "binary system in the constellation Aquila",
+"aliases": [
+"V1487 Aquilae",
+"Nova Aquilae 1992",
+"Granat 1915+10"
+],
+"claims": {
+"P31": [
+"Q50053",
+"Q1407562"
+],
+"P2583": [
+{
+"amount": "+11.0",
+"unit": "Q11929860",
+"lower": "+7.0",
+"upper": "+12.0"
+},
+{
+"amount": "+11.0",
+"unit": "Q11929860",
+"lower": "+10.0",
+"upper": "+12.0"
+}
+],
+"P59": [
+"Q10586"
+],
+"P6257": [
+{
+"amount": "+288.798122417",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "+10.945766250",
+"unit": "Q28390"
+}
+],
+"P528": [
+"V1487 Aql",
+"PBC J1915.1+1056",
+"Granat 1915+105",
+"Nova Aquilae 1992"
+]
+}
+},
+"Q1635586": {
+"label": "V404 Cygni",
+"description": "binary star",
+"aliases": [
+"V4040 Cygni"
+],
+"claims": {
+"P31": [
+"Q50053",
+"Q2154519",
+"Q6458",
+"Q845169",
+"Q1059564",
+"Q67206785"
+],
+"P2583": [
+{
+"amount": "+2390",
+"unit": "Q12129"
+}
+],
+"P59": [
+"Q8921"
+],
+"P6257": [
+{
+"amount": "+306.0159393578233",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "+33.86721171825972",
+"unit": "Q28390"
+}
+],
+"P528": [
+"2MASS J20240382+3352021",
+"V404 Cyg",
+"1RXS J202405.3+335157",
+"INTREF 1021",
+"AAVSO 2020+33",
+"TIC 136874944",
+"Gaia DR2 2056188624872569088"
+],
+"P1215": [
+{
+"amount": "+14.50",
+"unit": "1"
+},
+{
+"amount": "+14.20",
+"unit": "1"
+},
+{
+"amount": "+12.7",
+"unit": "1"
+},
+{
+"amount": "+13.575",
+"unit": "1",
+"lower": "+13.550",
+"upper": "+13.600"
+},
+{
+"amount": "+12.684",
+"unit": "1",
+"lower": "+12.657",
+"upper": "+12.711"
+},
+{
+"amount": "+12.321",
+"unit": "1",
+"lower": "+12.295",
+"upper": "+12.347"
+},
+{
+"amount": "+17.1882",
+"unit": "1",
+"lower": "+17.1779",
+"upper": "+17.1985"
+}
+]
+}
+},
+"Q2697812": {
+"label": "M33 X-7",
+"description": "Binary black hole-star systems in the constellation Taurus",
+"aliases": [],
+"claims": {
+"P31": [
+"Q50053",
+"Q2154519",
+"Q1457376",
+"Q318",
+"Q845169"
+],
+"P361": [
+"Q13724"
+],
+"P59": [
+"Q10565"
+],
+"P6257": [
+{
+"amount": "+23.392208",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "+30.536472",
+"unit": "Q28390"
+}
+],
+"P528": [
+"[MPH2006] 150",
+"[PMH2004] 171",
+"RX J0133.5+3032",
+"3XMM J013334.0+303211"
+],
+"P1215": [
+{
+"amount": "+17.50",
+"unit": "1"
+},
+{
+"amount": "+18.80",
+"unit": "1"
+},
+{
+"amount": "+18.70",
+"unit": "1"
+}
+]
+}
+},
+"Q2777677": {
+"label": "LMC X-1",
+"description": "star in the constellation Dorado",
+"aliases": [],
+"claims": {
+"P31": [
+"Q67206691",
+"Q2154519",
+"Q1993624",
+"Q523",
+"Q845169"
+],
+"P2583": [
+{
+"amount": "+55.0",
+"unit": "Q11929860"
+}
+],
+"P59": [
+"Q8837"
+],
+"P6257": [
+{
+"amount": "+84.91178580441540",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-69.74320361976340",
+"unit": "Q28390"
+}
+],
+"P528": [
+"1ES 0540-69.7",
+"2MASS J05393883-6944356",
+"RBS 675",
+"1RXS J053938.8-694515",
+"4U 0540-697",
+"SBC9 358",
+"2A 0540-698",
+"2U 0540-69",
+"3A 0540-697",
+"3U 0540-69",
+"4U 0540-69",
+"INTREF 268",
+"XSS J05423-7005",
+"RX J0539.6-6944",
+"RX J0539.7-6945",
+"RX J0539.7-6944",
+"PBC J0539.8-6943",
+"2MAXI J0539-696",
+"WEB 5252",
+"Gaia DR2 4657637156283982336"
+],
+"P1215": [
+{
+"amount": "+14.5591",
+"unit": "1",
+"lower": "+14.5579",
+"upper": "+14.5603"
+},
+{
+"amount": "+13.695",
+"unit": "1",
+"lower": "+13.632",
+"upper": "+13.758"
+},
+{
+"amount": "+13.537",
+"unit": "1",
+"lower": "+13.447",
+"upper": "+13.627"
+},
+{
+"amount": "+13.293",
+"unit": "1",
+"lower": "+13.230",
+"upper": "+13.356"
+},
+{
+"amount": "+14.8",
+"unit": "1"
+},
+{
+"amount": "+14.5",
+"unit": "1"
+}
+]
+}
+},
+"Q3146554": {
+"label": "IC 10 X-1",
+"description": "High-mass X-ray binary",
+"aliases": [],
+"claims": {
+"P31": [
+"Q523",
+"Q845169"
+],
+"P361": [
+"Q27994"
+],
+"P6257": [
+{
+"amount": "+5.121208",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "+59.281083",
+"unit": "Q28390"
+}
+]
+}
+},
+"Q3206084": {
+"label": "LMC X-3",
+"description": "x-ray binaries in Large Magellanic Cloud",
+"aliases": [],
+"claims": {
+"P31": [
+"Q845169"
+],
+"P59": [
+"Q8837"
+],
+"P6257": [
+{
+"amount": "+84.73596876895374",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-64.08425586611527",
+"unit": "Q28390"
+}
+],
+"P528": [
+"1ES 0538-64.1",
+"RBS 674",
+"1RXS J053855.5-640457",
+"1RXS J053855.6-640457",
+"Gaia DR2 4757068874690668160",
+"4U 0538-641",
+"SBC9 356",
+"2A 0539-642",
+"2U 0539-64",
+"3A 0539-641",
+"3U 0539-64",
+"4U 0538-64",
+"INTREF 267",
+"XSS J05398-6404",
+"RX J0538.9-6405",
+"PBC J0538.9-6404",
+"2MAXI J0539-640",
+"WEB 5237"
+],
+"P1215": [
+{
+"amount": "+17.0101",
+"unit": "1",
+"lower": "+16.9957",
+"upper": "+17.0245"
+},
+{
+"amount": "+17",
+"unit": "1"
+},
+{
+"amount": "+17.2",
+"unit": "1"
+}
+]
+}
+},
+"Q3841190": {
+"label": "M87*",
+"description": "black hole in the Messier 87 galaxy",
+"aliases": [
+"Pōwehi"
+],
+"claims": {
+"P31": [
+"Q40392"
+],
+"P2067": [
+{
+"amount": "+6500000000",
+"unit": "Q180892",
+"lower": "+5600000000",
+"upper": "+7400000000"
+}
+],
+"P2583": [
+{
+"amount": "+55000000",
+"unit": "Q531"
+}
+],
+"P361": [
+"Q14041"
+],
+"P59": [
+"Q8842"
+]
+}
+},
+"Q3841195": {
+"label": "MACHO-96-BLG-5",
+"description": "stellar mass black hole",
+"aliases": [],
+"claims": {
+"P31": [
+"Q1047034"
+]
+}
+},
+"Q16839981": {
+"label": "Great Annihilator",
+"description": "microquasar",
+"aliases": [
+"1E1740.7-2942"
+],
+"claims": {
+"P31": [
+"Q589",
+"Q2140232",
+"Q1407562"
+],
+"P2583": [
+{
+"amount": "+8.5",
+"unit": "Q11929860"
+}
+],
+"P59": [
+"Q8906"
+],
+"P6257": [
+{
+"amount": "+265.978458",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-29.745167",
+"unit": "Q28390"
+}
+],
+"P528": [
+"IRAS 17408-2942",
+"INTREF 816",
+"[SKM2002] 23",
+"PBC J1744.0-2942"
+]
+}
+},
+"Q18220768": {
+"label": "P13 (black hole)",
+"description": "stellar black hole",
+"aliases": [
+"NAME NGC 7793 P13"
+],
+"claims": {
+"P31": [
+"Q1047034"
+],
+"P59": [
+"Q9286"
+],
+"P6257": [
+{
+"amount": "+359.46208",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-32.624056",
+"unit": "Q28390"
+}
+],
+"P528": [
+"NGC 7793 P13",
+"NGC 7793 X-1",
+"CXOU J235750.9-323726",
+"XMMU J235751.1-323725",
+"[RP99] P13"
+]
+}
+},
+"Q30932744": {
+"label": "3C 186",
+"description": "Elliptical galaxy and black hole",
+"aliases": [],
+"claims": {
+"P31": [
+"Q184348",
+"Q589"
+],
+"P59": [
+"Q10443"
+]
+}
+},
+"Q45067390": {
+"label": null,
+"description": "quasar in the constellation Canes Venatici",
+"aliases": [],
+"claims": {
+"P31": [
+"Q83373",
+"Q1931185",
+"Q67206691",
+"Q2154519"
+],
+"P2583": [
+{
+"amount": "+18350000000",
+"unit": "Q531",
+"lower": "+18349740000",
+"upper": "+18350260000"
+},
+{
+"amount": "+10848000000",
+"unit": "Q531",
+"lower": "+10847919000",
+"upper": "+10848081000"
+}
+],
+"P59": [
+"Q10452"
+],
+"P6257": [
+{
+"amount": "+187.10402488561",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "+31.47711916322",
+"unit": "Q28390"
+}
+],
+"P528": [
+"7C 1225+3145",
+"6C 122556+314509",
+"7C 122556.20+314516.00",
+"FIRST J122824.9+312837",
+"2MASS J12282496+3128376",
+"NVSS J122825+312837",
+"QSO J1228+3128",
+"QSO B1225+31",
+"QSO B1225+3145",
+"QSO B1225+317",
+"1RXS J122824.4+312815",
+"SDSS J122824.96+312837.6",
+"B2 1225+317",
+"B2 1225+31",
+"B2.1 1225+31",
+"GB6 B1225+3145",
+"GPM 187.104032+31.477144",
+"Gaia DR1 4015522739308729728",
+"WB 1225+3145",
+"RX J1228.4+3128",
+"[VV96] J122824.8+312838",
+"CGRaBS J1228+3128",
+"[MGL2009] BZQ J1228+3128"
+],
+"P1215": [
+{
+"amount": "+16.15",
+"unit": "1"
+},
+{
+"amount": "+15.87",
+"unit": "1"
+},
+{
+"amount": "+15.35",
+"unit": "1"
+},
+{
+"amount": "+15.723350",
+"unit": "1",
+"lower": "+15.720420",
+"upper": "+15.726280"
+},
+{
+"amount": "+14.603",
+"unit": "1",
+"lower": "+14.570",
+"upper": "+14.636"
+},
+{
+"amount": "+13.943",
+"unit": "1",
+"lower": "+13.901",
+"upper": "+13.985"
+},
+{
+"amount": "+13.296",
+"unit": "1",
+"lower": "+13.266",
+"upper": "+13.326"
+},
+{
+"amount": "+16.459",
+"unit": "1",
+"lower": "+16.453",
+"upper": "+16.465"
+},
+{
+"amount": "+16.040",
+"unit": "1",
+"lower": "+16.037",
+"upper": "+16.043"
+},
+{
+"amount": "+15.836",
+"unit": "1",
+"lower": "+15.832",
+"upper": "+15.840"
+},
+{
+"amount": "+15.680",
+"unit": "1",
+"lower": "+15.676",
+"upper": "+15.684"
+},
+{
+"amount": "+15.490",
+"unit": "1",
+"lower": "+15.485",
+"upper": "+15.495"
+}
+]
+}
+},
+"Q48975821": {
+"label": "SDSS J1354+1327",
+"description": "galaxy",
+"aliases": [],
+"claims": {
+"P31": [
+"Q318",
+"Q40392"
+],
+"P2583": [
+{
+"amount": "+800000000",
+"unit": "Q531"
+}
+]
+}
+},
+"Q55632223": {
+"label": "SMSS J215728.21-360215.1",
+"description": "Fast-growing quasar",
+"aliases": [
+"J2157-3602"
+],
+"claims": {
+"P31": [
+"Q40392",
+"Q83373"
+],
+"P59": [
+"Q10409"
+]
+}
+},
+"Q66398038": {
+"label": "Holm 15A*",
+"description": "most massive black hole in the local Universe",
+"aliases": [],
+"claims": {
+"P31": [
+"Q1931185",
+"Q40392",
+"Q16256303"
+],
+"P2067": [
+{
+"amount": "+4.0",
+"unit": "Q180892",
+"lower": "+3.20",
+"upper": "+4.80"
+}
+]
+}
+},
+"Q76751863": {
+"label": null,
+"description": null,
+"aliases": [],
+"claims": {
+"P31": [
+"Q2154519",
+"Q589"
+],
+"P59": [
+"Q10576"
+],
+"P6257": [
+{
+"amount": "+327.5937417",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-5.85252583",
+"unit": "Q28390"
+}
+],
+"P528": [
+"3XMM J215022.4-055108"
+]
+}
+},
+"Q89398535": {
+"label": "OGLE-2011-BLG-0462",
+"description": "star in the constellation Sagittarius",
+"aliases": [
+"MOA-2011-BLG-191"
+],
+"claims": {
+"P31": [
+"Q523",
+"Q1047034"
+],
+"P59": [
+"Q8866"
+],
+"P6257": [
+{
+"amount": "+267.917292",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-29.8905972",
+"unit": "Q28390"
+}
+],
+"P528": [
+"MOA 2011-BLG-191"
+]
+}
+},
+"Q90472389": {
+"label": "Gaia BH3",
+"description": "binary system in the constellation Aquila",
+"aliases": [],
+"claims": {
+"P31": [
+"Q2247863",
+"Q50053",
+"Q125501085"
+],
+"P2067": [
+{
+"amount": "+33",
+"unit": "Q180892"
+}
+],
+"P2583": [
+{
+"amount": "+613.6099",
+"unit": "Q12129",
+"lower": "+599.5658",
+"upper": "+627.6540"
+},
+{
+"amount": "+1920",
+"unit": "Q531"
+}
+],
+"P59": [
+"Q10586"
+],
+"P6257": [
+{
+"amount": "+294.82796468292080",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "+14.93167609568410",
+"unit": "Q28390"
+}
+],
+"P528": [
+"LSPM J1939+1455",
+"UCAC2 37063745",
+"2MASS J19391872+1455542",
+"USNO-B1.0 1049-00466406",
+"ALS 10389",
+"CSI+14-19370",
+"LS II +14 13",
+"Gaia DR2 4318465066420528000"
+],
+"P1215": [
+{
+"amount": "+11.9",
+"unit": "1"
+},
+{
+"amount": "+9.635",
+"unit": "1",
+"lower": "+9.613",
+"upper": "+9.657"
+},
+{
+"amount": "+9.171",
+"unit": "1",
+"lower": "+9.152",
+"upper": "+9.190"
+},
+{
+"amount": "+9.075",
+"unit": "1",
+"lower": "+9.060",
+"upper": "+9.090"
+},
+{
+"amount": "+10.9",
+"unit": "1"
+},
+{
+"amount": "+11.2320",
+"unit": "1",
+"lower": "+11.2313",
+"upper": "+11.2327"
+}
+]
+}
+},
+"Q109533162": {
+"label": "NGC 1850 BH1",
+"description": "black hole in NGC 1850",
+"aliases": [],
+"claims": {
+"P31": [
+"Q589"
+]
+}
+},
+"Q113624987": {
+"label": "stupendously large black hole",
+"description": "hypothetical type of supermassive black hole, with a mass above 100 billion solar masses",
+"aliases": [
+"SLAB",
+"SLABs"
+],
+"claims": {
+"P31": [
+"Q589"
+]
+}
+},
+"Q114345349": {
+"label": "Gaia BH1",
+"description": "binary system in the constellation Ophiuchus",
+"aliases": [
+"Gaia DR3 4373465352415301632",
+"GALEX J172841.0-003451"
+],
+"claims": {
+"P31": [
+"Q50053",
+"Q125501085",
+"Q1993624"
+],
+"P2583": [
+{
+"amount": "+1560",
+"unit": "Q531",
+"lower": "+1550",
+"upper": "+1570"
+}
+],
+"P59": [
+"Q8906"
+],
+"P6257": [
+{
+"amount": "+262.171235875",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-0.5809787",
+"unit": "Q28390"
+}
+],
+"P528": [
+"WISEA J172841.09-003451.7",
+"Gaia DR3 4373465352415301632",
+"UCAC4 448-068998",
+"2MASS J17284110-0034514",
+"WISE J172841.09-003451.7",
+"GALEX J172841.0-003451"
+],
+"P1215": [
+{
+"amount": "+13.77",
+"unit": "1"
+}
+]
+}
+},
+"Q116986835": {
+"label": "Gaia BH2",
+"description": "binary system in Centaurus",
+"aliases": [],
+"claims": {
+"P31": [
+"Q50053",
+"Q125501085"
+],
+"P2583": [
+{
+"amount": "+3.800",
+"unit": "Q531",
+"lower": "-76.200",
+"upper": "+83.800"
+}
+],
+"P59": [
+"Q8844"
+],
+"P6257": [
+{
+"amount": "+207.56928",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-59.23895",
+"unit": "Q28390"
+}
+],
+"P1215": [
+{
+"amount": "+12.711",
+"unit": "1"
+}
+]
+}
+},
+"Q118107601": {
+"label": "CEERS 1019 black hole",
+"description": "Early supermassive black hole",
+"aliases": [],
+"claims": {
+"P31": [
+"Q40392"
+],
+"P2067": [
+{
+"amount": "+9000000",
+"unit": "Q180892"
+}
+],
+"P361": [
+"Q20790995"
+]
+}
+},
+"Q123459685": {
+"label": "UHZ1",
+"description": "background galaxy containing a quasar at a distance of 13.2 billion light-years from the Earth",
+"aliases": [],
+"claims": {
+"P31": [
+"Q83373",
+"Q123984677"
+],
+"P2583": [
+{
+"amount": "+13200000000",
+"unit": "Q531"
+}
+],
+"P59": [
+"Q9286"
+],
+"P6257": [
+{
+"amount": "+3.57",
+"unit": "Q28390"
+}
+],
+"P6258": [
+{
+"amount": "-30.3779",
+"unit": "Q28390"
+}
+]
+}
+},
+"Q123984644": {
+"label": "UHZ1 black hole",
+"description": "black hole in the quasar UHZ1",
+"aliases": [],
+"claims": {
+"P31": [
+"Q40392",
+"Q123984677"
+],
+"P2067": [
+{
+"amount": "+40000000",
+"unit": "Q180892"
+}
+],
+"P361": [
+"Q123459685"
+]
+}
+},
+"Q133816168": {
+"label": null,
+"description": null,
+"aliases": [],
+"claims": {
+"P31": [
+"Q56283577"
+],
+"P2067": [
+{
+"amount": "+100000000000",
+"unit": "Q180892"
+}
+],
+"P361": [
+"Q2617291"
+],
+"P59": [
+"Q10441"
+]
+}
+},
+"Q134966798": {
+"label": "Swift J1727.8−1613",
+"description": "ultraluminous x-ray binary",
+"aliases": [],
+"claims": {
+"P31": [
+"Q2154519",
+"Q50053",
+"Q863936",
+"Q589"
+],
+"P2583": [
+{
+"amount": "+8800",
+"unit": "Q531"
+}
+],
+"P1215": [
+{
+"amount": "+12.7",
+"unit": "1"
+}
+]
+}
+},
+"Q135984866": {
+"label": "Ansky",
+"description": "black hole in the constellation Virgo",
+"aliases": [],
+"claims": {
+"P31": [
+"Q40392"
+]
+}
+},
+"Q138296478": {
+"label": "RBH-1",
+"description": "runaway supermassive black hole confirmed by JWST to be escaping from the Infinity Galaxy",
+"aliases": [
+"RBH 1",
+"Runaway Black Hole 1",
+"Rogue Black Hole 1"
+],
+"claims": {
+"P31": [
+"Q589"
+]
+}
+}
+}

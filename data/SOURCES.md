@@ -84,7 +84,7 @@ NASA/JPL-Caltech, Solar System Dynamics. Cite the listed ephemeris or table and 
 
 wgsn.txt · 2026-12-12 · SHA-256 `84fac0c90f1b19abc491c2793469e0caa7b003ad1bc93a790ca41147010d0eb0`
 
-CC BY (version unspecified in file), names and identifiers extracted [Terms and credit](https://www.iau.org/public/themes/naming_stars/)
+CC BY (version unspecified in file), names and identifiers extracted [Terms and credit](https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt)
 
 IAU Division C Working Group on Star Names, IAU Catalog of Star Names (IAU-CSN).
 
@@ -1013,3 +1013,120 @@ NASA/JPL-Caltech, Solar System Dynamics. Cite the listed ephemeris or table and 
 - <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136108&phys-par=1&full-prec=1>
 - <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472&phys-par=1&full-prec=1>
 - <https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136199&phys-par=1&full-prec=1>
+
+## smallbodies — JPL Small-Body Database query: asteroids with a diameter or name, all trans-Neptunian objects, centaurs and potentially hazardous asteroids, and all comets
+
+smallbodies.json.gz · 2026-12-13 · SHA-256 `795401a972645948725cf738fb93efae423178c231515d76a1d30a61b4e24641`
+
+Public scientific facts only. No licence to JPL page content, artwork or articles is implied. [Terms and credit](https://ssd-api.jpl.nasa.gov/doc/)
+
+NASA/JPL-Caltech, Solar System Dynamics. Cite the listed ephemeris or table and its original references.
+
+- <https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,full_name,pdes,name,prefix,neo,pha,class,diameter,diameter_sigma,extent,albedo,rot_per,GM,density,BV,UB,IR,spec_B,spec_T,H,G,M1,M2,K1,K2,PC,e,a,q,i,om,w,ad,per_y,moid,t_jup,epoch,data_arc,first_obs,last_obs,n_obs_used,condition_code,sats&sort=spkid&sb-kind=a&sb-cdata=%7B%22OR%22%3A%5B%22diameter%7CDF%22%2C%22name%7CDF%22%5D%7D&limit=25000&limit-from=0>
+- <https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,full_name,pdes,name,prefix,neo,pha,class,diameter,diameter_sigma,extent,albedo,rot_per,GM,density,BV,UB,IR,spec_B,spec_T,H,G,M1,M2,K1,K2,PC,e,a,q,i,om,w,ad,per_y,moid,t_jup,epoch,data_arc,first_obs,last_obs,n_obs_used,condition_code,sats&sort=spkid&sb-kind=a&sb-class=TNO,CEN>
+- <https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,full_name,pdes,name,prefix,neo,pha,class,diameter,diameter_sigma,extent,albedo,rot_per,GM,density,BV,UB,IR,spec_B,spec_T,H,G,M1,M2,K1,K2,PC,e,a,q,i,om,w,ad,per_y,moid,t_jup,epoch,data_arc,first_obs,last_obs,n_obs_used,condition_code,sats&sort=spkid&sb-kind=a&sb-group=pha>
+- <https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,full_name,pdes,name,prefix,neo,pha,class,diameter,diameter_sigma,extent,albedo,rot_per,GM,density,BV,UB,IR,spec_B,spec_T,H,G,M1,M2,K1,K2,PC,e,a,q,i,om,w,ad,per_y,moid,t_jup,epoch,data_arc,first_obs,last_obs,n_obs_used,condition_code,sats&sort=spkid&sb-kind=c>
+
+## ngc — OpenNGC v20260501, NGC and IC objects
+
+ngc.csv · 2026-12-13 · SHA-256 `840fe0c9ee1332e551b2e722a0e92726cd7b157914a3d2177602832aadd3aa9e`
+
+CC BY-SA 4.0. CosmoDex records derived from OpenNGC are shared under the same licence. [Terms and credit](https://github.com/mattiaverga/OpenNGC/blob/v20260501/LICENSES/CC-BY-SA-4.0.txt)
+
+Mattia Verga, OpenNGC, release v20260501 (https://github.com/mattiaverga/OpenNGC). Field sources are coded in its Sources column.
+
+- <https://raw.githubusercontent.com/mattiaverga/OpenNGC/v20260501/database_files/NGC.csv>
+
+## ngcaddendum — OpenNGC v20260501, addendum of notable objects outside NGC and IC
+
+ngc-addendum.csv · 2026-12-13 · SHA-256 `1d8f0914e643ada325a5a94d88d8fefad6a4937a2f77cc34f21483af22b11983`
+
+CC BY-SA 4.0. CosmoDex records derived from OpenNGC are shared under the same licence. [Terms and credit](https://github.com/mattiaverga/OpenNGC/blob/v20260501/LICENSES/CC-BY-SA-4.0.txt)
+
+Mattia Verga, OpenNGC, release v20260501 (https://github.com/mattiaverga/OpenNGC). Field sources are coded in its Sources column.
+
+- <https://raw.githubusercontent.com/mattiaverga/OpenNGC/v20260501/database_files/addendum.csv>
+
+## bsc — Yale Bright Star Catalogue, 5th revised edition (HEASARC BSC5P)
+
+bsc5p.txt.gz · 2026-12-13 · SHA-256 `4b694d04a7729a7f4af69e89e1c7e5ab38507e0b9ac55cea255b146d19c46eb7`
+
+NASA HEASARC public archive tables. Factual fields only. Cite the original catalogues. [Terms and credit](https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html)
+
+Hoffleit, D. and Warren, W. H. Jr. (1991), The Bright Star Catalogue, 5th Revised Edition. ESA (1997), The Hipparcos and Tycho Catalogues, ESA SP-1200. van Leeuwen, F. (2007), A&A 474, 653. Retrieved through NASA HEASARC.
+
+- <https://heasarc.gsfc.nasa.gov/xamin/query?format=stream&table=bsc5p&resultmax=20000&fields=all>
+- <https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html>
+
+## hipparcos — Hipparcos Main Catalogue identifiers, magnitudes, spectral types and variability (HEASARC HIPPARCOS)
+
+hipparcos.txt.gz · 2026-12-13 · SHA-256 `4f56044080dc509114b29abda6a1cc49784de8f1cab448a89ac4ff4078050a75`
+
+NASA HEASARC public archive tables. Factual fields only. Cite the original catalogues. [Terms and credit](https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html)
+
+Hoffleit, D. and Warren, W. H. Jr. (1991), The Bright Star Catalogue, 5th Revised Edition. ESA (1997), The Hipparcos and Tycho Catalogues, ESA SP-1200. van Leeuwen, F. (2007), A&A 474, 653. Retrieved through NASA HEASARC.
+
+- <https://heasarc.gsfc.nasa.gov/xamin/query?format=stream&table=hipparcos&resultmax=200000&fields=hip_number,hd_id,vmag,spect_type,hip_var_type,var_period,ccdm_id>
+- <https://heasarc.gsfc.nasa.gov/W3Browse/all/hipparcos.html>
+
+## hipnew — Hipparcos, the new reduction: parallaxes, proper motions and colours (HEASARC HIPNEWCAT)
+
+hipnew.txt.gz · 2026-12-13 · SHA-256 `9602a14e849cfc49cbba9d88bc407223a6a15cc994153a2de5837d585b5bc09d`
+
+NASA HEASARC public archive tables. Factual fields only. Cite the original catalogues. [Terms and credit](https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html)
+
+Hoffleit, D. and Warren, W. H. Jr. (1991), The Bright Star Catalogue, 5th Revised Edition. ESA (1997), The Hipparcos and Tycho Catalogues, ESA SP-1200. van Leeuwen, F. (2007), A&A 474, 653. Retrieved through NASA HEASARC.
+
+- <https://heasarc.gsfc.nasa.gov/xamin/query?format=stream&table=hipnewcat&resultmax=200000&fields=hip_number,parallax,parallax_error,pm_ra,pm_dec,bv_color,bv_color_error,hip_mag,vi_color>
+- <https://heasarc.gsfc.nasa.gov/W3Browse/all/hipnewcat.html>
+
+## psrcat — ATNF Pulsar Catalogue 2.9.0 database
+
+psrcat.db.gz · 2026-12-13 · SHA-256 `761c47c94254d39325f3e2bafa1f42b14394884ef06dd497dd83c3884f217aa0`
+
+Published scientific facts. Cite the catalogue and the per-value references. [Terms and credit](https://www.atnf.csiro.au/research/pulsar/psrcat/)
+
+Manchester, R. N., Hobbs, G. B., Teoh, A. and Hobbs, M. (2005), The ATNF Pulsar Catalogue, AJ 129, 1993. Catalogue version 2.9.0. Each value carries its reference code.
+
+- <https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz>
+
+## psrref — ATNF Pulsar Catalogue 2.9.0 reference list
+
+psrcat_ref.gz · 2026-12-13 · SHA-256 `5ad489294bcc12cfded2fa1c5cc5c30b30960f1be4510c37c2ab325e9bc66f9d`
+
+Published scientific facts. Cite the catalogue and the per-value references. [Terms and credit](https://www.atnf.csiro.au/research/pulsar/psrcat/)
+
+Manchester, R. N., Hobbs, G. B., Teoh, A. and Hobbs, M. (2005), The ATNF Pulsar Catalogue, AJ 129, 1993. Catalogue version 2.9.0. Each value carries its reference code.
+
+- <https://www.atnf.csiro.au/research/pulsar/psrcat/downloads/psrcat_pkg.tar.gz>
+
+## gwtc — Gravitational-Wave Transient Catalog event list, all releases
+
+gwtc.json · 2026-12-13 · SHA-256 `9802865cc8b41508f4073769758f7dbaf5498b22a907849d567083635e7e862a`
+
+CC BY 4.0 [Terms and credit](https://gwosc.org/acknowledgement/)
+
+This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA. Cite the GWTC release named with each event.
+
+- <https://gwosc.org/eventapi/json/GWTC/>
+
+## blackcat — BlackCAT, stellar-mass black holes in X-ray transients, published table
+
+blackcat.json · 2026-12-13 · SHA-256 `7904b49dd8972d4331a2dcc74e2ab8946463400b355e987c746dc218a79db6a7`
+
+Published scientific facts from the catalogue table. [Terms and credit](https://www.astro.puc.cl/BlackCAT/)
+
+Corral-Santana, J. M. et al. (2016), BlackCAT: A catalogue of stellar-mass black holes in X-ray transients, A&A 587, A61.
+
+- <https://www.astro.puc.cl/BlackCAT/transients.php>
+
+## blackholes — Wikidata black holes and black hole binaries, labels and selected statements
+
+blackholes.json · 2026-12-13 · SHA-256 `e7724285ca31ab32558afe0c116f6929574fde5562ec03ceb8f0d40de8f75fa4`
+
+CC0 1.0 [Terms and credit](https://www.wikidata.org/wiki/Wikidata:Licensing)
+
+Wikidata contributors, structured data. Entity IDs accompany labels.
+
+- <https://query.wikidata.org/sparql?query=SELECT+%3Fitem+WHERE+%7B+%3Fitem+wdt%3AP31+%3Ftype+.+%3Ftype+wdt%3AP279%2A+wd%3AQ589+%7D>
+- <https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels%7Cdescriptions%7Cclaims%7Caliases&languages=en&ids=Q237284%7CQ3841190%7CQ3841195%7CQ16839981%7CQ18220768%7CQ30932744%7CQ48975821%7CQ55632223%7CQ66398038%7CQ76751863%7CQ89398535%7CQ109533162%7CQ113624987%7CQ118107601%7CQ123459685%7CQ123984644%7CQ133816168%7CQ134966798%7CQ135984866%7CQ138296478%7CQ332674%7CQ114345349%7CQ116986835%7CQ90472389%7CQ2777677%7CQ3206084%7CQ2697812%7CQ3146554%7CQ1635586%7CQ1073791%7CQ279292%7CQ45067390>

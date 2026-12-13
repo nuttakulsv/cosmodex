@@ -33,8 +33,36 @@ const providers = {
   },
   iau: {
     license: 'CC BY (version unspecified in file), names and identifiers extracted',
-    terms: 'https://www.iau.org/public/themes/naming_stars/',
+    terms: 'https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt',
     citation: 'IAU Division C Working Group on Star Names, IAU Catalog of Star Names (IAU-CSN).',
+  },
+  ongc: {
+    license: 'CC BY-SA 4.0. CosmoDex records derived from OpenNGC are shared under the same licence.',
+    terms: 'https://github.com/mattiaverga/OpenNGC/blob/v20260501/LICENSES/CC-BY-SA-4.0.txt',
+    citation: 'Mattia Verga, OpenNGC, release v20260501 (https://github.com/mattiaverga/OpenNGC). Field sources are coded in its Sources column.',
+  },
+  heasarc: {
+    license: 'NASA HEASARC public archive tables. Factual fields only. Cite the original catalogues.',
+    terms: 'https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html',
+    citation:
+      'Hoffleit, D. and Warren, W. H. Jr. (1991), The Bright Star Catalogue, 5th Revised Edition. ESA (1997), The Hipparcos and Tycho Catalogues, ESA SP-1200. van Leeuwen, F. (2007), A&A 474, 653. Retrieved through NASA HEASARC.',
+  },
+  atnf: {
+    license: 'Published scientific facts. Cite the catalogue and the per-value references.',
+    terms: 'https://www.atnf.csiro.au/research/pulsar/psrcat/',
+    citation:
+      'Manchester, R. N., Hobbs, G. B., Teoh, A. and Hobbs, M. (2005), The ATNF Pulsar Catalogue, AJ 129, 1993. Catalogue version 2.9.0. Each value carries its reference code.',
+  },
+  gwosc: {
+    license: 'CC BY 4.0',
+    terms: 'https://gwosc.org/acknowledgement/',
+    citation:
+      'This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA. Cite the GWTC release named with each event.',
+  },
+  blackcat: {
+    license: 'Published scientific facts from the catalogue table.',
+    terms: 'https://www.astro.puc.cl/BlackCAT/',
+    citation: 'Corral-Santana, J. M. et al. (2016), BlackCAT: A catalogue of stellar-mass black holes in X-ray transients, A&A 587, A61.',
   },
   wd: {
     license: 'CC0 1.0',
