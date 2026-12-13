@@ -29,12 +29,12 @@ const mark =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36"><rect width="36" height="36" rx="10" fill="#5341b3"/><g fill="none" stroke="white" stroke-width="1.8" transform="rotate(-32 18 18)"><circle cx="18" cy="18" r="8"/><ellipse cx="18" cy="18" rx="15" ry="3.6"/></g><circle cx="10" cy="7" r="1.6" fill="white"/></svg>';
 export const page = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CosmoDex · Astronomy API</title><meta name="description" content="Explore galaxies, stars, planets and moons with an open JSON API. Look up names, compare sizes and calculate distances.">
+<title>CosmoDex · Astronomy API</title><meta name="description" content="Explore galaxies, nebulae, stars, planets, moons, asteroids, comets, pulsars and black holes with an open JSON API. Copy an image prompt for any object.">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(mark)}"><style>${styles}</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="/"><span class="mark" aria-hidden="true">${mark}</span>CosmoDex <span class="version">v${version}</span></a>
 <nav aria-label="Main"><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav></div></header>
-<main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, compare worlds or measure the distance between them. Free, no key required.</p></div>
+<main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, look up a comet or a nebula, compare worlds and copy an image prompt for any object. Free, no key required.</p></div>
 <section class="tool" aria-label="Try the API"><div class="tabs" role="group" aria-label="Request type">
 ${[
   ['search', 'Search'],
@@ -65,10 +65,16 @@ ${[
   ['Mars', 'planets/mars'],
   ['Titan', 'moons/titan'],
   ['Andromeda', 'galaxies/andromeda'],
+  ['Orion Nebula', 'deep-sky/m42'],
+  ['Halley’s Comet', 'comets/1p'],
+  ['Crab Pulsar', 'pulsars/psr-b0531-21'],
+  ['Sagittarius A*', 'black-holes/sagittarius-a'],
+  ['Image prompt for Mars', 'planets/mars/prompt'],
 ]
   .map(([title, path]) => `<button class="chip" data-path="${path}">${title}</button>`)
   .join('')}</div>
 <details id="raw"><summary>JSON response</summary><pre tabindex="0" dir="ltr" id="json">Run a request to view its JSON.</pre></details></section>
+<section><h2>Copy an image prompt</h2><p>Every object has an English prompt for a text-to-image generator. Open a record and choose <strong>Image prompt</strong>, then <strong>Copy prompt</strong>. The prompt draws on measured size, temperature, spectral type, shape and type. The response lists those facts and says what is illustrative. The picture is an artist’s impression, not an observation.</p></section>
 <section><h2>Read a published measurement</h2><p>Open a planet, moon or star and choose <strong>All measurements</strong>. The <a href="/v1/fields">field dictionary</a> connects each section to its source columns. Details retain published units. The imperial option adds a display value for supported quantities.</p><p>For separate papers, browse solutions in pages of two, up to ten per request. Only planetary solutions identify the archive default. Published spectra describe observations. A spectrum alone cannot establish a molecular detection.</p></section>
 <section id="endpoints"><h2>API reference</h2><p>Base URL <code>${origin}</code>. Open any endpoint for its parameters and a working example. Use <code>pretty=1</code> for indented responses.</p>
 ${endpoints
@@ -83,9 +89,10 @@ ${endpoints
 <div class="notes"><section><h2>Reading an observation</h2><p>Read each value with its unit, source and any limit or uncertainty. Fields vary by object kind. A missing value includes a reason. Light travel time includes seconds and a human-readable scale. Equilibrium temperature estimates radiative balance. Actual surface temperatures can differ.</p>
 <p>Follow <code>parent</code> and <code>children</code> by ID. Galaxy children are satellite galaxies. Follow <code>systems_url</code> for systems. Pass <code>next_cursor</code> as <code>cursor</code> until null. Names fall back to English when a label is missing. Check <code>name_locale</code>.</p></section>
 <section><h2>Requests and limits</h2><p>${rateLimitDescription} Health checks and preflight requests are exempt. Limits fail open during outages.</p><p>Use URLs up to 4096 characters. Send <code>If-None-Match</code> with the previous ETag to check a cached response. Errors include a code, message, field, pointer and docs link.</p></section></div>
-<section id="sources"><h2>Inside the catalog</h2><p>${dataset.counts.galaxies} galaxies · ${dataset.counts.systems} systems · ${dataset.counts.stars} stars and hosts · ${dataset.counts.planets} planets including dwarf planets · ${dataset.counts.moons} moons</p>
+<section id="sources"><h2>Inside the catalog</h2><p>${dataset.counts.galaxies} galaxies · ${dataset.counts.systems} systems · ${dataset.counts.stars} stars and hosts · ${dataset.counts.planets} planets including dwarf planets · ${dataset.counts.moons} moons · ${dataset.counts.asteroids} asteroids · ${dataset.counts.comets} comets · ${dataset.counts.deep_sky} nebulae, clusters and NGC/IC galaxies · ${dataset.counts.pulsars} pulsars · ${dataset.counts.black_holes} black holes</p>
 <p>Galaxy coverage is limited to nearby and notable objects, including all 40 Messier galaxies. Host associations can be uncertain. A star estimate describes the whole galaxy. Counts cover the records you can browse here.</p>
-<p>Local Volume Database (Pace 2025), NASA Exoplanet Archive, NASA Science, NASA GSFC, JPL Solar System Dynamics, IAU WGSN and Wikidata. <a href="/v1/dataset">View citations and licences</a>.</p>
+<p>Asteroids include every object with a measured diameter or a name, plus all trans-Neptunian objects, centaurs and potentially hazardous asteroids. Stars include the Yale Bright Star Catalogue, which covers stars visible to the naked eye. Black holes include merger remnants from gravitational waves, X-ray binaries and well-known systems.</p>
+<p>Local Volume Database (Pace 2025), NASA Exoplanet Archive, NASA Science, NASA GSFC, JPL Solar System Dynamics, JPL Small-Body Database, OpenNGC, Yale Bright Star Catalogue and Hipparcos via NASA HEASARC, ATNF Pulsar Catalogue, GWOSC, BlackCAT, IAU WGSN and Wikidata. <a href="/v1/dataset">View citations and licences</a>.</p>
 <p>Planet positions use approximate orbital elements valid for 1800–2050. Earth represents the Earth-Moon barycenter. Use <a href="https://ssd.jpl.nasa.gov/horizons/">JPL Horizons</a> for precision work.</p>
 <h3>Privacy</h3><p>${rateLimitPrivacy}</p></section>
 </main><footer><div class="wrap"><strong>CosmoDex</strong><a href="#main">Back to top</a></div></footer><script>${client}</script></body></html>`;

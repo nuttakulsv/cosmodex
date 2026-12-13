@@ -86,6 +86,7 @@ export function record(b: Body, o: Options, params?: URLSearchParams) {
   if (b.massKind === 'Msini') description += ' The reported mass is a minimum based on orbital inclination.';
   return {
     ...summary(b, o.locale),
+    prompt_url: '/v1/' + (b.kind === 'galaxy' ? 'galaxies' : b.kind + 's') + '/' + b.id + '/prompt',
     english_name: name,
     aliases: b.aliases ?? [],
     description,

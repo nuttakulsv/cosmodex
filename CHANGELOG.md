@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 · 2026-12-13
+
+- Added five collections with list and record routes: 160,459 asteroids and 4,095 comets from the JPL Small-Body Database, 13,189 nebulae, star clusters and galaxies from OpenNGC, 4,498 pulsars from the ATNF Pulsar Catalogue and 373 black holes from GWOSC, BlackCAT and Wikidata.
+- Added 8,611 naked-eye stars from the Yale Bright Star Catalogue with Hipparcos distances. Named stars gain Bayer and Flamsteed designations, BSC spectral types and catalog fields under `/details`.
+- Added `GET /v1/{collection}/{id}/prompt`, an English image prompt with its facts and basis for every object, and a copy button in the interactive documentation. Records link to it with `prompt_url`.
+- Search now covers every collection. Record routes accept a name or alias that belongs to one object in the collection.
+- Listed every data source in the README references.
+
 ## 1.1.0 · 2026-12-12
 
 - Added full measurements for planets, moons and stars under `/details`, a field dictionary at `/v1/fields` and paginated `/solutions` for planets and stars.

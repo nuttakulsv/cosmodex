@@ -48,7 +48,7 @@ describe('bundled snapshot', () => {
     expect(d.counts).toEqual(dataset.counts);
     for (const s of d.sources) {
       expect(s.sha256).toMatch(/^[a-f0-9]{64}$/);
-      expect(s.retrieved).toBe('2026-12-12');
+      expect(['2026-12-12', '2026-12-13']).toContain(s.retrieved);
       expect(s.license && s.citation && s.urls.every((u: string) => u.startsWith('https://'))).toBe(true);
     }
   });

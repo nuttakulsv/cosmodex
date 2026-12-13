@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.1.0';
+export const version = '1.2.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const nullable = { type: ['string', 'null'] };
@@ -37,6 +37,7 @@ const metrics = {
 };
 const detail = {
   ...summary,
+  prompt_url: string,
   description: string,
   aliases: array(string),
   children: array(string),
@@ -235,6 +236,28 @@ const schemas = {
     ),
   }),
   Search: fields({ results: array(ref('Summary')) }),
+  Asteroids: fields({ asteroids: array(ref('ObjectItem')), ...page }),
+  Comets: fields({ comets: array(ref('ObjectItem')), ...page }),
+  DeepSky: fields({ deep_sky: array(ref('ObjectItem')), ...page }),
+  Pulsars: fields({ pulsars: array(ref('ObjectItem')), ...page }),
+  BlackHoles: fields({ black_holes: array(ref('ObjectItem')), ...page }),
+  ObjectItem: fields({ id: string, name: string, name_locale: string, kind: string, type: string, parent: nullable }),
+  CatalogObject: fields({
+    ...summary,
+    aliases: array(string),
+    description: string,
+    page: { type: ['object', 'null'], properties: { title: string, url: string } },
+    sections: ref('Sections'),
+    field_count: number,
+    prompt_url: string,
+  }),
+  Prompt: fields({
+    ...summary,
+    prompt: { ...string, description: 'English text-to-image prompt for an artist’s impression.' },
+    facts: array(string),
+    basis: string,
+    note: string,
+  }),
   Separation: fields({ from: string, to: string, distance: ref('Distance'), sources: array(string) }),
   Dataset: fields({
     version: string,
@@ -258,7 +281,7 @@ const schemas = {
 };
 const param = (name: string, description: string, schema: object = string, required = false) => ({
   name,
-  in: name === 'id' ? 'path' : 'query',
+  in: ['id', 'collection'].includes(name) ? 'path' : 'query',
   description,
   schema,
   required,
@@ -278,6 +301,18 @@ const id = param(
   'id',
   'Catalog ID returned by search. The system alias proxima-centauri resolves to alpha-centauri.',
   string,
+  true,
+);
+const objectId = param(
+  'id',
+  'Catalog ID from search or a list. A name or alias that belongs to one object also works, such as 1p, halley or m42.',
+  string,
+  true,
+);
+const collection = param(
+  'collection',
+  'Object collection.',
+  options(['galaxies', 'systems', 'stars', 'planets', 'moons', 'asteroids', 'comets', 'deep-sky', 'pulsars', 'black-holes']),
   true,
 );
 const limit = (max: number, initial: number) =>
@@ -386,6 +421,25 @@ export const endpoints = [
     ...pagination,
   ]),
   endpoint('moons/{id}', 'moons/titan', 'Inspect a moon and its orbit', 'Moon', [id]),
+  ...(
+    [
+      ['asteroids', 'asteroids/433', 'Asteroids', 'Browse named and measured asteroids, trans-Neptunian objects and centaurs', 'Read an asteroid record from JPL'],
+      ['comets', 'comets/1p', 'Comets', 'Browse comets', 'Read a comet record from JPL'],
+      ['deep-sky', 'deep-sky/m42', 'DeepSky', 'Browse NGC and IC nebulae, star clusters and galaxies', 'Read an NGC or IC object from OpenNGC'],
+      ['pulsars', 'pulsars/psr-b0531-21', 'Pulsars', 'Browse pulsars and magnetars', 'Read a pulsar record from the ATNF catalogue'],
+      ['black-holes', 'black-holes/gw150914', 'BlackHoles', 'Browse black holes from mergers, X-ray binaries and Wikidata', 'Read a black hole record'],
+    ] as const
+  ).flatMap(([path, sample, schema, list, one]) => [
+    endpoint(path, path + '?limit=3', list, schema, pagination),
+    endpoint(path + '/{id}', sample, one, 'CatalogObject', [objectId]),
+  ]),
+  endpoint(
+    '{collection}/{id}/prompt',
+    'comets/1p/prompt',
+    'Get a copyable image prompt for any object',
+    'Prompt',
+    [collection, objectId],
+  ),
   endpoint('search', 'search?q=earth&locale=th', 'Find names, aliases and near matches', 'Search', [
     param('q', 'A name or part of one.', { ...string, minLength: 1, maxLength: 80 }, true),
     limit(50, 10),
@@ -426,7 +480,7 @@ const errorResponse = {
 };
 const preflight = (path: string) => ({
   summary: 'CORS preflight',
-  parameters: path.includes('{id}') ? [id] : [],
+  parameters: [...(path.includes('{collection}') ? [collection] : []), ...(path.includes('{id}') ? [id] : [])],
   responses: { 204: { description: 'GET is allowed from all origins.' } },
 });
 function documentRoute(path: string, summary: string, type: string, example: unknown) {
@@ -454,7 +508,7 @@ export const openapi = {
     title: 'CosmoDex',
     version,
     description:
-      'No key required. Names are localized. Descriptions are in English. Coverage includes nearby and notable galaxies and all 40 Messier galaxies. Fields vary by kind. Galaxy diameters use light-years and masses use solar masses. ' +
+      'No key required. Names are localized. Descriptions are in English. Coverage includes nearby and notable galaxies, all 40 Messier galaxies, the NGC and IC catalogues, naked-eye stars, measured and named asteroids, comets, pulsars and known black holes. Every object has an image prompt. Fields vary by kind. Galaxy diameters use light-years and masses use solar masses. ' +
       rateLimitDescription,
   },
   servers: [{ url: origin }],
@@ -474,7 +528,7 @@ export const openapi = {
         {
           options: preflight(e.path),
           get: {
-            operationId: e.path.slice(4).replace('/{id}', 'ById').replace('/', '_'),
+            operationId: e.path.slice(4).replace('{collection}/', 'object').replace('/{id}', 'ById').replace('/', '_'),
             summary: e.summary,
             parameters: e.params,
             'x-example-path': e.sample,
@@ -497,7 +551,7 @@ export const openapi = {
                       content: { 'application/json': { schema: ref('Error') } },
                     },
                   }),
-              ...(['Details', 'Solutions'].includes(e.schema)
+              ...(['Details', 'Solutions', 'CatalogObject', 'Prompt', 'Asteroids', 'Comets', 'DeepSky', 'Pulsars', 'BlackHoles', 'Search'].includes(e.schema)
                 ? { 503: { ...errorResponse, description: 'Detail asset unavailable or out of date.' } }
                 : {}),
               default: errorResponse,
@@ -525,6 +579,9 @@ Use name_locale for individual labels. locale_requested preserves a different re
 Use /details on planets, stars and moons for sectioned measurements. /v1/fields maps each source column including errors, limits and references. Read archive cells as text only. An unrecognized limit_flag is retained without inferring a bound.
 Details keep publication units. Imperial display values supplement supported quantities. Signed uncertainties share the measurement unit. Null values carry reasons.
 Use /solutions on planets and stars for independent parameter sets. Default 2, maximum 10. Only planetary solutions include a default flag. Some stellar rows lack a paper and have a null reference. Empty lists mean no matching archive rows.
+Asteroids, comets, deep-sky objects, pulsars and black holes have list and record routes. Lists page by 100 at most. A record ID also accepts a name or alias that belongs to one object.
+Search covers every collection. Asset matches need at least two characters. Numbers match exactly or by their first four digits.
+Every record has prompt_url. GET /v1/{collection}/{id}/prompt returns an English text-to-image prompt, the facts it uses and its basis. The image is an artist's impression, not an observation.
 Spectra published by the archive are observation records. Their presence alone establishes no molecular detection.
 Read units, limits, sources and reasons with the values. Exoplanet equilibrium temperature is not surface temperature.
 Dates are UTC. Positions are approximate. Missing children mean no entries in this snapshot.

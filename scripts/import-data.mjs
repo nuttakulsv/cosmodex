@@ -1,9 +1,11 @@
 import { galaxies } from './galaxies.mjs';
 import { assets } from './assets.mjs';
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
 import { raw, sources, markdown, digest } from './sources.mjs';
 import { solar } from './solar.mjs';
 import { stars } from './stars.mjs';
+import { brightStars, bulkObjects } from './catalogs.mjs';
 
 const au = 149597870.7,
   ly = 299792.458 * 86400 * 365.25;
@@ -37,6 +39,7 @@ export function build() {
   galaxies({ raw, add, refs, labels, slug, au, ly, sources });
   solar({ raw, add, slug, ly, au });
   stars({ raw, add, slug, ly, au, refs });
+  const bright = brightStars({ add, nodes, slug, ly });
   const counts = { galaxies: 0, systems: 0, stars: 0, planets: 0, moons: 0, exoplanets: 0, dwarf_planets: 0 };
 
   const keys = new Map(Object.keys(raw.labels).map((k) => [slug(k).replaceAll('-', ''), k]));
@@ -66,6 +69,8 @@ export function build() {
     node.sources = [...new Set(node.sources)];
     if (!node.aliases.length) delete node.aliases;
   }
+  const bulk = bulkObjects({ raw, nodes, slug, ly });
+  for (const o of bulk) counts[o.kind === 'deep_sky' ? 'deep_sky' : o.kind + 's'] = (counts[o.kind === 'deep_sky' ? 'deep_sky' : o.kind + 's'] ?? 0) + 1;
   const elements = {};
   for (let i = 0; i < raw.elements.length; i += 2) {
     const [name, ...parts] = raw.elements[i].replace('EM Bary', 'Earth').split(/\s+/);
@@ -78,7 +83,7 @@ export function build() {
       return value;
     }) + '\n';
   const catalog = { rows: [...nodes.values()], labels, refs };
-  const detail = assets(catalog, version);
+  const detail = assets(catalog, version, bright.details, bulk);
   return {
     ...detail.files,
     'data/SOURCES.md': markdown,
@@ -88,6 +93,8 @@ export function build() {
   };
 }
 if (import.meta.main) {
-  mkdirSync('assets/records', { recursive: true });
-  for (const [file, bytes] of Object.entries(build())) writeFileSync(file, bytes);
+  for (const [file, bytes] of Object.entries(build())) {
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, bytes);
+  }
 }

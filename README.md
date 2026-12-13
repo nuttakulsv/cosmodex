@@ -1,8 +1,8 @@
 # CosmoDex
 
-A free JSON API for exploring observed galaxies, stars, planets and moons. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
+A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.1.0** · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.2.0** · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -29,10 +29,35 @@ curl "$base/v1/fields?source=pscomppars"
 curl "$base/v1/search?q=proxmia"
 curl "$base/v1/compare?ids=earth,mars,kepler-452-b"
 curl "$base/v1/distance?from=earth&to=mars&at=2026-12-12"
+curl "$base/v1/comets/halley"
+curl "$base/v1/deep-sky/m42"
+curl "$base/v1/pulsars?limit=5"
+curl "$base/v1/search?q=sagittarius%20a"
+curl "$base/v1/black-holes/sagittarius-a/prompt"
 node examples/node.mjs Titan
 ```
 
 The public base URL is `https://cosmodex.nuttakul-sv.workers.dev`. The [Node example](examples/node.mjs) calls this origin.
+
+## Asteroids, comets, deep-sky objects, pulsars and black holes
+
+Five more collections sit beside the galaxy tree: `asteroids`, `comets`, `deep-sky`, `pulsars` and `black-holes`. Each has a list route (`/v1/comets?limit=20`, paged by `cursor`) and a record route (`/v1/comets/1p`). A record route also accepts a name or alias that belongs to one object in that collection, so `/v1/comets/halley`, `/v1/deep-sky/m42` and `/v1/pulsars/psr-b0531-21` all work. Records carry an English description, aliases, every source column as a sectioned field with units and uncertainties, and a link to the source page. Search covers all collections.
+
+## Copy an image prompt
+
+`GET /v1/{collection}/{id}/prompt` works for every object, from `planets/mars` to `asteroids/433`. It returns an English prompt for a text-to-image generator, the measured facts behind it and its basis. The interactive documentation has a **Copy prompt** button.
+
+```json
+{
+  "id": "1p",
+  "name": "1P/Halley",
+  "prompt": "1P/Halley, a Halley-type comet, an icy nucleus about 11 km wide releasing gas and dust near the Sun, with a glowing coma, a straight blue ion tail and a curved white dust tail. …",
+  "facts": ["Diameter about 11 km.", "Dimensions 14.9x8.2 km.", "Geometric albedo 0.04.", "Orbital period 75.9 years.", "Closest to the Sun at 0.575 au."],
+  "basis": "Shows the comet active near perihelion. The nucleus shape is illustrative unless imaged."
+}
+```
+
+Prompts use size, mass, temperature, spectral type, albedo, morphology, spin and companions where the catalogs list them. Solar System bodies use their appearance in spacecraft images. A generated picture is an artist's impression, not an observation.
 
 ## Explore the tree
 
@@ -118,7 +143,11 @@ Solar System planets and dwarf planets have 47–267 fields each. Moons have 4�
 
 ## Coverage and rights
 
-The December 12, 2026 snapshot has 824 galaxies, 5,168 Milky Way systems, 5,648 stars and catalog hosts, 6,490 planets including 6,477 exoplanets and five dwarf planets, and 465 moons. Other galaxies have no resolved system trees in this release. A zero child count indicates catalog coverage only.
+The December 13, 2026 snapshot has 824 galaxies, 13,779 Milky Way systems, 14,259 stars and catalog hosts, 6,490 planets including 6,477 exoplanets and five dwarf planets, 465 moons, 160,459 asteroids, 4,095 comets, 13,189 nebulae, star clusters and NGC/IC galaxies, 4,498 pulsars and 373 black holes. Other galaxies have no resolved system trees in this release. A zero child count indicates catalog coverage only.
+
+Stars include 9,090 stars from the Yale Bright Star Catalogue, which lists the stars visible to the naked eye. Distances come from Hipparcos parallaxes measured to at least five times their error. Asteroids include every object in the JPL Small-Body Database with a measured diameter or a name, plus all trans-Neptunian objects, centaurs and potentially hazardous asteroids. The five dwarf planets stay in the planet tree. Black holes include merger remnants from gravitational-wave events, X-ray transients from BlackCAT and well-known systems from Wikidata, such as Sagittarius A*, M87*, Cygnus X-1 and the Gaia black holes. Pulsars include every entry of the ATNF catalogue except planet hosts already in the tree.
+
+Deep-sky records derived from [OpenNGC](https://github.com/mattiaverga/OpenNGC) are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like their source. This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA.
 
 Galaxy coverage is limited to nearby and notable objects. It includes all 40 Messier galaxies and the confirmed galaxies with distances in the Local Volume Database dwarf and miscellaneous tables. This includes the Milky Way and Andromeda satellite samples and Local Group field galaxies. A host link follows a published association. Some orbits remain uncertain. Candidates and disputed identifications are excluded. Some sources adopt a host distance, flagged in the distance note.
 
@@ -177,6 +206,30 @@ Every value in the API names one of these sources. File hashes, retrieval dates 
 - Pace, A. B. 2025, *The Local Volume Database*, The Open Journal of Astrophysics 8, 142. [doi:10.33232/001c.144859](https://doi.org/10.33232/001c.144859), data [release v1.1.3](https://github.com/apace7/local_volume_database/releases/tag/v1.1.3).
 - NASA Science, [Hubble Messier Catalog](https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/).
 - Constellations computed with Astropy (Astropy Collaboration 2022, ApJ 935, 167, [doi:10.3847/1538-4357/ac7c74](https://doi.org/10.3847/1538-4357/ac7c74)) using the boundaries of Roman 1987, PASP 99, 695 ([doi:10.1086/132034](https://doi.org/10.1086/132034)).
+
+**Asteroids and comets**
+
+- NASA/JPL [Small-Body Database query API](https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html). Physical parameters, orbital elements and classes for asteroids and comets.
+
+**Stars**
+
+- Hoffleit, D. and Warren, W. H. Jr. 1991, *The Bright Star Catalogue*, 5th Revised Edition, via [NASA HEASARC BSC5P](https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html).
+- ESA 1997, *The Hipparcos and Tycho Catalogues*, ESA SP-1200, via [NASA HEASARC](https://heasarc.gsfc.nasa.gov/W3Browse/all/hipparcos.html).
+- van Leeuwen, F. 2007, *Validation of the new Hipparcos reduction*, A&A 474, 653. [doi:10.1051/0004-6361:20078357](https://doi.org/10.1051/0004-6361:20078357)
+
+**Nebulae, star clusters and NGC/IC galaxies**
+
+- Verga, M., [OpenNGC](https://github.com/mattiaverga/OpenNGC) release v20260501, CC BY-SA 4.0. Each field keeps its OpenNGC source code.
+
+**Pulsars**
+
+- Manchester, R. N., Hobbs, G. B., Teoh, A. and Hobbs, M. 2005, *The ATNF Pulsar Catalogue*, AJ 129, 1993. [doi:10.1086/428488](https://doi.org/10.1086/428488), [catalogue version 2.9.0](https://www.atnf.csiro.au/research/pulsar/psrcat/). Each value keeps its own reference.
+
+**Black holes**
+
+- [Gravitational Wave Open Science Center](https://gwosc.org/), Gravitational-Wave Transient Catalog event list, CC BY 4.0.
+- Corral-Santana, J. M., et al. 2016, *BlackCAT: A catalogue of stellar-mass black holes in X-ray transients*, A&A 587, A61. [doi:10.1051/0004-6361/201527130](https://doi.org/10.1051/0004-6361/201527130), [catalogue table](https://www.astro.puc.cl/BlackCAT/).
+- Wikidata statements for well-known black holes, listed below.
 
 **Names and translations**
 

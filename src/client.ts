@@ -2,7 +2,7 @@ export const client = String.raw`
 const el = id => document.getElementById(id);
 const tabs = Array.from(document.querySelectorAll('.tabs button'));
 const form = el('explore');
-const kinds = {planet:'planets',moon:'moons',star:'stars',system:'systems',galaxy:'galaxies'};
+const kinds = {planet:'planets',moon:'moons',star:'stars',system:'systems',galaxy:'galaxies',asteroid:'asteroids',comet:'comets',deep_sky:'deep-sky',pulsar:'pulsars',black_hole:'black-holes'};
 let mode = 'search', current;
 function select(button) {
   mode = button.dataset.mode;
@@ -61,12 +61,32 @@ async function run(path, params = new URLSearchParams()) {
     if (signal.aborted) return;
     el('json').textContent=JSON.stringify(body,null,2);
     if (!res.ok) throw Error(body.error.message);
-    const list=body.results??body.systems??body.galaxies;
+    const list=body.results??body.systems??body.galaxies??body.asteroids??body.comets??body.deep_sky??body.pulsars??body.black_holes;
     if (list) {
       el('status').textContent=list.length?'Select a result':'No matches';
       list.forEach(link);
+    } else if (body.prompt) {
+      el('status').textContent=body.name+' · image prompt';
+      const text=document.createElement('pre');
+      text.tabIndex=0;
+      text.textContent=body.prompt;
+      el('answer').append(text);
+      action('Copy prompt',async event=>{
+        const button=event.currentTarget;
+        try {
+          await navigator.clipboard.writeText(body.prompt);
+          button.textContent='Copied';
+        } catch {
+          getSelection().selectAllChildren(text);
+          button.textContent='Press Ctrl+C or ⌘C to copy';
+        }
+      });
+      for (const fact of body.facts) line(fact);
+      line(body.basis);
+      line(body.note);
     } else if (body.sections) {
       el('status').textContent=body.name+' · '+body.field_count+' fields';
+      if (body.description) line(body.description);
       if (body.basis) line(body.basis);
       if (body.spectra?.length) line(body.spectra.length+' spectra published. '+body.spectra_note);
       if (body.solution_count) action('Browse '+body.solution_count+' solutions',()=>run(body.solutions_url.slice(4)));
@@ -121,6 +141,7 @@ async function run(path, params = new URLSearchParams()) {
       } else for (const id of body.children) link({kind:body.kind==='star'?'planet':'moon',name:id,id});
     }
     if (body.children && ['planet','star','moon'].includes(body.kind)) action('All measurements',()=>run(kinds[body.kind]+'/'+body.id+'/details'));
+    if (body.prompt_url) action('Image prompt',()=>run(body.prompt_url.slice(4)));
     if (body.next_cursor) action('Next page',()=>{
       params.set('cursor',body.next_cursor);
       run(path,params);

@@ -1,9 +1,11 @@
 import dictionary from '../data/fields.json' with { type: 'json' };
 import dataset from '../data/dataset.json' with { type: 'json' };
 import { summary } from './catalog.ts';
-import { cells, shardPath } from './shards.ts';
+import { cells, listPath, listSize, searchPath, shardPath } from './shards.ts';
 import { paginate } from './pagination.ts';
-import { ApiError, invalid } from './validation.ts';
+import { objectText, type Cells } from './prompts.ts';
+import { rank } from './text.ts';
+import { ApiError, integer, invalid } from './validation.ts';
 import type { Body, Options } from './types.ts';
 
 type Table = keyof typeof dictionary.headers;
@@ -20,7 +22,14 @@ type Definition = {
 };
 type Field = Definition & { value: unknown; [key: string]: unknown };
 type Sections = Record<string, Record<string, Field>>;
-type Entry = { composite?: string; planet?: string; solutions?: string[]; spectra?: string[]; local?: Field[] };
+type Entry = {
+  composite?: string;
+  planet?: string;
+  solutions?: string[];
+  spectra?: string[];
+  local?: Field[];
+  tables?: Record<string, (string | null)[]>;
+};
 export type Assets = { fetch: (request: Request) => Promise<Response> };
 const definitions = dictionary.fields as Definition[];
 const sources = new Map(dataset.sources.map((x) => [x.id, { title: x.title, url: x.urls[0] }]));
@@ -33,18 +42,28 @@ export function fields(params: URLSearchParams) {
   if (!selected.length) invalid('source', 'Choose a field source from the dictionary.');
   return { fields: selected, total: selected.length };
 }
-async function readEntry(assets: Assets | undefined, b: Body) {
+// A file that does not exist returns undefined. Inaccessible and stale files share a retryable error.
+export async function readAsset<T>(assets: Assets | undefined, path: string) {
+  let missing = false;
   try {
-    const res = await assets?.fetch(new Request('https://assets.local' + shardPath(b.id)));
+    const res = await assets?.fetch(new Request('https://assets.local' + path));
+    missing = res?.status === 404;
     if (res?.ok && res.body) {
       const stream = res.body.pipeThrough(new DecompressionStream('gzip'));
-      const data = await new Response(stream).json<{ version: string; bucket: Record<string, Entry> }>();
-      const item = data.bucket[b.id];
-      if (data.version === dataset.version && item) return item;
+      const data = await new Response(stream).json<T & { version: string }>();
+      if (data.version === dataset.version) return data;
     }
   } catch {
-    /* Missing, inaccessible and stale records share a retryable response. */
+    /* Fall through to the retryable error. */
   }
+  if (missing) return undefined;
+  throw new ApiError(503, 'ASSET_UNAVAILABLE', 'The measurement record is temporarily unavailable.');
+}
+export const readRecord = async (assets: Assets | undefined, key: string) =>
+  (await readAsset<{ bucket: Record<string, unknown> }>(assets, shardPath(key)))?.bucket[key];
+async function readEntry(assets: Assets | undefined, b: Body) {
+  const item = await readRecord(assets, b.id);
+  if (item) return item as Entry;
   throw new ApiError(503, 'ASSET_UNAVAILABLE', 'The measurement record is temporarily unavailable.');
 }
 
@@ -82,17 +101,17 @@ function citation(html: string) {
     });
   return { title, url };
 }
-function row(table: Table, line: string) {
+function row(table: Table, line: string | (string | null)[]) {
   const header = dictionary.headers[table],
-    values = cells(line, header.length);
-  const data: Record<string, string> = {};
+    values = typeof line === 'string' ? cells(line, header.length) : line;
+  const data: Record<string, string | null> = {};
   header.forEach((name, i) => (data[name] = values[i]));
   return data;
 }
-function numeric(value: string | undefined) {
+function numeric(value: string | null | undefined) {
   return value && Number.isFinite(+value) ? +value : null;
 }
-function expand(table: Table, data: Record<string, string>, starOnly = false) {
+function expand(table: Table, data: Record<string, string | null>, starOnly = false) {
   const sections: Sections = {};
   const refs = new Map<string, ReturnType<typeof citation>>();
   for (const d of byTable.get(table)!) {
@@ -131,7 +150,7 @@ function expand(table: Table, data: Record<string, string>, starOnly = false) {
 function spectrum(line: string) {
   const r = row('spectra', line);
   const reference = {
-    title: citation(r.authors).title,
+    title: citation(r.authors ?? '').title,
     bibcode: r.bibcode || null,
     url: r.bibcode ? 'https://ui.adsabs.harvard.edu/abs/' + encodeURIComponent(r.bibcode) + '/abstract' : undefined,
   };
@@ -213,6 +232,9 @@ export async function extended(
     sections = expand('stellarhosts', row('stellarhosts', entry.solutions[0]));
     basis = 'First published set in snapshot order. See solutions for every set.';
   }
+  for (const [table, cells] of Object.entries(entry.tables ?? {}))
+    for (const [name, group] of Object.entries(expand(table as Table, row(table as Table, cells))))
+      Object.assign((sections[name] ??= {}), group);
   for (const f of entry.local ?? []) (sections[f.section] ??= {})[f.key] = f;
   const result = describe(sections, o);
   const spectra = entry.spectra?.map(spectrum) ?? [];
@@ -231,4 +253,102 @@ export async function extended(
       : {}),
     sources: [...new Set([...b.sources, ...result.sources, ...(spectra.length ? ['spectra'] : [])])],
   };
+}
+
+// Asteroids, comets, deep-sky objects, pulsars and black holes live only in static assets.
+export const objectKinds = {
+  asteroids: 'asteroid',
+  comets: 'comet',
+  'deep-sky': 'deep_sky',
+  pulsars: 'pulsar',
+  'black-holes': 'black_hole',
+} as const;
+export type ObjectKind = (typeof objectKinds)[keyof typeof objectKinds];
+type Card = [string, ObjectKind, string, string | null, string[]];
+type Item = { card: Card; aliases: string[]; tables: Cells; link?: [string, string] };
+const routes = Object.fromEntries(Object.entries(objectKinds).map(([path, kind]) => [kind, path]));
+export const pathOf = (kind: string) => routes[kind] ?? kind + (kind === 'galaxy' ? '' : 's');
+const card = (id: string, [name, kind, type, parent, sources]: Card) => ({
+  id,
+  name,
+  name_locale: 'en',
+  kind,
+  type,
+  parent,
+  sources,
+});
+const slug = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+// Accept an ID, or a name or alias that belongs to one object, such as "Halley" or "M1".
+export async function findObject(assets: Assets | undefined, id: string, kind: ObjectKind) {
+  const key = slug(id);
+  const alias = '@' + kind + '/';
+  for (const candidate of new Set([key, alias + key, alias + key.replace(/([a-z])(?=\d)/g, '$1-')])) {
+    let item = (await readRecord(assets, candidate)) as Item | { to: string } | undefined;
+    let found = candidate;
+    if (item && 'to' in item) {
+      found = item.to;
+      item = (await readRecord(assets, found)) as Item | undefined;
+    }
+    if (item && 'card' in item && item.card[1] === kind) return { id: found, item };
+  }
+  throw new ApiError(404, 'NOT_FOUND', 'No matching catalog object.', 'id');
+}
+export function objectRecord({ id, item }: { id: string; item: Item }, o: Options) {
+  const sections: Sections = {};
+  for (const [table, cells] of Object.entries(item.tables))
+    for (const [name, group] of Object.entries(expand(table as Table, row(table as Table, cells))))
+      Object.assign((sections[name] ??= {}), group);
+  const [name, kind, type] = item.card;
+  const { sections: groups, field_count } = describe(sections, o);
+  return {
+    ...card(id, item.card),
+    aliases: item.aliases,
+    description: objectText({ name, kind, type, tables: item.tables }).description,
+    page: item.link ? { title: item.link[0], url: item.link[1] } : null,
+    sections: groups,
+    field_count,
+    prompt_url: '/v1/' + pathOf(kind) + '/' + id + '/prompt',
+  };
+}
+export const promptNote =
+  'Paste the prompt into a text-to-image generator. The result is an artist’s impression, not an observation.';
+export function objectPrompt({ id, item }: { id: string; item: Item }) {
+  const [name, kind, type] = item.card;
+  const { description, ...prompt } = objectText({ name, kind, type, tables: item.tables });
+  return { ...card(id, item.card), ...prompt, note: promptNote };
+}
+export async function listObjects(assets: Assets | undefined, kind: ObjectKind, p: URLSearchParams) {
+  const limit = integer(p.get('limit') ?? '20', 'limit', 1, listSize);
+  const offset = integer(p.get('cursor') ?? '0', 'cursor', 0, 10_000_000);
+  type Page = { total: number; items: [string, string, string, string | null][] };
+  const first = Math.floor(offset / listSize);
+  const pages = await Promise.all(
+    [first, ...((offset % listSize) + limit > listSize ? [first + 1] : [])].map((n) =>
+      readAsset<Page>(assets, listPath(kind, n)),
+    ),
+  );
+  const total = pages[0]?.total ?? (offset ? undefined : 0);
+  if (total === undefined || offset > total) invalid('cursor', 'Use a cursor from a previous response.');
+  const start = offset % listSize;
+  const items = pages.flatMap((page) => page?.items ?? []).slice(start, start + limit);
+  return {
+    items: items.map(([id, name, type, parent]) => ({ id, name, name_locale: 'en', kind, type, parent })),
+    total,
+    next_cursor: offset + limit < total ? String(offset + limit) : null,
+  };
+}
+// Asset matches grouped by rank. Single characters match too many names to be useful.
+export async function searchObjects(assets: Assets | undefined, q: string, limit: number) {
+  const groups: ReturnType<typeof card>[][] = [[], [], [], []];
+  if (!assets || q.length < 2) return groups;
+  type Index = { entries: [string[], string, ...Card][] };
+  for (const [keys, id, ...item] of (await readAsset<Index>(assets, searchPath(q)))?.entries ?? []) {
+    const r = rank(q, keys);
+    if (r < 4 && groups[r].length < limit) groups[r].push(card(id, item));
+  }
+  return groups;
 }

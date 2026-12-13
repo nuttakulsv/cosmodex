@@ -1,9 +1,15 @@
 // Keep the partition independent of locale, insertion order and catalog size.
-export function shardPath(id: string) {
+function bucket(key: string, size: number) {
   let hash = 2166136261;
-  for (let i = 0; i < id.length; i++) hash = Math.imul(hash ^ id.charCodeAt(i), 16777619);
-  return '/records/' + (hash & 2047).toString(16).padStart(3, '0') + '.bin';
+  for (let i = 0; i < key.length; i++) hash = Math.imul(hash ^ key.charCodeAt(i), 16777619);
+  return (hash & (size - 1)).toString(16).padStart(3, '0');
 }
+export const shardPath = (id: string) => '/records/' + bucket(id, 2048) + '.bin';
+// Asset search keys are grouped by their first two folded characters, or four
+// for numbers and designations, which share leading digits by the thousand.
+export const searchPath = (key: string) => '/search/' + bucket(key.slice(0, /^\d\d/.test(key) ? 4 : 2), 1024) + '.bin';
+export const listPath = (kind: string, page: number) => '/lists/' + kind + '/' + page + '.bin';
+export const listSize = 100;
 
 // These TAP exports have one record per line, with doubled quotes in quoted cells.
 export function cells(line: string, width: number) {

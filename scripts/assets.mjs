@@ -1,5 +1,7 @@
 import { gzipSync } from 'fflate';
-import { shardPath } from '../src/lib/shards.ts';
+import { listPath, listSize, searchPath, shardPath } from '../src/lib/shards.ts';
+import { keys } from '../src/lib/text.ts';
+import { catalogFields } from './catalog-fields.mjs';
 import { tables, lines } from './tables.mjs';
 import { archiveFields } from './archive-fields.mjs';
 import { localFields } from './solar-details.mjs';
@@ -7,7 +9,7 @@ import { raw, digest } from './sources.mjs';
 
 // The core catalog is built first. Keep the bulky rows in their original CSV
 // representation until a request selects a single object and solution page.
-export function assets(catalog, version) {
+export function assets(catalog, version, bright, bulk) {
   const buckets = new Map(),
     hosts = new Map(),
     planets = new Map(),
@@ -77,10 +79,57 @@ export function assets(catalog, version) {
     }
   }
   fields.push(...local.values());
+  for (const [id, tables] of bright) byId.get(id).tables = tables;
+  const extra = catalogFields();
+  Object.assign(headers, extra.headers);
+  fields.push(...extra.fields);
+  // Asset-only objects: a card for summaries, the source cells and an optional page link.
   const files = {};
+  const slugs = new Map();
+  const searches = new Map();
+  const lists = new Map();
+  const put = (path, key, value) => {
+    if (!buckets.has(path)) buckets.set(path, Object.create(null));
+    if (key in buckets.get(path)) throw Error('Duplicate asset key ' + key);
+    buckets.get(path)[key] = value;
+  };
+  const index = (id, names, card) => {
+    for (const key of keys(names)) {
+      const path = 'assets' + searchPath(key);
+      if (!searches.has(path)) searches.set(path, new Map());
+      const group = searches.get(path);
+      if (!group.has(id)) group.set(id, [[], ...card]);
+      group.get(id)[0].push(key);
+    }
+  };
+  // The Worker searches bundled rows in memory, except those only the Bright Star Catalogue lists.
+  for (const b of catalog.rows)
+    if (b.sources[0] === 'bsc') index(b.id, [b.name, b.id, ...(b.aliases ?? [])], [b.name, b.kind, b.type, b.parent, b.sources]);
+  for (const o of bulk) {
+    const card = [o.name, o.kind, o.type, o.parent, o.sources];
+    put('assets' + shardPath(o.id), o.id, { card, aliases: o.aliases, tables: o.tables, ...(o.link ? { link: o.link } : {}) });
+    for (const name of [o.name, ...o.aliases]) {
+      const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const key = '@' + o.kind + '/' + slug;
+      if (slug && slug !== o.id) slugs.set(key, slugs.has(key) && slugs.get(key) !== o.id ? null : o.id);
+    }
+    index(o.id, [o.name, o.id, ...o.aliases], card);
+    if (!lists.has(o.kind)) lists.set(o.kind, []);
+    lists.get(o.kind).push([o.id, o.name, o.type, o.parent]);
+  }
+  // Within a collection, a name or alias that belongs to one object redirects to it.
+  for (const [key, id] of slugs) if (id) put('assets' + shardPath(key), key, { to: id });
+  for (const [path, group] of searches) {
+    const entries = [...group].map(([id, [names, ...card]]) => [names, id, ...card]);
+    files[path] = { version, entries };
+  }
+  for (const [kind, items] of lists)
+    for (let i = 0; i < items.length; i += listSize)
+      files['assets' + listPath(kind, i / listSize)] = { version, total: items.length, items: items.slice(i, i + listSize) };
   const stats = { files: 0, bytes: 0, largest: 0 };
-  for (const [path, bucket] of buckets) {
-    const records = Buffer.from(JSON.stringify({ version, bucket }));
+  for (const [path, bucket] of buckets) files[path] = { version, bucket };
+  for (const [path, data] of Object.entries(files)) {
+    const records = Buffer.from(JSON.stringify(data));
     // Fixed header time and a pinned JavaScript compressor avoid platform zlib differences.
     const compressed = Buffer.from(gzipSync(records, { level: 4, mtime: 0 }));
     if (compressed.length >= 25 * 1024 * 1024 || records.length > 4_000_000) throw Error('Oversized shard ' + path);

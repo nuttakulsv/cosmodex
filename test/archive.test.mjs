@@ -94,6 +94,7 @@ it('keeps each planet, star and spectrum under the right key, preserving row ord
     if (b.type === 'exoplanet') for (const n of [b.name, ...(b.aliases ?? [])]) names.set(n, b.id);
   const ids = new Set(),
     records = new Map();
+  let extra = 0;
   for (const file of readdirSync('assets/records')) {
     const { bucket, version } = JSON.parse(gunzipSync(readFileSync('assets/records/' + file)));
     if (version !== dataset.version) throw Error('Wrong version ' + file);
@@ -101,6 +102,12 @@ it('keeps each planet, star and spectrum under the right key, preserving row ord
       if (shardPath(id) !== '/records/' + file || ids.has(id)) throw Error('Bad shard ' + id);
       ids.add(id);
       const b = byId.get(id);
+      // Asset-only objects and alias redirects have no bundled body.
+      if (!b) {
+        if (!data.card && !data.to) throw Error('Unknown record ' + id);
+        extra++;
+        continue;
+      }
       const table = b.kind === 'planet' ? 'ps' : 'stellarhosts';
       const host =
         { 'proxima-centauri-star': 'Proxima Cen', 'rigil-kentaurus-star': 'alf Cen A', 'toliman-star': 'alf Cen B' }[
@@ -125,7 +132,7 @@ it('keeps each planet, star and spectrum under the right key, preserving row ord
       }
     }
   }
-  expect(ids.size).toBe(dataset.counts.moons + dataset.counts.planets + dataset.counts.stars);
+  expect(ids.size - extra).toBe(dataset.counts.moons + dataset.counts.planets + dataset.counts.stars);
   for (const t of ['ps', 'stellarhosts', 'spectra', 'pscomppars']) {
     const it = lines(t),
       columns = it.next().value.split(','),
@@ -195,7 +202,7 @@ it('preserves each JPL satellite table row, both ephemerides for Puck and NASA s
     const { bucket } = JSON.parse(gunzipSync(readFileSync('assets/records/' + file)));
     for (const [id, data] of Object.entries(bucket)) {
       const b = byId.get(id);
-      if (b.kind !== 'moon') continue;
+      if (b?.kind !== 'moon') continue;
       for (const source of Object.keys(saved)) {
         const cells = data.local.filter((f) => f.source === source);
         const width = { orbits: 20, discovery: 6, satellite: 3 }[source];

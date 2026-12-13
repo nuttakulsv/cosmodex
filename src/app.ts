@@ -3,7 +3,19 @@ import dataset from './data/dataset.json' with { type: 'json' };
 import { find, galaxies, planetCount, satellites, sorted, summary } from './lib/catalog.ts';
 import { model, planets, separation } from './lib/distance.ts';
 import { distance, metrics } from './lib/measure.ts';
-import { extended, fields, type Assets } from './lib/details.ts';
+import {
+  extended,
+  fields,
+  findObject,
+  listObjects,
+  objectKinds,
+  objectPrompt,
+  objectRecord,
+  promptNote,
+  searchObjects,
+  type Assets,
+} from './lib/details.ts';
+import { bodyPrompt } from './lib/prompts.ts';
 import { paginate } from './lib/pagination.ts';
 import { docsCache, entityTag, matchesTag, referenceCache } from './lib/policy.ts';
 import { galaxyCard, metricSources, record, systemCard, tree } from './lib/records.ts';
@@ -19,7 +31,7 @@ type Environment = {
 };
 type Ctx = Context<Environment>;
 const route =
-  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|search|galaxies|systems|(?:galaxies|systems|stars|planets|moons)\/[^/]+))?$/u;
+  /^\/(?:openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
 function params(c: Ctx, ...allowed: string[]) {
   const p = c.get('params');
   for (const key of p.keys()) {
@@ -210,13 +222,38 @@ export function createApp(now: () => Date = () => new Date()) {
         b.parent === 'sun' || b.kind === 'moon' || b.id === 'sun' ? 'public, max-age=60' : referenceCache,
       );
     });
+    app.get('/v1/' + path + '/:id/prompt', (c) => {
+      params(c);
+      const b = lookup(c.req.param('id')!, kind);
+      return json(c, { ...summary(b, c.get('options').locale), ...bodyPrompt(b), note: promptNote });
+    });
   }
-  app.get('/v1/search', (c) => {
+  for (const [path, kind] of Object.entries(objectKinds)) {
+    app.get('/v1/' + path, async (c) => {
+      const { items, ...page } = await listObjects(c.env?.ASSETS, kind, params(c, 'limit', 'cursor'));
+      return json(c, { [path.replace('-', '_')]: items, ...page });
+    });
+    app.get('/v1/' + path + '/:id', async (c) => {
+      params(c);
+      return json(c, objectRecord(await findObject(c.env?.ASSETS, c.req.param('id')!, kind), c.get('options')));
+    });
+    app.get('/v1/' + path + '/:id/prompt', async (c) => {
+      params(c);
+      return json(c, objectPrompt(await findObject(c.env?.ASSETS, c.req.param('id')!, kind)));
+    });
+  }
+  app.get('/v1/search', async (c) => {
     const p = params(c, 'q', 'limit'),
-      q = p.get('q') ?? '';
-    if (q.length > 80 || !fold(q)) invalid('q', 'Use 1 to 80 characters including a letter or number.');
-    const matches = search(q, integer(p.get('limit') ?? '10', 'limit', 1, 50));
-    return json(c, { results: matches.map((b) => summary(b, c.get('options').locale)) }, 'no-store');
+      q = fold(p.get('q') ?? '');
+    if ((p.get('q') ?? '').length > 80 || !q) invalid('q', 'Use 1 to 80 characters including a letter or number.');
+    const limit = integer(p.get('limit') ?? '10', 'limit', 1, 50);
+    const locale = c.get('options').locale;
+    const more = await searchObjects(c.env?.ASSETS, q, limit);
+    // Exact matches first, then prefixes, near spellings and substrings. Bundled objects lead each rank.
+    const results = search(q, limit)
+      .flatMap((group, r) => [...group.map((b) => summary(b, locale)), ...more[r]])
+      .slice(0, limit);
+    return json(c, { results }, 'no-store');
   });
   app.get('/v1/compare', (c) => {
     const ids = params(c, 'ids').get('ids')?.split(',') ?? [];
