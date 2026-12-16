@@ -15,7 +15,7 @@ progress { appearance: none; width: min(22rem, 80vw); height: 4px; border: 0; bo
 progress::-webkit-progress-bar { background: rgba(239, 230, 210, 0.14); }
 progress::-webkit-progress-value { background: #ff7262; transition: width 0.2s; }
 progress::-moz-progress-bar { background: #ff7262; }
-#note { margin: 0.3rem 0 0; min-height: 1.6em; font-variant-numeric: tabular-nums; }
+#note { display: block; margin: 0.3rem 0 0; min-height: 1.6em; font-variant-numeric: tabular-nums; }
 .failed #note { color: #ff7262; max-width: 30rem; }
 .failed progress, .failed .orbit b { display: none; }
 .small { margin: 1rem 0 0; font-size: 0.85rem; color: #b3a990; }

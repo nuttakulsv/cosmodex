@@ -14,9 +14,9 @@ execFileSync(godot, ['--headless', '--path', 'godot', '--export-release', 'Web',
 });
 // Files over 25 MiB do not fit in static assets, and binary types are not compressed on the way out,
 // so the engine and the data pack are stored gzipped and served with Content-Encoding: gzip.
-const packed = ['index.wasm', 'index.pck'];
+const packed = new Set(['index.wasm', 'index.pck']);
 for (const file of readdirSync('build/explore')) {
-  if (packed.includes(file))
+  if (packed.has(file))
     writeFileSync('assets/explore/' + file + '.gz', gzipSync(readFileSync('build/explore/' + file), { level: 9 }));
   else if (/^index\.(?:html|js|audio\.worklet\.js|audio\.position\.worklet\.js|icon\.png|apple-touch-icon\.png)$/.test(file))
     copyFileSync('build/explore/' + file, 'assets/explore/' + file);

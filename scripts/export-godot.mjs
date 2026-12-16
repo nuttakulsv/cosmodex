@@ -8,7 +8,7 @@ import { load } from '../src/lib/travel.ts';
 // J2000 equatorial to galactic axes: x toward the galactic center, z toward the north galactic pole.
 const galactic = [
   [-0.0548755604162154, -0.873437090234885, -0.4838350155487132],
-  [0.4941094278755837, -0.4448296299600112, 0.7469822444972189],
+  [0.4941094278755837, -0.4448296299600112, 0.746982244497219],
   [-0.8676661490190047, -0.1980763734312015, 0.4559837761750669],
 ];
 // Blackbody colors in sRGB, after Mitchell Charity's table, for a few temperatures in kelvin.
