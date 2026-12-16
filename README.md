@@ -2,7 +2,7 @@
 
 A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.4.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.5.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -91,6 +91,14 @@ A* estimates the travel left with the straight line and with travel distances fr
 The [sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) draws the same data. Pick a city or use your location, then drag the time track or run the night to watch the sky turn. Click any star, planet or Messier object for its record and an image prompt, or fly a route to it from Earth in a turning 3D view. The map loads `GET /v1/sky/catalog` once and updates positions in the browser with the API's formulas.
 
 Positions precess from J2000 to the date. Refraction, which lifts objects by about 0.5° at the horizon, is left out, and the Moon is good to about 0.3°.
+
+## Fly through the stars in 3D
+
+[![The 3D explorer zoomed out to about 3,000 light-years: a cloud of colored stars around the Sun with a long stream of Kepler field stars, labels for the Solar System, Sirius and Rigel, and a Thai list of destinations](docs/images/explore.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/)
+
+The [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) places all 12,911 systems of the travel network around the Sun. Each star has the color of its temperature and looks as bright as it would from where you are. Tap a system to read about it in Thai or English, with its distance, how long ago its light left, its temperature, its brightness against the Sun and its planets, then fly there jump by jump along the same A* links as `GET /v1/route`. The view runs on WebGL 2 in the browser, and a first visit downloads about 11 MB.
+
+The explorer is a Godot 4.7 project in `godot/`, written in GDScript. `npm run import-data` refreshes `godot/data/universe.bin` from the snapshot, and `npm run build-explore` exports the web build to `assets/explore`, which `npm run deploy` does first. The build needs Godot 4.7.2 with its web export templates. Set `GODOT` if Godot is not in `/Applications`.
 
 ## Explore the tree
 

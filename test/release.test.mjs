@@ -22,3 +22,15 @@ it('retains each confirmed LVDB dwarf and miscellaneous galaxy with a distance e
     if (r.host && r.key !== 'smc') expect(galaxy.parent).toBe(index.get(r.host).id);
   }
 });
+
+it('packs the explorer data from the same travel network as the API', async () => {
+  const { godotData } = await import('../scripts/export-godot.mjs');
+  const data = await godotData();
+  expect(data.equals(readFileSync('godot/data/universe.bin'))).toBe(true);
+  expect(data.toString('ascii', 0, 4)).toBe('CDXE');
+  const { load } = await import('../src/lib/travel.ts');
+  const { localAssets } = await import('../scripts/local-assets.mjs');
+  const net = await load(localAssets);
+  expect(data.readUInt32LE(8)).toBe(net.nodes.length);
+  expect(data.readUInt32LE(12)).toBe(net.links.length);
+}, 60000);

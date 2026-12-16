@@ -10,14 +10,16 @@ export function verifyData(files) {
     readdirSync(dir, { recursive: true })
       .filter((path) => statSync(dir + '/' + path).isFile())
       .sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
-  const paths = entries('assets');
+  // The explorer build in assets/explore is checked for size and count but comes from godot/, not the snapshot.
+  const all = entries('assets');
+  const paths = all.filter((p) => !p.startsWith('explore/'));
   const expected = Object.keys(files)
     .filter((k) => k.startsWith('assets/'))
     .map((k) => k.slice(7))
     .sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
-  if (paths.length >= 20000 || JSON.stringify(paths) !== JSON.stringify(expected))
+  if (all.length >= 20000 || JSON.stringify(paths) !== JSON.stringify(expected))
     throw Error('Unexpected static asset inventory.');
-  if (paths.some((p) => statSync('assets/' + p).size >= 25 * 1024 * 1024)) throw Error('Oversized static asset.');
+  if (all.some((p) => statSync('assets/' + p).size >= 25 * 1024 * 1024)) throw Error('Oversized static asset.');
   const originals = entries('data/raw');
   if (JSON.stringify(originals) !== JSON.stringify(sources.map((s) => s.file).sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))))
     throw Error('Raw file inventory differs from the source ledger.');

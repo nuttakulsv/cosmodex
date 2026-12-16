@@ -1,0 +1,35 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="CosmoDex Explorer"
+config/description="Fly between real star systems near the Sun with data from the CosmoDex API."
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.0235, 0.0392, 0.1098, 1)
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="disabled"
+window/energy_saving/keep_screen_on=false
+
+[gui]
+
+theme/custom_font="res://fonts/IBMPlexSansThai-Regular.ttf"
+theme/default_font_antialiasing=1
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.0235, 0.0392, 0.1098, 1)
+anti_aliasing/quality/msaa_3d=0

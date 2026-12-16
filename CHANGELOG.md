@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 · 2026-12-16
+
+- Added the 3D explorer at `/explore/`, built with Godot Engine 4.7. It shows the 12,911 systems of the travel network around the Sun, colored by temperature and sized by how bright they look from the camera. Tap a system for a card in Thai or English, or fly there jump by jump along the A* links of `GET /v1/route`. It works with touch and keyboard, scales to phone screens and lowers its 3D resolution on slow devices.
+- The engine and data pack are stored gzipped and served with `Content-Encoding: gzip`. The page allows only its own scripts and WebAssembly.
+- `godot/data/universe.bin` packs positions, colors, luminosity, planet counts, links and English and Thai names, and the release check verifies it against the snapshot.
+
 ## 1.4.0 · 2026-12-13
 
 - Added `GET /v1/sky`, the sky from any latitude, longitude and UTC time from 1800 through 2050: the Sun and daylight state, the Moon with phase, illumination and parallax, the seven planets, stars from the Bright Star Catalogue, the 110 Messier objects, constellation labels and short highlights.

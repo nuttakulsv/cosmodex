@@ -1,17 +1,18 @@
 {
   "name": "cosmodex",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "type": "module",
   "license": "MIT",
   "scripts": {
     "dev": "npx wrangler@4 dev",
-    "predeploy": "node scripts/check-release.mjs",
+    "predeploy": "node scripts/build-explore.mjs && node scripts/check-release.mjs",
     "bench": "node scripts/bench.mjs",
     "deploy": "npx wrangler@4 deploy",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "import-data": "node scripts/import-data.mjs && node scripts/capture-examples.mjs",
+    "import-data": "node scripts/import-data.mjs && node scripts/capture-examples.mjs && node scripts/export-godot.mjs",
+    "build-explore": "node scripts/build-explore.mjs",
     "check-release": "node scripts/check-release.mjs"
   },
   "dependencies": {

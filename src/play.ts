@@ -24,7 +24,7 @@ label{display:grid;gap:4px;color:var(--faded);font-size:13px}
 .views{display:flex;gap:6px;background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:4px;backdrop-filter:blur(10px)}
 .views button{border-color:transparent;color:var(--paper);font-weight:500}
 .views button[aria-pressed=true]{color:var(--red)}
-.top .docs{margin-inline-start:auto;font-size:14px}
+.top .docs{margin-inline-start:auto;font-size:14px}.top .more{font-size:14px}
 .view{position:fixed;inset:0}
 canvas.stage{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
 .panel{position:absolute;background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:18px;backdrop-filter:blur(12px);z-index:3}
@@ -118,7 +118,7 @@ export const playPage = `<!doctype html>
 <body>
 <header class="top"><a class="brand" href="/play">CosmoDex Sky<small>v${version}</small></a>
 <nav class="views" aria-label="View"><button type="button" data-view="sky" aria-pressed="true">Tonight's sky</button><button type="button" data-view="routes" aria-pressed="false">Routes between stars</button></nav>
-<a class="docs" href="/">API documentation</a></header>
+<a class="docs" href="/explore/">Fly in 3D</a><a class="more" href="/">API documentation</a></header>
 <main>
 <section class="view" id="sky" aria-labelledby="place-title">
 <canvas class="stage" id="dome" role="img" aria-label="Map of the whole sky. North is up and east is left, as when you look straight up. The Tonight list gives the same objects for keyboard and screen reader use."></canvas>

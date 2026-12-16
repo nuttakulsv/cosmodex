@@ -35,7 +35,7 @@ type Environment = {
 };
 type Ctx = Context<Environment>;
 const route =
-  /^\/(?:play|openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|sky(?:\/catalog)?|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
+  /^\/(?:play|explore(?:\/[a-z.-]*)?|openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|sky(?:\/catalog)?|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
 function params(c: Ctx, ...allowed: string[]) {
   const p = c.get('params');
   for (const key of p.keys()) {
@@ -55,6 +55,51 @@ async function content(c: Ctx, body: string, type: string, policy = docsCache, s
   }
   headers.set('Content-Type', type + '; charset=utf-8');
   return new Response(bytes, { headers });
+}
+// The Godot explorer that scripts/build-explore.mjs writes to assets/explore. The engine and its data pack
+// are stored gzipped, because binary types are not compressed on the way out and the engine exceeds 25 MiB.
+const explorer: Record<string, string> = {
+  '': 'text/html; charset=utf-8',
+  'boot.css': 'text/css; charset=utf-8',
+  'boot.js': 'text/javascript; charset=utf-8',
+  'index.js': 'text/javascript; charset=utf-8',
+  'index.audio.worklet.js': 'text/javascript; charset=utf-8',
+  'index.audio.position.worklet.js': 'text/javascript; charset=utf-8',
+  'licenses.txt': 'text/plain; charset=utf-8',
+  'index.icon.png': 'image/png',
+  'index.apple-touch-icon.png': 'image/png',
+  'index.wasm': 'application/wasm',
+  'index.pck': 'application/octet-stream',
+};
+const explorerPolicy =
+  "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
+async function explorerFile(c: Ctx, file: string) {
+  params(c);
+  if (!Object.hasOwn(explorer, file)) throw new ApiError(404, 'NOT_FOUND', 'This route does not exist.');
+  const packed = file === 'index.wasm' || file === 'index.pck';
+  const tag = c.req.header('if-none-match');
+  let res: Response | undefined;
+  try {
+    res = await c.env?.ASSETS?.fetch(
+      new Request('https://assets.local/explore/' + file + (packed ? '.gz' : ''), {
+        headers: tag ? { 'If-None-Match': tag } : {},
+      }),
+    );
+  } catch {
+    /* Fall through to the retryable error. */
+  }
+  if (!res || (res.status !== 200 && res.status !== 304))
+    throw new ApiError(503, 'ASSET_UNAVAILABLE', 'The explorer is temporarily unavailable.');
+  const headers = new Headers({ 'Cache-Control': docsCache, 'Content-Type': explorer[file] });
+  const etag = res.headers.get('ETag');
+  if (etag) headers.set('ETag', etag);
+  if (packed) headers.set('Content-Encoding', 'gzip');
+  if (!file) headers.set('Content-Security-Policy', explorerPolicy);
+  return new Response(res.status === 304 ? null : res.body, {
+    status: res.status,
+    headers,
+    encodeBody: packed ? 'manual' : 'automatic',
+  });
 }
 function json(c: Ctx, data: object, cache = referenceCache) {
   const p = c.get('params'),
@@ -179,6 +224,12 @@ export function createApp(now: () => Date = () => new Date()) {
     params(c);
     return content(c, playPage, 'text/html', docsCache, () => contentSecurityPolicy(playScript, playStyles));
   });
+  app.get('/explore', (c) => {
+    params(c);
+    return c.redirect('/explore/', 301);
+  });
+  app.get('/explore/', (c) => explorerFile(c, ''));
+  app.get('/explore/:file', (c) => explorerFile(c, c.req.param('file')!));
   app.get('/llms.txt', (c) => {
     params(c);
     return content(c, guide, 'text/plain');
