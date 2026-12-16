@@ -6,8 +6,11 @@ import { distance, metrics } from './lib/measure.ts';
 import {
   extended,
   fields,
+  findById,
   findObject,
   listObjects,
+  objectMetrics,
+  objectTypes,
   objectKinds,
   objectPrompt,
   objectRecord,
@@ -15,7 +18,7 @@ import {
   searchObjects,
   type Assets,
 } from './lib/details.ts';
-import { bodyPrompt } from './lib/prompts.ts';
+import { bodyPrompt, promptStyles, withStyle, type PromptStyle } from './lib/prompts.ts';
 import { paginate } from './lib/pagination.ts';
 import { docsCache, entityTag, matchesTag, referenceCache } from './lib/policy.ts';
 import { galaxyCard, metricSources, record, systemCard, tree } from './lib/records.ts';
@@ -101,6 +104,8 @@ async function explorerFile(c: Ctx, file: string) {
     encodeBody: packed ? 'manual' : 'automatic',
   });
 }
+const promptStyle = (p: URLSearchParams) =>
+  choice(p.get('style') ?? 'photo', Object.keys(promptStyles) as PromptStyle[], 'style');
 function json(c: Ctx, data: object, cache = referenceCache) {
   const p = c.get('params'),
     o = c.get('options');
@@ -306,23 +311,27 @@ export function createApp(now: () => Date = () => new Date()) {
       );
     });
     app.get('/v1/' + path + '/:id/prompt', (c) => {
-      params(c);
+      const style = promptStyle(params(c, 'style'));
       const b = lookup(c.req.param('id')!, kind);
-      return json(c, { ...summary(b, c.get('options').locale), ...bodyPrompt(b), note: promptNote });
+      return json(c, { ...summary(b, c.get('options').locale), ...withStyle(bodyPrompt(b), style), note: promptNote });
     });
   }
   for (const [path, kind] of Object.entries(objectKinds)) {
     app.get('/v1/' + path, async (c) => {
-      const { items, ...page } = await listObjects(c.env?.ASSETS, kind, params(c, 'limit', 'cursor'));
+      const { items, ...page } = await listObjects(c.env?.ASSETS, kind, params(c, 'limit', 'cursor', 'type'));
       return json(c, { [path.replace('-', '_')]: items, ...page });
+    });
+    app.get('/v1/' + path + '/types', async (c) => {
+      params(c);
+      return json(c, await objectTypes(c.env?.ASSETS, kind));
     });
     app.get('/v1/' + path + '/:id', async (c) => {
       params(c);
       return json(c, objectRecord(await findObject(c.env?.ASSETS, c.req.param('id')!, kind), c.get('options')));
     });
     app.get('/v1/' + path + '/:id/prompt', async (c) => {
-      params(c);
-      return json(c, objectPrompt(await findObject(c.env?.ASSETS, c.req.param('id')!, kind)));
+      const style = promptStyle(params(c, 'style'));
+      return json(c, objectPrompt(await findObject(c.env?.ASSETS, c.req.param('id')!, kind), style));
     });
   }
   app.get('/v1/search', async (c) => {
@@ -338,17 +347,22 @@ export function createApp(now: () => Date = () => new Date()) {
       .slice(0, limit);
     return json(c, { results }, 'no-store');
   });
-  app.get('/v1/compare', (c) => {
+  app.get('/v1/compare', async (c) => {
     const ids = params(c, 'ids').get('ids')?.split(',') ?? [];
     if (ids.length < 2 || ids.length > 8 || ids.some((id) => !id) || new Set(ids).size !== ids.length)
       invalid('ids', 'Use 2 to 8 distinct comma-separated IDs.');
     const o = c.get('options');
-    const objects = ids.map((id) => lookup(id, undefined, 'ids'));
-    if (new Set(objects).size !== objects.length) invalid('ids', 'Choose distinct catalog objects.');
+    // Bundled bodies first, then asteroids, comets, deep-sky objects, pulsars and black holes by canonical ID.
+    const objects = await Promise.all(
+      ids.map(async (id) => find(id) ?? (await findById(c.env?.ASSETS, id)) ?? lookup(id, undefined, 'ids')),
+    );
+    if (new Set(objects.map((x) => ('item' in x ? '@' : '') + x.id)).size !== objects.length)
+      invalid('ids', 'Choose distinct catalog objects.');
     return json(
       c,
       {
         objects: objects.map((b) => {
+          if ('item' in b) return objectMetrics(b, o);
           const values = metrics(b, o);
           return { ...summary(b, o.locale), ...values, sources: metricSources(b, values) };
         }),

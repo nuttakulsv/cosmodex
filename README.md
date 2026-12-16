@@ -2,7 +2,7 @@
 
 A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.5.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.6.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -63,11 +63,15 @@ The public base URL is `https://cosmodex.nuttakul-sv.workers.dev`. The [Node exa
 
 Five more collections sit beside the galaxy tree: `asteroids`, `comets`, `deep-sky`, `pulsars` and `black-holes`. Each has a list route (`/v1/comets?limit=20`, paged by `cursor`) and a record route (`/v1/comets/1p`). A record route also accepts a name or alias that belongs to one object in that collection, so `/v1/comets/halley`, `/v1/deep-sky/m42` and `/v1/pulsars/psr-b0531-21` all work. Records carry an English description, aliases, every source column as a sectioned field with units and uncertainties, and a link to the source page. Search covers all collections.
 
+Filter a list by type. `/v1/deep-sky/types` lists every type in the collection with its count and slug, and `/v1/deep-sky?type=galaxy-barred-sc` returns only barred Sc galaxies. A family takes in every type inside it: `type=galaxy` returns galaxies of every Hubble class, and `/v1/asteroids?type=near-earth-asteroid` returns the Apollo, Amor, Aten and Atira groups together. Hubble classes are case sensitive, so slugs spell out bars: `SBc` is `barred-sc` while `Sbc` stays `sbc`.
+
+`/v1/compare` takes these objects too, by the ID from search or a list or as `collection/name`: `/v1/compare?ids=earth,asteroids/vesta,comets/halley,black-holes/sagittarius-a` lines up diameter, mass from GM, rotation, orbital period, distance and apparent magnitude where the source lists them, with ratios to Earth.
+
 ## Copy an image prompt
 
 ![Three steps for comet 1P/Halley: the prompt request and its measured facts, the English prompt with a Copy prompt button, and an artist's impression of the comet](docs/images/image-prompt.svg)
 
-`GET /v1/{collection}/{id}/prompt` works for every object, from `planets/mars` to `asteroids/433`. The response has the English `prompt` for a text-to-image generator, the measured `facts` behind it, its `basis` and a `note`. In the [interactive documentation](https://cosmodex.nuttakul-sv.workers.dev/), open any object, choose **Image prompt**, then **Copy prompt**.
+`GET /v1/{collection}/{id}/prompt` works for every object, from `planets/mars` to `asteroids/433`. The response has the English `prompt` for a text-to-image generator, the measured `facts` behind it, its `basis` and a `note`. Add `style=painting`, `textbook`, `sketch` or `pixel` for another look: only the closing sentence changes, and the response names the `style`. In the [interactive documentation](https://cosmodex.nuttakul-sv.workers.dev/), open any object, choose **Image prompt**, then **Copy prompt**.
 
 Prompts use size, mass, temperature, spectral type, albedo, morphology, spin and companions where the catalogs list them. Solar System bodies use their appearance in spacecraft images. A generated picture is an artist's impression, not an observation.
 
@@ -123,7 +127,8 @@ To jump to an object, try `GET /v1/search?q=earth`. Each match includes an ID an
 | `/v1/stars/trappist-1-star/solutions` | Published stellar parameter sets |
 | `/v1/fields?source=pscomppars` | Field dictionary. Omit `source` for all sources |
 | `/v1/search?q=M31&limit=5` | Matches across IDs, aliases and available labels, including one-edit spelling corrections |
-| `/v1/compare?ids=earth,mars,kepler-452-b` | Physical quantities in request order for 2–8 different IDs |
+| `/v1/compare?ids=earth,mars,kepler-452-b` | Physical quantities in request order for 2–8 different IDs, including asteroids, comets, deep-sky objects, pulsars and black holes |
+| `/v1/asteroids/types` | Types in a collection with counts and the slugs for `type` |
 | `/v1/distance?from=earth&to=mars&at=2026-12-12` | Geometric separation for any pair of the eight planets and Pluto |
 | `/v1/route?from=earth&to=trappist-1&max_jump_ly=15` | Shortest chain of jumps between two systems, with the smallest workable jump limit |
 | `/v1/explore?from=earth&limit=10` | Systems in order of travel along the links |

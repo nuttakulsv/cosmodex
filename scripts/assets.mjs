@@ -1,5 +1,5 @@
 import { gzipSync } from 'fflate';
-import { listPath, listSize, searchPath, shardPath } from '../src/lib/shards.ts';
+import { listPath, listSize, searchPath, shardPath, typeSlug, typesPath } from '../src/lib/shards.ts';
 import { keys } from '../src/lib/text.ts';
 import { catalogFields } from './catalog-fields.mjs';
 import { tables, lines } from './tables.mjs';
@@ -123,9 +123,34 @@ export function assets(catalog, version, bright, bulk, more = {}) {
     const entries = [...group].map(([id, [names, ...card]]) => [names, id, ...card]);
     files[path] = { version, entries };
   }
-  for (const [kind, items] of lists)
+  const pages = (kind, items, type) => {
     for (let i = 0; i < items.length; i += listSize)
-      files['assets' + listPath(kind, i / listSize)] = { version, total: items.length, items: items.slice(i, i + listSize) };
+      files['assets' + listPath(kind, i / listSize, type)] = { version, total: items.length, items: items.slice(i, i + listSize) };
+  };
+  for (const [kind, items] of lists) {
+    pages(kind, items);
+    // Each type has its own list, and so does each family of types: galaxy holds galaxy (E), galaxy (Sc) and plain galaxy.
+    const groups = new Map(),
+      exact = new Map();
+    const add = (name, item) => {
+      const slug = typeSlug(name);
+      if (!groups.has(slug)) groups.set(slug, { type: name, items: [] });
+      groups.get(slug).items.push(item);
+    };
+    for (const item of items) {
+      const type = item[2],
+        slug = typeSlug(type);
+      if (exact.has(slug) && exact.get(slug) !== type) throw Error('Types ' + type + ' and ' + exact.get(slug) + ' share a slug');
+      exact.set(slug, type);
+      add(type, item);
+      if (type.includes(' (')) add(type.slice(0, type.indexOf(' (')), item);
+    }
+    for (const [slug, { items: members }] of groups) pages(kind, members, slug);
+    const types = [...groups]
+      .map(([slug, g]) => ({ type: g.type, slug, count: g.items.length }))
+      .sort((a, b) => b.count - a.count || (a.slug < b.slug ? -1 : 1));
+    files['assets' + typesPath(kind)] = { version, types };
+  }
   const stats = { files: 0, bytes: 0, largest: 0 };
   for (const [path, bucket] of buckets) files[path] = { version, bucket };
   Object.assign(files, more);

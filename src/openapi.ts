@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.5.0';
+export const version = '1.6.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const integer = { type: 'integer' };
@@ -240,8 +240,22 @@ const schemas = {
   Galaxies: fields({ galaxies: array(fields(galaxyFields, galaxyRequired)), ...page }),
   Comparison: fields({
     objects: array(
-      fields({ ...summary, ...metrics, ...galaxyMetrics }, [...Object.keys(summary), 'distance_from_earth']),
+      {
+        ...fields({ ...summary, ...metrics, ...galaxyMetrics }, Object.keys(summary)),
+        description:
+          'Bundled bodies always include distance_from_earth. Asteroids, comets, deep-sky objects, pulsars and black holes include only the values their source lists.',
+      },
     ),
+  }),
+  Types: fields({
+    types: array(
+      fields({
+        type: { ...string, description: 'Type as it appears on objects, or a family such as galaxy for every galaxy (…) type.' },
+        slug: { ...string, description: 'Value for the type parameter of the list.' },
+        count: integer,
+      }),
+    ),
+    total: integer,
   }),
   Search: fields({ results: array(ref('Summary')) }),
   Asteroids: fields({ asteroids: array(ref('ObjectItem')), ...page }),
@@ -264,6 +278,7 @@ const schemas = {
     prompt: { ...string, description: 'English text-to-image prompt for an artist’s impression.' },
     facts: array(string),
     basis: string,
+    style: { ...string, enum: ['photo', 'painting', 'textbook', 'sketch', 'pixel'] },
     note: string,
   }),
   Separation: fields({ from: string, to: string, distance: ref('Distance'), sources: array(string) }),
@@ -543,7 +558,15 @@ export const endpoints = [
       ['black-holes', 'black-holes/gw150914', 'BlackHoles', 'Browse black holes from mergers, X-ray binaries and Wikidata', 'Read a black hole record'],
     ] as const
   ).flatMap(([path, sample, schema, list, one]) => [
-    endpoint(path, path + '?limit=3', list, schema, pagination),
+    endpoint(path, path + '?limit=3', list, schema, [
+      ...pagination,
+      param(
+        'type',
+        'A type slug from ' + path + '/types. A family such as galaxy or near-earth-asteroid includes every type in it.',
+        { ...string, pattern: '^[a-z0-9]+(?:-[a-z0-9]+)*$' },
+      ),
+    ]),
+    endpoint(path + '/types', path + '/types', 'List the types in this collection with their counts', 'Types', []),
     endpoint(path + '/{id}', sample, one, 'CatalogObject', [objectId]),
   ]),
   endpoint(
@@ -551,14 +574,23 @@ export const endpoints = [
     'comets/1p/prompt',
     'Get a copyable image prompt for any object',
     'Prompt',
-    [collection, objectId],
+    [
+      collection,
+      objectId,
+      param('style', 'Look of the image. Only the closing sentence of the prompt changes.', options(['photo', 'painting', 'textbook', 'sketch', 'pixel'], 'photo')),
+    ],
   ),
   endpoint('search', 'search?q=earth&locale=th', 'Find names, aliases and near matches', 'Search', [
     param('q', 'A name or part of one.', { ...string, minLength: 1, maxLength: 80 }, true),
     limit(50, 10),
   ]),
   endpoint('compare', 'compare?ids=earth,mars,kepler-452-b', 'Compare measurements in request order', 'Comparison', [
-    param('ids', 'Two to eight distinct IDs separated by commas.', string, true),
+    param(
+      'ids',
+      'Two to eight distinct IDs separated by commas. Asteroids, comets, deep-sky objects, pulsars and black holes use the ID from search or a list, or collection/name such as asteroids/vesta.',
+      string,
+      true,
+    ),
   ]),
   endpoint(
     'distance',
@@ -727,11 +759,12 @@ Use name_locale for individual labels. locale_requested preserves a different re
 Use /details on planets, stars and moons for sectioned measurements. /v1/fields maps each source column including errors, limits and references. Read archive cells as text only. An unrecognized limit_flag is retained without inferring a bound.
 Details keep publication units. Imperial display values supplement supported quantities. Signed uncertainties share the measurement unit. Null values carry reasons.
 Use /solutions on planets and stars for independent parameter sets. Default 2, maximum 10. Only planetary solutions include a default flag. Some stellar rows lack a paper and have a null reference. Empty lists mean no matching archive rows.
-Asteroids, comets, deep-sky objects, pulsars and black holes have list and record routes. Lists page by 100 at most. A record ID also accepts a name or alias that belongs to one object.
+Asteroids, comets, deep-sky objects, pulsars and black holes have list and record routes. Lists page by 100 at most. A record ID also accepts a name or alias that belongs to one object. /types lists the types in a collection with counts. Pass a slug as type to filter a list, such as /v1/deep-sky?type=galaxy-barred-sc. A family such as galaxy includes every type in it.
+/v1/compare takes these objects too, by ID or as collection/name such as asteroids/vesta. They carry the values their source lists, such as diameter, mass, rotation, orbital period, distance or apparent magnitude, with ratios to Earth where those apply.
 Routes and exploration use star systems with a catalog position and distance. Each links to its 12 nearest neighbors and to a minimum spanning tree, so every one is reachable. /v1/route finds the shortest chain of jumps with A*. max_jump_ly limits each jump. min_jump_ly is the smallest limit that allows a route. When the limit is lower, path is null. /v1/explore lists systems in order of travel with Dijkstra. Stellar motion and distance uncertainty are ignored.
 /v1/sky turns J2000 positions into altitude and azimuth for a latitude, longitude and UTC time. It covers the Sun, the Moon with its phase, the planets, 9,096 stars from the Bright Star Catalogue, the 110 Messier objects and the 88 constellations. Altitudes include precession from J2000 to the date but leave out nutation, aberration and refraction, which lifts objects by about 0.5° at the horizon. /v1/sky/catalog returns the same star, Messier and label positions compactly for drawing a chart in the browser. GET /play shows both on a live sky map, and GET /explore/ flies between the systems of the travel network in 3D.
 Search covers every collection. Asset matches need at least two characters. Numbers match exactly or by their first four digits.
-Every record has prompt_url. GET /v1/{collection}/{id}/prompt returns an English text-to-image prompt, the facts it uses and its basis. The image is an artist's impression, not an observation.
+Every record has prompt_url. GET /v1/{collection}/{id}/prompt returns an English text-to-image prompt, the facts it uses and its basis. style=painting, textbook, sketch or pixel changes only the closing sentence. The image is an artist's impression, not an observation.
 Spectra published by the archive are observation records. Their presence alone establishes no molecular detection.
 Read units, limits, sources and reasons with the values. Exoplanet equilibrium temperature is not surface temperature.
 Dates are UTC. Positions are approximate. Missing children mean no entries in this snapshot.

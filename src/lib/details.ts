@@ -1,9 +1,11 @@
 import dictionary from '../data/fields.json' with { type: 'json' };
 import dataset from '../data/dataset.json' with { type: 'json' };
-import { summary } from './catalog.ts';
-import { cells, listPath, listSize, searchPath, shardPath } from './shards.ts';
+import { byId, summary } from './catalog.ts';
+import { LY } from './distance.ts';
+import { distance } from './measure.ts';
+import { cells, listPath, listSize, searchPath, shardPath, typesPath } from './shards.ts';
 import { paginate } from './pagination.ts';
-import { objectText, type Cells } from './prompts.ts';
+import { objectText, withStyle, type Cells, type PromptStyle } from './prompts.ts';
 import { rank } from './text.ts';
 import { ApiError, integer, invalid } from './validation.ts';
 import type { Body, Options } from './types.ts';
@@ -314,23 +316,108 @@ export function objectRecord({ id, item }: { id: string; item: Item }, o: Option
     prompt_url: '/v1/' + pathOf(kind) + '/' + id + '/prompt',
   };
 }
+type Found = { id: string; item: Item };
+// An asset object by its canonical ID, as search and lists return it, or as collection/name such as asteroids/vesta.
+export async function findById(assets: Assets | undefined, id: string): Promise<Found | undefined> {
+  // Without the asset binding only bundled bodies can be compared.
+  if (!assets) return undefined;
+  const [path, name] = id.split('/');
+  if (name !== undefined) {
+    const kind = Object.hasOwn(objectKinds, path) ? objectKinds[path as keyof typeof objectKinds] : undefined;
+    if (!kind || !name || id.split('/').length > 2) return undefined;
+    try {
+      return await findObject(assets, name, kind);
+    } catch (e) {
+      if (e instanceof ApiError && e.status === 404) return undefined;
+      throw e;
+    }
+  }
+  const key = slug(id);
+  const item = key ? ((await readRecord(assets, key)) as Item | { to: string } | undefined) : undefined;
+  return item && typeof item === 'object' && 'card' in item ? { id: key, item } : undefined;
+}
+const KPC_LY = 3261.5637771;
+// Values for /v1/compare, named and scaled like those of the bundled bodies.
+export function objectMetrics({ id, item }: Found, o: Options) {
+  const v: Record<string, number> = {};
+  for (const [table, line] of Object.entries(item.tables))
+    for (const [key, value] of Object.entries(row(table as Table, line))) {
+      const x = numeric(value);
+      if (x !== null) v[table + '.' + key] = x;
+    }
+  const source = item.card[4][0];
+  const earth = byId.get('earth')!;
+  const round = (x: number) => Number(x.toPrecision(11));
+  const out: Record<string, object> = {};
+  const far = (ly: number | undefined, note: string) => {
+    if (ly && ly > 0) out.distance_from_earth = distance([ly * LY], source, note, o.imperial);
+  };
+  const versus = (x: number, base: number) => ({ relative_to_earth: round(x / base) });
+  const diameter = v['smallbodies.diameter'],
+    gm = v['smallbodies.GM'],
+    rotation = v['smallbodies.rot_per'],
+    period = v['smallbodies.per_y'];
+  if (diameter)
+    out.diameter = {
+      value: round(o.imperial ? diameter / 1.609344 : diameter),
+      unit: o.imperial ? 'mi' : 'km',
+      source,
+      ...versus(diameter, 2 * earth.radius![0]),
+    };
+  if (gm) {
+    const kg = (gm * 1e9) / 6.6743e-11;
+    out.mass = {
+      value: round(o.imperial ? kg * 2.20462262185 : kg),
+      unit: o.imperial ? 'lb' : 'kg',
+      source,
+      ...versus(kg, earth.mass![0]),
+      basis: 'Derived from the measured GM with G = 6.6743×10^-11 m³/(kg s²).',
+    };
+  }
+  if (rotation) out.day = { value: rotation, unit: 'h', source, ...versus(rotation, earth.day![0]), basis: 'rotation period' };
+  if (period)
+    out.year = { value: round(period * 365.25), unit: 'd', source, ...versus(period * 365.25, earth.year![0]), basis: 'orbital period' };
+  const spin = v['psrcat.SPIN_PERIOD'];
+  if (spin) out.day = { value: round(spin / 3600), unit: 'h', source, ...versus(spin / 3600, earth.day![0]), basis: 'spin period' };
+  if (v['psrcat.DIST_A']) far(v['psrcat.DIST_A'] * KPC_LY, 'Catalog distance independent of the dispersion measure.');
+  else if (v['psrcat.DIST_DM']) far(v['psrcat.DIST_DM'] * KPC_LY, 'Estimated from the dispersion measure with a model of the galaxy.');
+  const solar = v['blackholes.mass'] ?? v['gwtc.final_mass_source'];
+  if (solar)
+    out.mass = {
+      value: solar,
+      unit: 'solar masses',
+      source,
+      ...(v['blackholes.mass'] ? {} : { basis: 'Remnant mass in the source frame.' }),
+    };
+  far(v['blackholes.distance'], 'Catalog distance.');
+  if (v['gwtc.luminosity_distance']) far(v['gwtc.luminosity_distance'] * 1000 * KPC_LY, 'Luminosity distance of the merger.');
+  const magnitude = v['ngc.V-Mag'] ?? v['ngc.B-Mag'];
+  if (magnitude !== undefined)
+    out.apparent_magnitude = { value: magnitude, unit: 'mag', source, basis: v['ngc.V-Mag'] !== undefined ? 'V band' : 'B band' };
+  if (v['ngc.Pax']) far(KPC_LY / v['ngc.Pax'], 'From the parallax listed in OpenNGC.');
+  return { ...card(id, item.card), ...out };
+}
 export const promptNote =
   'Paste the prompt into a text-to-image generator. The result is an artist’s impression, not an observation.';
-export function objectPrompt({ id, item }: { id: string; item: Item }) {
+export function objectPrompt({ id, item }: { id: string; item: Item }, style: PromptStyle = 'photo') {
   const [name, kind, type] = item.card;
   const { description, ...prompt } = objectText({ name, kind, type, tables: item.tables });
-  return { ...card(id, item.card), ...prompt, note: promptNote };
+  return { ...card(id, item.card), ...withStyle(prompt, style), note: promptNote };
 }
 export async function listObjects(assets: Assets | undefined, kind: ObjectKind, p: URLSearchParams) {
   const limit = integer(p.get('limit') ?? '20', 'limit', 1, listSize);
   const offset = integer(p.get('cursor') ?? '0', 'cursor', 0, 10_000_000);
+  const type = p.get('type') ?? undefined;
+  const unknownType = () => invalid('type', 'Use a slug from GET /v1/' + pathOf(kind) + '/types.');
+  if (type !== undefined && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(type)) unknownType();
   type Page = { total: number; items: [string, string, string, string | null][] };
   const first = Math.floor(offset / listSize);
   const pages = await Promise.all(
     [first, ...((offset % listSize) + limit > listSize ? [first + 1] : [])].map((n) =>
-      readAsset<Page>(assets, listPath(kind, n)),
+      readAsset<Page>(assets, listPath(kind, n, type)),
     ),
   );
+  if (type !== undefined && !offset && !pages[0]) unknownType();
   const total = pages[0]?.total ?? (offset ? undefined : 0);
   if (total === undefined || offset > total) invalid('cursor', 'Use a cursor from a previous response.');
   const start = offset % listSize;
@@ -340,6 +427,12 @@ export async function listObjects(assets: Assets | undefined, kind: ObjectKind, 
     total,
     next_cursor: offset + limit < total ? String(offset + limit) : null,
   };
+}
+export async function objectTypes(assets: Assets | undefined, kind: ObjectKind) {
+  type Index = { types: { type: string; slug: string; count: number }[] };
+  const index = await readAsset<Index>(assets, typesPath(kind));
+  if (!index) throw new ApiError(503, 'ASSET_UNAVAILABLE', 'The type index is temporarily unavailable.');
+  return { types: index.types, total: index.types.length };
 }
 // Asset matches grouped by rank. Single characters match too many names to be useful.
 export async function searchObjects(assets: Assets | undefined, q: string, limit: number) {

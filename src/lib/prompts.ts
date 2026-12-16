@@ -7,8 +7,20 @@ import type { Body } from './types.ts';
 const headers = dictionary.headers as Record<string, string[]>;
 export type Cells = Record<string, (string | null)[]>;
 export type Prompt = { prompt: string; facts: string[]; basis: string };
-const style =
-  'Photorealistic space art, scientifically plausible, natural colours, high detail. No text, labels, logos or watermark.';
+// The closing sentence sets the look of the image. Every prompt is built with the photo style.
+export const promptStyles = {
+  photo: 'Photorealistic space art, scientifically plausible, natural colours, high detail.',
+  painting: 'Traditional space painting in gouache and oil, rich colour, soft glow, visible brushwork, scientifically plausible.',
+  textbook: 'Clean educational illustration for a school science book, flat colours, crisp outlines, plain dark background, scientifically plausible.',
+  sketch: 'Graphite and ink sketch on cream paper, as in an astronomer’s observing notebook, fine hatching, no colour.',
+  pixel: 'Pixel art with a limited 32-colour palette, crisp square pixels, retro game style, dark starry background.',
+} as const;
+export type PromptStyle = keyof typeof promptStyles;
+const plain = ' No text, labels, logos or watermark.';
+const style = promptStyles.photo + plain;
+export function withStyle<T extends Prompt>(p: T, name: PromptStyle): T & { style: PromptStyle } {
+  return { ...p, prompt: p.prompt.slice(0, p.prompt.length - style.length) + promptStyles[name] + plain, style: name };
+}
 // Readable numbers: grouped thousands, exponents for very large or small values.
 function round(x: number, n = 3) {
   const y = Number(x.toPrecision(n)),

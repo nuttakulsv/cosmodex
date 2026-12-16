@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 · 2026-12-16
+
+- Lists of asteroids, comets, deep-sky objects, pulsars and black holes take `type`, an exact type or a family such as `galaxy` or `near-earth-asteroid`. `GET /v1/{collection}/types` lists the types with counts and slugs.
+- `GET /v1/compare` accepts these objects by ID or as `collection/name`, with diameter, mass from GM, rotation or spin period, orbital period, distance and apparent magnitude where the source lists them.
+- Image prompts take `style`: `photo` (the default), `painting`, `textbook`, `sketch` or `pixel`. Responses name the style.
+
 ## 1.5.0 · 2026-12-16
 
 - Added the 3D explorer at `/explore/`, built with Godot Engine 4.7. It shows the 12,911 systems of the travel network around the Sun, colored by temperature and sized by how bright they look from the camera. Tap a system for a card in Thai or English, or fly there jump by jump along the A* links of `GET /v1/route`. It works with touch and keyboard, scales to phone screens and lowers its 3D resolution on slow devices.
