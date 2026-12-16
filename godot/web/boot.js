@@ -4,7 +4,15 @@ const overlay = document.getElementById('status');
 const bar = document.getElementById('bar');
 const note = document.getElementById('note');
 const amount = document.getElementById('amount');
-if (matchMedia('(prefers-reduced-motion: reduce)').matches) config.args = [...(config.args || []), '--', 'reduced-motion'];
+// User arguments follow "--": reduced motion, and a body to open from a link such as /explore/#saturn.
+const extra = [];
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) extra.push('reduced-motion');
+let linked = '';
+try {
+  linked = decodeURIComponent(location.hash.slice(1)).toLowerCase();
+} catch {}
+if (/^[a-z0-9][a-z0-9-]{0,80}$/.test(linked)) extra.push('open=' + linked);
+if (extra.length) config.args = [...(config.args || []), '--', ...extra];
 function fail(text) {
   overlay.classList.add('failed');
   note.textContent = text;

@@ -27,6 +27,8 @@ var ship_ring: MeshInstance3D
 var trail: ImmediateMesh
 var trail_material: StandardMaterial3D
 var ui: CanvasLayer
+var viewer: Node3D
+var map: Node3D
 var astar: AStar3D
 var calm := false
 
@@ -68,11 +70,31 @@ func _ready() -> void:
 	ui = preload("res://ui.gd").new()
 	ui.world = self
 	add_child(ui)
+	viewer = preload("res://viewer.gd").new()
+	viewer.world = self
+	viewer.ui = ui
+	add_child(viewer)
 	get_viewport().size_changed.connect(update_lens)
 	update_lens()
 	update_labels()
-	# After the opening zoom, point out the nearest neighbor as a first destination.
+	# A link such as /explore/#saturn opens that system, body or galaxy; otherwise the opening zoom
+	# ends by pointing out the nearest neighbor as a first destination.
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("open="):
+			open_link(arg.substr(5))
+			return
 	get_tree().create_timer(0.6 if calm else 3.2).timeout.connect(suggest_first)
+
+
+func open_link(id: String) -> void:
+	var i := ids.find(id)
+	if i >= 0:
+		log_distance = log_distance_target
+		select(i)
+		return
+	viewer.load_bodies()
+	if viewer.index.has(id):
+		open_body(viewer.index[id])
 
 
 func suggest_first() -> void:
@@ -133,6 +155,9 @@ func build_scene() -> void:
 	camera.near = 0.01
 	camera.far = 60000.0
 	add_child(camera)
+	# The star map lives under one node, so the close-up viewer can hide it in one step.
+	map = Node3D.new()
+	add_child(map)
 
 	# All systems in one draw call.
 	var multimesh := MultiMesh.new()
@@ -151,7 +176,7 @@ func build_scene() -> void:
 	stars.multimesh = multimesh
 	stars.material_override = star_material
 	stars.extra_cull_margin = 16384.0
-	add_child(stars)
+	map.add_child(stars)
 
 	selected_ring = ring(RED, 38.0, 1.0)
 	ship_ring = ring(Color(PAPER, 0.7), 22.0, 0.0)
@@ -165,7 +190,7 @@ func build_scene() -> void:
 	var trail_node := MeshInstance3D.new()
 	trail_node.mesh = trail
 	trail_node.extra_cull_margin = 16384.0
-	add_child(trail_node)
+	map.add_child(trail_node)
 
 	# Faint rings around the Sun in the galactic plane give a sense of scale.
 	var scale_mesh := ImmediateMesh.new()
@@ -180,7 +205,7 @@ func build_scene() -> void:
 	var scale_node := MeshInstance3D.new()
 	scale_node.mesh = scale_mesh
 	scale_node.extra_cull_margin = 16384.0
-	add_child(scale_node)
+	map.add_child(scale_node)
 
 
 func ring(color: Color, size: float, pulse: float) -> MeshInstance3D:
@@ -196,7 +221,7 @@ func ring(color: Color, size: float, pulse: float) -> MeshInstance3D:
 	node.material_override = material
 	node.extra_cull_margin = 16384.0
 	node.visible = false
-	add_child(node)
+	map.add_child(node)
 	return node
 
 
@@ -214,6 +239,9 @@ func display_name_for(i: int, thai: bool) -> String:
 
 
 func _process(delta: float) -> void:
+	if viewer and viewer.active:
+		adapt_quality(delta)
+		return
 	var blend := 1.0 - exp(-delta * 6.0)
 	if traveling:
 		advance(delta)
@@ -252,6 +280,8 @@ func adapt_quality(delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	if viewer and viewer.active:
+		return
 	idle = 0.0
 	if event is InputEventMouseButton:
 		var button := event as InputEventMouseButton
@@ -466,6 +496,8 @@ func draw_trail() -> void:
 ## in that order of priority, then the scale rings.
 func update_labels() -> void:
 	const NAMED := 12
+	if viewer and viewer.active:
+		return
 	var picks: Array[int] = []
 	for i in [selected, current, 0]:
 		if i >= 0 and not picks.has(i):
@@ -490,6 +522,19 @@ func update_labels() -> void:
 	for radius in [10, 100, 1000]:
 		marks.append(["%s ly" % group_digits(radius), Vector3(radius, 0.0, 0.0), Color(PAPER, 0.35)])
 	ui.set_marks(marks)
+
+
+## Close-up views, drawn by viewer.gd.
+func open_system(i: int) -> void:
+	viewer.open_system(i)
+
+
+func open_galaxy(id: String) -> void:
+	viewer.open_galaxy(id)
+
+
+func open_body(i: int) -> void:
+	viewer.open_body(i)
 
 
 static func group_digits(value: int) -> String:

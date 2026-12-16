@@ -2,8 +2,10 @@
 import { gunzipSync } from 'node:zlib';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { localAssets } from './local-assets.mjs';
-import { children, planetCount, summary } from '../src/lib/catalog.ts';
+import { byId, children, galaxies, planetCount, summary } from '../src/lib/catalog.ts';
+import { lookOf, planetClass } from '../src/lib/look.ts';
 import { load } from '../src/lib/travel.ts';
+import elements from '../src/data/elements.json' with { type: 'json' };
 
 // J2000 equatorial to galactic axes: x toward the galactic center, z toward the north galactic pole.
 const galactic = [
@@ -114,8 +116,93 @@ export async function godotData() {
   const raw = (a) => Buffer.from(a.buffer, a.byteOffset, a.byteLength);
   return Buffer.concat([header, ...[xyz, rgb, lum, temp, planets, net.offsets, net.links].map(raw), ...strings]);
 }
+const strings = (list) => {
+  const bytes = Buffer.from(list.join('\n'));
+  const size = Buffer.alloc(4);
+  size.writeUInt32LE(bytes.length);
+  return Buffer.concat([size, bytes]);
+};
+const raw = (a) => Buffer.from(a.buffer, a.byteOffset, a.byteLength);
+const KINDS = { galaxy: 0, star: 1, planet: 2, moon: 3 };
+const AU_KM = 149597870.7;
+const SUN_KG = 1.98840987e30;
+
+// Galaxies, then the stars, planets and moons of every system in the network, each after its parent.
+export async function bodiesData() {
+  const net = await load(localAssets);
+  const list = galaxies.map((b) => [b, -1, -1]);
+  net.nodes.forEach((system, k) => {
+    const walk = (b, parent) => {
+      const at = list.length;
+      list.push([b, k, parent]);
+      for (const c of children(b)) walk(c, at);
+    };
+    for (const star of children(system)) walk(star, -1);
+  });
+  const n = list.length;
+  const ints = ['system', 'parent', 'kind', 'flags'].map(() => new Int32Array(n));
+  const [radius, mass, temp, day, year, orbit, distance] = Array.from({ length: 7 }, () => new Float32Array(n));
+  const ids = [],
+    en = [],
+    th = [],
+    types = [],
+    looks = [];
+  list.forEach(([b, system, parent], i) => {
+    const kind = KINDS[b.kind];
+    ints[0][i] = system;
+    ints[1][i] = parent;
+    ints[2][i] = kind;
+    // Flags: 1 equilibrium temperature, 2 mass from a mass-radius rule, 4 mass is a minimum (M sin i).
+    ints[3][i] =
+      (b.tempKind === 'equilibrium' ? 1 : 0) | (b.massKind === 'M-R relationship' ? 2 : 0) | (/sin/i.test(b.massKind ?? '') ? 4 : 0);
+    if (kind === 0) {
+      radius[i] = (b.galaxy.diameter?.[0] ?? 0) / 2;
+      mass[i] = b.galaxy.mass?.[0] ?? 0;
+    } else {
+      radius[i] = b.radius?.[0] ?? 0;
+      mass[i] = b.mass?.[0] ?? 0;
+    }
+    temp[i] = b.temp?.[0] ?? 0;
+    day[i] = (b.day?.[0] ?? 0) * (b.retrograde ? -1 : 1);
+    year[i] = b.year?.[0] ?? 0;
+    if (kind === 2) {
+      // Semi-major axis from the JPL elements, or from the period and the host's mass by Kepler's third law.
+      const host = byId.get(b.parent)?.mass?.[0];
+      orbit[i] = elements[b.id]?.[0] ?? (b.year ? ((host ? host / SUN_KG : 1) * (b.year[0] / 365.25) ** 2) ** (1 / 3) : 0);
+    } else if (kind === 3) orbit[i] = (b.axis?.[0] ?? 0) / AU_KM;
+    distance[i] = b.distance?.[0] ?? 0;
+    ids.push(b.id);
+    en.push(b.name);
+    th.push(summary(b, 'th').name);
+    types.push(
+      kind === 0
+        ? (b.galaxy.morphology ?? '').split(' / ')[0]
+        : kind === 2 && b.type === 'exoplanet'
+          ? planetClass(b)
+          : b.type,
+    );
+    looks.push(lookOf(b));
+  });
+  // Mean orbital elements and their rates per century for the planets and Pluto, JPL table 1.
+  const planets = Object.keys(elements);
+  const table = new Float64Array(planets.flatMap((id) => elements[id]));
+  const header = Buffer.alloc(16);
+  header.write('CDXB', 0, 'ascii');
+  header.writeUInt32LE(1, 4);
+  header.writeUInt32LE(n, 8);
+  header.writeUInt32LE(planets.length, 12);
+  return Buffer.concat([
+    header,
+    ...[...ints, radius, mass, temp, day, year, orbit, distance, table].map(raw),
+    ...[ids, en, th, types, looks, planets].map(strings),
+  ]);
+}
 if (import.meta.main) {
-  const data = await godotData();
-  writeFileSync('godot/data/universe.bin', data);
-  console.log('Wrote godot/data/universe.bin, ' + data.length + ' bytes');
+  for (const [file, data] of [
+    ['godot/data/universe.bin', await godotData()],
+    ['godot/data/bodies.bin', await bodiesData()],
+  ]) {
+    writeFileSync(file, data);
+    console.log('Wrote ' + file + ', ' + data.length + ' bytes');
+  }
 }

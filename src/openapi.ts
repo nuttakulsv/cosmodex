@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.6.0';
+export const version = '1.7.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const integer = { type: 'integer' };
@@ -762,7 +762,7 @@ Use /solutions on planets and stars for independent parameter sets. Default 2, m
 Asteroids, comets, deep-sky objects, pulsars and black holes have list and record routes. Lists page by 100 at most. A record ID also accepts a name or alias that belongs to one object. /types lists the types in a collection with counts. Pass a slug as type to filter a list, such as /v1/deep-sky?type=galaxy-barred-sc. A family such as galaxy includes every type in it.
 /v1/compare takes these objects too, by ID or as collection/name such as asteroids/vesta. They carry the values their source lists, such as diameter, mass, rotation, orbital period, distance or apparent magnitude, with ratios to Earth where those apply.
 Routes and exploration use star systems with a catalog position and distance. Each links to its 12 nearest neighbors and to a minimum spanning tree, so every one is reachable. /v1/route finds the shortest chain of jumps with A*. max_jump_ly limits each jump. min_jump_ly is the smallest limit that allows a route. When the limit is lower, path is null. /v1/explore lists systems in order of travel with Dijkstra. Stellar motion and distance uncertainty are ignored.
-/v1/sky turns J2000 positions into altitude and azimuth for a latitude, longitude and UTC time. It covers the Sun, the Moon with its phase, the planets, 9,096 stars from the Bright Star Catalogue, the 110 Messier objects and the 88 constellations. Altitudes include precession from J2000 to the date but leave out nutation, aberration and refraction, which lifts objects by about 0.5° at the horizon. /v1/sky/catalog returns the same star, Messier and label positions compactly for drawing a chart in the browser. GET /play shows both on a live sky map, and GET /explore/ flies between the systems of the travel network in 3D.
+/v1/sky turns J2000 positions into altitude and azimuth for a latitude, longitude and UTC time. It covers the Sun, the Moon with its phase, the planets, 9,096 stars from the Bright Star Catalogue, the 110 Messier objects and the 88 constellations. Altitudes include precession from J2000 to the date but leave out nutation, aberration and refraction, which lifts objects by about 0.5° at the horizon. /v1/sky/catalog returns the same star, Messier and label positions compactly for drawing a chart in the browser. GET /play shows both on a live sky map, and GET /explore/ flies between the systems of the travel network in 3D and opens close-up views of systems, bodies and galaxies drawn from look codes.
 Search covers every collection. Asset matches need at least two characters. Numbers match exactly or by their first four digits.
 Every record has prompt_url. GET /v1/{collection}/{id}/prompt returns an English text-to-image prompt, the facts it uses and its basis. style=painting, textbook, sketch or pixel changes only the closing sentence. The image is an artist's impression, not an observation.
 Spectra published by the archive are observation records. Their presence alone establishes no molecular detection.

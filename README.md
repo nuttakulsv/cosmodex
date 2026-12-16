@@ -2,7 +2,7 @@
 
 A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.6.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.7.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -100,9 +100,13 @@ Positions precess from J2000 to the date. Refraction, which lifts objects by abo
 
 [![The 3D explorer zoomed out to about 3,000 light-years: a cloud of colored stars around the Sun with a long stream of Kepler field stars, labels for the Solar System, Sirius and Rigel, and a Thai list of destinations](docs/images/explore.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/)
 
-The [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) places all 12,911 systems of the travel network around the Sun. Each star has the color of its temperature and looks as bright as it would from where you are. Tap a system to read about it in Thai or English, with its distance, how long ago its light left, its temperature, its brightness against the Sun and its planets, then fly there jump by jump along the same A* links as `GET /v1/route`. The view runs on WebGL 2 in the browser, and a first visit downloads about 11 MB.
+The [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) places all 12,911 systems of the travel network around the Sun. Each star has the color of its temperature and looks as bright as it would from where you are. Tap a system to read about it in Thai or English, with its distance, how long ago its light left, its temperature, its brightness against the Sun and its planets, then fly there jump by jump along the same A* links as `GET /v1/route`. The view runs on WebGL 2 in the browser, and a first visit downloads about 12 MB.
 
-The explorer is a Godot 4.7 project in `godot/`, written in GDScript. `npm run import-data` refreshes `godot/data/universe.bin` from the snapshot, and `npm run build-explore` exports the web build to `assets/explore`, which `npm run deploy` does first. The build needs Godot 4.7.2 with its web export templates. Set `GODOT` if Godot is not in `/Applications`.
+[![A close-up of Pluto in the explorer, with the pale heart of Sputnik Planitia, dark red highlands and craters, its Thai card of measurements and a row of Solar System bodies to choose](docs/images/explore-pluto.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/#pluto)
+
+Choose **Look closer** to open a system. Its planets circle their star, the Solar System's at their real positions for the date shown, and time runs at a day or a month per second. Tap a planet, moon or star to turn it in your hands, with its size, mass, gravity, day, year and temperature beside it. Galaxies open from the destinations or the search box. Every body is drawn from a one-line [look code](docs/look-codes.md): hand-written for the Solar System, larger moons and famous galaxies, and derived from the measurements for the other 21,000 stars, exoplanets and galaxies. Choose **Look code** to edit one and watch the body change. A link such as [`/explore/#saturn`](https://cosmodex.nuttakul-sv.workers.dev/explore/#saturn) opens a body, system or galaxy by its ID.
+
+The explorer is a Godot 4.7 project in `godot/`, written in GDScript. `npm run import-data` refreshes `godot/data/universe.bin` and `godot/data/bodies.bin` from the snapshot, and `npm run build-explore` exports the web build to `assets/explore`, which `npm run deploy` does first. The build needs Godot 4.7.2 with its web export templates. Set `GODOT` if Godot is not in `/Applications`.
 
 ## Explore the tree
 

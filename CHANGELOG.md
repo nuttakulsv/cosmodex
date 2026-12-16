@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.0 · 2026-12-17
+
+- The 3D explorer opens close-up views. **Look closer** shows a system with its planets in orbit, the Solar System's at their real positions for the date, and time can run at a day or a month per second. Any star, planet or moon can be turned in the hand beside its measurements, and nine famous galaxies open from the destinations.
+- Every galaxy, star, planet and moon has a one-line look code. Notable bodies have hand-written codes in `src/data/looks.json`; the rest are derived from their measurements. The format is in `docs/look-codes.md`, and the explorer can edit a code live.
+- Search in the explorer finds galaxies, planets and moons, and a link such as `/explore/#saturn` opens a body, system or galaxy.
+
 ## 1.6.0 · 2026-12-16
 
 - Lists of asteroids, comets, deep-sky objects, pulsars and black holes take `type`, an exact type or a family such as `galaxy` or `near-earth-asteroid`. `GET /v1/{collection}/types` lists the types with counts and slugs.

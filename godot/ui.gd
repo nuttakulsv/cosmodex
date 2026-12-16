@@ -10,11 +10,25 @@ const GLASS := Color(0.04, 0.063, 0.19, 0.84)
 # Voyager 1 leaves the Solar System at about 17 km/s, 1/17,600 of the speed of light.
 const VOYAGER := 17600.0
 const DESTINATIONS := ["solar-system", "alpha-centauri", "sirius", "tau-cet", "trappist-1", "vega", "betelgeuse", "polaris", "kepler-452"]
+const GALAXIES := {
+	"milky-way": ["ทางช้างเผือก", "Milky Way"],
+	"andromeda": ["แอนดรอมิดา", "Andromeda"],
+	"m33": ["สามเหลี่ยม", "Triangulum"],
+	"large-magellanic-cloud": ["เมฆแมเจลแลนใหญ่", "Large Magellanic Cloud"],
+	"m51": ["วังน้ำวน", "Whirlpool"],
+	"m104": ["หมวกปีกกว้าง", "Sombrero"],
+	"m87": ["M87", "M87"],
+	"m101": ["กังหัน", "Pinwheel"],
+	"m82": ["ซิการ์", "Cigar"],
+}
+const KIND_WORDS := [["กาแล็กซี", "galaxy"], ["ดาว", "star"], ["ดาวเคราะห์", "planet"], ["ดวงจันทร์", "moon"]]
 
 const TEXT := {
 	"subtitle": ["ท่องระบบดาวจริง 12,911 ระบบรอบดวงอาทิตย์", "Fly between 12,911 real star systems around the Sun"],
 	"hint": ["ลากเพื่อหมุน เลื่อนหรือถ่างนิ้วเพื่อซูม แตะดาวเพื่อดูข้อมูล", "Drag to turn. Scroll or pinch to zoom. Tap a star to learn about it."],
 	"places": ["จุดหมายแนะนำ", "Destinations"],
+	"galaxies": ["กาแล็กซี", "Galaxies"],
+	"look": ["ดูระบบนี้ใกล้ ๆ", "Look closer"],
 	"search": ["ค้นหาดาว เช่น Sirius", "Search, for example Sirius"],
 	"fly": ["เดินทางไปที่นี่", "Fly here"],
 	"here": ["ยานอยู่ที่นี่", "You are here"],
@@ -32,8 +46,8 @@ const TEXT := {
 	"arrived": ["ถึงแล้ว %d ช่วง รวม %s ปีแสง", "Arrived after %d jumps and %s light-years"],
 	"none": ["ไม่พบดาวชื่อนี้", "No system by that name"],
 	"about": [
-		"ตำแหน่งดาวมาจาก CosmoDex API ซึ่งรวมข้อมูลจาก NASA Exoplanet Archive, IAU Catalog of Star Names, Yale Bright Star Catalogue, Hipparcos และชื่อภาษาไทยจาก Wikidata เส้นทางเชื่อมดาวแต่ละดวงกับเพื่อนบ้านใกล้สุด 12 ดวง แล้วหาเส้นทางที่สั้นที่สุดด้วย A* เหมือน /v1/route ระยะทางเป็นค่าจากแคตตาล็อกและไม่คิดการเคลื่อนที่ของดาว ภาพท้องฟ้าทางช้างเผือกเป็นภาพประกอบ\n\nฟอนต์ IBM Plex Sans Thai และ Trirong ใช้สัญญาอนุญาต SIL Open Font License 1.1\nสร้างด้วย Godot Engine สัญญาอนุญาต MIT © Juan Linietsky, Ariel Manzur และผู้ร่วมพัฒนา",
-		"Positions come from the CosmoDex API, which draws on the NASA Exoplanet Archive, the IAU Catalog of Star Names, the Yale Bright Star Catalogue, Hipparcos and Wikidata. Each system links to its 12 nearest neighbors, and A* finds the shortest chain of jumps, as /v1/route does. Distances are catalog values and ignore stellar motion. The Milky Way backdrop is illustrative.\n\nIBM Plex Sans Thai and Trirong are under the SIL Open Font License 1.1.\nBuilt with Godot Engine, MIT License © Juan Linietsky, Ariel Manzur and contributors.",
+		"ตำแหน่งดาวมาจาก CosmoDex API ซึ่งรวมข้อมูลจาก NASA Exoplanet Archive, IAU Catalog of Star Names, Yale Bright Star Catalogue, Hipparcos และชื่อภาษาไทยจาก Wikidata เส้นทางเชื่อมดาวแต่ละดวงกับเพื่อนบ้านใกล้สุด 12 ดวง แล้วหาเส้นทางที่สั้นที่สุดด้วย A* เหมือน /v1/route ระยะทางเป็นค่าจากแคตตาล็อกและไม่คิดการเคลื่อนที่ของดาว ภาพท้องฟ้าทางช้างเผือกเป็นภาพประกอบ ดาวเคราะห์ ดาวฤกษ์ และกาแล็กซีในมุมมองใกล้วาดจากโค้ดดาวที่อ่านจากข้อมูลจริง ไม่ใช่ภาพถ่าย ตำแหน่งดาวเคราะห์ในระบบสุริยะคำนวณจากวงโคจรเฉลี่ยของ JPL\n\nฟอนต์ IBM Plex Sans Thai และ Trirong ใช้สัญญาอนุญาต SIL Open Font License 1.1\nสร้างด้วย Godot Engine สัญญาอนุญาต MIT © Juan Linietsky, Ariel Manzur และผู้ร่วมพัฒนา",
+		"Positions come from the CosmoDex API, which draws on the NASA Exoplanet Archive, the IAU Catalog of Star Names, the Yale Bright Star Catalogue, Hipparcos and Wikidata. Each system links to its 12 nearest neighbors, and A* finds the shortest chain of jumps, as /v1/route does. Distances are catalog values and ignore stellar motion. The Milky Way backdrop is illustrative. Close-up planets, stars and galaxies are drawn from look codes built from the measurements, not from photographs. Solar System positions come from JPL mean orbital elements.\n\nIBM Plex Sans Thai and Trirong are under the SIL Open Font License 1.1.\nBuilt with Godot Engine, MIT License © Juan Linietsky, Ariel Manzur and contributors.",
 	],
 }
 
@@ -52,6 +66,10 @@ var places_title: Label
 var search: LineEdit
 var results: VBoxContainer
 var shortcuts: HFlowContainer
+var galaxies_title: Label
+var galaxy_chips: HFlowContainer
+var look: Button
+var blockers: Array = []
 var card: PanelContainer
 var card_name: Label
 var card_other: Label
@@ -74,6 +92,7 @@ var marks_layer: Control
 var marks: Array = []
 var lower_en := PackedStringArray()
 var lower_th := PackedStringArray()
+var header: VBoxContainer
 
 
 func t(key: String) -> String:
@@ -95,7 +114,7 @@ func _ready() -> void:
 	marks_layer.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(marks_layer)
 
-	var header := VBoxContainer.new()
+	header = VBoxContainer.new()
 	header.position = Vector2(24, 18)
 	header.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(header)
@@ -127,9 +146,12 @@ func _ready() -> void:
 	search.text_submitted.connect(submit_search)
 	results = VBoxContainer.new()
 	shortcuts = HFlowContainer.new()
-	shortcuts.add_theme_constant_override("h_separation", 6)
-	shortcuts.add_theme_constant_override("v_separation", 6)
-	for node in [places_title, search, results, shortcuts]:
+	galaxies_title = text_label("", 20, PAPER, heading_font)
+	galaxy_chips = HFlowContainer.new()
+	for flow in [shortcuts, galaxy_chips]:
+		flow.add_theme_constant_override("h_separation", 6)
+		flow.add_theme_constant_override("v_separation", 6)
+	for node in [places_title, search, results, shortcuts, galaxies_title, galaxy_chips]:
 		list.add_child(node)
 
 	card = panel()
@@ -147,9 +169,10 @@ func _ready() -> void:
 	actions.add_theme_constant_override("h_separation", 8)
 	actions.add_theme_constant_override("v_separation", 8)
 	fly = button("", true, func() -> void: world.travel_to(shown))
+	look = button("", false, func() -> void: world.open_system(shown))
 	record = button("", false, func() -> void: OS.shell_open(API + "/v1/systems/" + world.ids[shown] + ("?locale=th" if thai else "")))
 	close = button("", false, close_card)
-	for b in [fly, record, close]:
+	for b in [fly, look, record, close]:
 		actions.add_child(b)
 	for node in [card_name, card_other, card_kind, facts, actions]:
 		body.add_child(node)
@@ -203,20 +226,25 @@ func set_marks(items: Array) -> void:
 	marks = items
 	for k in marks_layer.get_child_count():
 		var label := marks_layer.get_child(k) as Label
-		label.visible = k < items.size()
-		if label.visible:
+		label.visible = false
+		if k < items.size():
 			label.text = items[k][0]
 			label.add_theme_color_override("font_color", items[k][2])
 			label.reset_size()
+	# Only place_marks shows a label, once it has a free spot on screen.
+	place_marks()
 
 
 ## Follow the camera, and skip a name that would cover a more important one.
 func place_marks() -> void:
-	var camera: Camera3D = world.camera
+	var camera := get_viewport().get_camera_3d()
+	if camera == null:
+		return
 	var taken: Array[Rect2] = []
-	for box in [places, card, about, status_panel]:
+	for box in [header, corner, places, card, about, status_panel] + blockers:
 		if box.visible:
 			taken.append(box.get_rect())
+	var screen := Rect2(Vector2.ZERO, root.size)
 	for k in marks.size():
 		var label := marks_layer.get_child(k) as Label
 		var at: Vector3 = marks[k][1]
@@ -227,7 +255,7 @@ func place_marks() -> void:
 		var point := camera.unproject_position(at)
 		for side in [Vector2(13.0, -label.size.y / 2.0), Vector2(-13.0 - label.size.x, -label.size.y / 2.0)]:
 			var box := Rect2(point + side, label.size).grow(2.0)
-			if not taken.any(func(other: Rect2) -> bool: return other.intersects(box)):
+			if screen.encloses(box) and not taken.any(func(other: Rect2) -> bool: return other.intersects(box)):
 				label.position = point + side
 				label.visible = true
 				taken.append(box)
@@ -236,7 +264,9 @@ func place_marks() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.is_pressed() and (event as InputEventKey).keycode == KEY_ESCAPE:
-		if about.visible:
+		if world.viewer.active and not about.visible:
+			world.viewer.escape()
+		elif about.visible:
 			about.visible = false
 		else:
 			close_card()
@@ -285,6 +315,25 @@ func layout() -> void:
 	if narrow and card.visible:
 		lift = clampf((size.y / 2.0 - (100.0 + status_panel.position.y) / 2.0) / (size.y / 2.0), 0.0, 0.7)
 	about.position = (size - about.size) / 2.0
+	if viewing():
+		for box in [places, card, status_panel, footer, menu_button]:
+			box.visible = false
+
+
+func viewing() -> bool:
+	return world.viewer != null and world.viewer.active
+
+
+func enter_viewer() -> void:
+	set_marks([])
+	layout()
+
+
+func exit_viewer() -> void:
+	set_marks([])
+	status.text = t("hint")
+	layout()
+	world.update_labels()
 
 
 func toggle_about() -> void:
@@ -305,6 +354,8 @@ func switch_language() -> void:
 	world.update_labels()
 	if card.visible:
 		show_card(shown)
+	if viewing():
+		world.viewer.refresh_text()
 
 
 func refresh_text() -> void:
@@ -319,6 +370,12 @@ func refresh_text() -> void:
 	(about_actions.get_child(0) as Button).text = t("close")
 	(about_actions.get_child(1) as Button).text = t("licenses")
 	record.text = t("record")
+	look.text = t("look")
+	galaxies_title.text = t("galaxies")
+	for child in galaxy_chips.get_children():
+		child.queue_free()
+	for id in GALAXIES:
+		galaxy_chips.add_child(button(GALAXIES[id][0 if thai else 1], false, choose_galaxy.bind(id)))
 	close.text = t("close")
 	status.text = t("hint")
 	for child in shortcuts.get_children():
@@ -344,6 +401,14 @@ func choose(i: int) -> void:
 		places.visible = false
 
 
+func choose_galaxy(id: String) -> void:
+	world.open_galaxy(id)
+
+
+func choose_body(i: int) -> void:
+	world.open_body(i)
+
+
 ## Names that start with the query come first, then names that contain it.
 func find(query: String) -> void:
 	for child in results.get_children():
@@ -365,10 +430,15 @@ func find(query: String) -> void:
 		if first.size() >= 6:
 			break
 	var found := (first + later).slice(0, 6)
-	if found.is_empty():
+	# Galaxies, planets and moons follow the star systems.
+	var bodies: Array[int] = world.viewer.search(q, 6 - found.size()) if found.size() < 6 else []
+	if found.is_empty() and bodies.is_empty():
 		results.add_child(text_label(t("none"), 14, FADED))
 	for i in found:
 		results.add_child(button(world.display_name_for(i, thai), false, choose.bind(i)))
+	for i in bodies:
+		var word: String = KIND_WORDS[world.viewer.kind_of[i]][0 if thai else 1]
+		results.add_child(button(world.viewer.display_name(i) + " · " + word, false, choose_body.bind(i)))
 
 
 func show_card(i: int) -> void:
@@ -383,6 +453,7 @@ func show_card(i: int) -> void:
 		facts.add_child(text_label(line, 15, PAPER))
 	fly.text = t("here") if i == world.current else t("fly")
 	fly.disabled = i == world.current or world.traveling
+	look.disabled = world.traveling
 	card.visible = true
 	if narrow:
 		places.visible = false
@@ -396,11 +467,13 @@ func close_card() -> void:
 	layout()
 
 
-## A plain description from temperature and spectral type, such as "Red dwarf (M5.5 V)".
 func describe(i: int) -> String:
-	var kind: String = world.types[i]
-	var temp: float = world.temperature[i]
-	if i == 0:
+	return describe_star(world.types[i], world.temperature[i], i == 0)
+
+
+## A plain description from temperature and spectral type, such as "Red dwarf (M5.5 V)".
+func describe_star(kind: String, temp: float, sun: bool) -> String:
+	if sun:
 		return "ดาวฤกษ์ของเรา ดวงอาทิตย์ (G2 V)" if thai else "Our star, the Sun (G2 V)"
 	var giant := RegEx.create_from_string("(?<![IVX])(III|II)(?![IV])").search(kind) != null
 	var supergiant := RegEx.create_from_string("(?<![IVX])(Iab|Ia|Ib|I)(?![IV])").search(kind) != null
@@ -584,4 +657,8 @@ func make_theme() -> Theme:
 	theme.set_color("font_color", "LineEdit", PAPER)
 	theme.set_color("font_placeholder_color", "LineEdit", Color(FADED, 0.8))
 	theme.set_color("caret_color", "LineEdit", RED)
+	theme.set_stylebox("normal", "TextEdit", field)
+	theme.set_stylebox("focus", "TextEdit", focused)
+	theme.set_color("font_color", "TextEdit", PAPER)
+	theme.set_color("caret_color", "TextEdit", RED)
 	return theme
