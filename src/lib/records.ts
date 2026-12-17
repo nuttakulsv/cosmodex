@@ -1,5 +1,5 @@
 import { byId, children, labels, planetCount, populations, satellites, summary } from './catalog.ts';
-import { environment, fromEarth, metrics, missing } from './measure.ts';
+import { environment, fromEarth, galaxyPosition, metrics, missing } from './measure.ts';
 import { paginate } from './pagination.ts';
 import type { Body, Options } from './types.ts';
 
@@ -24,6 +24,7 @@ function galaxyInfo(b: Body) {
       : {
           constellation: g.constellation ? { value: g.constellation, source: g.constellationSource } : missing(),
         }),
+    position: galaxyPosition(b) ?? missing('No sky position in the included catalogs.'),
     orbits: b.parent
       ? {
           value: b.parent,

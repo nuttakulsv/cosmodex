@@ -1,9 +1,18 @@
 extends Node3D
-## Close-up views: a star system with its planets in orbit, one body to turn in your hands, or a whole galaxy.
-## Bodies come from data/bodies.bin, and each is drawn from its look code by look.gd.
+## Close-up views: a star system with its planets in orbit, one body to turn in your hands, a whole galaxy,
+## or the Milky Way's neighbors at their real places. Bodies come from data/bodies.bin, and each is drawn
+## from its look code by look.gd. Guided tours and the logbook of bodies seen up close live here too.
 
 const Look := preload("res://look.gd")
+const Tours := preload("res://tours.gd")
+const BEACON := preload("res://shaders/beacon.gdshader")
 const DATA_PATH := "res://data/bodies.bin"
+const LOG_PATH := "user://logbook.json"
+# In the Local Group view one scene unit is 10,000 light-years, with the Sun at the origin.
+const UNIT_LY := 10000.0
+const NEIGHBORS := ["milky-way", "andromeda", "m33", "large-magellanic-cloud", "small-magellanic-cloud"]
+const RINGS := [1e6, 3e6, 1e7, 3e7]
+const GROUP_LABELS := 30
 const API := "https://cosmodex.nuttakul-sv.workers.dev"
 const PAPER := Color("efe6d2")
 const FADED := Color("b3a990")
@@ -49,6 +58,24 @@ const TEXT := {
 	"note_galaxy": ["รูปทรงวาดจากชนิดของกาแล็กซี ไม่ใช่ภาพถ่าย", "Its shape is drawn from the galaxy's type, not from a photograph."],
 	"note_orbits": ["ขนาดและระยะห่างถูกย่อให้เห็นพร้อมกัน", "Sizes and distances are squeezed to fit."],
 	"note_dates": ["ดาวเคราะห์อยู่ตามตำแหน่งจริงในวันที่แสดง", "The planets sit where they really are on the date shown."],
+	"group": ["กลุ่มท้องถิ่น", "Local Group"],
+	"group_whole": ["ภาพรวม", "Overview"],
+	"group_kind": ["กาแล็กซีเพื่อนบ้านของทางช้างเผือก", "The Milky Way's neighbors"],
+	"group_count": ["มีกาแล็กซีอยู่ตามตำแหน่งจริง %d แห่ง เมื่อมองจากดวงอาทิตย์", "%d galaxies sit at their real places as seen from the Sun."],
+	"group_rings": ["วงกลมบอกระยะจากใจกลางทางช้างเผือก", "Circles mark distances from the Milky Way's center."],
+	"group_members": [
+		"ทางช้างเผือก แอนดรอเมดา และกาแล็กซีสามเหลี่ยมเป็นสมาชิกใหญ่ ที่เหลือส่วนใหญ่เป็นกาแล็กซีแคระ",
+		"The Milky Way, Andromeda and Triangulum are the big members. Most of the rest are dwarf galaxies.",
+	],
+	"group_zoom": ["ซูมออกเพื่อดูกาแล็กซีที่ไกลกว่านั้น เช่น M87 ในกระจุกดาราจักรหญิงสาว", "Zoom out for farther galaxies, such as M87 in the Virgo Cluster."],
+	"note_group": ["ขนาดของกาแล็กซีเป็นสัดส่วนจริง รูปทรงวาดจากชนิดของกาแล็กซี ไม่ใช่ภาพถ่าย", "Galaxy sizes are to scale. Shapes are drawn from their types, not from photographs."],
+	"from_mw": ["ห่างจากใจกลางทางช้างเผือก %s ปีแสง", "%s light-years from the Milky Way's center."],
+	"light_years": ["%s ปีแสง", "%s light-years"],
+	"closer": ["ดูกาแล็กซีนี้ใกล้ ๆ", "Look closer"],
+	"stop": ["ป้ายที่ %d จาก %d", "Stop %d of %d"],
+	"previous": ["ก่อนหน้า", "Back"],
+	"next": ["ถัดไป", "Next"],
+	"end_tour": ["จบทัวร์", "End tour"],
 }
 
 const TYPE_TEXT := {
@@ -130,6 +157,16 @@ var edited := {}
 var here_mark := Vector3.INF
 var focus_offset := Vector3.ZERO
 var last_sun_angle := INF
+var galaxy_count := 0
+var place_of := PackedVector3Array()
+var galaxy_at := {}
+var group_center := Vector3.ZERO
+var group_labels: Array[int] = []
+var beacon_material: ShaderMaterial
+var extra_galaxy := -1
+var tour := -1
+var stop := 0
+var logbook := {}
 
 var focus := Vector3.ZERO
 var yaw := 0.7
@@ -160,6 +197,14 @@ var code_button: Button
 var editor: PanelContainer
 var code_box: TextEdit
 var code_message: Label
+var closer: Button
+var tour_panel: PanelContainer
+var tour_title: Label
+var tour_step: Label
+var tour_text: Label
+var tour_back: Button
+var tour_next: Button
+var tour_end: Button
 var narrow := false
 var lift := 0.0
 var lift_amount := 0.0
@@ -192,6 +237,7 @@ func _ready() -> void:
 	moon_orbit_node.extra_cull_margin = 4000.0
 	add_child(moon_orbit_node)
 	get_viewport().size_changed.connect(layout)
+	load_log()
 
 
 func load_bodies() -> void:
@@ -216,6 +262,12 @@ func load_bodies() -> void:
 	year_of = f.get_buffer(4 * n).to_float32_array()
 	orbit_of = f.get_buffer(4 * n).to_float32_array()
 	distance_of = f.get_buffer(4 * n).to_float32_array()
+	# Galaxies come first, each with its position from the Sun in light-years.
+	while galaxy_count < n and kind_of[galaxy_count] == 0:
+		galaxy_count += 1
+	var raw := f.get_buffer(12 * galaxy_count).to_float32_array()
+	for k in galaxy_count:
+		place_of.append(Vector3(raw[3 * k], raw[3 * k + 1], raw[3 * k + 2]))
 	elements = f.get_buffer(8 * 12 * planets).to_float64_array()
 	ids = read_strings(f)
 	names_en = read_strings(f)
@@ -273,6 +325,10 @@ func search(q: String, limit: int) -> Array[int]:
 func open_body(i: int) -> void:
 	if kind_of[i] == 0:
 		open_galaxy(ids[i])
+	elif mode == "system" and system == system_of[i] and i != tops[system][0]:
+		focus_on(i)
+	elif mode == "system" and system == system_of[i]:
+		show_whole()
 	else:
 		open_system(system_of[i], i)
 
@@ -491,10 +547,153 @@ func open_galaxy(id: String) -> void:
 	update_pixel_scale()
 	fill_card(i)
 	fill_strip()
+	note_seen(i)
+
+
+## The Milky Way's neighbors at their real places from the Sun. Nearby big galaxies are drawn star by star,
+## the rest as soft points sized to their real width.
+func open_group(target := -1) -> void:
+	load_bodies()
+	mode = "group"
+	enter()
+	system = -1
+	camera.near = 0.05
+	camera.far = 400000.0
+	extent = 1.0
+	var where := PackedVector3Array()
+	var colors := PackedColorArray()
+	var radii := PackedVector2Array()
+	for i in galaxy_count:
+		if (flags_of[i] & 8) == 0:
+			continue
+		var p := place_of[i] / UNIT_LY
+		galaxy_at[i] = p
+		extent = maxf(extent, p.length())
+		where.append(p)
+		colors.append(galaxy_tint(i))
+		radii.append(Vector2(maxf(radius_of[i], 300.0) / UNIT_LY, 0.0))
+		group_labels.append(i)
+	group_labels.sort_custom(func(a: int, b: int) -> bool: return radius_of[a] > radius_of[b])
+	var arrays := []
+	arrays.resize(Mesh.ARRAY_MAX)
+	arrays[Mesh.ARRAY_VERTEX] = where
+	arrays[Mesh.ARRAY_COLOR] = colors
+	arrays[Mesh.ARRAY_TEX_UV] = radii
+	var mesh := ArrayMesh.new()
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_POINTS, arrays)
+	beacon_material = ShaderMaterial.new()
+	beacon_material.shader = BEACON
+	var beacons := MeshInstance3D.new()
+	beacons.mesh = mesh
+	beacons.material_override = beacon_material
+	beacons.extra_cull_margin = 100.0
+	holder.add_child(beacons)
+	for id in NEIGHBORS:
+		if index.has(id):
+			show_galaxy(index[id])
+	var mw: Vector3 = galaxy_at.get(index.get("milky-way", -1), Vector3.ZERO)
+	group_center = (mw + galaxy_at.get(index.get("andromeda", -1), mw)) / 2.0
+	draw_rings(mw)
+	if galaxy_at.has(target):
+		focus = galaxy_at[target]
+		focus_galaxy(target)
+	else:
+		focus = group_center
+		group_whole()
+	log_distance = log_distance_target + 0.8
+
+
+func galaxy_tint(i: int) -> Color:
+	match Look.parse(looks[i]).settings.get("form", [["dwarf"]])[0][0]:
+		"spiral", "ring":
+			return Color(0.75, 0.82, 1.0)
+		"elliptical", "lenticular":
+			return Color(1.0, 0.86, 0.66)
+		"irregular":
+			return Color(0.7, 0.8, 1.0)
+	return Color(0.6, 0.56, 0.48)
+
+
+func view_of(i: int) -> float:
+	var view := 55.0
+	for entry in Look.parse(edited.get(i, looks[i])).settings.get("view", []):
+		view = (entry[0] as String).to_float()
+	return view
+
+
+## A galaxy drawn from its look code at its real size and place. Its disk is turned as we see it from Earth,
+## and the Milky Way lies in the galactic plane with its Sun marker on the real Sun.
+func show_galaxy(i: int) -> void:
+	if shown.has(i) or not galaxy_at.has(i):
+		return
+	var node := add_body(i, 256)
+	var scale := maxf(radius_of[i], 300.0) / UNIT_LY / Look.GALAXY_RADIUS
+	size_of[i] = Look.GALAXY_RADIUS * scale
+	var at: Vector3 = galaxy_at[i]
+	var turn := Basis.IDENTITY
+	if ids[i] == "milky-way":
+		if node.here != Vector3.INF:
+			turn = Basis(Vector3.UP, atan2(-at.x, -at.z) - atan2(node.here.x, node.here.z))
+	else:
+		var d := at.normalized()
+		var side := d.cross(Vector3.UP)
+		side = side.normalized() if side.length() > 0.01 else Vector3.RIGHT
+		var view := deg_to_rad(view_of(i))
+		var up := (d * cos(view) + side * sin(view)).normalized()
+		var x := up.cross(d).normalized() if absf(up.dot(d)) < 0.99 else side
+		turn = Basis(x, up, x.cross(up))
+	node.transform = Transform3D(turn.scaled(Vector3.ONE * scale), at)
+
+
+func draw_rings(center: Vector3) -> void:
+	for r_ly in RINGS:
+		var r: float = r_ly / UNIT_LY
+		orbit_mesh.surface_begin(Mesh.PRIMITIVE_LINE_STRIP, line_material)
+		orbit_mesh.surface_set_color(Color(PAPER, 0.13))
+		for k in 129:
+			var a := TAU * k / 128.0
+			orbit_mesh.surface_add_vertex(center + Vector3(cos(a), 0.0, -sin(a)) * r)
+		orbit_mesh.surface_end()
+
+
+func group_whole() -> void:
+	focus_offset = focus - group_center
+	overview = true
+	focus_body = -1
+	log_distance_target = log(560.0)
+	pitch_target = 0.6
+	fill_group_card()
+	fill_strip()
+
+
+func focus_galaxy(i: int) -> void:
+	# A far galaxy is drawn star by star only while it is in view.
+	if extra_galaxy >= 0 and extra_galaxy != i and shown.has(extra_galaxy):
+		shown[extra_galaxy].queue_free()
+		shown.erase(extra_galaxy)
+		extra_galaxy = -1
+	if not shown.has(i):
+		show_galaxy(i)
+		extra_galaxy = i
+	focus_offset = focus - galaxy_at[i]
+	overview = false
+	focus_body = i
+	log_distance_target = log(maxf(size_of[i] * 3.4, 0.5))
+	update_pixel_scale()
+	fill_card(i)
+	fill_strip()
+	note_seen(i)
+
+
+func look_closer() -> void:
+	if focus_body >= 0:
+		open_galaxy(ids[focus_body])
 
 
 func enter() -> void:
 	clear()
+	camera.near = 0.005
+	camera.far = 4000.0
 	if not active:
 		active = true
 		build_interface()
@@ -512,7 +711,8 @@ func leave() -> void:
 	clear()
 	active = false
 	mode = ""
-	for box in [bar, strip_scroll, card, editor]:
+	tour = -1
+	for box in [bar, strip_scroll, card, editor, tour_panel]:
 		box.visible = false
 	world.map.visible = true
 	world.camera.current = true
@@ -533,6 +733,10 @@ func clear() -> void:
 	moons_for = -1
 	focus_body = -1
 	here_mark = Vector3.INF
+	galaxy_at.clear()
+	group_labels.clear()
+	beacon_material = null
+	extra_galaxy = -1
 	if editor:
 		editor.visible = false
 
@@ -548,6 +752,7 @@ func show_whole() -> void:
 	pitch_target = 0.5
 	fill_card(focus_body)
 	fill_strip()
+	note_seen(focus_body)
 
 
 ## While a planet or moon goes around its star, the camera turns with it, so the side in view stays lit.
@@ -592,6 +797,7 @@ func focus_on(i: int) -> void:
 			pitch_target = 0.3
 	fill_card(i)
 	fill_strip()
+	note_seen(i)
 
 
 ## The body in view gets a sharp surface map; the rest keep small ones.
@@ -624,7 +830,11 @@ func _process(delta: float) -> void:
 			update_date()
 	elif mode == "galaxy" and not world.calm:
 		holder.rotate_y(delta * 0.02)
-	var target := place(focus_body) if mode == "system" and focus_body >= 0 else Vector3.ZERO
+	var target := Vector3.ZERO
+	if mode == "system" and focus_body >= 0:
+		target = place(focus_body)
+	elif mode == "group":
+		target = galaxy_at.get(focus_body, group_center)
 	# The camera stays locked on a moving body; only the jump to a new one eases in.
 	focus_offset = focus_offset.lerp(Vector3.ZERO, 1.0 - exp(-delta * 5.0))
 	focus = target + focus_offset
@@ -639,7 +849,8 @@ func _process(delta: float) -> void:
 	camera.v_offset = -lift * distance * tan(deg_to_rad(FOV) / 2.0)
 	# On wide screens the card covers the right side, so the view slides to keep the body in the open part.
 	var rect := get_viewport().get_visible_rect().size
-	var slide := 0.32 if card and (card.visible or editor.visible) and not narrow else 0.0
+	# With the tour on the left as well, the body stays in the middle.
+	var slide := 0.32 if card and (card.visible or editor.visible) and not narrow and tour < 0 else 0.0
 	camera.h_offset = lerpf(camera.h_offset, slide * distance * tan(deg_to_rad(FOV) / 2.0) * rect.x / maxf(rect.y, 1.0), blend)
 	update_marks()
 
@@ -653,6 +864,24 @@ func spin_for(i: int) -> float:
 
 func update_marks() -> void:
 	var marks: Array = []
+	if mode == "group":
+		if focus_body >= 0:
+			marks.append([display_name(focus_body), galaxy_at[focus_body], Color(RED, 0.95)])
+		# Name the largest galaxies near what is in view, so far ones seen behind the group stay quiet.
+		var reach := exp(log_distance) * 1.6
+		var named := 0
+		for i in group_labels:
+			if named >= GROUP_LABELS:
+				break
+			if i != focus_body and (galaxy_at[i] as Vector3).distance_to(focus) < reach:
+				marks.append([display_name(i), galaxy_at[i], Color(PAPER, 0.8)])
+				named += 1
+		marks.append([t("here"), Vector3.ZERO, Color(RED, 0.8)])
+		var center: Vector3 = galaxy_at.get(index.get("milky-way", -1), Vector3.ZERO)
+		for r_ly in RINGS:
+			marks.append([t("light_years") % big(r_ly), center + Vector3(cos(0.7), 0.0, -sin(0.7)) * (r_ly / UNIT_LY), Color(FADED, 0.75)])
+		ui.set_marks(marks)
+		return
 	if mode == "galaxy":
 		if here_mark != Vector3.INF and focus_body >= 0:
 			marks.append([t("here"), holder.global_transform * here_mark, Color(RED, 0.95)])
@@ -670,8 +899,11 @@ func update_marks() -> void:
 func update_pixel_scale() -> void:
 	var height := get_viewport().get_visible_rect().size.y
 	var pixels := height / (2.0 * tan(deg_to_rad(FOV) / 2.0))
+	# A galaxy drawn smaller than life keeps its stars the same size on screen.
 	for k in shown:
-		shown[k].set_pixel_scale(pixels)
+		shown[k].set_pixel_scale(pixels * shown[k].scale.x, 5.0 if mode == "group" else 28.0)
+	if beacon_material:
+		beacon_material.set_shader_parameter("pixel_scale", pixels)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -735,12 +967,14 @@ func spread() -> float:
 
 
 func zoom(amount: float) -> void:
-	var near: float = size_of.get(focus_body, 1.0) * (1.15 if mode == "system" else 0.15)
+	var near: float = size_of.get(focus_body, 1.0) * (1.15 if mode == "system" else 0.15 if mode == "galaxy" else 0.6)
 	log_distance_target = clampf(log_distance_target + amount, log(near), log(extent * 6.0))
 
 
 ## The body under the pointer, or the nearest one to the camera when several overlap.
 func pick(at: Vector2) -> void:
+	if mode == "group":
+		pick_galaxy(at)
 	if mode != "system":
 		return
 	var best := -1
@@ -757,6 +991,26 @@ func pick(at: Vector2) -> void:
 			best = i
 	if best >= 0:
 		focus_on(best)
+
+
+## The galaxy under the pointer: the one whose center is closest, within its drawn size or a finger's width.
+func pick_galaxy(at: Vector2) -> void:
+	var pixels := get_viewport().get_visible_rect().size.y / (2.0 * tan(deg_to_rad(FOV) / 2.0))
+	var best := -1
+	var best_share := INF
+	for i in galaxy_at:
+		var p: Vector3 = galaxy_at[i]
+		if camera.is_position_behind(p):
+			continue
+		var gap := camera.unproject_position(p).distance_to(at)
+		var reach := maxf(18.0, maxf(radius_of[i], 300.0) / UNIT_LY / camera.global_position.distance_to(p) * pixels)
+		# In a crowd, a tap picks the big galaxy unless it lands right on a small one.
+		var share := gap / reach - 0.5 * clampf(log(maxf(radius_of[i], 1000.0) / 1000.0) / log(100.0), 0.0, 1.0)
+		if gap <= reach and share < best_share:
+			best_share = share
+			best = i
+	if best >= 0:
+		focus_galaxy(best)
 
 
 func escape() -> void:
@@ -813,10 +1067,11 @@ func build_interface() -> void:
 	var actions := HFlowContainer.new()
 	actions.add_theme_constant_override("h_separation", 8)
 	actions.add_theme_constant_override("v_separation", 8)
+	closer = ui.button("", true, look_closer)
 	record = ui.button("", false, open_record)
 	code_button = ui.button("", false, toggle_editor)
-	actions.add_child(record)
-	actions.add_child(code_button)
+	for b in [closer, record, code_button]:
+		actions.add_child(b)
 	for node in [card_name, card_other, card_kind, facts, note, actions]:
 		body.add_child(node)
 
@@ -839,7 +1094,27 @@ func build_interface() -> void:
 	buttons.add_child(ui.button("", false, toggle_editor))
 	for node in [code_message, code_box, buttons]:
 		box.add_child(node)
-	ui.blockers = [bar, strip_scroll, card, editor]
+
+	tour_panel = ui.panel()
+	tour_panel.visible = false
+	ui.root.add_child(tour_panel)
+	var tour_box := VBoxContainer.new()
+	tour_box.add_theme_constant_override("separation", 8)
+	tour_panel.add_child(tour_box)
+	tour_title = ui.text_label("", 20, PAPER, ui.heading_font)
+	tour_step = ui.text_label("", 13, FADED)
+	tour_text = ui.text_label("", 16, PAPER)
+	var steps := HFlowContainer.new()
+	steps.add_theme_constant_override("h_separation", 8)
+	steps.add_theme_constant_override("v_separation", 8)
+	tour_back = ui.button("", false, func() -> void: go_to_stop(stop - 1))
+	tour_next = ui.button("", true, func() -> void: go_to_stop(stop + 1))
+	tour_end = ui.button("", false, end_tour)
+	for b in [tour_back, tour_next, tour_end]:
+		steps.add_child(b)
+	for node in [tour_title, tour_step, tour_text, steps]:
+		tour_box.add_child(node)
+	ui.blockers = [bar, strip_scroll, card, editor, tour_panel]
 
 
 func refresh_text() -> void:
@@ -851,6 +1126,10 @@ func refresh_text() -> void:
 	date_label.visible = mode == "system"
 	record.text = t("record")
 	code_button.text = t("code")
+	closer.text = t("closer")
+	tour_back.text = t("previous")
+	tour_end.text = t("end_tour")
+	show_tour()
 	var buttons := editor.get_child(0).get_child(2)
 	(buttons.get_child(0) as Button).text = t("apply")
 	(buttons.get_child(1) as Button).text = t("reset")
@@ -859,6 +1138,8 @@ func refresh_text() -> void:
 	update_date()
 	if focus_body >= 0:
 		fill_card(focus_body)
+	elif mode == "group":
+		fill_group_card()
 	fill_strip()
 
 
@@ -878,6 +1159,7 @@ func fill_strip() -> void:
 			if shown.has(m):
 				chips.append([display_name(m), m])
 	else:
+		chips.append([t("group_whole") if mode == "group" else t("group"), -1 if mode == "group" else -2])
 		for id in GALAXIES:
 			if index.has(id):
 				chips.append([display_name(index[id]), index[id]])
@@ -889,8 +1171,16 @@ func fill_strip() -> void:
 
 
 func choose(i: int) -> void:
-	if mode == "galaxy":
-		open_galaxy(ids[i])
+	if mode == "group":
+		if i < 0:
+			group_whole()
+		else:
+			focus_galaxy(i)
+	elif mode == "galaxy":
+		if i == -2:
+			open_group(focus_body)
+		else:
+			open_galaxy(ids[i])
 	elif i < 0:
 		show_whole()
 	else:
@@ -957,9 +1247,32 @@ func fill_card(i: int) -> void:
 		0: note.text = t("note_galaxy")
 		1: note.text = t("note_star")
 		_: note.text = t("note_home") if system_of[i] == 0 else t("note_far")
+	if mode == "group":
+		note.text = t("note_group")
+	closer.visible = mode == "group"
+	record.visible = true
+	code_button.visible = mode != "group"
 	card.visible = true
 	if editor.visible:
 		code_box.text = edited.get(i, looks[i])
+	layout()
+
+
+func fill_group_card() -> void:
+	if not card:
+		return
+	card_name.text = t("group")
+	card_other.text = TEXT.group[1 if ui.thai else 0]
+	card_kind.text = t("group_kind")
+	for child in facts.get_children():
+		child.queue_free()
+	var lines := [t("group_count") % galaxy_at.size(), t("group_rings"), t("group_members"), t("group_zoom")]
+	for line in lines.slice(0, 2 if narrow else 4):
+		facts.add_child(ui.text_label(line, 15, PAPER))
+	note.text = t("note_group")
+	for b in [closer, record, code_button]:
+		b.visible = false
+	card.visible = true
 	layout()
 
 
@@ -993,6 +1306,9 @@ func fact_lines(i: int) -> Array[String]:
 				out.append(("ดวงอาทิตย์อยู่ห่างจากใจกลาง %s ปีแสง" if thai else "The Sun is %s light-years from its center.") % big(distance_of[i]))
 			elif distance_of[i] > 0.0:
 				out.append(("อยู่ห่างออกไป %s ปีแสง" if thai else "%s light-years away.") % big(distance_of[i]))
+				var mw: int = index.get("milky-way", -1)
+				if mode == "group" and galaxy_at.has(i) and galaxy_at.has(mw):
+					out.append(t("from_mw") % big((galaxy_at[i] as Vector3).distance_to(galaxy_at[mw]) * UNIT_LY))
 				out.append(("แสงที่เราเห็นออกเดินทางมาตั้งแต่ %s ปีก่อน" if thai else "The light we see left it %s years ago.") % big(distance_of[i]))
 			if r > 0.0:
 				out.append(("กว้างราว %s ปีแสง" if thai else "About %s light-years across.") % big(r * 2.0))
@@ -1052,7 +1368,7 @@ func big(x: float) -> String:
 	for step in [[1e12, "ล้านล้าน", "trillion"], [1e9, "พันล้าน", "billion"], [1e6, "ล้าน", "million"]]:
 		if x >= step[0]:
 			var v: float = x / step[0]
-			return (str(roundi(v)) if v >= 10.0 else String.num(v, 1)) + (" " + step[1] if thai else " " + step[2])
+			return (str(roundi(v)) if v >= 10.0 or is_equal_approx(v, roundf(v)) else String.num(v, 1)) + (" " + step[1] if thai else " " + step[2])
 	return ui.number(x)
 
 
@@ -1069,7 +1385,7 @@ func layout() -> void:
 	var factor := get_window().content_scale_factor
 	var size := Vector2(get_window().size) / factor
 	narrow = size.x < 820.0
-	for box in [bar, card, editor]:
+	for box in [bar, card, editor, tour_panel]:
 		box.reset_size()
 	bar.position = Vector2(12 if narrow else 24, size.y - bar.size.y - (12 if narrow else 20))
 	strip_scroll.position = Vector2(bar.position.x, bar.position.y - 52)
@@ -1080,22 +1396,108 @@ func layout() -> void:
 	editor.custom_minimum_size = Vector2(width, 0)
 	editor.size = Vector2(width, 0)
 	code_box.custom_minimum_size = Vector2(0, 120 if narrow else clampf(size.y - 420.0, 120.0, 300.0))
+	# The tour panel is shown and sized before the wait, so its text has wrapped to the new width by the time it shrinks.
+	tour_panel.visible = tour >= 0
+	tour_panel.custom_minimum_size = Vector2(width if narrow else 340.0, 0)
+	tour_panel.size = Vector2(tour_panel.custom_minimum_size.x, 0)
+	tour_panel.position = Vector2(12, 112) if narrow else Vector2(24, 118)
 	await get_tree().process_frame
 	if not active:
 		return
-	for box in [card, editor]:
+	for box in [card, editor, tour_panel]:
 		box.size = Vector2(box.size.x, 0)
+	var has_card := focus_body >= 0 or mode == "group"
 	if narrow:
-		card.visible = not editor.visible and focus_body >= 0
+		# A phone has room for the tour or the card, not both; ending the tour brings the card back.
+		card.visible = not editor.visible and has_card and tour < 0
 		var bottom := strip_scroll.position.y - 10.0
 		card.position = Vector2(12, bottom - card.size.y)
 		editor.position = Vector2(12, bottom - editor.size.y)
-		var top := (card.position.y if card.visible else editor.position.y if editor.visible else bottom)
-		lift_amount = clampf((size.y / 2.0 - (110.0 + top) / 2.0) / (size.y / 2.0), 0.0, 0.7)
+		var low := (card.position.y if card.visible else editor.position.y if editor.visible else bottom)
+		var high := (tour_panel.position.y + tour_panel.size.y) if tour_panel.visible else 110.0
+		# The view centers the body in the open space between the panels.
+		lift_amount = clampf((size.y / 2.0 - (high + low) / 2.0) / (size.y / 2.0), -0.7, 0.7)
 	else:
 		# The editor takes the card's place, so both fit on any screen.
-		card.visible = focus_body >= 0 and not editor.visible
+		card.visible = has_card and not editor.visible
 		card.position = Vector2(size.x - width - 24, 96)
 		editor.position = card.position
 		lift_amount = 0.0
 	update_pixel_scale()
+
+
+## Starts a guided tour from its first stop.
+func start_tour(k: int) -> void:
+	load_bodies()
+	tour = k
+	go_to_stop(0)
+
+
+func go_to_stop(k: int) -> void:
+	if tour < 0:
+		return
+	var stops: Array = Tours.TOURS[tour].stops
+	if k >= stops.size():
+		end_tour()
+		return
+	stop = clampi(k, 0, stops.size() - 1)
+	var id: String = stops[stop][0]
+	if id == "local-group":
+		open_group()
+	elif index.has(id):
+		open_body(index[id])
+	show_tour()
+
+
+func show_tour() -> void:
+	if not tour_panel or tour < 0:
+		return
+	var entry: Dictionary = Tours.TOURS[tour]
+	var language := 0 if ui.thai else 1
+	tour_title.text = entry.title[language]
+	tour_step.text = t("stop") % [stop + 1, entry.stops.size()]
+	tour_text.text = entry.stops[stop][1 + language]
+	tour_back.disabled = stop == 0
+	tour_next.text = t("next") if stop < entry.stops.size() - 1 else t("end_tour")
+	tour_end.visible = stop < entry.stops.size() - 1
+	layout()
+
+
+func end_tour() -> void:
+	tour = -1
+	if tour_panel:
+		tour_panel.visible = false
+	layout()
+
+
+## The logbook keeps the first time each body was seen up close, in the browser's storage.
+func load_log() -> void:
+	var f := FileAccess.open(LOG_PATH, FileAccess.READ)
+	if f == null:
+		return
+	var data: Variant = JSON.parse_string(f.get_as_text())
+	if data is Dictionary:
+		logbook = data
+
+
+func note_seen(i: int) -> void:
+	if i < 0 or logbook.get("seen", {}).has(ids[i]):
+		return
+	if not logbook.has("seen"):
+		logbook["seen"] = {}
+	logbook["seen"][ids[i]] = int(Time.get_unix_time_from_system())
+	save_log()
+
+
+func note_travel(id: String) -> void:
+	var trips: Array = logbook.get("traveled", [])
+	if not trips.has(id):
+		trips.append(id)
+		logbook["traveled"] = trips
+		save_log()
+
+
+func save_log() -> void:
+	var f := FileAccess.open(LOG_PATH, FileAccess.WRITE)
+	if f:
+		f.store_string(JSON.stringify(logbook))

@@ -21,7 +21,7 @@ function table(file) {
     return Object.fromEntries(names.map((k, i) => [k, clean(cells[i])]));
   });
 }
-function semicolons(file) {
+export function semicolons(file) {
   const [head, ...lines] = readFileSync('data/raw/' + file, 'utf8').trimEnd().split('\n');
   const names = head.split(';');
   return lines.map((line) => {

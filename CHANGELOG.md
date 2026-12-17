@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.0 · 2026-12-17
+
+- Galaxy records have a `position`: J2000 right ascension and declination, galactic longitude and latitude, and `position_ly` from the Sun. Coordinates come from the Local Volume Database, then OpenNGC. The Milky Way's points to its center, and only the Cartwheel Galaxy has none.
+- The explorer's Local Group view places 823 galaxies at their real positions and sizes, with the Milky Way's Sun marker on the real Sun.
+- Four guided tours in Thai and English: the Solar System, remarkable moons, worlds around other stars, and from home to other galaxies.
+- A logbook in the browser keeps the bodies seen up close and the systems reached by ship. The credits name the galaxy catalogs.
+
 ## 1.7.0 · 2026-12-17
 
 - The 3D explorer opens close-up views. **Look closer** shows a system with its planets in orbit, the Solar System's at their real positions for the date, and time can run at a day or a month per second. Any star, planet or moon can be turned in the hand beside its measurements, and nine famous galaxies open from the destinations.

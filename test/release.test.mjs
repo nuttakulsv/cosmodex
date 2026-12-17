@@ -40,6 +40,7 @@ it('packs every galaxy, star, planet and moon with its look code for the close-u
   const data = await bodiesData();
   expect(data.equals(readFileSync('godot/data/bodies.bin'))).toBe(true);
   expect(data.toString('ascii', 0, 4)).toBe('CDXB');
+  expect(data.readUInt32LE(4)).toBe(2);
   expect(data.readUInt32LE(8)).toBeGreaterThan(21000);
   expect(data.readUInt32LE(12)).toBe(9);
 }, 60000);

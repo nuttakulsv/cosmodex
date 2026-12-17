@@ -1,4 +1,5 @@
-import { parseCSV } from './stars.mjs';
+import { semicolons } from './catalogs.mjs';
+import { coords, parseCSV } from './stars.mjs';
 
 const names = {
   mw: 'Milky Way',
@@ -49,10 +50,23 @@ function enclosedMass(row, reference) {
     reference('Wolf2010MNRAS.406.1220W'),
   ];
 }
+// OpenNGC writes "hh:mm:ss.ss" and "[±]dd:mm:ss.s".
+const degrees = (text, hours = false) => {
+  const [a, b, c] = text.replace(/^[-+]/, '').split(':').map(Number);
+  return (text[0] === '-' ? -1 : 1) * (a + b / 60 + c / 3600) * (hours ? 15 : 1);
+};
 export function galaxies({ add, raw, refs, labels, slug, au, ly, sources }) {
   const pc = ((au / ly) * 648000) / Math.PI;
+  const lvdb = parseCSV(raw.lvdb);
+  // Sky positions come from LVDB, which also gives the direction of the Milky Way's center, then from OpenNGC by NGC or IC number.
+  const lvdbSky = new Map(lvdb.filter((r) => r.ra && r.dec).map((r) => [r.key, coords(r.ra, r.dec)]));
+  const ngcSky = new Map(
+    semicolons('ngc.csv')
+      .filter((r) => r.Type !== 'Dup' && r.Type !== 'NonEx')
+      .map((r) => [r.Name.replace(/^(NGC|IC)0*/, '$1 '), coords(degrees(r.RA, true), degrees(r.Dec))]),
+  );
   const rows = new Map(
-    parseCSV(raw.lvdb)
+    lvdb
       .filter((r) => r.confirmed_galaxy === '1' && r.distance && (r.table.startsWith('dwarf') || r.table === 'misc'))
       .map((r) => [r.key, r]),
   );
@@ -112,6 +126,9 @@ export function galaxies({ add, raw, refs, labels, slug, au, ly, sources }) {
     const host = cloud ? 'mw' : r?.host;
     const parent = host ? identities.get(host).id : null;
     const sources = new Set();
+    const ngc = wd?.aliases?.find((a) => ngcSky.has(a));
+    const sky = lvdbSky.get(key) ?? ngcSky.get(ngc);
+    const skySource = lvdbSky.has(key) ? 'lvdb' : ngc ? 'ngc' : undefined;
     if (r) {
       sources.add('lvdb');
       sources.add('lvnames');
@@ -126,6 +143,8 @@ export function galaxies({ add, raw, refs, labels, slug, au, ly, sources }) {
       sources.add('galaxydata');
       if (wd.labels) labels[wd.qid] = wd.labels;
     }
+    // Added last so the primary source stays first.
+    if (skySource) sources.add(skySource);
     const wikiref = wd ? reference('Wikidata ' + wd.qid, 'https://www.wikidata.org/wiki/' + wd.qid) : undefined;
     const wikivalue = (a, scale = 1) =>
       a
@@ -219,6 +238,8 @@ export function galaxies({ add, raw, refs, labels, slug, au, ly, sources }) {
         : (measured('apparent_magnitude_v', 'ref_m_v') ?? wikivalue(wd?.apparent_v)),
       magnitudeSource: messier ?? (r?.apparent_magnitude_v ? 'lvdb' : 'galaxydata'),
       starsMax: mw ? raw.gal.MW.stars_max : undefined,
+      sky,
+      skySource,
     };
     add('galaxy', name, parent, [...sources], {
       id,

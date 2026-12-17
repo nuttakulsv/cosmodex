@@ -182,3 +182,24 @@ it('keeps subgroups distinct from direct hosts', async () => {
   expect((await get('galaxies/carina-ii')).parent).toBe('large-magellanic-cloud');
   expect((await get('galaxies/lmc')).parent).toBe('milky-way');
 });
+
+it('places galaxies on the sky and in space from the Sun', async () => {
+  const m31 = await get('galaxies/andromeda');
+  expect(m31.position).toMatchObject({ right_ascension_deg: 10.6839, declination_deg: 41.2657, source: 'lvdb' });
+  expect(m31.position.galactic_longitude_deg).toBeCloseTo(121.17, 1);
+  expect(m31.position.galactic_latitude_deg).toBeCloseTo(-21.57, 1);
+  expect(Math.hypot(...m31.position.position_ly)).toBeCloseTo(m31.distance_from_earth.light_years.value, -1);
+  const center = (await get('galaxies/milky-way')).position;
+  expect(Math.min(center.galactic_longitude_deg, 360 - center.galactic_longitude_deg)).toBeLessThan(0.1);
+  expect(Math.abs(center.galactic_latitude_deg)).toBeLessThan(0.1);
+  expect(center.basis).toBe('Direction and distance of the galactic center from the Sun.');
+  const m87 = await get('galaxies/m87');
+  expect(m87.position.source).toBe('ngc');
+  expect(m87.sources).toContain('ngc');
+  expect(m87.sources[0]).toBe('m87');
+  expect((await get('galaxies/cartwheel-galaxy')).position).toEqual({
+    value: null,
+    reason: 'No sky position in the included catalogs.',
+  });
+  expect(galaxies.filter((g) => !g.galaxy!.sky).map((g) => g.id)).toEqual(['cartwheel-galaxy']);
+});

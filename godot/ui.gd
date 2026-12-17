@@ -2,6 +2,7 @@ extends CanvasLayer
 ## On-screen panels: destinations and search, the card for a system, travel status and sources.
 
 const API := "https://cosmodex.nuttakul-sv.workers.dev"
+const Tours := preload("res://tours.gd")
 const SPACE := Color("060a1c")
 const PAPER := Color("efe6d2")
 const FADED := Color("b3a990")
@@ -28,6 +29,13 @@ const TEXT := {
 	"hint": ["ลากเพื่อหมุน เลื่อนหรือถ่างนิ้วเพื่อซูม แตะดาวเพื่อดูข้อมูล", "Drag to turn. Scroll or pinch to zoom. Tap a star to learn about it."],
 	"places": ["จุดหมายแนะนำ", "Destinations"],
 	"galaxies": ["กาแล็กซี", "Galaxies"],
+	"group": ["กลุ่มท้องถิ่น", "Local Group"],
+	"tours": ["ทัวร์นำเที่ยว", "Guided tours"],
+	"logbook": ["สมุดบันทึกการสำรวจ", "Exploration logbook"],
+	"log_systems": ["เดินทางไปแล้ว %d ระบบดาว", "%d star systems reached by ship"],
+	"log_recent": ["ดูล่าสุด", "Seen most recently"],
+	"log_empty": ["ยังไม่มีบันทึก ลองกด ดูระบบนี้ใกล้ ๆ หรือเริ่มทัวร์นำเที่ยว", "Nothing logged yet. Choose Look closer or start a guided tour."],
+	"log_note": ["สมุดบันทึกเก็บไว้ในเบราว์เซอร์นี้เท่านั้น", "The logbook is kept in this browser only."],
 	"look": ["ดูระบบนี้ใกล้ ๆ", "Look closer"],
 	"search": ["ค้นหาดาว เช่น Sirius", "Search, for example Sirius"],
 	"fly": ["เดินทางไปที่นี่", "Fly here"],
@@ -45,9 +53,15 @@ const TEXT := {
 	"start": ["ออกเดินทาง %d ช่วงตามเส้นทางที่สั้นที่สุด", "Setting off on the shortest route, %d jumps"],
 	"arrived": ["ถึงแล้ว %d ช่วง รวม %s ปีแสง", "Arrived after %d jumps and %s light-years"],
 	"none": ["ไม่พบดาวชื่อนี้", "No system by that name"],
+	"log_kinds": [
+		["กาแล็กซีที่ดูใกล้ ๆ แล้ว %d แห่ง", "%d galaxies seen up close"],
+		["ดาวฤกษ์ที่ดูใกล้ ๆ แล้ว %d ดวง", "%d stars seen up close"],
+		["ดาวเคราะห์ที่ดูใกล้ ๆ แล้ว %d ดวง", "%d planets seen up close"],
+		["ดวงจันทร์ที่ดูใกล้ ๆ แล้ว %d ดวง", "%d moons seen up close"],
+	],
 	"about": [
-		"ตำแหน่งดาวมาจาก CosmoDex API ซึ่งรวมข้อมูลจาก NASA Exoplanet Archive, IAU Catalog of Star Names, Yale Bright Star Catalogue, Hipparcos และชื่อภาษาไทยจาก Wikidata เส้นทางเชื่อมดาวแต่ละดวงกับเพื่อนบ้านใกล้สุด 12 ดวง แล้วหาเส้นทางที่สั้นที่สุดด้วย A* เหมือน /v1/route ระยะทางเป็นค่าจากแคตตาล็อกและไม่คิดการเคลื่อนที่ของดาว ภาพท้องฟ้าทางช้างเผือกเป็นภาพประกอบ ดาวเคราะห์ ดาวฤกษ์ และกาแล็กซีในมุมมองใกล้วาดจากโค้ดดาวที่อ่านจากข้อมูลจริง ไม่ใช่ภาพถ่าย ตำแหน่งดาวเคราะห์ในระบบสุริยะคำนวณจากวงโคจรเฉลี่ยของ JPL\n\nฟอนต์ IBM Plex Sans Thai และ Trirong ใช้สัญญาอนุญาต SIL Open Font License 1.1\nสร้างด้วย Godot Engine สัญญาอนุญาต MIT © Juan Linietsky, Ariel Manzur และผู้ร่วมพัฒนา",
-		"Positions come from the CosmoDex API, which draws on the NASA Exoplanet Archive, the IAU Catalog of Star Names, the Yale Bright Star Catalogue, Hipparcos and Wikidata. Each system links to its 12 nearest neighbors, and A* finds the shortest chain of jumps, as /v1/route does. Distances are catalog values and ignore stellar motion. The Milky Way backdrop is illustrative. Close-up planets, stars and galaxies are drawn from look codes built from the measurements, not from photographs. Solar System positions come from JPL mean orbital elements.\n\nIBM Plex Sans Thai and Trirong are under the SIL Open Font License 1.1.\nBuilt with Godot Engine, MIT License © Juan Linietsky, Ariel Manzur and contributors.",
+		"ตำแหน่งดาวมาจาก CosmoDex API ซึ่งรวมข้อมูลจาก NASA Exoplanet Archive, IAU Catalog of Star Names, Yale Bright Star Catalogue, Hipparcos และชื่อภาษาไทยจาก Wikidata เส้นทางเชื่อมดาวแต่ละดวงกับเพื่อนบ้านใกล้สุด 12 ดวง แล้วหาเส้นทางที่สั้นที่สุดด้วย A* เหมือน /v1/route ระยะทางเป็นค่าจากแคตตาล็อกและไม่คิดการเคลื่อนที่ของดาว ภาพท้องฟ้าทางช้างเผือกเป็นภาพประกอบ ดาวเคราะห์ ดาวฤกษ์ และกาแล็กซีในมุมมองใกล้วาดจากโค้ดดาวที่อ่านจากข้อมูลจริง ไม่ใช่ภาพถ่าย ตำแหน่งดาวเคราะห์ในระบบสุริยะคำนวณจากวงโคจรเฉลี่ยของ JPL ตำแหน่งและข้อมูลกาแล็กซีมาจาก Local Volume Database, OpenNGC (CC BY-SA 4.0), Hubble Messier Catalog ของ NASA และ Wikidata\n\nฟอนต์ IBM Plex Sans Thai และ Trirong ใช้สัญญาอนุญาต SIL Open Font License 1.1\nสร้างด้วย Godot Engine สัญญาอนุญาต MIT © Juan Linietsky, Ariel Manzur และผู้ร่วมพัฒนา",
+		"Positions come from the CosmoDex API, which draws on the NASA Exoplanet Archive, the IAU Catalog of Star Names, the Yale Bright Star Catalogue, Hipparcos and Wikidata. Each system links to its 12 nearest neighbors, and A* finds the shortest chain of jumps, as /v1/route does. Distances are catalog values and ignore stellar motion. The Milky Way backdrop is illustrative. Close-up planets, stars and galaxies are drawn from look codes built from the measurements, not from photographs. Solar System positions come from JPL mean orbital elements. Galaxy positions and facts come from the Local Volume Database, OpenNGC (CC BY-SA 4.0), NASA's Hubble Messier Catalog and Wikidata.\n\nIBM Plex Sans Thai and Trirong are under the SIL Open Font License 1.1.\nBuilt with Godot Engine, MIT License © Juan Linietsky, Ariel Manzur and contributors.",
 	],
 }
 
@@ -63,11 +77,17 @@ var about_button: Button
 var menu_button: Button
 var places: PanelContainer
 var places_title: Label
+var places_scroll: ScrollContainer
+var places_list: VBoxContainer
 var search: LineEdit
 var results: VBoxContainer
 var shortcuts: HFlowContainer
 var galaxies_title: Label
 var galaxy_chips: HFlowContainer
+var tours_title: Label
+var tour_chips: HFlowContainer
+var logbook: PanelContainer
+var log_box: VBoxContainer
 var look: Button
 var blockers: Array = []
 var card: PanelContainer
@@ -136,9 +156,15 @@ func _ready() -> void:
 
 	places = panel()
 	root.add_child(places)
+	# Destinations, galaxies and tours scroll when the window is too short for all of them.
+	places_scroll = ScrollContainer.new()
+	places_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	places.add_child(places_scroll)
 	var list := VBoxContainer.new()
+	list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	list.add_theme_constant_override("separation", 10)
-	places.add_child(list)
+	places_scroll.add_child(list)
+	places_list = list
 	places_title = text_label("", 20, PAPER, heading_font)
 	search = LineEdit.new()
 	search.clear_button_enabled = true
@@ -148,10 +174,12 @@ func _ready() -> void:
 	shortcuts = HFlowContainer.new()
 	galaxies_title = text_label("", 20, PAPER, heading_font)
 	galaxy_chips = HFlowContainer.new()
-	for flow in [shortcuts, galaxy_chips]:
+	tours_title = text_label("", 20, PAPER, heading_font)
+	tour_chips = HFlowContainer.new()
+	for flow in [shortcuts, galaxy_chips, tour_chips]:
 		flow.add_theme_constant_override("h_separation", 6)
 		flow.add_theme_constant_override("v_separation", 6)
-	for node in [places_title, search, results, shortcuts, galaxies_title, galaxy_chips]:
+	for node in [places_title, search, results, shortcuts, galaxies_title, galaxy_chips, tours_title, tour_chips]:
 		list.add_child(node)
 
 	card = panel()
@@ -202,6 +230,13 @@ func _ready() -> void:
 	about_actions.add_child(button("", false, func() -> void: about.visible = false))
 	about_actions.add_child(button("", false, func() -> void: OS.shell_open(API + "/explore/licenses.txt")))
 
+	logbook = panel()
+	logbook.visible = false
+	root.add_child(logbook)
+	log_box = VBoxContainer.new()
+	log_box.add_theme_constant_override("separation", 8)
+	logbook.add_child(log_box)
+
 	get_viewport().size_changed.connect(layout)
 	refresh_text()
 	layout()
@@ -241,7 +276,7 @@ func place_marks() -> void:
 	if camera == null:
 		return
 	var taken: Array[Rect2] = []
-	for box in [header, corner, places, card, about, status_panel] + blockers:
+	for box in [header, corner, places, card, about, logbook, status_panel] + blockers:
 		if box.visible:
 			taken.append(box.get_rect())
 	var screen := Rect2(Vector2.ZERO, root.size)
@@ -264,7 +299,9 @@ func place_marks() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.is_pressed() and (event as InputEventKey).keycode == KEY_ESCAPE:
-		if world.viewer.active and not about.visible:
+		if logbook.visible:
+			toggle_logbook()
+		elif world.viewer.active and not about.visible:
 			world.viewer.escape()
 		elif about.visible:
 			about.visible = false
@@ -300,11 +337,13 @@ func layout() -> void:
 	status_panel.custom_minimum_size = Vector2(minf(size.x - 24.0, 560.0), 0)
 	status_panel.size = Vector2(status_panel.custom_minimum_size.x, 0)
 	footer.position = Vector2(24, size.y - 34)
-	about.custom_minimum_size = Vector2(minf(size.x - 24.0, 560.0), 0)
-	about.size = Vector2(about.custom_minimum_size.x, 0)
+	for box in [about, logbook]:
+		box.custom_minimum_size = Vector2(minf(size.x - 24.0, 560.0), 0)
+		box.size = Vector2(box.custom_minimum_size.x, 0)
 	# Wrapped text knows its height only once its width is set, so shrink the panels a frame later.
 	await get_tree().process_frame
-	for box in [places, card, status_panel, about]:
+	places_scroll.custom_minimum_size = Vector2(0, minf(places_list.get_combined_minimum_size().y, size.y - places.position.y - (60.0 if narrow else 100.0)))
+	for box in [places, card, status_panel, about, logbook]:
 		box.size = Vector2(box.size.x, 0)
 	if narrow:
 		card.position.y = size.y - card.size.y - 12
@@ -315,9 +354,18 @@ func layout() -> void:
 	if narrow and card.visible:
 		lift = clampf((size.y / 2.0 - (100.0 + status_panel.position.y) / 2.0) / (size.y / 2.0), 0.0, 0.7)
 	about.position = (size - about.size) / 2.0
+	logbook.position = (size - logbook.size) / 2.0
 	if viewing():
 		for box in [places, card, status_panel, footer, menu_button]:
 			box.visible = false
+
+
+## Whether a point on screen falls on an open panel.
+func covers(point: Vector2) -> bool:
+	for box in [places, card, about, logbook]:
+		if box.visible and box.get_global_rect().has_point(point):
+			return true
+	return false
 
 
 func viewing() -> bool:
@@ -374,8 +422,17 @@ func refresh_text() -> void:
 	galaxies_title.text = t("galaxies")
 	for child in galaxy_chips.get_children():
 		child.queue_free()
+	galaxy_chips.add_child(button(t("group"), false, choose_group))
 	for id in GALAXIES:
 		galaxy_chips.add_child(button(GALAXIES[id][0 if thai else 1], false, choose_galaxy.bind(id)))
+	tours_title.text = t("tours")
+	for child in tour_chips.get_children():
+		child.queue_free()
+	for k in Tours.TOURS.size():
+		tour_chips.add_child(button(Tours.TOURS[k].title[0 if thai else 1], false, choose_tour.bind(k)))
+	tour_chips.add_child(button(t("logbook"), false, toggle_logbook))
+	if logbook.visible:
+		fill_logbook()
 	close.text = t("close")
 	status.text = t("hint")
 	for child in shortcuts.get_children():
@@ -406,6 +463,61 @@ func choose_galaxy(id: String) -> void:
 
 
 func choose_body(i: int) -> void:
+	world.open_body(i)
+
+
+func choose_group() -> void:
+	world.viewer.open_group()
+
+
+func choose_tour(k: int) -> void:
+	world.viewer.start_tour(k)
+
+
+func toggle_logbook() -> void:
+	logbook.visible = not logbook.visible
+	if logbook.visible:
+		fill_logbook()
+	layout()
+
+
+## Counts of what has been seen up close, then the latest few to open again.
+func fill_logbook() -> void:
+	for child in log_box.get_children():
+		child.queue_free()
+	var viewer = world.viewer
+	viewer.load_bodies()
+	var seen: Dictionary = viewer.logbook.get("seen", {})
+	var counts := [0, 0, 0, 0]
+	var known: Array = []
+	for id in seen:
+		if viewer.index.has(id):
+			counts[viewer.kind_of[viewer.index[id]]] += 1
+			known.append(id)
+	known.sort_custom(func(a: String, b: String) -> bool: return seen[a] > seen[b])
+	log_box.add_child(text_label(t("logbook"), 22, PAPER, heading_font))
+	log_box.add_child(text_label(t("log_systems") % world.visited.size(), 15, PAPER))
+	for kind in [2, 3, 1, 0]:
+		log_box.add_child(text_label(TEXT.log_kinds[kind][0 if thai else 1] % counts[kind], 15, PAPER))
+	if known.is_empty():
+		log_box.add_child(text_label(t("log_empty"), 14, FADED))
+	else:
+		log_box.add_child(text_label(t("log_recent"), 16, RED, strong_font))
+		var recent := HFlowContainer.new()
+		recent.add_theme_constant_override("h_separation", 6)
+		recent.add_theme_constant_override("v_separation", 6)
+		for id in known.slice(0, 8):
+			var i: int = viewer.index[id]
+			recent.add_child(button(viewer.display_name(i), false, open_logged.bind(i)))
+		log_box.add_child(recent)
+	log_box.add_child(text_label(t("log_note"), 13, FADED))
+	var close_log := button(t("close"), false, toggle_logbook)
+	close_log.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	log_box.add_child(close_log)
+
+
+func open_logged(i: int) -> void:
+	toggle_logbook()
 	world.open_body(i)
 
 

@@ -3,6 +3,30 @@ import { AU, C, LY, model, planets, separation } from './distance.ts';
 import type { Body, Measure, Options } from './types.ts';
 
 const round = (x: number) => Number(x.toPrecision(11));
+// J2000 equatorial to galactic axes: x toward the galactic center, z toward the north galactic pole.
+export const galactic = [
+  [-0.0548755604162154, -0.873437090234885, -0.4838350155487132],
+  [0.4941094278755837, -0.4448296299600112, 0.746982244497219],
+  [-0.8676661490190047, -0.1980763734312015, 0.4559837761750669],
+];
+/** A galaxy's sky position and its place in space from the Sun, or undefined without catalog coordinates. */
+export function galaxyPosition(b: Body) {
+  const g = b.galaxy;
+  if (!g?.sky || !b.distance) return;
+  const [ra, dec] = g.sky.map((v) => (v * Math.PI) / 180);
+  const unit = [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
+  const [gx, gy, gz] = galactic.map((row) => row[0] * unit[0] + row[1] * unit[1] + row[2] * unit[2]);
+  const angle = (v: number) => Math.round(((v * 180) / Math.PI) * 1e4) / 1e4;
+  return {
+    right_ascension_deg: g.sky[0],
+    declination_deg: g.sky[1],
+    galactic_longitude_deg: angle((Math.atan2(gy, gx) + 2 * Math.PI) % (2 * Math.PI)),
+    galactic_latitude_deg: angle(Math.asin(Math.max(-1, Math.min(1, gz)))),
+    position_ly: unit.map((v) => Math.round(v * b.distance![0])),
+    source: g.skySource!,
+    ...(b.id === 'milky-way' ? { basis: 'Direction and distance of the galactic center from the Sun.' } : {}),
+  };
+}
 export const missing = (reason = 'Not reported in the included sources.') => ({ value: null, reason });
 const mile = 1.609344;
 function quantity(m: Measure | undefined, unit: string, source: string, factor = 1, offset = 0) {

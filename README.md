@@ -2,7 +2,7 @@
 
 A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.7.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.8.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -106,11 +106,13 @@ The [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) places all 
 
 Choose **Look closer** to open a system. Its planets circle their star, the Solar System's at their real positions for the date shown, and time runs at a day or a month per second. Tap a planet, moon or star to turn it in your hands, with its size, mass, gravity, day, year and temperature beside it. Galaxies open from the destinations or the search box. Every body is drawn from a one-line [look code](docs/look-codes.md): hand-written for the Solar System, larger moons and famous galaxies, and derived from the measurements for the other 21,000 stars, exoplanets and galaxies. Choose **Look code** to edit one and watch the body change. A link such as [`/explore/#saturn`](https://cosmodex.nuttakul-sv.workers.dev/explore/#saturn) opens a body, system or galaxy by its ID.
 
+**Local Group** places 823 galaxies around the Milky Way at their real positions and sizes, ten thousand light-years to a unit, with circles at 1, 3, 10 and 30 million light-years. The Milky Way lies in the galactic plane with its Sun marker on the real Sun, and the nearby big galaxies are drawn star by star. Tap one for its distance from us and from the Milky Way's center, or zoom out toward the Virgo Cluster. Four **guided tours** walk through the Solar System, remarkable moons, worlds around other stars and the road from home to other galaxies, one fact per stop in Thai and English. The **logbook** keeps what you have seen up close and the systems your ship has reached, in your browser only. Links such as [`/explore/#local-group`](https://cosmodex.nuttakul-sv.workers.dev/explore/#local-group) and [`/explore/#tour-solar-system`](https://cosmodex.nuttakul-sv.workers.dev/explore/#tour-solar-system) open them directly.
+
 The explorer is a Godot 4.7 project in `godot/`, written in GDScript. `npm run import-data` refreshes `godot/data/universe.bin` and `godot/data/bodies.bin` from the snapshot, and `npm run build-explore` exports the web build to `assets/explore`, which `npm run deploy` does first. The build needs Godot 4.7.2 with its web export templates. Set `GODOT` if Godot is not in `/Applications`.
 
 ## Explore the tree
 
-Start with `GET /v1/galaxies/milky-way`. Its `counts` describe the systems, stars, planets and moons in this snapshot. Follow `systems_url` for systems or `satellites_url` for satellite galaxies. The Milky Way's estimated 100–400 billion stars are a separate quantity.
+Start with `GET /v1/galaxies/milky-way`. Its `counts` describe the systems, stars, planets and moons in this snapshot. Every galaxy but the Cartwheel has a `position` with its J2000 right ascension and declination, galactic longitude and latitude, and `position_ly`, its place in light-years from the Sun. Follow `systems_url` for systems or `satellites_url` for satellite galaxies. The Milky Way's estimated 100–400 billion stars are a separate quantity.
 
 To jump to an object, try `GET /v1/search?q=earth`. Each match includes an ID and a kind. Fetch `/v1/planets/earth` and follow its `parent` to `/v1/stars/sun` or its `children` to `/v1/moons/moon`. Use the IDs returned by the service. A system and a host often share a name and have distinct IDs.
 

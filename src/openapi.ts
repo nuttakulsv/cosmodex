@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.7.0';
+export const version = '1.8.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const integer = { type: 'integer' };
@@ -69,6 +69,11 @@ const galaxyFields = {
   type_source: string,
   morphology: object,
   constellation: object,
+  position: {
+    ...object,
+    description:
+      'J2000 right ascension and declination, galactic longitude and latitude, and position_ly: x, y and z in light-years on J2000 equatorial axes with the Sun at the origin, x toward RA 0h and z toward the north celestial pole. For the Milky Way it gives the direction and distance of its center. value is null when no included catalog lists coordinates.',
+  },
   orbits: object,
   counts: fields({ systems: number, stars: number, planets: number, moons: number }),
   system_count: number,
@@ -84,6 +89,7 @@ const galaxyRequired = [
   'distance_from_earth',
   'type_source',
   'morphology',
+  'position',
   'orbits',
   'counts',
   'system_count',

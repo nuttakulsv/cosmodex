@@ -117,9 +117,10 @@ func set_detail(size: int) -> void:
 			m.set_shader_parameter("texel", Vector2(1.0 / size, 2.0 / size))
 
 
-func set_pixel_scale(pixels: float) -> void:
+func set_pixel_scale(pixels: float, max_size := 28.0) -> void:
 	for m in point_materials:
 		m.set_shader_parameter("pixel_scale", pixels)
+		m.set_shader_parameter("max_size", max_size)
 
 
 func _process(delta: float) -> void:

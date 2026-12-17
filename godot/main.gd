@@ -2,6 +2,7 @@ extends Node3D
 ## CosmoDex Explorer: fly between real star systems near the Sun.
 ## Positions are in light-years on galactic axes: +x toward the galactic center, +y toward the north galactic pole.
 
+const Tours := preload("res://tours.gd")
 const DATA_PATH := "res://data/universe.bin"
 const PAPER := Color("efe6d2")
 const RED := Color("ff7262")
@@ -74,6 +75,12 @@ func _ready() -> void:
 	viewer.world = self
 	viewer.ui = ui
 	add_child(viewer)
+	# Systems reached by ship on earlier visits, from the logbook in the browser's storage.
+	for id in viewer.logbook.get("traveled", []):
+		var k := ids.find(id)
+		if k >= 0:
+			visited[k] = true
+	ui.update_footer()
 	get_viewport().size_changed.connect(update_lens)
 	update_lens()
 	update_labels()
@@ -87,6 +94,13 @@ func _ready() -> void:
 
 
 func open_link(id: String) -> void:
+	if id == "local-group":
+		viewer.open_group()
+		return
+	for k in Tours.TOURS.size():
+		if "tour-" + Tours.TOURS[k].id == id:
+			viewer.start_tour(k)
+			return
 	var i := ids.find(id)
 	if i >= 0:
 		log_distance = log_distance_target
@@ -293,6 +307,9 @@ func _unhandled_input(event: InputEvent) -> void:
 				if dragging and drag_moved < 8.0 and touches.size() < 2:
 					pick(button.position)
 				dragging = false
+		elif ui.covers(button.position):
+			# Scrolling a panel past its end leaves the map's zoom alone.
+			return
 		elif button.pressed and button.button_index == MOUSE_BUTTON_WHEEL_UP:
 			zoom(-0.12 * button.factor if button.factor > 0.0 else -0.12)
 		elif button.pressed and button.button_index == MOUSE_BUTTON_WHEEL_DOWN:
@@ -459,6 +476,7 @@ func advance(delta: float) -> void:
 	hop_clock = 0.0
 	current = route[hop]
 	visited[current] = true
+	viewer.note_travel(ids[current])
 	ship_ring.position = positions[current]
 	draw_trail()
 	if hop >= route.size() - 1:

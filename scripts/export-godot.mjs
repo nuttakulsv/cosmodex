@@ -4,15 +4,10 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { localAssets } from './local-assets.mjs';
 import { byId, children, galaxies, planetCount, summary } from '../src/lib/catalog.ts';
 import { lookOf, planetClass } from '../src/lib/look.ts';
+import { galactic, galaxyPosition } from '../src/lib/measure.ts';
 import { load } from '../src/lib/travel.ts';
 import elements from '../src/data/elements.json' with { type: 'json' };
 
-// J2000 equatorial to galactic axes: x toward the galactic center, z toward the north galactic pole.
-const galactic = [
-  [-0.0548755604162154, -0.873437090234885, -0.4838350155487132],
-  [0.4941094278755837, -0.4448296299600112, 0.746982244497219],
-  [-0.8676661490190047, -0.1980763734312015, 0.4559837761750669],
-];
 // Blackbody colors in sRGB, after Mitchell Charity's table, for a few temperatures in kelvin.
 const blackbody = [
   [2000, 255, 137, 18],
@@ -142,6 +137,8 @@ export async function bodiesData() {
   const n = list.length;
   const ints = ['system', 'parent', 'kind', 'flags'].map(() => new Int32Array(n));
   const [radius, mass, temp, day, year, orbit, distance] = Array.from({ length: 7 }, () => new Float32Array(n));
+  // Galaxies come first. Each gets its position from the Sun in light-years, on the same y-up galactic axes as universe.bin.
+  const place = new Float32Array(3 * galaxies.length);
   const ids = [],
     en = [],
     th = [],
@@ -152,9 +149,17 @@ export async function bodiesData() {
     ints[0][i] = system;
     ints[1][i] = parent;
     ints[2][i] = kind;
-    // Flags: 1 equilibrium temperature, 2 mass from a mass-radius rule, 4 mass is a minimum (M sin i).
+    // Flags: 1 equilibrium temperature, 2 mass from a mass-radius rule, 4 mass is a minimum (M sin i), 8 galaxy with a position.
+    const at = kind === 0 ? galaxyPosition(b)?.position_ly : undefined;
     ints[3][i] =
-      (b.tempKind === 'equilibrium' ? 1 : 0) | (b.massKind === 'M-R relationship' ? 2 : 0) | (/sin/i.test(b.massKind ?? '') ? 4 : 0);
+      (b.tempKind === 'equilibrium' ? 1 : 0) |
+      (b.massKind === 'M-R relationship' ? 2 : 0) |
+      (/sin/i.test(b.massKind ?? '') ? 4 : 0) |
+      (at ? 8 : 0);
+    if (at) {
+      const g = galactic.map((row) => row[0] * at[0] + row[1] * at[1] + row[2] * at[2]);
+      [g[0], g[2], -g[1]].forEach((v, k) => (place[3 * i + k] = v));
+    }
     if (kind === 0) {
       radius[i] = (b.galaxy.diameter?.[0] ?? 0) / 2;
       mass[i] = b.galaxy.mass?.[0] ?? 0;
@@ -188,12 +193,12 @@ export async function bodiesData() {
   const table = new Float64Array(planets.flatMap((id) => elements[id]));
   const header = Buffer.alloc(16);
   header.write('CDXB', 0, 'ascii');
-  header.writeUInt32LE(1, 4);
+  header.writeUInt32LE(2, 4);
   header.writeUInt32LE(n, 8);
   header.writeUInt32LE(planets.length, 12);
   return Buffer.concat([
     header,
-    ...[...ints, radius, mass, temp, day, year, orbit, distance, table].map(raw),
+    ...[...ints, radius, mass, temp, day, year, orbit, distance, place, table].map(raw),
     ...[ids, en, th, types, looks, planets].map(strings),
   ]);
 }

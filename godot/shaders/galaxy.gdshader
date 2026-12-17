@@ -5,13 +5,15 @@ render_mode unshaded, blend_add, depth_draw_never, cull_disabled;
 uniform float pixel_scale = 800.0;
 uniform float brightness = 1.0;
 uniform float size = 0.05;
+// Seen from inside a galaxy, near stars would swell into blurs; this caps their size on screen.
+uniform float max_size = 28.0;
 
 varying float fade;
 
 void vertex() {
 	vec4 view = MODELVIEW_MATRIX * vec4(VERTEX, 1.0);
 	float pixels = COLOR.a * size * pixel_scale / max(-view.z, 0.01);
-	POINT_SIZE = clamp(pixels, 1.5, 28.0);
+	POINT_SIZE = clamp(pixels, 1.5, max_size);
 	// A point smaller than its drawn size gives up brightness instead, so the galaxy keeps its total light.
 	fade = clamp(pixels / 1.5, 0.08, 1.0);
 }

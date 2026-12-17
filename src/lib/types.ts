@@ -50,6 +50,8 @@ export interface Body {
     magnitude?: Measure;
     magnitudeSource: string;
     starsMax?: number;
+    sky?: [number, number];
+    skySource?: string;
   };
   temp?: Measure;
   tempKind?: string;
