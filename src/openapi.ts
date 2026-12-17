@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.8.0';
+export const version = '1.9.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const integer = { type: 'integer' };

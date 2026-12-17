@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.0 · 2026-12-17
+
+- Twenty Solar System bodies in the explorer wear real public-domain maps from NASA and USGS: Earth, the Moon, Mercury, Mars, Jupiter, Io, Europa, Ganymede, Callisto, Titan, Enceladus, Mimas, Tethys, Dione, Rhea, Iapetus, Triton, Pluto, Charon and Ceres. Each map loads when its body opens, and the painted look shows until it arrives and fills ground no spacecraft saw.
+- Look codes take `map=name,left,color` for a photographic map, its longitude at the left edge and how much of its color to keep. `data/maps/sources.json` records each map's source, credit and SHA-256.
+
 ## 1.8.0 · 2026-12-17
 
 - Galaxy records have a `position`: J2000 right ascension and declination, galactic longitude and latitude, and `position_ly` from the Sun. Coordinates come from the Local Volume Database, then OpenNGC. The Milky Way's points to its center, and only the Cartwheel Galaxy has none.

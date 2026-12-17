@@ -22,6 +22,9 @@ for (const file of readdirSync('build/explore')) {
     copyFileSync('build/explore/' + file, 'assets/explore/' + file);
 }
 for (const file of ['boot.js', 'boot.css']) copyFileSync('godot/web/' + file, 'assets/explore/' + file);
+// Surface maps stay out of the data pack; the explorer fetches each one when its body opens.
+for (const file of readdirSync('data/maps').filter((f) => f.endsWith('.jpg')))
+  copyFileSync('data/maps/' + file, 'assets/explore/map-' + file);
 // Notices for the engine, its built-in components and the fonts, linked from the explorer's sources panel.
 const notices = resolve('build/explore/engine-licenses.txt');
 execFileSync(godot, ['--headless', '--path', 'godot', '-s', resolve('scripts/godot-licenses.gd'), '--', notices], {

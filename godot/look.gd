@@ -31,6 +31,10 @@ var points := PackedVector3Array()
 var point_colors := PackedColorArray()
 var rng := RandomNumberGenerator.new()
 const OLD := Color("f1e4cc")
+## The page's address in a browser, for fetching surface maps; empty elsewhere, where noise stands in.
+static var origin := ""
+## Map files already fetched, by name, kept compressed.
+static var map_files := {}
 
 
 ## Reads a code into {form, settings}, where settings maps each key to a list of value lists.
@@ -206,6 +210,10 @@ func build_world() -> void:
 	paint.set_shader_parameter("spots", spots)
 	paint.set_shader_parameter("spot_colors", spot_colors)
 	paint.set_shader_parameter("spot_count", mini(entries("spot").size(), 8))
+	if has("map"):
+		paint.set_shader_parameter("map_left", value("map", 1, -180.0) / 360.0)
+		paint.set_shader_parameter("map_color", value("map", 2, 1.0))
+		use_map(str(settings.map[0][0]))
 
 	tilt = Node3D.new()
 	tilt.rotation.z = deg_to_rad(value("tilt", 0, 0.0))
@@ -274,6 +282,34 @@ func build_world() -> void:
 		disc.material_override = rings
 		materials.append(rings)
 		tilt.add_child(disc)
+
+
+## Paints the body from a photographic map once its file arrives; the noise from the rest of the code shows until then.
+func use_map(name: String) -> void:
+	if map_files.has(name):
+		apply_map(map_files[name])
+		return
+	if origin == "" or not RegEx.create_from_string("^[a-z]+$").search(name):
+		return
+	var request := HTTPRequest.new()
+	add_child(request)
+	var target := paint
+	request.request_completed.connect(func(result: int, status: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+		request.queue_free()
+		if result == HTTPRequest.RESULT_SUCCESS and status == 200:
+			map_files[name] = body
+			if paint == target:
+				apply_map(body))
+	request.request(origin + "/explore/map-" + name + ".jpg")
+
+
+func apply_map(file: PackedByteArray) -> void:
+	var image := Image.new()
+	if image.load_jpg_from_buffer(file) != OK:
+		return
+	paint.set_shader_parameter("map", ImageTexture.create_from_image(image))
+	paint.set_shader_parameter("has_map", true)
+	viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
 
 
 static func rgba(c: Color, a: float) -> Vector4:

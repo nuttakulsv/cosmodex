@@ -8,6 +8,7 @@ const files: Record<string, string> = {
   '/explore/index.wasm.gz': 'packed engine',
   '/explore/index.pck.gz': 'packed data',
   '/explore/licenses.txt': 'Godot Engine',
+  '/explore/map-earth.jpg': 'surface map',
 };
 const requested: string[] = [];
 const assets = {
@@ -70,6 +71,13 @@ describe('/explore', () => {
     for (const path of ['/explore/index.html', '/explore/other.js', '/explore/index.wasm.gz', '/explore/%2e%2e/wrangler.toml', '/explore/a/b'])
       expect((await get(path)).status).toBe(404);
     expect((await get('/explore/?x=1')).status).toBe(400);
+  });
+
+  it('serves the surface maps that look codes name', async () => {
+    const res = await get('/explore/map-earth.jpg');
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('image/jpeg');
+    expect((await get('/explore/map-nowhere.jpg')).status).toBe(404);
   });
 
   it('reports a retryable error while the build is missing', async () => {

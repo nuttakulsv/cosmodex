@@ -5,7 +5,7 @@ import written from '../data/looks.json' with { type: 'json' };
 import type { Body } from './types.ts';
 
 const ROCK = ['colors', 'scale', 'warp', 'relief', 'craters', 'crater', 'cracks', 'dots', 'sea', 'caps', 'clouds', 'spot'];
-const DRESS = ['glow', 'haze', 'air', 'ring', 'tilt', 'shape', 'lumps', 'seed'];
+const DRESS = ['glow', 'haze', 'air', 'ring', 'tilt', 'shape', 'lumps', 'map', 'seed'];
 export const lookKeys: Record<string, string[]> = {
   rock: [...ROCK, ...DRESS],
   gas: ['colors', 'bands', 'warp', 'dots', 'spot', ...DRESS],
@@ -27,9 +27,11 @@ export function parseLook(code: string) {
     if (!keys.includes(key) || value === undefined || extra !== undefined) throw new Error('Bad setting ' + part);
     if (settings.some(([k]) => k === key) && !lookRepeats[key]) throw new Error('Repeated ' + key);
     const values = value.split(',');
-    for (const v of values)
-      if (!(key === 'form' ? FORMS.includes(v) : /^-?(\d+\.?\d*|\.\d+)$/.test(v) || /^[0-9a-f]{6}$/.test(v)))
-        throw new Error('Bad value ' + part);
+    for (const [k, v] of values.entries()) {
+      // A map is named in lowercase letters; every other value is a number or a hex color.
+      const named = key === 'form' ? FORMS.includes(v) : key === 'map' && k === 0 ? /^[a-z]+$/.test(v) : undefined;
+      if (!(named ?? (/^-?(\d+\.?\d*|\.\d+)$/.test(v) || /^[0-9a-f]{6}$/.test(v)))) throw new Error('Bad value ' + part);
+    }
     settings.push([key, values]);
   }
   for (const [key, most] of Object.entries(lookRepeats))

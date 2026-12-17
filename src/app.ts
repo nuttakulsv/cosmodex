@@ -1,5 +1,6 @@
 import { Hono, type Context } from 'hono';
 import dataset from './data/dataset.json' with { type: 'json' };
+import looks from './data/looks.json' with { type: 'json' };
 import { byId, find, galaxies, planetCount, satellites, sorted, summary } from './lib/catalog.ts';
 import { model, planets, separation } from './lib/distance.ts';
 import { distance, metrics } from './lib/measure.ts';
@@ -74,6 +75,9 @@ const explorer: Record<string, string> = {
   'index.wasm': 'application/wasm',
   'index.pck': 'application/octet-stream',
 };
+// Surface maps named by the hand-written look codes, fetched by the explorer when a body opens.
+for (const code of Object.values(looks))
+  for (const [, name] of code.matchAll(/\bmap=([a-z]+)/g)) explorer['map-' + name + '.jpg'] = 'image/jpeg';
 const explorerPolicy =
   "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
 async function explorerFile(c: Ctx, file: string) {

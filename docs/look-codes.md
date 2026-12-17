@@ -36,6 +36,7 @@ Notable bodies have hand-written codes in [`src/data/looks.json`](../src/data/lo
 | `tilt=23.44` | Axial tilt. Past 90 degrees the body spins backward |
 | `shape=x,y,z` | Axes of an uneven body, with `y` along the spin axis |
 | `lumps=.3` | How lumpy a small moon or asteroid is |
+| `map=name,left,color` | A photographic map from [`data/maps`](../data/maps), fetched when the body opens. `left` is the longitude at its left edge, −180 by default. `color` tones the map's colors from 1, as published, to 0, gray, for maps in stretched enhanced color. The other settings paint the body until the map arrives, and afterwards fill any ground the map leaves black because no spacecraft saw it. Clouds, haze, air, rings, tilt and shape still apply over the map |
 | `seed=1` | Picks a different pattern with the same settings |
 
 ## Stars

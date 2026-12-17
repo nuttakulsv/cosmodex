@@ -64,6 +64,9 @@ var quality_clock := 0.0
 
 func _ready() -> void:
 	calm = OS.get_cmdline_user_args().has("reduced-motion")
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("origin="):
+			preload("res://look.gd").origin = arg.substr(7)
 	if calm:
 		log_distance = log_distance_target
 	load_data()

@@ -23,6 +23,11 @@ uniform float bands = 8.0;
 uniform vec4 spots[8]; // latitude, longitude, size in radians, stretch
 uniform vec4 spot_colors[8]; // rgb, softness
 uniform int spot_count = 0;
+// A photographic map in simple cylindrical projection, east longitude increasing to the right.
+uniform sampler2D map : filter_linear, repeat_enable;
+uniform bool has_map = false;
+uniform float map_left = -0.5; // longitude at the map's left edge, in turns
+uniform float map_color = 1.0; // 1 keeps the map's colors, 0 turns it gray
 
 vec3 hash3(vec3 p) {
 	p = vec3(dot(p, vec3(127.1, 311.7, 74.7)), dot(p, vec3(269.5, 183.3, 246.1)), dot(p, vec3(113.5, 271.9, 124.6)));
@@ -159,6 +164,22 @@ void fragment() {
 		float mask = smoothstep(edge - 0.02, edge + 0.02, abs(lat));
 		color = mix(color, caps.rgb, mask);
 		height = mix(height, 0.75, mask);
+	}
+	if (has_map) {
+		// Brightness stands in for height, so relief shades the map's own craters and ridges.
+		vec3 m = texture(map, vec2(UV.x - map_left, UV.y)).rgb;
+		float lum = dot(m, vec3(0.3, 0.59, 0.11));
+		m = mix(vec3(lum), m, map_color);
+		float h = 0.5 + (lum - 0.5) * 0.6;
+		if (sea.w > 0.0) {
+			// Dark blue is open water, which takes the sun's glint below sea level.
+			float water = smoothstep(0.02, 0.08, m.b - max(m.r, m.g)) * (1.0 - smoothstep(0.25, 0.4, lum));
+			h = mix(max(h, sea.w + 0.05), sea.w - 0.1, water);
+		}
+		// Black marks ground no spacecraft saw; the painting from the rest of the code fills it.
+		float seen = smoothstep(0.01, 0.035, lum);
+		color = mix(color, m, seen);
+		height = mix(height, h, seen);
 	}
 	if (clouds.a > 0.0) {
 		float c = fbm(p * vec3(2.5, 4.0, 2.5) + o * 3.0 + fbm(p * 4.0 + o, 3), 6) + 0.5;

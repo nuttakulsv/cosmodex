@@ -50,6 +50,10 @@ const TEXT := {
 		"สีและลวดลายวาดจากโค้ดดาวตามภาพถ่ายของยานสำรวจ ไม่ใช่ภาพถ่ายหรือแผนที่จริง",
 		"Colors and patterns are drawn from its look code after spacecraft images. This is not a photograph or a map.",
 	],
+	"note_map": [
+		"ผิวดาวเป็นแผนที่จริงจากภาพถ่ายของยานสำรวจ (NASA และ USGS) ห่อรอบทรงกลม",
+		"The surface is a real map made from spacecraft images by NASA and USGS, wrapped around the globe.",
+	],
 	"note_far": [
 		"ยังไม่มีใครเห็นหน้าตาดาวดวงนี้ ภาพนี้วาดจากขนาด มวล และอุณหภูมิที่วัดได้",
 		"No one has seen this world up close. It is drawn from its measured size, mass and temperature.",
@@ -1246,7 +1250,7 @@ func fill_card(i: int) -> void:
 	match kind_of[i]:
 		0: note.text = t("note_galaxy")
 		1: note.text = t("note_star")
-		_: note.text = t("note_home") if system_of[i] == 0 else t("note_far")
+		_: note.text = t("note_map") if " map=" in edited.get(i, looks[i]) else t("note_home") if system_of[i] == 0 else t("note_far")
 	if mode == "group":
 		note.text = t("note_group")
 	closer.visible = mode == "group"
