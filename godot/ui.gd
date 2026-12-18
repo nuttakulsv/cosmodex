@@ -66,7 +66,7 @@ const TEXT := {
 }
 
 var world: Node3D
-var thai := true
+var thai := false
 var root: Control
 var heading_font: Font
 var strong_font: Font
@@ -117,6 +117,15 @@ var header: VBoxContainer
 
 func t(key: String) -> String:
 	return TEXT[key][0 if thai else 1]
+
+
+# English counts read "1 system", not "1 systems"; Thai has no plural to fix.
+func one(text: String, n: int) -> String:
+	if n != 1:
+		return text
+	for word in ["systems", "galaxies", "stars", "planets", "moons", "jumps"]:
+		text = text.replace(word, "galaxy" if word == "galaxies" else word.left(-1))
+	return text
 
 
 func _ready() -> void:
@@ -496,9 +505,9 @@ func fill_logbook() -> void:
 			known.append(id)
 	known.sort_custom(func(a: String, b: String) -> bool: return seen[a] > seen[b])
 	log_box.add_child(text_label(t("logbook"), 22, PAPER, heading_font))
-	log_box.add_child(text_label(t("log_systems") % world.visited.size(), 15, PAPER))
+	log_box.add_child(text_label(one(t("log_systems") % world.visited.size(), world.visited.size()), 15, PAPER))
 	for kind in [2, 3, 1, 0]:
-		log_box.add_child(text_label(TEXT.log_kinds[kind][0 if thai else 1] % counts[kind], 15, PAPER))
+		log_box.add_child(text_label(one(TEXT.log_kinds[kind][0 if thai else 1] % counts[kind], counts[kind]), 15, PAPER))
 	if known.is_empty():
 		log_box.add_child(text_label(t("log_empty"), 14, FADED))
 	else:
@@ -641,7 +650,7 @@ func fact_lines(i: int) -> Array[String]:
 		else:
 			out.append("ส่องสว่างใกล้เคียงดวงอาทิตย์" if thai else "About as luminous as the Sun.")
 		if planets > 0:
-			out.append(("พบดาวเคราะห์แล้ว %d ดวง" if thai else "%d known planets.") % planets)
+			out.append(one(("พบดาวเคราะห์แล้ว %d ดวง" if thai else "%d known planets.") % planets, planets))
 		else:
 			out.append("ยังไม่พบดาวเคราะห์" if thai else "No known planets yet.")
 	if i != world.current:
@@ -654,7 +663,7 @@ func fact_lines(i: int) -> Array[String]:
 
 func travel_started(jumps: int) -> void:
 	card.visible = false
-	say(t("start") % jumps, 0.0)
+	say(one(t("start") % jumps, jumps), 0.0)
 	layout()
 
 
@@ -663,7 +672,7 @@ func travel_progress(jump: int, jumps: int, length: float) -> void:
 
 
 func travel_finished(_at: int, jumps: int, length: float) -> void:
-	say(t("arrived") % [jumps, number(length)], 7.0)
+	say(one(t("arrived") % [jumps, number(length)], jumps), 7.0)
 	update_footer()
 
 
@@ -673,7 +682,7 @@ func say(text: String, seconds: float) -> void:
 
 
 func update_footer() -> void:
-	footer.text = (t("visited") % world.visited.size()) + "    " + (t("ship") % world.display_name_for(world.current, thai))
+	footer.text = one(t("visited") % world.visited.size(), world.visited.size()) + "    " + (t("ship") % world.display_name_for(world.current, thai))
 
 
 ## Readable numbers: whole numbers with separators from 100, one decimal from 10, two below.

@@ -19,6 +19,7 @@ import {
   searchObjects,
   type Assets,
 } from './lib/details.ts';
+import { lookOf, parseLook, writtenLooks } from './lib/look.ts';
 import { bodyPrompt, promptStyles, withStyle, type PromptStyle } from './lib/prompts.ts';
 import { paginate } from './lib/pagination.ts';
 import { docsCache, entityTag, matchesTag, referenceCache } from './lib/policy.ts';
@@ -39,7 +40,7 @@ type Environment = {
 };
 type Ctx = Context<Environment>;
 const route =
-  /^\/(?:play|explore(?:\/[a-z.-]*)?|openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|sky(?:\/catalog)?|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt)?))?$/u;
+  /^\/(?:play|explore(?:\/[a-z.-]*)?|openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|sky(?:\/catalog)?|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt|\/look)?))?$/u;
 function params(c: Ctx, ...allowed: string[]) {
   const p = c.get('params');
   for (const key of p.keys()) {
@@ -107,6 +108,21 @@ async function explorerFile(c: Ctx, file: string) {
     headers,
     encodeBody: packed ? 'manual' : 'automatic',
   });
+}
+// The look code that draws a body, split into its settings, for games and renderers.
+function look(b: Body) {
+  const code = lookOf(b);
+  const { form, settings } = parseLook(code);
+  const map = settings.find(([key]) => key === 'map')?.[1][0];
+  return {
+    look: code,
+    form,
+    settings: settings.map(([key, values]) => ({ key, values })),
+    written: b.id in writtenLooks,
+    map_url: map ? origin + '/explore/map-' + map + '.jpg' : null,
+    explore_url: origin + '/explore/#' + b.id,
+    format_url: 'https://github.com/nuttakulsv/cosmodex/blob/main/docs/look-codes.md',
+  };
 }
 const promptStyle = (p: URLSearchParams) =>
   choice(p.get('style') ?? 'photo', Object.keys(promptStyles) as PromptStyle[], 'style');
@@ -319,6 +335,12 @@ export function createApp(now: () => Date = () => new Date()) {
       const b = lookup(c.req.param('id')!, kind);
       return json(c, { ...summary(b, c.get('options').locale), ...withStyle(bodyPrompt(b), style), note: promptNote });
     });
+    if (kind !== 'system')
+      app.get('/v1/' + path + '/:id/look', (c) => {
+        params(c);
+        const b = lookup(c.req.param('id')!, kind);
+        return json(c, { ...summary(b, c.get('options').locale), ...look(b) });
+      });
   }
   for (const [path, kind] of Object.entries(objectKinds)) {
     app.get('/v1/' + path, async (c) => {

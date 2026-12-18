@@ -1327,11 +1327,13 @@ func fact_lines(i: int) -> Array[String]:
 				out.append(("ผิวดาวร้อนราว %s เคลวิน" if thai else "Surface about %s K.") % ui.number(temp_of[i]))
 			var planets: int = kids.get(i, []).size()
 			if planets > 0:
-				out.append(("มีดาวเคราะห์ที่รู้จัก %d ดวง" if thai else "%d known planets.") % planets)
+				out.append(ui.one(("มีดาวเคราะห์ที่รู้จัก %d ดวง" if thai else "%d known planets.") % planets, planets))
 			if distance_of[i] > 0.0:
 				out.append(("อยู่ห่างจากดวงอาทิตย์ %s ปีแสง" if thai else "%s light-years from the Sun.") % ui.number(distance_of[i]))
 		_:
 			var host := display_name(parent_of[i]) if parent_of[i] >= 0 else ""
+			if not thai and host == "Sun":
+				host = "the Sun"
 			if r > 0.0:
 				out.append(("รัศมี %s กม. หรือ %s เท่าของโลก" if thai else "Radius %s km, %s times Earth's.") % [ui.number(r), small(r / EARTH_KM)])
 			if m > 0.0:
@@ -1362,7 +1364,7 @@ func fact_lines(i: int) -> Array[String]:
 				out.append(((("อุณหภูมิสมดุลราว %s%s °C" if thai else "Equilibrium temperature about %s%s °C.") if (flags_of[i] & 1) != 0 else ("อุณหภูมิราว %s%s °C" if thai else "About %s%s °C."))) % [sign, celsius])
 			var moons: int = kids.get(i, []).size()
 			if moons > 0:
-				out.append(("มีดวงจันทร์ที่รู้จัก %d ดวง" if thai else "%d known moons.") % moons)
+				out.append(ui.one(("มีดวงจันทร์ที่รู้จัก %d ดวง" if thai else "%d known moons.") % moons, moons))
 	return out
 
 

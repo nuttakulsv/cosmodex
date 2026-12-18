@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.9.0';
+export const version = '1.10.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const integer = { type: 'integer' };
@@ -286,6 +286,16 @@ const schemas = {
     basis: string,
     style: { ...string, enum: ['photo', 'painting', 'textbook', 'sketch', 'pixel'] },
     note: string,
+  }),
+  Look: fields({
+    ...summary,
+    look: { ...string, description: 'One-line look code: a form followed by key=value settings. docs/look-codes.md describes every key.' },
+    form: { ...string, enum: ['rock', 'gas', 'star', 'galaxy'] },
+    settings: array(fields({ key: string, values: { ...array(string), description: 'Numbers, six-digit hex colors without #, or names, in code order.' } })),
+    written: { type: 'boolean', description: 'True for a hand-written code, false for one derived from measurements.' },
+    map_url: { ...nullable, description: '2:1 equirectangular surface map in JPEG when the code names one.' },
+    explore_url: { ...string, description: 'The body drawn from this code in the 3D explorer.' },
+    format_url: string,
   }),
   Separation: fields({ from: string, to: string, distance: ref('Distance'), sources: array(string) }),
   Stop: fields({
@@ -586,6 +596,13 @@ export const endpoints = [
       param('style', 'Look of the image. Only the closing sentence of the prompt changes.', options(['photo', 'painting', 'textbook', 'sketch', 'pixel'], 'photo')),
     ],
   ),
+  endpoint(
+    '{collection}/{id}/look',
+    'planets/mars/look',
+    'Get the look code that draws a galaxy, star, planet or moon, for games and renderers',
+    'Look',
+    [param('collection', 'Body collection.', options(['galaxies', 'stars', 'planets', 'moons']), true), id],
+  ),
   endpoint('search', 'search?q=earth&locale=th', 'Find names, aliases and near matches', 'Search', [
     param('q', 'A name or part of one.', { ...string, minLength: 1, maxLength: 80 }, true),
     limit(50, 10),
@@ -771,6 +788,7 @@ Routes and exploration use star systems with a catalog position and distance. Ea
 /v1/sky turns J2000 positions into altitude and azimuth for a latitude, longitude and UTC time. It covers the Sun, the Moon with its phase, the planets, 9,096 stars from the Bright Star Catalogue, the 110 Messier objects and the 88 constellations. Altitudes include precession from J2000 to the date but leave out nutation, aberration and refraction, which lifts objects by about 0.5° at the horizon. /v1/sky/catalog returns the same star, Messier and label positions compactly for drawing a chart in the browser. GET /play shows both on a live sky map, and GET /explore/ flies between the systems of the travel network in 3D and opens close-up views of systems, bodies and galaxies drawn from look codes.
 Search covers every collection. Asset matches need at least two characters. Numbers match exactly or by their first four digits.
 Every record has prompt_url. GET /v1/{collection}/{id}/prompt returns an English text-to-image prompt, the facts it uses and its basis. style=painting, textbook, sketch or pixel changes only the closing sentence. The image is an artist's impression, not an observation.
+GET /v1/{galaxies|stars|planets|moons}/{id}/look returns the one-line look code the 3D explorer draws from, its form (rock, gas, star or galaxy), its settings as key and values, and map_url for the 20 Solar System bodies with a real surface map. Notable bodies have hand-written codes; the rest are derived from measurements with a stable seed, so a game gets the same world every time. The format is at https://github.com/nuttakulsv/cosmodex/blob/main/docs/look-codes.md.
 Spectra published by the archive are observation records. Their presence alone establishes no molecular detection.
 Read units, limits, sources and reasons with the values. Exoplanet equilibrium temperature is not surface temperature.
 Dates are UTC. Positions are approximate. Missing children mean no entries in this snapshot.

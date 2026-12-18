@@ -3,12 +3,14 @@
 The [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) draws every galaxy, star, planet and moon from one line of text, its look code. Pluto's reads:
 
 ```
-rock colors=6b4a36,a08066,cdb8a0,e7dccb,f3ece0 scale=2.2 craters=.35,6 relief=.5 spot=25,175,18,f6f2ea,.75 spot=12,200,16,efe8dc,1 spot=-5,95,16,4a2c20,4 spot=-12,40,10,5a3828,2 caps=60,d8c6a4 air=a9c4e6,.25 tilt=122.53 seed=20
+rock colors=6b4a36,a08066,cdb8a0,e7dccb,f3ece0 scale=2.2 craters=.35,6 relief=.15 spot=25,175,18,f6f2ea,.75 spot=12,200,16,efe8dc,1 spot=-5,95,16,4a2c20,4 spot=-12,40,10,5a3828,2 caps=60,d8c6a4 air=a9c4e6,.25 tilt=122.53 map=pluto,0 seed=20
 ```
 
 The first word is the form: `rock`, `gas`, `star` or `galaxy`. Settings follow as `key=value`, with commas between the parts of a value. Colors are six hex digits without `#`. Angles are degrees, and positions on a body are latitude and east longitude.
 
 Notable bodies have hand-written codes in [`src/data/looks.json`](../src/data/looks.json): the Sun, the planets, dwarf planets and larger moons, exoplanets whose color or surface has been measured, and famous galaxies. [`src/lib/look.ts`](../src/lib/look.ts) derives a code for every other body from its measurements: exoplanets from radius, mass and equilibrium temperature, stars from temperature and spectral type, galaxies from their Hubble type. A code is not a photograph. In the explorer, open any body and choose **Look code** to edit its code and see the change.
+
+The API serves every code at `GET /v1/{galaxies|stars|planets|moons}/{id}/look`, split into `form` and `settings`, with `map_url` when the code names a surface map. A game or renderer can read the same settings the explorer does.
 
 ## Planets and moons
 

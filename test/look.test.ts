@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { byId, catalog } from '../src/lib/catalog.ts';
 import { lookOf, parseLook, planetClass, writtenLooks } from '../src/lib/look.ts';
+import { app, get } from './helpers.ts';
 
 const body = (id: string) => {
   const b = byId.get(id);
@@ -67,5 +68,17 @@ describe('look codes', () => {
       'rock ' + Array(9).fill('spot=0,0,5,ffffff').join(' '),
     ])
       expect(() => parseLook(code), code).toThrow();
+  });
+
+  it('serves the look code of any galaxy, star, planet or moon', async () => {
+    const mars = await get('planets/mars/look');
+    expect(mars).toMatchObject({ id: 'mars', look: writtenLooks.mars, form: 'rock', written: true });
+    expect(mars.map_url).toBe('https://cosmodex.nuttakul-sv.workers.dev/explore/map-mars.jpg');
+    expect(mars.settings).toContainEqual({ key: 'map', values: ['mars'] });
+    const far = await get('planets/kepler-452-b/look');
+    expect(far).toMatchObject({ look: lookOf(body('kepler-452-b')), written: false, map_url: null });
+    for (const path of ['galaxies/andromeda', 'stars/sun', 'moons/europa']) expect((await get(path + '/look')).look).toBeTruthy();
+    for (const path of ['systems/trappist-1/look', 'asteroids/433/look', 'planets/nowhere/look'])
+      expect((await app.request('/v1/' + path)).status).toBe(404);
   });
 });

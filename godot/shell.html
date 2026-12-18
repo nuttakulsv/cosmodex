@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="ท่องระบบดาวจริงกว่าหมื่นระบบรอบดวงอาทิตย์ในสามมิติ ด้วยข้อมูลจาก CosmoDex API">
+<meta name="description" content="Travel through more than ten thousand real star systems around the Sun in 3D, with data from the CosmoDex API.">
 <meta name="color-scheme" content="dark">
 <title>$GODOT_PROJECT_NAME</title>
 <link rel="stylesheet" href="boot.css">
 $GODOT_HEAD_INCLUDE
 </head>
 <body>
-<canvas id="canvas" aria-label="แผนที่ดาวสามมิติ ลากเพื่อหมุน แตะดาวเพื่อดูข้อมูล" tabindex="0">เบราว์เซอร์นี้แสดงกราฟิกสามมิติไม่ได้</canvas>
+<canvas id="canvas" aria-label="3D star map. Drag to turn it, tap a star to read about it." tabindex="0">This browser cannot show 3D graphics.</canvas>
 <main id="status">
   <div class="orbit" aria-hidden="true"><i></i><b></b></div>
   <h1>CosmoDex Explorer</h1>
-  <p class="lead">ท่องระบบดาวจริง 12,911 ระบบรอบดวงอาทิตย์ จากแคตตาล็อกของ NASA และ IAU</p>
-  <progress id="bar" max="1" aria-label="ดาวน์โหลดยานสำรวจ"></progress>
-  <output id="note">กำลังเตรียมยานสำรวจ <span id="amount"></span></output>
-  <p class="small">ดาวน์โหลดครั้งแรกราว 11 MB ครั้งต่อไปเปิดเร็วขึ้น <a href="/play">ดูท้องฟ้าคืนนี้แทน</a></p>
-  <noscript><p>เปิด JavaScript เพื่อใช้ยานสำรวจ</p></noscript>
+  <p class="lead">Travel through 12,911 real star systems around the Sun, from NASA and IAU catalogs.</p>
+  <progress id="bar" max="1" aria-label="Downloading the explorer"></progress>
+  <output id="note">Preparing the explorer <span id="amount"></span></output>
+  <p class="small">The first download is about 11 MB; later visits open faster. <a href="/play">See tonight’s sky instead</a></p>
+  <noscript><p>Turn on JavaScript to use the explorer.</p></noscript>
 </main>
 <script type="application/json" id="godot-config">$GODOT_CONFIG</script>
 <script src="$GODOT_URL"></script>

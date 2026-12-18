@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10.0 · 2026-12-18
+
+- `GET /v1/{galaxies|stars|planets|moons}/{id}/look` returns the look code that draws a body, split into its form and settings, with `map_url` for the 20 Solar System bodies that have a real surface map. Games and renderers can draw any galaxy, star, planet or moon the same way the explorer does.
+- The explorer opens in English, and its loading page and startup errors are in English. The language button still switches every label, card and tour to Thai.
+- English cards and the logbook say "1 known moon" and "1 system explored", and orbits are "around the Sun".
+
 ## 1.9.0 · 2026-12-17
 
 - Twenty Solar System bodies in the explorer wear real public-domain maps from NASA and USGS: Earth, the Moon, Mercury, Mars, Jupiter, Io, Europa, Ganymede, Callisto, Titan, Enceladus, Mimas, Tethys, Dione, Rhea, Iapetus, Triton, Pluto, Charon and Ceres. Each map loads when its body opens, and the painted look shows until it arrives and fills ground no spacecraft saw.

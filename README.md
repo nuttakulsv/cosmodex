@@ -1,8 +1,8 @@
 # CosmoDex
 
-A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy. No account or key is required. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
+A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy, and every galaxy, star, planet and moon has a look code that a game or renderer can draw. No account or key is required, and CORS is open, so a browser game can call it directly. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.9.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.10.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -98,17 +98,42 @@ Positions precess from J2000 to the date. Refraction, which lifts objects by abo
 
 ## Fly through the stars in 3D
 
-[![The 3D explorer zoomed out to about 3,000 light-years: a cloud of colored stars around the Sun with a long stream of Kepler field stars, labels for the Solar System, Sirius and Rigel, and a Thai list of destinations](docs/images/explore.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/)
+[![The 3D explorer zoomed out to about 3,000 light-years: a cloud of colored stars around the Sun with a long stream of Kepler field stars, labels for the Solar System, Sirius and Rigel, and the list of destinations, galaxies and tours](docs/images/explore.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/)
 
-The [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) places all 12,911 systems of the travel network around the Sun. Each star has the color of its temperature and looks as bright as it would from where you are. Tap a system to read about it in Thai or English, with its distance, how long ago its light left, its temperature, its brightness against the Sun and its planets, then fly there jump by jump along the same A* links as `GET /v1/route`. The view runs on WebGL 2 in the browser, and a first visit downloads about 12 MB.
+The [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) places all 12,911 systems of the travel network around the Sun. Each star has the color of its temperature and looks as bright as it would from where you are. Tap a system to read about it in English or Thai, with its distance, how long ago its light left, its temperature, its brightness against the Sun and its planets, then fly there jump by jump along the same A* links as `GET /v1/route`. The view runs on WebGL 2 in the browser, and a first visit downloads about 12 MB.
 
-[![A close-up of Pluto in the explorer, with the pale heart of Sputnik Planitia, dark red highlands and craters, its Thai card of measurements and a row of Solar System bodies to choose](docs/images/explore-pluto.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/#pluto)
+[![A close-up of Pluto in the explorer wearing the New Horizons map, with Charon beside it, its card of measurements and a row of Solar System bodies to choose](docs/images/explore-pluto.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/#pluto)
 
 Choose **Look closer** to open a system. Its planets circle their star, the Solar System's at their real positions for the date shown, and time runs at a day or a month per second. Tap a planet, moon or star to turn it in your hands, with its size, mass, gravity, day, year and temperature beside it. Galaxies open from the destinations or the search box. Every body is drawn from a one-line [look code](docs/look-codes.md): hand-written for the Solar System, larger moons and famous galaxies, and derived from the measurements for the other 21,000 stars, exoplanets and galaxies. Twenty Solar System bodies, from Mercury to Pluto and Charon, wear real public-domain maps from NASA and USGS, listed with their credits in [`data/maps/sources.json`](data/maps/sources.json). Choose **Look code** to edit one and watch the body change. A link such as [`/explore/#saturn`](https://cosmodex.nuttakul-sv.workers.dev/explore/#saturn) opens a body, system or galaxy by its ID.
 
 **Local Group** places 823 galaxies around the Milky Way at their real positions and sizes, ten thousand light-years to a unit, with circles at 1, 3, 10 and 30 million light-years. The Milky Way lies in the galactic plane with its Sun marker on the real Sun, and the nearby big galaxies are drawn star by star. Tap one for its distance from us and from the Milky Way's center, or zoom out toward the Virgo Cluster. Four **guided tours** walk through the Solar System, remarkable moons, worlds around other stars and the road from home to other galaxies, one fact per stop in Thai and English. The **logbook** keeps what you have seen up close and the systems your ship has reached, in your browser only. Links such as [`/explore/#local-group`](https://cosmodex.nuttakul-sv.workers.dev/explore/#local-group) and [`/explore/#tour-solar-system`](https://cosmodex.nuttakul-sv.workers.dev/explore/#tour-solar-system) open them directly.
 
 The explorer is a Godot 4.7 project in `godot/`, written in GDScript. `npm run import-data` refreshes `godot/data/universe.bin` and `godot/data/bodies.bin` from the snapshot, and `npm run build-explore` exports the web build to `assets/explore`, which `npm run deploy` does first. The build needs Godot 4.7.2 with its web export templates. Set `GODOT` if Godot is not in `/Applications`.
+
+## Draw planets in your game
+
+Any galaxy, star, planet or moon can be drawn in a game, a shader or a procedural renderer from its look code, the same line the 3D explorer uses:
+
+```sh
+curl https://cosmodex.nuttakul-sv.workers.dev/v1/planets/mars/look
+```
+
+```json
+{
+  "id": "mars",
+  "look": "rock colors=5a2a18,8a4428,b5643a,c98a5c,e0b48a scale=1.7 craters=.4,5 … map=mars seed=15",
+  "form": "rock",
+  "settings": [{ "key": "colors", "values": ["5a2a18", "8a4428", "b5643a", "c98a5c", "e0b48a"] }, …],
+  "written": true,
+  "map_url": "https://cosmodex.nuttakul-sv.workers.dev/explore/map-mars.jpg",
+  "explore_url": "https://cosmodex.nuttakul-sv.workers.dev/explore/#mars"
+}
+```
+
+- `form` is `rock`, `gas`, `star` or `galaxy`. `settings` holds colors, craters, ice caps, clouds, storms, rings, axial tilt, spiral arms and more, all in [`docs/look-codes.md`](docs/look-codes.md).
+- `seed` is stable, so a derived exoplanet such as `/v1/planets/kepler-452-b/look` looks the same on every run.
+- `map_url` is a 2:1 equirectangular JPEG from NASA or USGS for the 20 Solar System bodies that have one; wrap it around a sphere as is.
+- Pair a look with `/v1/route` for jumps between real stars, `/v1/explore` for the nearest neighbors of a system, and `/v1/{collection}/{id}/prompt` for an image prompt in a `pixel`, `painting` or `sketch` style.
 
 ## Explore the tree
 

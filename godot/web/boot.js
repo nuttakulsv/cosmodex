@@ -20,7 +20,7 @@ function fail(text) {
 }
 const missing = Engine.getMissingFeatures({ threads: false });
 if (missing.length) {
-  fail('เบราว์เซอร์นี้ยังขาด ' + missing.join(', ') + ' ลองเปิดด้วย Chrome, Edge, Firefox หรือ Safari รุ่นล่าสุด');
+  fail('This browser lacks ' + missing.join(', ') + '. Try the latest Chrome, Edge, Firefox or Safari.');
 } else {
   try {
     await new Engine(config).startGame({
@@ -35,6 +35,6 @@ if (missing.length) {
     setTimeout(() => overlay.remove(), 700);
   } catch (error) {
     console.error(error);
-    fail('เปิดยานสำรวจไม่สำเร็จ ลองโหลดหน้านี้ใหม่ (' + (error?.message ?? error) + ')');
+    fail('The explorer could not start. Reload the page to try again (' + (error?.message ?? error) + ').');
   }
 }
