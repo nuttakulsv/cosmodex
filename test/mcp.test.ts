@@ -61,5 +61,9 @@ describe('MCP server', () => {
     expect((await read(old)).error.code).toBe(-32022);
     const broken = await app.request('/mcp', { method: 'POST', body: '{', headers: { 'Content-Type': 'application/json' } }, env);
     expect((await read(broken)).error.code).toBe(-32700);
+    // A chunked body has no Content-Length, so the cap counts the bytes read.
+    const stream = new ReadableStream({ start(c) { for (let k = 0; k < 70; k++) c.enqueue(new Uint8Array(1024).fill(32)); c.close(); } });
+    const big = await app.request('/mcp', { method: 'POST', body: stream, headers: { 'Content-Type': 'application/json' }, duplex: 'half' } as RequestInit, env);
+    expect(big.status).toBe(413);
   });
 });

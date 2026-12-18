@@ -187,7 +187,7 @@ export function createApp(now: () => Date = () => new Date()) {
   });
   app.use('*', async (c, next) => {
     const { method, path } = c.req;
-    if (path.startsWith('/v1/') && method !== 'OPTIONS' && !(method === 'GET' && path === '/v1/health')) {
+    if ((path.startsWith('/v1/') || path === '/mcp') && method !== 'OPTIONS' && !(method === 'GET' && path === '/v1/health')) {
       let limited = false;
       try {
         const result = await c.env?.RATE_LIMITER?.limit({ key: c.req.header('cf-connecting-ip') || 'anonymous' });

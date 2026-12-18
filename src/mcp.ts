@@ -160,14 +160,34 @@ const reply = (body: unknown, status = 200) =>
 const failure = (id: unknown, code: number, message: string, status = 200, data?: unknown) =>
   reply({ jsonrpc: '2.0', id: id ?? null, error: { code, message, ...(data ? { data } : {}) } }, status);
 
+// Reads at most limit bytes of the body, whatever Content-Length claims; null when it is longer.
+async function readBody(request: Request, limit: number) {
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  const reader = request.body?.getReader();
+  for (let part = await reader?.read(); part && !part.done; part = await reader!.read()) {
+    size += part.value.byteLength;
+    if (size > limit) {
+      await reader!.cancel();
+      return null;
+    }
+    chunks.push(part.value);
+  }
+  const bytes = new Uint8Array(size);
+  let at = 0;
+  for (const chunk of chunks) bytes.set(chunk, (at += chunk.byteLength) - chunk.byteLength);
+  return new TextDecoder().decode(bytes);
+}
+
 /** Answers one JSON-RPC message posted to /mcp. get runs a GET route of the API, such as "planets/mars". */
 export async function mcp(request: Request, get: (path: string) => Response | Promise<Response>) {
   if (request.method !== 'POST')
     return new Response(null, { status: 405, headers: { Allow: 'POST, OPTIONS', 'Cache-Control': 'no-store' } });
-  if (Number(request.headers.get('content-length')) > 65536) return failure(null, -32600, 'Send at most 64 KB.', 413);
+  const text = await readBody(request, 65536);
+  if (text === null) return failure(null, -32600, 'Send at most 64 KB.', 413);
   let message: { jsonrpc?: string; id?: unknown; method?: unknown; params?: Args };
   try {
-    message = await request.json();
+    message = JSON.parse(text);
   } catch {
     return failure(null, -32700, 'Send one JSON-RPC message as JSON.', 400);
   }
