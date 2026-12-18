@@ -10,7 +10,7 @@ The first word is the form: `rock`, `gas`, `star` or `galaxy`. Settings follow a
 
 Notable bodies have hand-written codes in [`src/data/looks.json`](../src/data/looks.json): the Sun, the planets, dwarf planets and larger moons, exoplanets whose color or surface has been measured, and famous galaxies. [`src/lib/look.ts`](../src/lib/look.ts) derives a code for every other body from its measurements: exoplanets from radius, mass and equilibrium temperature, stars from temperature and spectral type, galaxies from their Hubble type. A code is not a photograph. In the explorer, open any body and choose **Look code** to edit its code and see the change.
 
-The API serves every code at `GET /v1/{galaxies|stars|planets|moons}/{id}/look`, split into `form` and `settings`, with `map_url` when the code names a surface map. A game or renderer can read the same settings the explorer does.
+The API serves every code at `GET /v1/{galaxies|stars|planets|moons}/{id}/look`, split into `form` and `settings`, with `map_url` when the code names a surface map. A game or renderer can read the same settings the explorer does. Hand-written planets and moons also have `texture_url`, a 1024×512 color texture that `scripts/bake-textures.mjs` paints with the explorer's own shader.
 
 ## Planets and moons
 

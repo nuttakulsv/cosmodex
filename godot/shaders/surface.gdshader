@@ -171,13 +171,17 @@ void fragment() {
 		float lum = dot(m, vec3(0.3, 0.59, 0.11));
 		m = mix(vec3(lum), m, map_color);
 		float h = 0.5 + (lum - 0.5) * 0.6;
+		float water = 0.0;
 		if (sea.w > 0.0) {
-			// Dark blue is open water, which takes the sun's glint below sea level.
-			float water = smoothstep(0.02, 0.08, m.b - max(m.r, m.g)) * (1.0 - smoothstep(0.25, 0.4, lum));
+			// Dark blue is open water, which takes the sea color and the sun's glint below sea level.
+			// Near-black counts too: deep ocean is darker than any land.
+			water = max(smoothstep(0.02, 0.08, m.b - max(m.r, m.g)) * (1.0 - smoothstep(0.25, 0.4, lum)), 1.0 - smoothstep(0.03, 0.07, lum));
 			h = mix(max(h, sea.w + 0.05), sea.w - 0.1, water);
+			m = mix(m, sea.rgb, water);
 		}
 		// Black marks ground no spacecraft saw; the painting from the rest of the code fills it.
-		float seen = smoothstep(0.01, 0.035, lum);
+		// Water counts as seen, since a map's open ocean can be nearly black.
+		float seen = max(smoothstep(0.01, 0.035, lum), water);
 		color = mix(color, m, seen);
 		height = mix(height, h, seen);
 	}

@@ -4,7 +4,7 @@ import { rateLimitDescription, rateLimitPrivacy } from './lib/policy.ts';
 import { locales } from './lib/validation.ts';
 
 export const origin = 'https://cosmodex.nuttakul-sv.workers.dev';
-export const version = '1.10.0';
+export const version = '1.11.0';
 const string = { type: 'string' };
 const number = { type: 'number' };
 const integer = { type: 'integer' };
@@ -294,6 +294,7 @@ const schemas = {
     settings: array(fields({ key: string, values: { ...array(string), description: 'Numbers, six-digit hex colors without #, or names, in code order.' } })),
     written: { type: 'boolean', description: 'True for a hand-written code, false for one derived from measurements.' },
     map_url: { ...nullable, description: '2:1 equirectangular surface map in JPEG when the code names one.' },
+    texture_url: { ...nullable, description: '1024×512 equirectangular color texture in JPEG, baked from this code, for hand-written planets, dwarf planets, moons and exoplanets. 180° west at the left edge.' },
     explore_url: { ...string, description: 'The body drawn from this code in the 3D explorer.' },
     format_url: string,
   }),
@@ -769,6 +770,7 @@ export const guide = `CosmoDex ${version}
 Base URL ${origin}
 GET / for interactive documentation. GET /openapi.json for schemas and examples.
 ${endpoints.map((e) => 'GET ' + e.path + ' — ' + e.summary + '. Parameters include ' + e.params.map((p) => p.name).join(', ') + '. Example ' + e.sample).join('\n')}
+MCP: POST ${origin}/mcp is a stateless Model Context Protocol server (2026-07-28 and the older initialize handshake) with the tools search, get_object, get_look, compare, plan_route, nearby_systems, sky, planet_distance and image_prompt, each backed by one GET route.
 No key. CORS *. URLs up to 4096 characters. ${rateLimitDescription}
 GET /v1/health and OPTIONS are exempt. A missing or failing limiter allows the request.
 Use If-None-Match for public responses. Errors contain code, message, field, pointer and docs.

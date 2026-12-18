@@ -32,9 +32,9 @@ const MONTHS_TH := ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.�
 const MONTHS_EN := ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 const TEXT := {
-	"back": ["กลับแผนที่ดาว", "Back to the star map"],
+	"back": ["กลับแผนที่ดาว", "Star map"],
 	"whole": ["ทั้งระบบ", "Whole system"],
-	"speed": [["1 วัน ต่อวินาที", "1 day per second"], ["1 เดือน ต่อวินาที", "1 month per second"], ["หยุดเวลา", "Time stopped"]],
+	"speed": [["1 วัน ต่อวินาที", "1 day/s"], ["1 เดือน ต่อวินาที", "1 month/s"], ["หยุดเวลา", "Paused"]],
 	"record": ["ข้อมูลเต็มจาก API", "Full record"],
 	"code": ["โค้ดดาว", "Look code"],
 	"apply": ["ใช้โค้ดนี้", "Use this code"],
@@ -1245,7 +1245,8 @@ func fill_card(i: int) -> void:
 	var lines := fact_lines(i)
 	if mode == "system" and overview:
 		lines.append(t("note_orbits") + (" " + t("note_dates") if system == 0 else ""))
-	for line in lines.slice(0, 4 if narrow else 9):
+	# The card stops above the bodies and time controls, so a short window shows fewer facts.
+	for line in lines.slice(0, 4 if narrow else clampi(int((get_window().size.y / get_window().content_scale_factor - 500.0) / 32.0), 3, 9)):
 		facts.add_child(ui.text_label(line, 15, PAPER))
 	match kind_of[i]:
 		0: note.text = t("note_galaxy")

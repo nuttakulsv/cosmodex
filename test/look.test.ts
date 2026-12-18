@@ -75,8 +75,10 @@ describe('look codes', () => {
     expect(mars).toMatchObject({ id: 'mars', look: writtenLooks.mars, form: 'rock', written: true });
     expect(mars.map_url).toBe('https://cosmodex.nuttakul-sv.workers.dev/explore/map-mars.jpg');
     expect(mars.settings).toContainEqual({ key: 'map', values: ['mars'] });
+    expect(mars.texture_url).toBe('https://cosmodex.nuttakul-sv.workers.dev/explore/texture-mars.jpg');
     const far = await get('planets/kepler-452-b/look');
-    expect(far).toMatchObject({ look: lookOf(body('kepler-452-b')), written: false, map_url: null });
+    expect(far).toMatchObject({ look: lookOf(body('kepler-452-b')), written: false, map_url: null, texture_url: null });
+    expect((await get('galaxies/andromeda/look')).texture_url).toBeNull();
     for (const path of ['galaxies/andromeda', 'stars/sun', 'moons/europa']) expect((await get(path + '/look')).look).toBeTruthy();
     for (const path of ['systems/trappist-1/look', 'asteroids/433/look', 'planets/nowhere/look'])
       expect((await app.request('/v1/' + path)).status).toBe(404);

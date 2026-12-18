@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CosmoDex planet in three.js</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; color: #eee; font: 15px system-ui, sans-serif; }
+  canvas { display: block; }
+  p { position: fixed; left: 16px; bottom: 12px; margin: 0; }
+</style>
+</head>
+<body>
+<p id="label">Loading…</p>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+<script type="module">
+// Draws any planet or moon from CosmoDex: open this file with ?id=jupiter or ?id=moons/europa.
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const API = 'https://cosmodex.nuttakul-sv.workers.dev';
+const asked = new URLSearchParams(location.search).get('id') ?? 'mars';
+const path = asked.includes('/') ? asked : 'planets/' + asked;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(devicePixelRatio);
+renderer.setSize(innerWidth, innerHeight);
+document.body.append(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 100);
+camera.position.set(0, 0, 4);
+new OrbitControls(camera, renderer.domElement);
+const sun = new THREE.DirectionalLight(0xffffff, 3);
+sun.position.set(5, 2, 3);
+scene.add(sun, new THREE.AmbientLight(0xffffff, 0.08));
+
+const look = await (await fetch(API + '/v1/' + path + '/look')).json();
+// texture_url is a painted color map; map_url, when there is one, is the real NASA or USGS map.
+const url = look.texture_url ?? look.map_url;
+const setting = (key) => look.settings.find((s) => s.key === key)?.values;
+const colors = setting('colors') ?? ['888888'];
+const material = url
+  ? new THREE.MeshStandardMaterial({ map: await new THREE.TextureLoader().loadAsync(url) })
+  : new THREE.MeshStandardMaterial({ color: '#' + colors[Math.floor(colors.length / 2)] });
+if (material.map) material.map.colorSpace = THREE.SRGBColorSpace;
+const globe = new THREE.Mesh(new THREE.SphereGeometry(1, 96, 48), material);
+const axis = new THREE.Group();
+axis.rotation.z = THREE.MathUtils.degToRad(+(setting('tilt')?.[0] ?? 0));
+axis.add(globe);
+scene.add(axis);
+document.getElementById('label').textContent = look.name + ': ' + look.look;
+
+renderer.setAnimationLoop(() => {
+  globe.rotation.y += 0.002;
+  renderer.render(scene, camera);
+});
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+</script>
+</body>
+</html>

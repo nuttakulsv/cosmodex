@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.11.0 · 2026-12-18
+
+- CosmoDex is a remote MCP server at `/mcp`, with no key. Nine tools cover search, records, look codes, comparisons, routes between stars, nearby systems, the sky from a place, planet distances and image prompts, each backed by one GET route. It serves 2026-07-28 clients without a handshake and older clients through `initialize`.
+- Look responses have `texture_url`, a baked 1024×512 color texture for the 41 hand-written planets, dwarf planets, moons and exoplanets.
+- `examples/three-planet.html` and `examples/godot-planet` draw any planet or moon from its look in three.js and Godot 4.
+- The explorer remembers the chosen language, and a first visit from a Thai browser opens in Thai.
+- Earth's open ocean takes the sea color, where the dark Blue Marble water used to let painted land show through. The time controls use shorter English labels so they fit on a phone.
+
 ## 1.10.0 · 2026-12-18
 
 - `GET /v1/{galaxies|stars|planets|moons}/{id}/look` returns the look code that draws a body, split into its form and settings, with `map_url` for the 20 Solar System bodies that have a real surface map. Games and renderers can draw any galaxy, star, planet or moon the same way the explorer does.

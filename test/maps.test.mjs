@@ -34,3 +34,16 @@ describe('surface maps', () => {
     }
   });
 });
+
+describe('baked textures', () => {
+  it('keeps one 1024×512 texture for each hand-written planet and moon', () => {
+    const painted = Object.entries(looks).filter(([, code]) => /^(rock|gas) /.test(code)).map(([id]) => id + '.jpg');
+    const baked = readdirSync('data/textures').filter((f) => f.endsWith('.jpg'));
+    expect(baked.sort()).toEqual(painted.sort());
+    for (const file of baked) {
+      const jpeg = readFileSync('data/textures/' + file);
+      expect(size(jpeg), file).toEqual([1024, 512]);
+      expect(jpeg.length, file).toBeLessThan(400_000);
+    }
+  });
+});

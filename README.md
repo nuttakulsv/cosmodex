@@ -1,8 +1,10 @@
 # CosmoDex
 
-A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy, and every galaxy, star, planet and moon has a look code that a game or renderer can draw. No account or key is required, and CORS is open, so a browser game can call it directly. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
+A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy, and every galaxy, star, planet and moon has a look code that a game or renderer can draw. No account or key is required, and CORS is open, so a browser game can call it directly. AI assistants can use it as a remote MCP server. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
-**Version 1.10.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt)
+**Version 1.11.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt) · [MCP server](#use-it-from-an-ai-assistant)
+
+[![The 3D explorer zooming out from the Sun across thousands of real star systems, then Earth wearing the Blue Marble map and Saturn with its rings](docs/images/explore.gif)](https://cosmodex.nuttakul-sv.workers.dev/explore/)
 
 ![CosmoDex tree from the Milky Way through the Solar System and Sun to Earth and the Moon, alongside the Earth request and selected JSON fields](docs/images/hero.svg)
 
@@ -133,7 +135,23 @@ curl https://cosmodex.nuttakul-sv.workers.dev/v1/planets/mars/look
 - `form` is `rock`, `gas`, `star` or `galaxy`. `settings` holds colors, craters, ice caps, clouds, storms, rings, axial tilt, spiral arms and more, all in [`docs/look-codes.md`](docs/look-codes.md).
 - `seed` is stable, so a derived exoplanet such as `/v1/planets/kepler-452-b/look` looks the same on every run.
 - `map_url` is a 2:1 equirectangular JPEG from NASA or USGS for the 20 Solar System bodies that have one; wrap it around a sphere as is.
+- `texture_url` is a 1024×512 color texture baked from the look code for the 41 hand-written planets, dwarf planets, moons and exoplanets, with 180° west at the left edge like the NASA maps. Use it when you would rather not read the settings yourself.
+- [`examples/three-planet.html`](examples/three-planet.html) draws any planet or moon in three.js from one file (open it with `?id=jupiter`), and [`examples/godot-planet`](examples/godot-planet) does the same in Godot 4 (`godot --path examples/godot-planet -- id=moons/europa`).
 - Pair a look with `/v1/route` for jumps between real stars, `/v1/explore` for the nearest neighbors of a system, and `/v1/{collection}/{id}/prompt` for an image prompt in a `pixel`, `painting` or `sketch` style.
+
+## Use it from an AI assistant
+
+CosmoDex is also a remote [Model Context Protocol](https://modelcontextprotocol.io) server, with no key or sign-in:
+
+```
+https://cosmodex.nuttakul-sv.workers.dev/mcp
+```
+
+Add that URL as a custom connector or an HTTP MCP server in any assistant or editor that supports MCP. It offers nine tools: `search`, `get_object`, `get_look`, `compare`, `plan_route`, `nearby_systems`, `sky`, `planet_distance` and `image_prompt`. Each one runs a GET route of this API, so its answers carry the same units, sources and rate limit. The server is stateless and speaks both the 2026-07-28 protocol and the older `initialize` handshake.
+
+```json
+{ "mcpServers": { "cosmodex": { "type": "http", "url": "https://cosmodex.nuttakul-sv.workers.dev/mcp" } } }
+```
 
 ## Explore the tree
 

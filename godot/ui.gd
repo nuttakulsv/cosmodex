@@ -67,6 +67,7 @@ const TEXT := {
 
 var world: Node3D
 var thai := false
+const LANGUAGE_PATH := "user://language.txt"
 var root: Control
 var heading_font: Font
 var strong_font: Font
@@ -129,6 +130,11 @@ func one(text: String, n: int) -> String:
 
 
 func _ready() -> void:
+	# English, unless the reader chose Thai before or a first visit comes from a Thai browser.
+	if FileAccess.file_exists(LANGUAGE_PATH):
+		thai = FileAccess.get_file_as_string(LANGUAGE_PATH) == "th"
+	else:
+		thai = OS.get_locale_language() == "th"
 	heading_font = preload("res://fonts/Trirong-Italic.ttf")
 	strong_font = preload("res://fonts/IBMPlexSansThai-SemiBold.ttf")
 	root = Control.new()
@@ -407,6 +413,9 @@ func toggle_places() -> void:
 
 func switch_language() -> void:
 	thai = not thai
+	var f := FileAccess.open(LANGUAGE_PATH, FileAccess.WRITE)
+	if f:
+		f.store_string("th" if thai else "en")
 	refresh_text()
 	world.update_labels()
 	if card.visible:

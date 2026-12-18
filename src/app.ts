@@ -29,6 +29,7 @@ import { explore, gap, load, minJump, network, place, route as plan, type Net, t
 import type { Body, Kind, Options } from './lib/types.ts';
 import { ApiError, choice, date, decimal, instant, integer, invalid, locale } from './lib/validation.ts';
 import { chart, sky } from './lib/sky.ts';
+import { mcp } from './mcp.ts';
 import { openapi, version, origin, guide } from './openapi.ts';
 import { page, contentSecurityPolicy } from './page.ts';
 import { playPage, playStyles } from './play.ts';
@@ -40,7 +41,7 @@ type Environment = {
 };
 type Ctx = Context<Environment>;
 const route =
-  /^\/(?:play|explore(?:\/[a-z.-]*)?|openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|sky(?:\/catalog)?|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt|\/look)?))?$/u;
+  /^\/(?:play|explore(?:\/[a-z0-9.-]*)?|openapi\.json|llms\.txt|v1\/(?:health|dataset|fields|(?:planets|moons|stars)\/[^/]+\/details|(?:planets|stars)\/[^/]+\/solutions|compare|distance|route|explore|sky(?:\/catalog)?|search|galaxies|systems|asteroids|comets|deep-sky|pulsars|black-holes|(?:galaxies|systems|stars|planets|moons|asteroids|comets|deep-sky|pulsars|black-holes)\/[^/]+(?:\/prompt|\/look)?))?$/u;
 function params(c: Ctx, ...allowed: string[]) {
   const p = c.get('params');
   for (const key of p.keys()) {
@@ -79,6 +80,9 @@ const explorer: Record<string, string> = {
 // Surface maps named by the hand-written look codes, fetched by the explorer when a body opens.
 for (const code of Object.values(looks))
   for (const [, name] of code.matchAll(/\bmap=([a-z]+)/g)) explorer['map-' + name + '.jpg'] = 'image/jpeg';
+// Baked 1024×512 color textures of every hand-written planet and moon, for games (scripts/bake-textures.mjs).
+const textured = new Set(Object.entries(looks).filter(([, code]) => /^(rock|gas) /.test(code)).map(([id]) => id));
+for (const id of textured) explorer['texture-' + id + '.jpg'] = 'image/jpeg';
 const explorerPolicy =
   "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
 async function explorerFile(c: Ctx, file: string) {
@@ -120,6 +124,7 @@ function look(b: Body) {
     settings: settings.map(([key, values]) => ({ key, values })),
     written: b.id in writtenLooks,
     map_url: map ? origin + '/explore/map-' + map + '.jpg' : null,
+    texture_url: textured.has(b.id) ? origin + '/explore/texture-' + b.id + '.jpg' : null,
     explore_url: origin + '/explore/#' + b.id,
     format_url: 'https://github.com/nuttakulsv/cosmodex/blob/main/docs/look-codes.md',
   };
@@ -196,13 +201,19 @@ export function createApp(now: () => Date = () => new Date()) {
       return new Response(null, {
         status: 204,
         headers: {
-          'Access-Control-Allow-Methods': 'GET, OPTIONS',
-          'Access-Control-Allow-Headers': 'Content-Type, If-None-Match',
+          'Access-Control-Allow-Methods': path === '/mcp' ? 'POST, OPTIONS' : 'GET, OPTIONS',
+          'Access-Control-Allow-Headers':
+            path === '/mcp' ? 'Content-Type, Accept, Mcp-Protocol-Version, Mcp-Session-Id' : 'Content-Type, If-None-Match',
           'Access-Control-Max-Age': '86400',
           'Cache-Control': 'no-store',
         },
       });
     if (c.req.url.length > 4096) throw new ApiError(413, 'URL_TOO_LONG', 'Use a URL of at most 4096 characters.');
+    // Tools for AI assistants. Each call runs a GET route as the caller, so the rate limit still applies per address.
+    if (path === '/mcp') {
+      const ip = c.req.header('cf-connecting-ip');
+      return mcp(c.req.raw, (to) => app.request('/v1/' + to, { headers: ip ? { 'cf-connecting-ip': ip } : {} }, c.env));
+    }
     if (!route.test(path)) throw new ApiError(404, 'NOT_FOUND', 'This route does not exist.');
     if (method !== 'GET') throw new ApiError(405, 'METHOD_NOT_ALLOWED', 'Use GET for this route.');
     const p = new URL(c.req.url).searchParams;

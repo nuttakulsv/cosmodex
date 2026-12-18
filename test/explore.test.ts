@@ -9,6 +9,7 @@ const files: Record<string, string> = {
   '/explore/index.pck.gz': 'packed data',
   '/explore/licenses.txt': 'Godot Engine',
   '/explore/map-earth.jpg': 'surface map',
+  '/explore/texture-55-cnc-e.jpg': 'baked texture',
 };
 const requested: string[] = [];
 const assets = {
@@ -78,6 +79,14 @@ describe('/explore', () => {
     expect(res.status).toBe(200);
     expect(res.headers.get('content-type')).toBe('image/jpeg');
     expect((await get('/explore/map-nowhere.jpg')).status).toBe(404);
+  });
+
+  it('serves the baked textures of hand-written planets and moons', async () => {
+    const res = await get('/explore/texture-55-cnc-e.jpg');
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('image/jpeg');
+    for (const path of ['/explore/texture-kepler-452-b.jpg', '/explore/texture-andromeda.jpg'])
+      expect((await get(path)).status).toBe(404);
   });
 
   it('reports a retryable error while the build is missing', async () => {
