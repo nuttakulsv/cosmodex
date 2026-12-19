@@ -2,6 +2,8 @@
 
 A free JSON API for exploring observed galaxies, nebulae, star clusters, stars, planets, moons, asteroids, comets, pulsars and black holes. Every object comes with an image prompt you can copy, and every galaxy, star, planet and moon has a look code that a game or renderer can draw. No account or key is required, and CORS is open, so a browser game can call it directly. AI assistants can use it as a remote MCP server. All lookups run against a versioned snapshot served by a Cloudflare Worker and its static assets. A request never calls an upstream catalog.
 
+**Listed in [Public APIs · Science & Math](https://github.com/public-apis/public-apis#science--math)**. If CosmoDex helps with your project, please consider giving it a star on GitHub.
+
 **Version 1.11.0** · [Sky playground](https://cosmodex.nuttakul-sv.workers.dev/play) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) · [Documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [OpenAPI](https://cosmodex.nuttakul-sv.workers.dev/openapi.json) · [Text guide](https://cosmodex.nuttakul-sv.workers.dev/llms.txt) · [MCP server](#use-it-from-an-ai-assistant)
 
 [![The 3D explorer zooming out from the Sun across thousands of real star systems, then Earth wearing the Blue Marble map and Saturn with its rings](docs/images/explore.gif)](https://cosmodex.nuttakul-sv.workers.dev/explore/)

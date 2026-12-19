@@ -65,7 +65,10 @@ it('serves the sky playground with its own hashes and location access', async ()
   for (const [, path] of script.matchAll(/'(\/v1\/[a-z/]+)/g)) expect(path).toMatch(/^\/v1\/(sky|sky\/catalog|route|explore|systems)\b/);
   expect(script).not.toMatch(/https?:\/\//);
   expect(html).toContain('href="/play"');
+  expect(html).toContain('href="https://github.com/nuttakulsv/cosmodex" target="_blank" rel="noopener noreferrer">Star on GitHub');
   const home = await (await app.request('/')).text();
   expect(home).toContain('href="/play"');
   expect(home).toContain('class="repo" href="https://github.com/nuttakulsv/cosmodex"');
+  expect(home).toContain('Star on GitHub');
+  expect(home).toContain('href="https://github.com/public-apis/public-apis#science--math">Public APIs');
 });

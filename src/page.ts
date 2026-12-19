@@ -39,9 +39,10 @@ export const page = `<!doctype html>
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(mark)}"><style>${styles}</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="/"><span class="mark" aria-hidden="true">${mark}</span>CosmoDex <span class="version">v${version}</span></a>
-<nav aria-label="Main"><a href="/play">Sky playground</a><a href="/explore/">3D explorer</a><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav><a class="repo" href="${repo}">${github}GitHub</a></div></header>
+<nav aria-label="Main"><a href="/play">Sky playground</a><a href="/explore/">3D explorer</a><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav><a class="repo" href="${repo}">${github}Star on GitHub</a></div></header>
 <main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, look up a comet or a nebula, plan a route between stars, compare worlds and copy an image prompt for any object. Free, no key required.</p>
-<p class="play"><a href="/play">Open the sky playground</a> to see tonight's sky from anywhere and fly routes between stars, or <a href="/explore/">fly through 12,911 star systems in 3D</a>, all drawn from this API.</p></div>
+<p class="play"><a href="/play">Open the sky playground</a> to see tonight's sky from anywhere and fly routes between stars, or <a href="/explore/">fly through 12,911 star systems in 3D</a>, all drawn from this API.</p>
+<p>Listed in <a href="https://github.com/public-apis/public-apis#science--math">Public APIs · Science &amp; Math</a>.</p></div>
 <section class="tool" aria-label="Try the API"><div class="tabs" role="group" aria-label="Request type">
 ${[
   ['search', 'Search'],

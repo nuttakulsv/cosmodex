@@ -2,6 +2,7 @@ extends CanvasLayer
 ## On-screen panels: destinations and search, the card for a system, travel status and sources.
 
 const API := "https://cosmodex.nuttakul-sv.workers.dev"
+const REPOSITORY := "https://github.com/nuttakulsv/cosmodex"
 const Tours := preload("res://tours.gd")
 const SPACE := Color("060a1c")
 const PAPER := Color("efe6d2")
@@ -45,6 +46,7 @@ const TEXT := {
 	"licenses": ["สัญญาอนุญาตทั้งหมด", "All licenses"],
 	"home": ["กลับบ้าน", "Fly home"],
 	"sources": ["แหล่งข้อมูล", "Sources"],
+	"star": ["ให้ดาวบน GitHub", "Star on GitHub"],
 	"language": ["English", "ภาษาไทย"],
 	"menu": ["จุดหมาย", "Destinations"],
 	"visited": ["สำรวจแล้ว %d ระบบ", "%d systems explored"],
@@ -75,6 +77,7 @@ var title: Label
 var subtitle: Label
 var language: Button
 var about_button: Button
+var star_button: Button
 var menu_button: Button
 var places: PanelContainer
 var places_title: Label
@@ -166,7 +169,8 @@ func _ready() -> void:
 	menu_button = button("", false, toggle_places)
 	language = button("", false, switch_language)
 	about_button = button("", false, toggle_about)
-	for b in [menu_button, language, about_button]:
+	star_button = button("", false, func() -> void: OS.shell_open(REPOSITORY))
+	for b in [menu_button, language, about_button, star_button]:
 		corner.add_child(b)
 
 	places = panel()
@@ -239,11 +243,13 @@ func _ready() -> void:
 	about.add_child(about_box)
 	about_text = text_label("", 15, PAPER)
 	about_box.add_child(about_text)
-	var about_actions := HBoxContainer.new()
-	about_actions.add_theme_constant_override("separation", 8)
+	var about_actions := HFlowContainer.new()
+	about_actions.add_theme_constant_override("h_separation", 8)
+	about_actions.add_theme_constant_override("v_separation", 8)
 	about_box.add_child(about_actions)
 	about_actions.add_child(button("", false, func() -> void: about.visible = false))
 	about_actions.add_child(button("", false, func() -> void: OS.shell_open(API + "/explore/licenses.txt")))
+	about_actions.add_child(button("", false, func() -> void: OS.shell_open(REPOSITORY)))
 
 	logbook = panel()
 	logbook.visible = false
@@ -336,6 +342,8 @@ func layout() -> void:
 	title.add_theme_font_size_override("font_size", 24 if narrow else 34)
 	subtitle.visible = not narrow
 	menu_button.visible = narrow
+	# Sources also offers the repository link on phones with limited space in the top row.
+	star_button.visible = size.x >= 480.0
 	# Phones put the buttons in a row under the title.
 	corner.reset_size()
 	corner.position = Vector2(16, 58) if narrow else Vector2(size.x - corner.size.x - 24, 20)
@@ -428,6 +436,7 @@ func refresh_text() -> void:
 	subtitle.text = t("subtitle")
 	language.text = t("language")
 	about_button.text = t("sources")
+	star_button.text = t("star")
 	menu_button.text = t("menu")
 	places_title.text = t("places")
 	search.placeholder_text = t("search")
@@ -435,6 +444,7 @@ func refresh_text() -> void:
 	var about_actions := about.get_child(0).get_child(1)
 	(about_actions.get_child(0) as Button).text = t("close")
 	(about_actions.get_child(1) as Button).text = t("licenses")
+	(about_actions.get_child(2) as Button).text = t("star")
 	record.text = t("record")
 	look.text = t("look")
 	galaxies_title.text = t("galaxies")

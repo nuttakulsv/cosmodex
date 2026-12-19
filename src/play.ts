@@ -17,7 +17,7 @@ button{cursor:pointer;color:var(--red);border-color:#ff726266;font-weight:600}
 button:hover,button[aria-pressed=true]{background:var(--red-wash);border-color:var(--red)}
 :focus-visible{outline:2px solid var(--red);outline-offset:2px}
 label{display:grid;gap:4px;color:var(--faded);font-size:13px}
-.top{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:18px;padding:12px 20px;z-index:5;pointer-events:none}
+.top{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:18px;padding:11px 20px;z-index:5;pointer-events:none}
 .top>*{pointer-events:auto}
 .brand{font:italic 600 22px/1 var(--atlas);color:var(--paper);text-decoration:none;letter-spacing:.01em}
 .brand small{font:500 12px var(--ui);font-style:normal;color:var(--faded);margin-inline-start:6px}
@@ -25,6 +25,8 @@ label{display:grid;gap:4px;color:var(--faded);font-size:13px}
 .views button{border-color:transparent;color:var(--paper);font-weight:500}
 .views button[aria-pressed=true]{color:var(--red)}
 .top .docs{margin-inline-start:auto;font-size:14px}.top .more{font-size:14px}
+.top .repo{display:inline-flex;align-items:center;min-height:40px;padding:7px 14px;border:1px solid #ff726266;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.top .repo:hover{background:var(--red-wash);border-color:var(--red)}
 .view{position:fixed;inset:0}
 canvas.stage{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
 .panel{position:absolute;background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:18px;backdrop-filter:blur(12px);z-index:3}
@@ -77,7 +79,7 @@ p{margin:0}
 .stops span{color:var(--faded);font-size:13px;white-space:nowrap}
 .view-tools{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);z-index:3;display:flex;gap:6px}
 .view-tools button{background:var(--glass);backdrop-filter:blur(10px)}
-@media (max-width:860px){
+@media (max-width:1000px){
 body{overflow:auto}
 .view{position:static;display:flex;flex-direction:column;gap:12px;padding:64px 12px 16px}
 .view[hidden]{display:none!important}
@@ -118,7 +120,7 @@ export const playPage = `<!doctype html>
 <body>
 <header class="top"><a class="brand" href="/play">CosmoDex Sky<small>v${version}</small></a>
 <nav class="views" aria-label="View"><button type="button" data-view="sky" aria-pressed="true">Tonight's sky</button><button type="button" data-view="routes" aria-pressed="false">Routes between stars</button></nav>
-<a class="docs" href="/explore/">Fly in 3D</a><a class="more" href="/">API documentation</a></header>
+<a class="docs" href="/explore/">Fly in 3D</a><a class="more" href="/">API documentation</a><a class="repo" href="https://github.com/nuttakulsv/cosmodex" target="_blank" rel="noopener noreferrer">Star on GitHub</a></header>
 <main>
 <section class="view" id="sky" aria-labelledby="place-title">
 <canvas class="stage" id="dome" role="img" aria-label="Map of the whole sky. North is up and east is left, as when you look straight up. The Tonight list gives the same objects for keyboard and screen reader use."></canvas>
