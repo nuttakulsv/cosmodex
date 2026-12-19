@@ -30,13 +30,16 @@ const options = (values: string[], selected = '') =>
   values.map((x) => `<option ${x === selected ? 'selected' : ''}>${x}</option>`).join('');
 const mark =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36"><rect width="36" height="36" rx="10" fill="#5341b3"/><g fill="none" stroke="white" stroke-width="1.8" transform="rotate(-32 18 18)"><circle cx="18" cy="18" r="8"/><ellipse cx="18" cy="18" rx="15" ry="3.6"/></g><circle cx="10" cy="7" r="1.6" fill="white"/></svg>';
+const repo = 'https://github.com/nuttakulsv/cosmodex';
+const github =
+  '<svg aria-hidden="true" viewBox="0 0 16 16" width="18" height="18"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>';
 export const page = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CosmoDex · Astronomy API</title><meta name="description" content="Explore galaxies, nebulae, stars, planets, moons, asteroids, comets, pulsars and black holes with an open JSON API. Copy an image prompt for any object.">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(mark)}"><style>${styles}</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="/"><span class="mark" aria-hidden="true">${mark}</span>CosmoDex <span class="version">v${version}</span></a>
-<nav aria-label="Main"><a href="/play">Sky playground</a><a href="/explore/">3D explorer</a><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav></div></header>
+<nav aria-label="Main"><a href="/play">Sky playground</a><a href="/explore/">3D explorer</a><a href="#endpoints">Endpoints</a><a href="#sources">Sources</a><a href="/openapi.json">OpenAPI</a><a href="/llms.txt">Text guide</a></nav><a class="repo" href="${repo}">${github}GitHub</a></div></header>
 <main class="wrap" id="main"><div class="intro"><h1>Explore the universe in JSON</h1><p>Follow a star to its planets, look up a comet or a nebula, plan a route between stars, compare worlds and copy an image prompt for any object. Free, no key required.</p>
 <p class="play"><a href="/play">Open the sky playground</a> to see tonight's sky from anywhere and fly routes between stars, or <a href="/explore/">fly through 12,911 star systems in 3D</a>, all drawn from this API.</p></div>
 <section class="tool" aria-label="Try the API"><div class="tabs" role="group" aria-label="Request type">
@@ -105,4 +108,4 @@ ${endpoints
 <p>Local Volume Database (Pace 2025), NASA Exoplanet Archive, NASA Science, NASA GSFC, JPL Solar System Dynamics, JPL Small-Body Database, OpenNGC, Yale Bright Star Catalogue and Hipparcos via NASA HEASARC, ATNF Pulsar Catalogue, GWOSC, BlackCAT, IAU WGSN and Wikidata. <a href="/v1/dataset">View citations and licences</a>.</p>
 <p>Planet positions use approximate orbital elements valid for 1800–2050. Earth represents the Earth-Moon barycenter. Use <a href="https://ssd.jpl.nasa.gov/horizons/">JPL Horizons</a> for precision work.</p>
 <h3>Privacy</h3><p>${rateLimitPrivacy}</p></section>
-</main><footer><div class="wrap"><strong>CosmoDex</strong><a href="#main">Back to top</a></div></footer><script>${client}</script></body></html>`;
+</main><footer><div class="wrap"><strong>CosmoDex</strong><a href="${repo}">Source code on GitHub</a><a href="#main">Back to top</a></div></footer><script>${client}</script></body></html>`;

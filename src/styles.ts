@@ -14,6 +14,9 @@ nav{margin-inline-start:auto;gap:24px}
 a{color:var(--link);text-underline-offset:4px}
 nav a{color:var(--muted);font-size:14px;font-weight:550;text-decoration:none}
 nav a:hover{text-decoration:underline;color:var(--link)}
+.repo{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;border-radius:24px;background:var(--ink);color:var(--paper);font-size:14px;font-weight:650;text-decoration:none}
+.repo:hover{background:var(--brand);color:white}
+.repo svg{fill:currentColor}
 .intro{padding:40px 0 24px}
 h1,h2,h3,h4,p{margin:0}
 h1,h2,h3{line-height:1.2;letter-spacing:-.035em}
@@ -91,7 +94,7 @@ h4{margin-top:16px}
 #sources{margin:16px 0 48px}
 footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px}
 @media(max-width:920px){.workspace{gap:16px;padding:24px}nav{gap:16px}.tabs button{font-size:14px}.desc{display:block;margin:4px 0 0 16px}}
-@media(max-width:760px){.wrap{width:calc(100% - 32px)}.workspace,.notes{grid-template-columns:minmax(0,1fr)}.workspace,.result,.inside,#examples,#raw,.notes section,#sources{padding:16px}.tabs{grid-template-columns:1fr 1fr;padding:0 8px}nav{width:100%;margin:8px 0 0;gap:8px 16px}.intro{padding:24px 0 16px}.intro p{font-size:16px}.pair{gap:8px}.endpoint summary{padding:16px}#endpoints{margin:32px 0 24px}.method{width:auto;margin-inline-end:8px}#examples strong{width:100%}.chip{font-size:14px}.line{gap:8px}input,select{padding-inline:8px}fieldset{padding:8px}th,td{min-width:0;overflow-wrap:anywhere}.result .pair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}.workspace,.notes{grid-template-columns:minmax(0,1fr)}.workspace,.result,.inside,#examples,#raw,.notes section,#sources{padding:16px}.tabs{grid-template-columns:1fr 1fr;padding:0 8px}nav{width:100%;margin:8px 0 0;gap:8px 16px;order:1}.repo{margin-inline-start:auto}.intro{padding:24px 0 16px}.intro p{font-size:16px}.pair{gap:8px}.endpoint summary{padding:16px}#endpoints{margin:32px 0 24px}.method{width:auto;margin-inline-end:8px}#examples strong{width:100%}.chip{font-size:14px}.line{gap:8px}input,select{padding-inline:8px}fieldset{padding:8px}th,td{min-width:0;overflow-wrap:anywhere}.result .pair{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:440px){
 .pair,.tabs{grid-template-columns:minmax(0,1fr)}
 .tabs{padding:0}
